@@ -1,5 +1,6 @@
 import React, { useLayoutEffect, useRef, useState } from 'react';
 import PropTypes from 'prop-types';
+import { createPortal } from 'react-dom';
 
 import calendarIcon from './assets/mobile/calendar-input/calendar-input.svg';
 import { Calendar } from './Calendar';
@@ -184,8 +185,9 @@ export const CalendarInput = ({
           {STRINGS.ok}
         </button>
       </div>
-      {picker ? (
-        // SIDatePicker.show: Dialog(insetPadding 24), barrier black 32 %
+      {picker ? createPortal(
+        // SIDatePicker.show: Dialog(insetPadding 24), barrier black 32 %; in document.body, over the
+        // whole window also on the Docs page (see .catalog-dialog)
         <div
           className="catalog-dialog catalog-dialog--light"
           onClick={(e) => { if (e.target === e.currentTarget) setPicker(null); }}
@@ -195,7 +197,8 @@ export const CalendarInput = ({
           ) : (
             <Calendar initialDate={seedIso} onDateSelected={picked} onCancelled={() => setPicker(null)} />
           )}
-        </div>
+        </div>,
+        document.body,
       ) : null}
     </div>
   );

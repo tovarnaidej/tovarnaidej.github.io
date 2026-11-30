@@ -1,4 +1,5 @@
 import React from 'react';
+import { createPortal } from 'react-dom';
 
 import { CalendarInput } from './CalendarInput';
 import {
@@ -46,11 +47,8 @@ export default {
       },
       options: ['single', 'range'],
     },
-    platform: {
-      name: 'Platforma',
-      control: { type: 'select', labels: { ios: 'iOS', android: 'Android' } },
-      options: ['ios', 'android'],
-    },
+    // Android (no Platforma control; user's choice)
+    platform: { table: { disable: true } },
     focused: { table: { disable: true } },
     onConfirmed: { table: { disable: true } },
     onCancelled: { table: { disable: true } },
@@ -66,7 +64,8 @@ export const Variants = {
 
 /* The catalog's preview: the input (keyed by Način: a new, empty one), 16 below it
    "Zadnji rezultat: …" (bodyMedium), 8 below that the TextButton "Odpri kot pogovorno okno"
-   opening the same input as a dialog (SICalendarInput.show: barrier 32 %, insets 24). */
+   opening the same input as a dialog (SICalendarInput.show: barrier 32 %, insets 24), in
+   document.body so that it covers the window also on the Docs page (see .catalog-dialog). */
 const CalendarInputPreview = ({ args }) => {
   const [last, setLast] = React.useState('—');
   const [dialog, setDialog] = React.useState(false);
@@ -86,7 +85,7 @@ const CalendarInputPreview = ({ args }) => {
       'Odpri kot pogovorno okno',
     ),
     dialog
-      ? React.createElement(
+      ? createPortal(React.createElement(
           'div',
           { className: 'catalog-dialog catalog-dialog--light', onClick: (e) => { if (e.target === e.currentTarget) { setDialog(false); setLast('Preklicano'); } } },
           React.createElement(CalendarInput, {
@@ -95,7 +94,7 @@ const CalendarInputPreview = ({ args }) => {
             onConfirmed: (r) => { setDialog(false); setLast(r); },
             onCancelled: () => { setDialog(false); setLast('Preklicano'); },
           }),
-        )
+        ), document.body)
       : null,
   );
 };

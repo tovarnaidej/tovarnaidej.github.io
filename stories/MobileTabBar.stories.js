@@ -53,7 +53,7 @@ export default {
   tags: ['autodocs'],
   args: {
     tabCount: 3,
-    platform: 'ios',
+    platform: 'android',
   },
   argTypes: {
     tabCount: {
@@ -64,11 +64,8 @@ export default {
       },
       options: [2, 3, 4, 5],
     },
-    platform: {
-      name: 'Platforma',
-      control: { type: 'select', labels: { ios: 'iOS', android: 'Android' } },
-      options: ['ios', 'android'],
-    },
+    // Android (no Platforma control; user's choice)
+    platform: { table: { disable: true } },
     className: { table: { disable: true } },
   },
 };

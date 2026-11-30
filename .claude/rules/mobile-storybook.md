@@ -26,7 +26,9 @@ paths:
     nima (npr. samostojni Seznam, Vnos zneska), v Storybooku ni;
   - kontrole = konfigurator (`screens/*_configurator.dart`): `argTypes.name` = oznaka kontrole,
     enum oznake = `catalogEnumChipLabel` (`widgets/config_controls.dart`), privzete `args` = privzeto stanje;
-    kontrole, ki jih katalog nima, skrij (`table: { disable: true }`), razen "Platforma";
+    kontrole, ki jih katalog nima, skrij (`table: { disable: true }`); "Platforma" je kontrola le pri
+    Gumb, Kartica, Razdelilnik, Koledar in Iskalno polje, drugje je skrita in privzeto `android`
+    (odločitev uporabnika; Vse različice še vedno kažejo obe platformi);
   - besedila predogledov = dobesedno iz konfiguratorja (tudi angleški vzorci, npr. `Example Button`),
     nizi knjižnice iz `assets/localization/sl.json`, datumi v en_US (`SIDateFormat`).
 - "Vse različice" sledijo postavitvi PNG v `components/design_data/`; kjer se SOT razlikuje od PNG,
@@ -122,9 +124,14 @@ vrstni red in vidnost, predogled brez vnosa (Iskalno polje, Telefon, Datum).
   prejšnjo vrednost. Sestavljena vidnost (`if` sprejme en pogoj) → skrit izpeljan arg s `type`.
 - Vrstni red kontrol = vrstni red `propTypes` dvojčka (docgen); arg, ki ga docgen ne pozna, dobi
   `type` (brez njega ga Storybook postavi na vrh).
-- Besedila in elementi kataloga okrog gradnika (»Izbrano: …«, »Zadnji rezultat: …«, »Odpri pojavno
-  okno«) so del Privzeto: `stories/catalog-preview.css`, pisava 'Catalog Roboto' (Roboto iz Flutter
+- Besedila in elementi kataloga okrog gradnika (»Izbrano: …«, »Zadnji rezultat: …«, »Odpri kot
+  pogovorno okno«) so del Privzeto: `stories/catalog-preview.css`, pisava 'Catalog Roboto' (Roboto iz Flutter
   SDK), bodyMedium 14/20 #171C1F, TextButton #106681; Flutter višino vrstice zaokroži na celo piko.
+- Izjema (odločitev uporabnika): Gradnik za prisilno posodobitev pri Prikaz = Pojavno okno v Privzeto
+  pokaže okno že odprto na zaslonu telefona 393 × 852 (brez gumba »Odpri pojavno okno«), da je na
+  strani Dokumentacija viden cel.
+- Dialog kataloga (`.catalog-dialog`) izriši s `createPortal(…, document.body)`: blok zgodbe na strani
+  Dokumentacija ima transform, zato bi `position: fixed` pokril le blok in vsebino dialoga stisnil.
 - Tipkano besedilo: vidni glifi v `span`, prozoren `<input>` čez (kazalec, vnos), `spellCheck={false}`
   (Chromium sicer podčrta), maske in preverjanja iz knjižnice (npr. `_DateInputFormatter`).
 - Preverjanje (`tools/flutter-reference`, README): `flutter test test/controls_test.dart` +

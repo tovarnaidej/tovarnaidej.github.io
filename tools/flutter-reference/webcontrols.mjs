@@ -56,12 +56,7 @@ const BY_DESIGN = [
   ['obvestilo', 'Pogled', 'Samodejno', 'sledi širini okna, ki je tu namizna'],
   // Gradniki - mobile (MOBILE=1): Platforma is Storybook's own; it changes what the device changes
   ['gradniki-mobile-gumb', 'Platforma', 'iOS', 'spremeni odziv ob pritisku (iOS prosojnost, Android poudarek)'],
-  ['gradniki-mobile-izbira-izbirni-gumb', 'Platforma', 'iOS', 'spremeni odziv ob pritisku (iOS prosojnost 0,7)'],
-  ['gradniki-mobile-izbira-potrditveno-polje', 'Platforma', 'iOS', 'spremeni odziv ob pritisku (iOS prosojnost 0,7)'],
-  ['gradniki-mobile-navigacija-zgornji-meni', 'Platforma', 'iOS', 'spremeni gumbe zgornje vrstice dvovrstične glave (Srednja, Široka)'],
   ['gradniki-mobile-iskalno-polje', 'Platforma', 'iOS', 'spremeni dotično območje ikon (40 pt), ikona ostane na mestu'],
-  ['gradniki-mobile-vnosno-polje--', 'Platforma', 'iOS', 'spremeni debelino obrobe v fokusu in pri napaki'],
-  ['gradniki-mobile-vnosno-polje-za-datum', 'Platforma', 'iOS', 'izbere izbirnik datuma, ki se odpre ob ikoni'],
   // as in all three catalog apps
   ['gradniki-mobile-iskalno-polje', 'Avatarji rezultatov', null, 'kot v katalogih: vpliva, ko so rezultati prikazani'],
   ['gradniki-mobile-iskalno-polje', 'Zapri', null, 'kot v katalogih: gumb x in vzorčno besedilo, ko so rezultati prikazani'],

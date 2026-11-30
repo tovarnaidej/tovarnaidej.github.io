@@ -43,7 +43,6 @@ filter__bar-kept|gradniki-mobile-filter--default|.si-filter-bar|previewAsBar:!tr
 status__meta-empty|gradniki-mobile-gradnik-za-prisilno-posodobitev-aplikacije--default|.si-status||args:meta:
 status__secondary-empty|gradniki-mobile-gradnik-za-prisilno-posodobitev-aplikacije--default|.si-status||args:secondaryLabel:
 status__title-changed|gradniki-mobile-gradnik-za-prisilno-posodobitev-aplikacije--default|.si-status||args:title:Nov%20naslov
-status__popup-closed|gradniki-mobile-gradnik-za-prisilno-posodobitev-aplikacije--default|.catalog-status-open|presentation:popup|click:.catalog-status-open ;; click:.si-status__primary
 search-bar__typed|gradniki-mobile-iskalno-polje--default|.si-search-bar|platform:android|click:.si-search-bar__input ;; keys:Abc
 search-bar__cleared|gradniki-mobile-iskalno-polje--default|.si-search-bar|platform:android;resultsMode:shown|click:.si-search-bar__icon-btn[aria-label=Počisti]
 search-bar__back|gradniki-mobile-iskalno-polje--default|.si-search-bar|platform:android;resultsMode:shown|click:.si-search-bar__icon-btn[aria-label=Nazaj]

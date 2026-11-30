@@ -66,11 +66,8 @@ export default {
     platform: 'android',
   },
   argTypes: {
-    platform: {
-      name: 'Platforma',
-      control: { type: 'select', labels: { ios: 'iOS', android: 'Android' } },
-      options: ['ios', 'android'],
-    },
+    // Android (no Platforma control; user's choice)
+    platform: { table: { disable: true } },
     configuration: {
       name: 'Velikost',
       control: {

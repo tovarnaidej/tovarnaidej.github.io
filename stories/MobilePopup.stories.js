@@ -55,11 +55,8 @@ export default {
   argTypes: {
     // The library widget is the same on both platforms; only the catalog sample label
     // differs (popup_configurator.dart: iOS 'Example Button', Android 'Continue').
-    platform: {
-      name: 'Platforma',
-      control: { type: 'select', labels: { ios: 'iOS', android: 'Android' } },
-      options: ['ios', 'android'],
-    },
+    // Android (no Platforma control; user's choice)
+    platform: { table: { disable: true } },
     style: {
       name: 'Slog',
       control: {

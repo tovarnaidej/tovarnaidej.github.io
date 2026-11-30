@@ -81,11 +81,8 @@ export default {
     label1: { table: { disable: true } },
     label2: { table: { disable: true } },
     label3: { table: { disable: true } },
-    platform: {
-      name: 'Platforma',
-      control: { type: 'select', labels: { ios: 'iOS', android: 'Android' } },
-      options: ['ios', 'android'],
-    },
+    // Android (no Platforma control; user's choice)
+    platform: { table: { disable: true } },
     className: { table: { disable: true } },
   },
 };

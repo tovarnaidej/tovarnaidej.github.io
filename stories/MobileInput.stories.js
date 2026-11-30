@@ -103,11 +103,8 @@ export default {
       },
       options: ['underline', 'outline', 'filled'],
     },
-    platform: {
-      name: 'Platforma',
-      control: { type: 'inline-radio', labels: { ios: 'iOS', android: 'Android' } },
-      options: ['ios', 'android'],
-    },
+    // Android (no Platforma control; user's choice)
+    platform: { table: { disable: true } },
     labelPosition: {
       name: 'Oznaka',
       control: {

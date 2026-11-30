@@ -80,11 +80,8 @@ export default {
     showLabel: { name: 'Prikaži oznako', control: { type: 'boolean' } },
     // shown while Prikaži oznako is on, as in the iOS catalog (Flutter / Android show it always)
     label: { name: 'Oznaka', control: { type: 'text' }, if: { arg: 'showLabel', eq: true } },
-    platform: {
-      name: 'Platforma',
-      control: { type: 'select', labels: { ios: 'iOS', android: 'Android' } },
-      options: ['ios', 'android'],
-    },
+    // Android (no Platforma control; user's choice)
+    platform: { table: { disable: true } },
     className: { table: { disable: true } },
     onChange: { table: { disable: true } },
   },

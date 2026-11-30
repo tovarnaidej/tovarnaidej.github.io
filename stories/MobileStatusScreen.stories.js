@@ -2,7 +2,6 @@ import React from 'react';
 import { useArgs, useEffect, useRef } from 'storybook/preview-api';
 
 import { StatusScreen, STATUS_SCENARIOS } from './StatusScreen';
-import { Button } from './Button';
 import {
   MobileShowcase,
   ShowcasePanel,
@@ -17,11 +16,13 @@ import {
    shortest scenario). The backdrop is sample content, not part of the library widget. */
 const abs = (style) => ({ position: 'absolute', left: 16, width: 361, background: '#ffffff', ...style });
 
-const popupOnScreen = (scenario, top) =>
+/* With `top` the pop-up sits at the Figma position (Vse različice); without it, it is centred with
+   the catalog Dialog's insets (16 / 24), as Privzeto with any texts from the controls. */
+const popupOnScreen = ({ top, ...statusProps }) =>
   React.createElement(
     'div',
     {
-      key: scenario,
+      key: statusProps.scenario,
       style: { position: 'relative', flex: 'none', width: 393, height: 852, overflow: 'hidden', background: '#e6e7e9' },
     },
     React.createElement(
@@ -35,8 +36,13 @@ const popupOnScreen = (scenario, top) =>
     React.createElement('div', { style: { position: 'absolute', inset: 0, background: 'rgba(0, 0, 0, 0.42)' } }),
     React.createElement(
       'div',
-      { style: { position: 'absolute', left: 16, top } },
-      React.createElement(StatusScreen, { presentation: 'popup', scenario }),
+      {
+        style:
+          top === undefined
+            ? { position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '24px 16px' }
+            : { position: 'absolute', left: 16, top },
+      },
+      React.createElement(StatusScreen, { ...statusProps, presentation: 'popup' }),
     ),
   );
 
@@ -93,9 +99,9 @@ const renderVariants = () =>
         React.createElement(
           ShowcaseRow,
           { gap: 85, className: 'mobile-showcase__row--top' },
-          popupOnScreen('update', 162),
-          popupOnScreen('offline', 162),
-          popupOnScreen('unsupported', 198),
+          popupOnScreen({ scenario: 'update', top: 162 }),
+          popupOnScreen({ scenario: 'offline', top: 162 }),
+          popupOnScreen({ scenario: 'unsupported', top: 198 }),
         ),
       ),
     ),
@@ -112,31 +118,6 @@ function scenarioTexts(scenario) {
     secondaryLabel: c.secondary || '',
   };
 }
-
-/* The catalog's popup preview: an "Odpri pojavno okno" button on its #F5F5F5 pane; the dialog
-   (barrier #000000CC, 16 / 24 from the screen edges) closes on the close button, both buttons
-   and a tap on the barrier. */
-const PopupPreview = ({ args }) => {
-  const [open, setOpen] = React.useState(false);
-  const close = () => setOpen(false);
-  return React.createElement(
-    'div',
-    { className: 'catalog-status-pane' },
-    React.createElement(Button, {
-      variant: 'outline',
-      label: 'Odpri pojavno okno',
-      className: 'catalog-status-open',
-      onClick: () => setOpen(true),
-    }),
-    open
-      ? React.createElement(
-          'div',
-          { className: 'catalog-dialog', onClick: (e) => { if (e.target === e.currentTarget) close(); } },
-          React.createElement(StatusScreen, { ...args, onPrimary: close, onSecondary: close, onClose: close }),
-        )
-      : null,
-  );
-};
 
 export default {
   title: 'Gradniki - mobile/Gradnik za prisilno posodobitev aplikacije',
@@ -212,8 +193,7 @@ export const Default = {
         updateArgs(scenarioTexts(args.scenario));
       }
     }, [args.scenario]);
-    return args.presentation === 'popup'
-      ? React.createElement(PopupPreview, { args })
-      : React.createElement(StatusScreen, args);
+    // Pojavno okno: shown open on a phone screen (no "Odpri pojavno okno" button; user's choice).
+    return args.presentation === 'popup' ? popupOnScreen(args) : React.createElement(StatusScreen, args);
   },
 };

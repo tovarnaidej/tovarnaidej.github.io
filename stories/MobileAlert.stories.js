@@ -160,11 +160,8 @@ export default {
       options: ['basic', 'filled', 'outlined'],
       if: { arg: 'mode', eq: 'list' },
     },
-    platform: {
-      name: 'Platforma',
-      control: { type: 'inline-radio', labels: { ios: 'iOS', android: 'Android' } },
-      options: ['ios', 'android'],
-    },
+    // Android (no Platforma control; user's choice)
+    platform: { table: { disable: true } },
     showIcon: {
       name: 'Ikona',
       control: { type: 'boolean' },
