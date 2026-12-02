@@ -25,8 +25,8 @@ button__press-S senco|gradniki-mobile-gumb--default|.storybook-button|platform:a
 button__icon-only|gradniki-mobile-gumb--default|.storybook-button|platform:android;leadingIcon:!true;label:|
 avatar__initials-abc|gradniki-mobile-avatar--default|.si-avatar||args:initials:abc
 action__message-lines|gradniki-mobile-obvestila--default|.si-action|maxLines:unlimited|args:message:Prva%20vrstica%0ADruga%20vrstica
-card__compact-noheader|gradniki-mobile-kartica--default|.si-card|platform:android;layout:compact;showHeader:!false|
-card__compact-noheader-nomedia|gradniki-mobile-kartica--default|.si-card|platform:android;layout:compact;showHeader:!false;showMedia:!false|
+card__compact-noheader|gradniki-mobile-kartica--default|.si-card|platform:android;layout:compact;showHeader:!false;sampleMedia:!false|
+card__compact-noheader-nomedia|gradniki-mobile-kartica--default|.si-card|platform:android;layout:compact;showHeader:!false;showMedia:!false;sampleMedia:!false|
 accordion__open|gradniki-mobile-harmonika--default|.si-accordion||click:.si-accordion__header ;; wait:300
 accordion__open-close|gradniki-mobile-harmonika--default|.si-accordion||click:.si-accordion__header ;; wait:300 ;; click:.si-accordion__header ;; wait:300
 accordion__open-filled|gradniki-mobile-harmonika--default|.si-accordion|style:filled|click:.si-accordion__header ;; wait:300
@@ -35,6 +35,9 @@ input__focused|gradniki-mobile-vnosno-polje--default|.si-input|platform:android;
 input__typed|gradniki-mobile-vnosno-polje--default|.si-input|platform:android;labelPosition:floating|click:.si-input__editor ;; key:Control+A ;; key:Delete ;; keys:Novo besedilo
 input__typed-then-error|gradniki-mobile-vnosno-polje--default|.si-input|platform:android;labelPosition:floating|click:.si-input__editor ;; key:Control+A ;; key:Delete ;; keys:Novo besedilo ;; args:hasError:!true
 input__cleared-focused|gradniki-mobile-vnosno-polje--default|.si-input|platform:android;labelPosition:floating|click:.si-input__editor ;; key:Control+A ;; key:Delete
+input__cleared-blurred|gradniki-mobile-vnosno-polje--default|.si-input|platform:android;labelPosition:floating|click:.si-input__editor ;; key:Control+A ;; key:Delete ;; key:Tab
+input__cleared-blurred-filled|gradniki-mobile-vnosno-polje--default|.si-input|platform:android;labelPosition:floating;style:filled|click:.si-input__editor ;; key:Control+A ;; key:Delete ;; key:Tab
+input__cleared-blurred-icon|gradniki-mobile-vnosno-polje--default|.si-input|platform:android;labelPosition:floating;showIcon:!true|click:.si-input__editor ;; key:Control+A ;; key:Delete ;; key:Tab
 progress__vertical-notext|gradniki-mobile-prikaz-korakov--default|.si-progress|variant:stepped;orientation:vertical;totalSteps:10;currentStep:6;showText:!false|
 progress__vertical-total-3|gradniki-mobile-prikaz-korakov--default|.si-progress|variant:stepped;orientation:vertical;totalSteps:10;currentStep:6|args:totalSteps:2
 filter__bar-tap-2|gradniki-mobile-filter--default|.si-filter-bar|previewAsBar:!true|click:.si-filter-bar .si-filter:nth-child(2)

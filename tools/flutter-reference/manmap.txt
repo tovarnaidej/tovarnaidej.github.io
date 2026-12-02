@@ -25,5 +25,8 @@ status__popup-unsupported|gradniki-mobile-gradnik-za-prisilno-posodobitev-aplika
 calendar|gradniki-mobile-koledar--default|.si-calendar|platform:android
 calendar__style-filled|gradniki-mobile-koledar--default|.si-calendar|platform:android;style:filled
 calendar__style-elevated|gradniki-mobile-koledar--default|.si-calendar|platform:android;style:elevated
-card__compact-elevated|gradniki-mobile-kartica--default|.si-card|platform:android;style:elevated;layout:compact
-card__compact-filled|gradniki-mobile-kartica--default|.si-card|platform:android;style:filled;layout:compact
+card__compact-elevated|gradniki-mobile-kartica--default|.si-card|platform:android;style:elevated;layout:compact;sampleMedia:!false
+card__compact-filled|gradniki-mobile-kartica--default|.si-card|platform:android;style:filled;layout:compact;sampleMedia:!false
+checkbox__disabled-error-checked|gradniki-mobile-izbira-potrditveno-polje--default|.si-checkbox|checked:!true;enabled:!false;hasError:!true
+checkbox__disabled-error-checked-thin|gradniki-mobile-izbira-potrditveno-polje--default|.si-checkbox|thickness:thin;checked:!true;enabled:!false;hasError:!true
+checkbox__disabled-error|gradniki-mobile-izbira-potrditveno-polje--default|.si-checkbox|enabled:!false;hasError:!true

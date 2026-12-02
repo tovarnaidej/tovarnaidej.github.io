@@ -184,7 +184,8 @@ also creates `.flutter-ref/ios/` with scratch copies of the library and the cata
     flutter test test/ios_input_floating_test.dart                 # iOS default is "Nad poljem"
     cd .. && FLUTTER_REF_WORK=$PWD node compare.mjs <name> <storyId> <sel> "platform:ios;..."
 
-Full pass for iOS (maps with `platform:ios`, written by `iosmaps.py`):
+Full pass for iOS (maps with `platform:ios`, written by `iosmaps.py` only for the stories that
+still have a Platforma control - Koledar; the other twins show Android only):
 
     cd .flutter-ref && node argtypes.mjs && python genvars.py && python iosmaps.py
     cd ios && FLUTTER_REF_WORK=$PWD bash fullpass.sh map.txt full_map.txt     # + manmap / inputmap / varmap
@@ -219,9 +220,14 @@ Check each remaining value against the Flutter tokens; the Flutter render wins.
 - `imgdiff.py` crops are rounded to whole pixels; a uniform 0.5px shift of everything is
   the crop, the text-run numbers are authoritative.
 - Images: the harness precaches every `Image` in a real async gap, so the Avatar photo is drawn.
-  The Kartica media in the catalog is a flat #F5F5F5 placeholder; the twin shows the same in
-  Privzeto and the Figma sample image only in "Vse različice" (`sampleMedia`).
+  The Kartica media in the catalog is a flat #F5F5F5 placeholder; the twin shows the Figma sample
+  image (`sampleMedia`, user's choice), so the maps and `genvars.py` set `sampleMedia:!false`.
 - iOS work dir: the system font is Roboto there too (SF is not available to the test), so the
   ellipsis of a Medium label and the Zavihki strut are the Android ones.
 - `filter__bar-multirow`: SIFilterBar (a Wrap) is as wide as its widest row, the twin's bar is
   a 360 block. Nothing is drawn on that box, the chips match.
+- `status__popup*`: SHAPE differs only in the four corners, outside the radius: Privzeto shows the
+  pop-up open on a phone screen (sample content under a 42 % barrier, user's choice), the catalog
+  over its #000000CC dialog barrier. The radius and everything inside match.
+- `calendar__swipe-next` (iOS) and the `EXTRA in twin` days of Koledar: the Flutter iOS test does not
+  turn the page on a drag; the twin's pager keeps the neighbouring months in the DOM.
