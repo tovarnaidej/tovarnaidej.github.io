@@ -70,11 +70,8 @@ export default {
     showActions: true,
   },
   argTypes: {
-    platform: {
-      name: 'Platforma',
-      control: { type: 'inline-radio', labels: { ios: 'iOS', android: 'Android' } },
-      options: ['ios', 'android'],
-    },
+    // Android (no Platforma control; user's choice)
+    platform: { table: { disable: true } },
     style: {
       name: 'Slog',
       control: {
@@ -121,4 +118,4 @@ export const Variants = {
   parameters: { controls: { disable: true }, layout: 'fullscreen' },
 };
 
-export const Default = { name: 'Privzeto' };
+export const Default = { name: 'Privzeto', args: { sampleMedia: true } };

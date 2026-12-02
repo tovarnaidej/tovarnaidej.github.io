@@ -5,7 +5,7 @@ app-bar|gradniki-mobile-navigacija-zgornji-meni--default|.si-app-bar
 avatar|gradniki-mobile-avatar--default|.si-avatar
 button|gradniki-mobile-gumb--default|.storybook-button
 calendar-input|gradniki-mobile-vnosno-polje-za-datum--default|.si-calendar-input
-card|gradniki-mobile-kartica--default|.si-card|platform:android
+card|gradniki-mobile-kartica--default|.si-card|platform:android;sampleMedia:!false
 checkbox|gradniki-mobile-izbira-potrditveno-polje--default|.si-checkbox
 divider|gradniki-mobile-razdelilnik--default|.si-divider|platform:android
 filter|gradniki-mobile-filter--default|.si-filter-wrap

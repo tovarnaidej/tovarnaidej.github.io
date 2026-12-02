@@ -15,7 +15,9 @@ ctor = {
  'search-bar': ('SearchBarConfigurator', 'preview', 393), 'switch': ('SwitchConfigurator', 'ty(SISwitch)', 393),
  'tab-bar': ('TabBarConfigurator', 'ty(SITabBar)', 396), 'tabs': ('TabsConfigurator', 'ty(SITabs)', 393),
 }
-base = {'input': 'platform:android;labelPosition:floating'}
+# Kartica: Privzeto shows the Figma sample image (user's choice); the catalog's media is a flat
+# #F5F5F5 placeholder, so the comparison turns the sample image off.
+base = {'input': 'platform:android;labelPosition:floating', 'card': 'sampleMedia:!false'}
 # Controls the catalog shows only in another mode (or that the twin exposes without a catalog
 # control): one tap from the default state cannot reach them, manmap.txt / man_test.dart do.
 SKIP = {
