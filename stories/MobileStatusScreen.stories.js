@@ -119,6 +119,9 @@ function scenarioTexts(scenario) {
   };
 }
 
+const isCopyOf = (args, scenario) =>
+  Object.entries(scenarioTexts(scenario)).every(([key, value]) => (args[key] ?? '') === value);
+
 export default {
   title: 'Gradniki - mobile/Gradnik za prisilno posodobitev aplikacije',
   component: StatusScreen,
@@ -185,8 +188,14 @@ export const Default = {
   name: 'Privzeto',
   render: (args) => {
     const [, updateArgs] = useArgs();
-    // Scenarij puts the five texts back to that scenario's copy (catalog onChanged).
-    const previous = useRef(args.scenario);
+    // Scenarij puts the five texts back to that scenario's copy (catalog onChanged). The texts
+    // belong to the scenario they were last reset for: the default copy is the update one, so a
+    // story loaded with only `scenario` in its args shows that scenario's copy, as the catalog.
+    const previous = useRef(null);
+    if (previous.current === null) previous.current = isCopyOf(args, 'update') ? 'update' : args.scenario;
+    const reset = previous.current !== args.scenario;
+    // computed in the render: no frame with the previous scenario's texts
+    const shown = reset ? { ...args, ...scenarioTexts(args.scenario) } : args;
     useEffect(() => {
       if (previous.current !== args.scenario) {
         previous.current = args.scenario;
@@ -194,6 +203,6 @@ export const Default = {
       }
     }, [args.scenario]);
     // Pojavno okno: shown open on a phone screen (no "Odpri pojavno okno" button; user's choice).
-    return args.presentation === 'popup' ? popupOnScreen(args) : React.createElement(StatusScreen, args);
+    return shown.presentation === 'popup' ? popupOnScreen(shown) : React.createElement(StatusScreen, shown);
   },
 };
