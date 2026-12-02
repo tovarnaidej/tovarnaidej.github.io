@@ -210,7 +210,10 @@
 
 .si-input__floating-label {
   position: absolute;
-  top: 14.1667px;
+  /* restingTop (56 - 25) / 2 - 4/3 (si_input.dart) + proportional leading 1.40 (the label Text in
+     AnimatedDefaultTextStyle drops the theme's even leading) = 15.57; from 15.5 up Chromium draws
+     the glyphs 1px lower than Flutter, 14.5..15.25 where Flutter does (inkprobe, 2. 12.) */
+  top: 15.25px;
   left: 16px;
   font: var(--si-body-large);
   letter-spacing: var(--si-ls-plus01);
