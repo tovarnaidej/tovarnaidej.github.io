@@ -1,0 +1,54 @@
+# Design QA setup for this project (design-qa skill). Edit by hand any time.
+# Reference: the Flutter catalog renders, not Figma (user's choice, 2026-12-02; see NOTES.md).
+
+app:
+  name: "mSlovenija Gradniki - mobile"
+  platform: web
+  url: "http://localhost:6006"
+  # D:\ with a capital letter: from d:\ builder-vite writes absolute story paths and nothing loads
+  start: 'cmd /c "cd /d D:\projekti_tovarna\mslovenija_web && npm run storybook"'
+  browsers: [chrome]
+
+web:
+  scale: 2                 # the Flutter references are 2x
+  settleMs: 400
+  baseUrl: "http://localhost:6006"
+
+figma:
+  via: none                # designs come from Flutter renders (source: flutter), not from Figma
+  fileUrl: "https://www.figma.com/design/Ph5kySZOVPpzP6565W17LV/mSlovenija---Design-System--UI-kit-"
+  fileKey: "Ph5kySZOVPpzP6565W17LV"
+  pages: []
+
+state:
+  environment: local
+  writes: no               # no data: every state comes from story args and steps
+  reset: ""
+  levers:
+    - "story args in the iframe URL (&args=k:v;k2:!true), as tools/flutter-reference/*map*.txt"
+    - "steps in compare.mjs syntax (click:, key:, keys:, wait:) run by .design-qa/capture_steps.py"
+    - "designs: .flutter-ref renders (tools/flutter-reference/README.md), cropped by .design-qa/state/flutter_designs.py"
+  accounts: {}
+  device:
+    appearance: light
+
+compare:
+  frameWidth: 393          # per screen: widget + 2 x 16 pad (flows.yaml)
+  tileWidth: 600
+  thresholds: {match: 0.01, minor: 0.05}
+  masks: []
+  diff: {}
+
+report:
+  title: "Gradniki - mobile: dvojčki proti Flutterju"
+  eyebrow: "Storybook mSlovenija · referenca: izris Flutter kataloga"
+  accent: "#3c7b94"
+  publish: auto
+  sourceLabels: {flutter: "Flutter"}
+  artifactUrl: "https://claude.ai/artifact/XikqtafZj635XqzzwvHTQ2"
+
+notIssues:
+  - "Kartica (Privzeto) kaže vzorčno sliko iz Figme; katalog ima na tem mestu ravno ploskev #F5F5F5 (odločitev uporabnika, da se vidijo deli kartice)."
+  - "Storybook kaže samo Android; izbira platforme je samo pri Koledarju (odločitev uporabnika, 2. 12.)."
+  - "Kazalnik napredka (animacija) se ponavlja: izris dvojčka in Flutterja sta različna trenutka."
+  - "Gradnik za prisilno posodobitev, Pojavno okno: Privzeto kaže okno odprto na zaslonu telefona; zunaj zaobljenih vogalov je zato drugo ozadje kot zavesa kataloga."

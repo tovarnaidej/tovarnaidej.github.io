@@ -1,0 +1,479 @@
+# Screens to compare: every Gradniki - mobile twin against the Flutter catalog render (user's choice,
+# 2026-12-02: Flutter is the reference, not Figma). `ref` / `refDir`: the case in .flutter-ref
+# (tools/flutter-reference); `story` / `selector` / `args` / `steps`: the twin, as in the reference
+# maps (compare.mjs step syntax). Design images: `python .design-qa/state/flutter_designs.py RUN`.
+flows:
+- id: privzeto
+  title: 1. Privzeto (vsak gradnik, Android)
+  screens:
+  - n: 1
+    title: Harmonika
+    source: flutter
+    ref: accordion
+    refDir: cat
+    story: gradniki-mobile-harmonika--default
+    selector: .si-accordion
+    args: ''
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 392
+    frameHeight: 90
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 2
+    title: Obvestila
+    source: flutter
+    ref: action
+    refDir: cat
+    story: gradniki-mobile-obvestila--default
+    selector: .si-action
+    args: ''
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 376
+    frameHeight: 80
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 3
+    title: Opozorila
+    source: flutter
+    ref: alert
+    refDir: cat
+    story: gradniki-mobile-opozorila--default
+    selector: .si-alert
+    args: platform:android
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 393
+    frameHeight: 123
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 4
+    title: Navigacija - zgornji meni
+    source: flutter
+    ref: app-bar
+    refDir: cat
+    story: gradniki-mobile-navigacija-zgornji-meni--default
+    selector: .si-app-bar
+    args: ''
+    steps: ''
+    bg: '#edf5f8'
+    frameWidth: 444
+    frameHeight: 96
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 5
+    title: Avatar
+    source: flutter
+    ref: avatar
+    refDir: cat
+    story: gradniki-mobile-avatar--default
+    selector: .si-avatar
+    args: ''
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 77
+    frameHeight: 77
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 6
+    title: Gumb
+    source: flutter
+    ref: button
+    refDir: cat
+    story: gradniki-mobile-gumb--default
+    selector: .storybook-button
+    args: ''
+    steps: ''
+    bg: '#ffffff'
+    frameWidth: 186
+    frameHeight: 80
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 7
+    title: Koledar
+    source: flutter
+    ref: calendar
+    refDir: cat
+    story: gradniki-mobile-koledar--default
+    selector: .si-calendar
+    args: platform:android
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 360
+    frameHeight: 552
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 8
+    title: Vnosno polje za datum
+    source: flutter
+    ref: calendar-input
+    refDir: cat
+    story: gradniki-mobile-vnosno-polje-za-datum--default
+    selector: .si-calendar-input
+    args: ''
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 360
+    frameHeight: 296
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 9
+    title: Kartica
+    source: flutter
+    ref: card
+    refDir: cat
+    story: gradniki-mobile-kartica--default
+    selector: .si-card
+    args: platform:android
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 392
+    frameHeight: 502
+    state: 'Privzeto z vzorčno sliko (odločitev uporabnika); katalog ima ravno #F5F5F5.'
+  - n: 10
+    title: Izbira - potrditveno polje
+    source: flutter
+    ref: checkbox
+    refDir: cat
+    story: gradniki-mobile-izbira-potrditveno-polje--default
+    selector: .si-checkbox
+    args: ''
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 204
+    frameHeight: 81
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 11
+    title: Razdelilnik
+    source: flutter
+    ref: divider
+    refDir: cat
+    story: gradniki-mobile-razdelilnik--default
+    selector: .si-divider
+    args: platform:android
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 425
+    frameHeight: 33
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 12
+    title: Filter
+    source: flutter
+    ref: filter
+    refDir: cat
+    story: gradniki-mobile-filter--default
+    selector: .si-filter-wrap
+    args: ''
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 134
+    frameHeight: 68
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 13
+    title: Vnosno polje
+    source: flutter
+    ref: input
+    refDir: cat
+    story: gradniki-mobile-vnosno-polje--default
+    selector: .si-input
+    args: platform:android;labelPosition:floating
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 393
+    frameHeight: 88
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 14
+    title: Kazalnik napredka
+    source: flutter
+    ref: loading-bar
+    refDir: cat
+    story: gradniki-mobile-kazalnik-napredka--default
+    selector: .si-loading-bar
+    args: ''
+    steps: ''
+    bg: '#ffffff'
+    frameWidth: 393
+    frameHeight: 44
+    state: 'Privzeto (animacija: trenutek izrisa se lahko razlikuje).'
+  - n: 15
+    title: Prijava SI-PASS
+    source: flutter
+    ref: pass-login
+    refDir: cat
+    story: gradniki-mobile-prijava-si-pass--default
+    selector: .si-pass-login
+    args: ''
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 392
+    frameHeight: 392
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 16
+    title: Vnosno polje za telefonsko številko
+    source: flutter
+    ref: phone-input
+    refDir: cat
+    story: gradniki-mobile-vnosno-polje-za-telefonsko-številko--default
+    selector: .si-phone-input
+    args: ''
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 393
+    frameHeight: 88
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 17
+    title: Pojavno okno
+    source: flutter
+    ref: popup
+    refDir: cat
+    story: gradniki-mobile-pojavno-okno--default
+    selector: .si-popup
+    args: platform:android
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 360
+    frameHeight: 405
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 18
+    title: Prikaz korakov
+    source: flutter
+    ref: progress-bar
+    refDir: cat
+    story: gradniki-mobile-prikaz-korakov--default
+    selector: .si-progress
+    args: ''
+    steps: ''
+    bg: '#ffffff'
+    frameWidth: 393
+    frameHeight: 42
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 19
+    title: Izbira - izbirni gumb
+    source: flutter
+    ref: radio
+    refDir: cat
+    story: gradniki-mobile-izbira-izbirni-gumb--default
+    selector: .si-radio-group
+    args: ''
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 167
+    frameHeight: 224
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 20
+    title: Drsnik
+    source: flutter
+    ref: range-bar
+    refDir: cat
+    story: gradniki-mobile-drsnik--default
+    selector: .si-range-bar
+    args: ''
+    steps: ''
+    bg: '#ffffff'
+    frameWidth: 425
+    frameHeight: 94
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 21
+    title: Iskalno polje
+    source: flutter
+    ref: search-bar
+    refDir: cat
+    story: gradniki-mobile-iskalno-polje--default
+    selector: .si-search-bar
+    args: ''
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 393
+    frameHeight: 88
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 22
+    title: Gradnik za prisilno posodobitev aplikacije
+    source: flutter
+    ref: status-screen
+    refDir: cat
+    story: gradniki-mobile-gradnik-za-prisilno-posodobitev-aplikacije--default
+    selector: .si-status
+    args: ''
+    steps: ''
+    bg: '#3c7b94'
+    frameWidth: 425
+    frameHeight: 884
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 23
+    title: Izbira - preklopnik
+    source: flutter
+    ref: switch
+    refDir: cat
+    story: gradniki-mobile-izbira-preklopnik--default
+    selector: .si-switch
+    args: platform:android
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 181
+    frameHeight: 80
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 24
+    title: Navigacija - spodnji meni
+    source: flutter
+    ref: tab-bar
+    refDir: cat
+    story: gradniki-mobile-navigacija-spodnji-meni--default
+    selector: .si-tab-bar
+    args: platform:android
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 428
+    frameHeight: 105
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+  - n: 25
+    title: Zavihki
+    source: flutter
+    ref: tabs
+    refDir: cat
+    story: gradniki-mobile-zavihki--default
+    selector: .si-tabs
+    args: ''
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 393
+    frameHeight: 79
+    state: 'Privzeto: privzete kontrole kataloga (Android).'
+- id: pripombe
+  title: 2. Stanja z Vanesinih pripomb (1. 12.)
+  screens:
+  - n: 26
+    title: 'Potrditveno polje: onemogočeno + napaka, označeno (Debela)'
+    source: flutter
+    ref: checkbox__disabled-error-checked
+    refDir: cat
+    story: gradniki-mobile-izbira-potrditveno-polje--default
+    selector: .si-checkbox
+    args: checked:!true;enabled:!false;hasError:!true
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 204
+    frameHeight: 81
+    state: 'Potrditveno polje: onemogočeno + napaka, označeno (Debela)'
+  - n: 27
+    title: 'Potrditveno polje: onemogočeno + napaka, označeno (Tanka)'
+    source: flutter
+    ref: checkbox__disabled-error-checked-thin
+    refDir: cat
+    story: gradniki-mobile-izbira-potrditveno-polje--default
+    selector: .si-checkbox
+    args: thickness:thin;checked:!true;enabled:!false;hasError:!true
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 204
+    frameHeight: 81
+    state: 'Potrditveno polje: onemogočeno + napaka, označeno (Tanka)'
+  - n: 28
+    title: 'Vnosno polje: prazno, oznaka v polju (Obrobljeno)'
+    source: flutter
+    ref: input__cleared-blurred
+    refDir: cat
+    story: gradniki-mobile-vnosno-polje--default
+    selector: .si-input
+    args: platform:android;labelPosition:floating
+    steps: click:.si-input__editor ;; key:Control+A ;; key:Delete ;; key:Tab
+    bg: '#e6e7e9'
+    frameWidth: 393
+    frameHeight: 88
+    state: 'Vnosno polje: prazno, oznaka v polju (Obrobljeno)'
+  - n: 29
+    title: 'Vnosno polje: prazno, oznaka v polju (Zapolnjeno)'
+    source: flutter
+    ref: input__cleared-blurred-filled
+    refDir: cat
+    story: gradniki-mobile-vnosno-polje--default
+    selector: .si-input
+    args: platform:android;labelPosition:floating;style:filled
+    steps: click:.si-input__editor ;; key:Control+A ;; key:Delete ;; key:Tab
+    bg: '#e6e7e9'
+    frameWidth: 393
+    frameHeight: 88
+    state: 'Vnosno polje: prazno, oznaka v polju (Zapolnjeno)'
+  - n: 30
+    title: 'Telefon: odprt seznam držav (Iskanje držav)'
+    source: flutter
+    ref: phone-open
+    refDir: cat
+    story: gradniki-mobile-vnosno-polje-za-telefonsko-številko--default
+    selector: .si-phone-input
+    args: ''
+    steps: click:.si-phone-input__selector
+    bg: '#e6e7e9'
+    frameWidth: 393
+    frameHeight: 417
+    state: 'Telefon: odprt seznam držav (Iskanje držav)'
+  - n: 31
+    title: 'Prikaz korakov: Linearni brez besedila (Vrednost 5)'
+    source: flutter
+    ref: progress__linear-notext
+    refDir: cat
+    story: gradniki-mobile-prikaz-korakov--default
+    selector: .si-progress
+    args: variant:linear;totalSteps:10;showText:!false
+    steps: ''
+    bg: '#ffffff'
+    frameWidth: 393
+    frameHeight: 42
+    state: 'Prikaz korakov: Linearni brez besedila (Vrednost 5)'
+  - n: 32
+    title: 'Vnosno polje za datum: odprt koledar'
+    source: flutter
+    ref: calendar-input__picker
+    refDir: cat
+    story: gradniki-mobile-vnosno-polje-za-datum--default
+    selector: .catalog-dialog .si-calendar, .catalog-dialog .si-cal-ios
+    args: platform:android
+    steps: click:.si-calendar-input__icon-btn
+    bg: '#9c9d9e'
+    frameWidth: 360
+    frameHeight: 552
+    state: 'Vnosno polje za datum: odprt koledar'
+  - n: 33
+    title: Obvestila brez Zapri
+    source: flutter
+    ref: action__showDismiss-false
+    refDir: cat
+    story: gradniki-mobile-obvestila--default
+    selector: .si-action
+    args: showDismiss:!false
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 376
+    frameHeight: 80
+    state: Obvestila brez Zapri
+  - n: 34
+    title: 'Opozorila: obrobljeno'
+    source: flutter
+    ref: alert__style-stroke
+    refDir: cat
+    story: gradniki-mobile-opozorila--default
+    selector: .si-alert
+    args: style:stroke
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 393
+    frameHeight: 125
+    state: 'Opozorila: obrobljeno'
+  - n: 35
+    title: 'Spodnji meni: 2 zavihka (Android)'
+    source: flutter
+    ref: tab-bar__tabCount-2
+    refDir: cat
+    story: gradniki-mobile-navigacija-spodnji-meni--default
+    selector: .si-tab-bar
+    args: tabCount:2
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 428
+    frameHeight: 105
+    state: 'Spodnji meni: 2 zavihka (Android)'
+  - n: 36
+    title: 'Koledar iOS: Zapolnjeno'
+    source: flutter
+    ref: calendar__style-filled
+    refDir: ios/cat
+    story: gradniki-mobile-koledar--default
+    selector: .si-cal-ios
+    args: platform:ios;style:filled
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 393
+    frameHeight: 414
+    state: 'Koledar iOS: Zapolnjeno (brez puščic in obroča, kot knjižnica)'
