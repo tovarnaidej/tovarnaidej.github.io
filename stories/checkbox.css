@@ -95,8 +95,3 @@
   opacity: 0.38;
   pointer-events: none;
 }
-
-.si-checkbox--disabled.si-checkbox--checked .si-checkbox__control {
-  border-color: #3c7b94;
-  background: #3c7b94;
-}
