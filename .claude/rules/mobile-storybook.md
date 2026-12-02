@@ -17,7 +17,10 @@ paths:
   `components/design_data/figma_json_export.txt` (CSS vrednosti po sekcijah gradnikov).
 - Ko se native koda in Figma/PNG razlikujeta, **velja native koda**; razliko zabeleži.
 - Med platformami je primarni vir **Flutter** (iz njega je izpeljan katalog). Kjer Flutter sam
-  veje po platformi (`Platform.isIOS`), dobi dvojček `platform` prop in "Vse različice" `PlatformColumns`.
+  veje po platformi (`Platform.isIOS`), dobi dvojček `platform` prop (skrit, privzeto `android`).
+- **Izbira platforme je samo pri Koledarju** (odločitev uporabnika, 2. 12.): drugje ni kontrole
+  "Platforma" in "Vse različice" kažejo samo Android (brez stolpcev iOS/Android, brez "(iOS)" v
+  naslovih). Zavihek Koda ostane za vse tri platforme.
 - Barve/tipografija: `stories/mobile-tokens.css` (zrcali `tokens.dart`) — uporabljaj `var(--si-…)`.
 - Pisava: mobilni dvojčki uporabljajo družino `'SI Republika'` (`public/fonts/si/` = TTF-ji iz
   `components/flutter/fonts`, metrike kot v native). Spletni gradniki ostanejo na `'Republika'`.
@@ -27,12 +30,13 @@ paths:
   - kontrole = konfigurator (`screens/*_configurator.dart`): `argTypes.name` = oznaka kontrole,
     enum oznake = `catalogEnumChipLabel` (`widgets/config_controls.dart`), privzete `args` = privzeto stanje;
     kontrole, ki jih katalog nima, skrij (`table: { disable: true }`); "Platforma" je kontrola le pri
-    Gumb, Kartica, Razdelilnik, Koledar in Iskalno polje, drugje je skrita in privzeto `android`
-    (odločitev uporabnika; Vse različice še vedno kažejo obe platformi);
+    Koledarju, drugje je skrita in privzeto `android`;
   - besedila predogledov = dobesedno iz konfiguratorja (tudi angleški vzorci, npr. `Example Button`),
     nizi knjižnice iz `assets/localization/sl.json`, datumi v en_US (`SIDateFormat`).
 - "Vse različice" sledijo postavitvi PNG v `components/design_data/`; kjer se SOT razlikuje od PNG,
-  velja SOT (razliko zapiši v commit sporočilo).
+  velja SOT (razliko zapiši v commit sporočilo). PNG z iOS in Android stolpcem (Preklopnik, Spodnji
+  meni, Vnosna polja) ima v Storybooku samo Androidovega; Spodnji meni kaže 5 / 4 / 3 / 2 zavihke
+  (knjižnica dovoli 2 tudi na Androidu, Figma ga ima le za iOS).
 - V `components` iz tega projekta ne spreminjaj ničesar (samo branje).
 
 ## Mere, poravnave, sence (obvezno preveri)
@@ -82,7 +86,8 @@ paths:
   prva. Na strani Dokumentacija je zgoraj Privzeto s tabelo kontrol, ki ga krmili, pod njo Vse
   različice (`DocsPage` v `.storybook/preview.jsx`; glej `component-library.md`).
 - iOS veje (`Platform.isIOS`): `IOS=1 bash tools/flutter-reference/setup.sh` naredi kopijo knjižnice in
-  kataloga z vklopljenimi iOS vejami (`.flutter-ref/ios`); dvojček primerjaj s `platform:ios`.
+  kataloga z vklopljenimi iOS vejami (`.flutter-ref/ios`); dvojček primerjaj s `platform:ios`. Ker je
+  izbira platforme le pri Koledarju, `iosmaps.py` napiše iOS primere samo zanj.
 - Kar izris pokaže, koda pa ne (vse je v dvojčkih, ne odstranjuj):
   - Zavihki: družina pisave struta se v knjižnici ne razreši, zato naprava vrstico postavi s sistemsko
     pisavo (Roboto) - oznake so 0,63 px nižje kot z Republiko (`tabs.css`);
@@ -91,8 +96,9 @@ paths:
   - `TextOverflow.ellipsis` + `TextAlign.center` obrezano vrstico centrira; CSS `text-overflow` jo pusti
     levo, zato Zavihki rez izračunajo sami (`Tabs.jsx`, polno besedilo v `data-text`);
   - obrobljeni Filter in obrobljeno Iskalno polje imata belo polnilo (ne prozornega);
-  - Kartica: katalog kot sliko poda enobarvno ploskev #F5F5F5 - enako Privzeto; vzorčna slika iz Figme
-    je le v "Vse različice" (`sampleMedia`).
+  - Kartica: katalog kot sliko poda enobarvno ploskev #F5F5F5; Privzeto in "Vse različice" kažeta
+    vzorčno sliko iz Figme (`sampleMedia`, odločitev uporabnika, da se vidijo deli kartice). Primerjave
+    s Flutterjem jo izklopijo (`sampleMedia:!false` v mapah, `genvars.py`).
 - Zamik besedila za delček pike: `position: relative; top: …`, ne `translate` / `transform` (Chromium
   besedilo s transformacijo izriše do 0,5 px nižje). Vrstico, ki bi se začela na delčku pike, pripni na
   celo piko (Avatar: `--si-avatar-initials-top`); `text-box-trim` pri tem ni zanesljiv.
@@ -103,6 +109,13 @@ paths:
 - Kartica, kompaktna na Androidu (82): medij 80 je centriran, zato se nad in pod njim vidi 1 px
   barve kartice (pri obrobljeni ga prekrije obroba). To je lastnost knjižnice, ne napaka dvojčka.
 - Lokalizacija (vnos v `main.dart`) namenoma ni v Storybooku: ni gradnik (odločitev uporabnika).
+- Namensko v knjižnici (ne "popravljaj" dvojčka): Koledar iOS Zapolnjeno nima puščic in obroča
+  današnjega dne (`datepicker_tokens.dart` `iosFilledChevronColor`, `iosFilledDayTodayBorderColor`
+  prosojna); obroč se v Privzeto ne vidi v nobenem slogu, ker je izbran današnji dan. Obvestila brez
+  "Zapri": desni odmik 8 namesto 4 in gumb dejanja na robu (`si_action.dart`).
+- Pripomba z zaslonsko sliko (oblikovalka): vsako stanje s slike primerjaj s Flutter izrisom tega
+  stanja (dodaj primer, če ga ni), preden odgovoriš "enako kot knjižnica". Številke agenta ali branje
+  kode niso dovolj (Telefon: namig iskanja brez proporcionalnega leadinga, 1,45 px).
 
 ## Konfigurator = Controls (obvezno, vsaka kontrola in vsaka interakcija)
 Storybook kontrole so katalogov konfigurator. Dosedanje napake: kontrola po izrisu ni naredila nič
@@ -143,7 +156,10 @@ vrstni red in vidnost, predogled brez vnosa (Iskalno polje, Telefon, Datum).
   šele ob prvi rabi - pred merjenjem `document.fonts.load`; `overflow: hidden` ob kratki vrstici
   odreže spodnje zanke - za »…« `overflow-x: clip`; `position: fixed` v transformiranem predniku ni
   več fiksen.
-- Znane omejitve: Storybook kontrola ima stalen razpon (Trenutni korak do 10, story omeji); kazalec
+- Prikaz korakov: "Trenutni korak" gre le do "Skupaj korakov" (kot katalog: za vsako vrednost Skupaj
+  korakov svoja kontrola `currentStep2..10`, kanoničen arg `currentStep`); "Vrednost" je 1..10
+  (gradnik dobi /10, odločitev uporabnika; katalog 0..1).
+- Znane omejitve: kazalec
   je 1 px (Flutter 2 px, preverjanja ga izpustijo); Android animacije »ripple« (InkSparkle) dvojček ne
   ponavlja (le highlight); vlečenje v Flutter iOS testu Koledarja strani ne zamenja; Android test po
   filtriranju držav pokaže staro zastavico (asinhrono SVG nalaganje) - iOS referenca je pravilna.
@@ -174,5 +190,7 @@ vrstni red in vidnost, predogled brez vnosa (Iskalno polje, Telefon, Datum).
 - Pregled na oko: `report.py` (galerija `.flutter-ref/report/index.html`: Flutter | dvojček | razlika za vsak
   primer obeh platform). Kontrole spletnih storyjev: `webcontrols.mjs` (vsaka kontrola po izrisu = svež izris in
   spremeni predogled; glej `component-library.md`), mobilnih `MOBILE=1`, strani Dokumentacija `DOCS=1`.
+- `/design-qa` (poročilo z drsnikom in razliko za vsak zaslon): referenca so izrisi Flutter kataloga, ne
+  Figma (odločitev uporabnika, 2. 12.); nastavitve, zasloni in koraki so v `.design-qa/` (NOTES.md).
 - Commit na gradnik: `Align Gradniki - mobile/<Ime> with components SOT` (ali `Add …` za nov gradnik).
 - Ne commitaj `node_modules/`, `debug-storybook.log`, `.sb-cache/`, `storybook-static/`, `.flutter-ref/`.
