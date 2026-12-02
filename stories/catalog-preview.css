@@ -34,14 +34,15 @@
 /* A catalog dialog (showDialog): over the whole window, faded in over 150 ms. It is rendered into
    document.body (createPortal): in a story block of the Docs page, which has a transform, a fixed
    layer only covered that block and the dialog's child was squeezed. Its child keeps its own size,
-   as on the phone. */
+   as on the phone; in a window lower (or narrower) than the child the layer scrolls, the child
+   starting at the top instead of being cut off above and below (auto margins centre it). */
 .catalog-dialog {
   position: fixed;
   inset: 0;
   z-index: 10;
   display: flex;
-  align-items: center;
-  justify-content: center;
+  overflow: auto;
+  overscroll-behavior: contain;
   padding: 24px 16px;
   background: rgba(0, 0, 0, 0.8);
   animation: catalog-dialog-in 150ms ease-out;
@@ -49,6 +50,7 @@
 
 .catalog-dialog > * {
   flex: none;
+  margin: auto;
 }
 
 @keyframes catalog-dialog-in {
