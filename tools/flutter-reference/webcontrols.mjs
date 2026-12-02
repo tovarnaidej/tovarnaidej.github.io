@@ -54,9 +54,6 @@ const BY_DESIGN = [
   ['gumb-spletna-različica--text', 'Stanje', 'Pritisnjen', 'Figma: besedilni gumb ob pritisku nima drugega videza'],
   ['obvestilo', 'Povezava akcije', null, 'cilj povezave, videz ostane enak'],
   ['obvestilo', 'Pogled', 'Samodejno', 'sledi širini okna, ki je tu namizna'],
-  // Gradniki - mobile (MOBILE=1): Platforma is Storybook's own; it changes what the device changes
-  ['gradniki-mobile-gumb', 'Platforma', 'iOS', 'spremeni odziv ob pritisku (iOS prosojnost, Android poudarek)'],
-  ['gradniki-mobile-iskalno-polje', 'Platforma', 'iOS', 'spremeni dotično območje ikon (40 pt), ikona ostane na mestu'],
   // as in all three catalog apps
   ['gradniki-mobile-iskalno-polje', 'Avatarji rezultatov', null, 'kot v katalogih: vpliva, ko so rezultati prikazani'],
   ['gradniki-mobile-iskalno-polje', 'Zapri', null, 'kot v katalogih: gumb x in vzorčno besedilo, ko so rezultati prikazani'],

@@ -7,7 +7,7 @@ import './tab-bar.css';
 
 export const TabBar = ({
   tabCount = 3,
-  platform = 'ios',
+  platform = 'android',
   className = '',
 }) => {
   const [selected, setSelected] = useState(0);

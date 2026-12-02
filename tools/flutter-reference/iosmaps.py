@@ -1,7 +1,8 @@
 """usage (work dir, after `IOS=1 setup.sh` and `node argtypes.mjs`): python iosmaps.py
 Writes ios/map.txt, ios/manmap.txt, ios/inputmap.txt and ios/varmap.txt: the same cases with
-`platform:ios` for every story that has a Platforma control. Vnosno polje: the iOS catalog
-starts with the label above the field, so the default and the per-control cases use
+`platform:ios` for every story that still has a Platforma control (argtypes.json lists it;
+argtypes.mjs drops `table.disable`, so that is Koledar only). Rows of other stories are skipped.
+Vnosno polje: the iOS catalog starts with the label above the field, so the default and the per-control cases use
 `labelPosition:above`; the `input__floating-*` references come from
 `test/ios_input_floating_test.dart` (run it after `input_test.dart`)."""
 import json, os
@@ -13,9 +14,11 @@ for m in ['map.txt', 'manmap.txt', 'inputmap.txt', 'varmap.txt', 'interactmap.tx
     for line in open(m, encoding='utf8').read().split('\n'):
         if not line.strip(): continue
         name, story, selector, args, steps = (line.split('|') + ['', '', ''])[:5]
+        if 'platform' not in (at.get(story, {}).get('argTypes') or {}):
+            continue  # no Platforma control (Android only): no iOS case
         if 'platform:android' in args:
             args = args.replace('platform:android', 'platform:ios')
-        elif 'platform' in (at.get(story, {}).get('argTypes') or {}):
+        else:
             args = ';'.join(x for x in ['platform:ios', args] if x)
         if name == 'input' or (name.startswith('input__') and m in ('varmap.txt', 'interactmap.txt')):
             args = args.replace('labelPosition:floating', 'labelPosition:above')

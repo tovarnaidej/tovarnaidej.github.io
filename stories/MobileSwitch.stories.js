@@ -4,7 +4,6 @@ import { useArgs } from 'storybook/preview-api';
 import { Switch } from './Switch';
 import {
   MobileShowcase,
-  PlatformColumns,
   ShowcasePanel,
   ShowcaseStack,
   figmaMobileUrl,
@@ -21,18 +20,13 @@ const renderColumn = (platform) =>
     ShowcaseStack,
     { gap: 20 },
     ...states.map((s) =>
-      // Same 48 row on both platforms (tap target 44 on iOS, 48 on Android), so the
-      // tracks of the two columns sit on one line as in design_data.
-      React.createElement(
-        'div',
-        { key: `${platform}-${s.key}`, style: { display: 'flex', alignItems: 'center', height: 48 } },
-        React.createElement(Switch, {
-          platform,
-          value: s.value,
-          enabled: s.enabled,
-          showLabel: false,
-        }),
-      ),
+      React.createElement(Switch, {
+        key: `${platform}-${s.key}`,
+        platform,
+        value: s.value,
+        enabled: s.enabled,
+        showLabel: false,
+      }),
     ),
   );
 
@@ -43,12 +37,7 @@ const renderVariants = () =>
     React.createElement(
       ShowcasePanel,
       null,
-      React.createElement(PlatformColumns, {
-        gap: 98,
-        showLabels: true,
-        ios: renderColumn('ios'),
-        android: renderColumn('android'),
-      }),
+      renderColumn('android'),
     ),
   );
 
@@ -73,11 +62,8 @@ export default {
     enabled: { name: 'Omogočeno', control: { type: 'boolean' } },
     showLabel: { name: 'Prikaži oznako', control: { type: 'boolean' } },
     label: { name: 'Oznaka', if: { arg: 'showLabel', eq: true } },
-    platform: {
-      name: 'Platforma',
-      control: { type: 'select', labels: { ios: 'iOS', android: 'Android' } },
-      options: ['ios', 'android'],
-    },
+    // Android (no Platforma control; user's choice)
+    platform: { table: { disable: true } },
     className: { table: { disable: true } },
     onChange: { table: { disable: true } },
   },

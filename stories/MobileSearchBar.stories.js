@@ -67,11 +67,8 @@ export default {
     supportingText: 'Supporting line text lorem ipsum dolor sit amet, consectetur',
   },
   argTypes: {
-    platform: {
-      name: 'Platforma',
-      control: { type: 'inline-radio', labels: { ios: 'iOS', android: 'Android' } },
-      options: ['ios', 'android'],
-    },
+    // Android (no Platforma control; user's choice)
+    platform: { table: { disable: true } },
     style: {
       name: 'Slog',
       control: {

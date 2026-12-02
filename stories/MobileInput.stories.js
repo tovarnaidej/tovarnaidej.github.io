@@ -11,9 +11,10 @@ import {
 import './input-showcase.css';
 
 // design_data/Vnosna polja.png
-// Top: label above (iOS) — underline / outline / filled, without and with icon;
+// Both grids are shown as Android (user's choice).
+// Top: label above the field — underline / outline / filled, without and with icon;
 //      rows enabled / focused / error / disabled.
-// Bottom: floating label (Android) — outline / filled, without and with icon;
+// Bottom: floating label — outline / filled, without and with icon;
 //      rows resting / floated with value / error / disabled.
 const aboveColumns = [
   { style: 'underline', showIcon: false },
@@ -60,12 +61,12 @@ const renderVariants = () =>
     { title: 'Vnosna polja', className: 'input-showcase' },
     React.createElement(
       ShowcaseSection,
-      { title: 'Oznaka nad poljem (iOS)' },
-      grid(aboveRows, aboveColumns, { platform: 'ios', labelPosition: 'above', value: 'Besedilo' }),
+      { title: 'Oznaka nad poljem' },
+      grid(aboveRows, aboveColumns, { platform: 'android', labelPosition: 'above', value: 'Besedilo' }),
     ),
     React.createElement(
       ShowcaseSection,
-      { title: 'Oznaka v polju (Android)' },
+      { title: 'Oznaka v polju' },
       grid(floatingRows, floatingColumns, { platform: 'android', labelPosition: 'floating' }),
     ),
   );

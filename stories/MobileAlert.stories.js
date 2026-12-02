@@ -4,7 +4,6 @@ import { useArgs, useEffect } from 'storybook/preview-api';
 import { Alert } from './Alert';
 import {
   MobileShowcase,
-  PlatformColumns,
   ShowcaseSection,
   ShowcaseStack,
   ShowcaseSurface,
@@ -92,11 +91,8 @@ const renderVariants = () =>
   React.createElement(
     MobileShowcase,
     { title: 'Opozorila' },
-    React.createElement(PlatformColumns, {
-      ios: renderPlatform('ios'),
-      android: renderPlatform('android'),
-      gap: 48,
-    }),
+    // one column (Android; Platforma only on Koledar): as wide as its content, like the Figma frame
+    React.createElement('div', { style: { width: 'fit-content' } }, renderPlatform('android')),
   );
 
 export default {

@@ -74,11 +74,8 @@ export default {
       name: 'Oznaka',
       description: 'Besedilo, prikazano na gumbu (prazno: samo ikona).',
     },
-    platform: {
-      name: 'Platforma',
-      control: { type: 'select', labels: { ios: 'iOS', android: 'Android' } },
-      options: ['ios', 'android'],
-    },
+    // Android (no Platforma control; user's choice)
+    platform: { table: { disable: true } },
     variant: {
       name: 'Slog',
       description: 'Vizualni slog SIButton.',

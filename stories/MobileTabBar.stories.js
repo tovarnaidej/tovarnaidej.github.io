@@ -3,7 +3,6 @@ import React from 'react';
 import { TabBar } from './TabBar';
 import {
   MobileShowcase,
-  PlatformColumns,
   ShowcasePanel,
   ShowcaseStack,
   figmaMobileUrl,
@@ -16,7 +15,6 @@ const renderColumn = (platform) =>
     ShowcaseStack,
     { gap: 20 },
     ...counts
-      .filter((n) => platform === 'ios' || n > 2)
       .map((tabCount) =>
         React.createElement(TabBar, {
           key: `${platform}-${tabCount}`,
@@ -33,12 +31,7 @@ const renderVariants = () =>
     React.createElement(
       ShowcasePanel,
       null,
-      React.createElement(PlatformColumns, {
-        gap: 168,
-        showLabels: true,
-        ios: renderColumn('ios'),
-        android: renderColumn('android'),
-      }),
+      renderColumn('android'),
     ),
   );
 
