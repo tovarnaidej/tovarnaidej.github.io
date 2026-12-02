@@ -33,13 +33,24 @@ const IOS_FIELDS = {
   'search-bar': ['Besedilo'],
 };
 // Catalog controls a Storybook panel cannot show; what the twin has instead.
-// Differences a Storybook control cannot avoid (reported as notes): a control's range is fixed,
-// the catalog's "Trenutni korak" slider ends at Skupaj korakov (the story clamps the value).
+// Differences decided on purpose (reported as notes): a regex, or a function of the diff line.
+// Prikaz korakov: Vrednost is 1..10 in Storybook (designer, user's decision), the catalog's slider
+// 0..1 - the same value at ten times the scale (the 0.25 preset lands on 3, 0 on the minimum 1).
+// ("Trenutni korak" is one slider per Skupaj korakov in Storybook, so its range is the catalog's.)
 const KNOWN = {
-  'progress-bar': [/^"Trenutni korak" range 1\.\.\d+ vs 1\.\.10$/],
+  'progress-bar': [
+    /^"Vrednost" range 0\.\.1 vs 1\.\.10$/,
+    (d) => {
+      const m = d.match(/^"Vrednost" value ([\d.]+) vs ([\d.]+)$/);
+      return !!m && Number(m[2]) === Math.min(10, Math.max(1, Math.round(Number(m[1]) * 10)));
+    },
+  ],
   // Oznaka shows only with Prikaži oznako, as in the iOS catalog (the Flutter one always shows it)
   checkbox: [/^missing "Oznaka"$/],
 };
+// A catalog preset button (0 / 25 / 50 / 100, a percentage) as a value of the Storybook slider:
+// label / 100 for a 0..1 slider, label / 10 for Prikaz korakov (Vrednost 1..10).
+const PRESET_SCALE = { 'progress-bar': 10 };
 const NOT_IN_PANEL = {
   'progress-bar': { presets: 'the 0 / 25 / 50 / 100 buttons are shortcuts for the Vrednost slider' },
 };
@@ -182,7 +193,7 @@ async function act(p, frame, w, step, catBefore) {
     if (kind === 'button' && !range) {
       await (await c.$(`label:has(input[value="${label}"])`) ?? await c.$(`text=${label}`)).click();
     } else {
-      const v = kind === 'button' ? Number(label) / 100 : value === 'min' ? Number(await range.getAttribute('min')) : Number(await range.getAttribute('max'));
+      const v = kind === 'button' ? Number(label) / (PRESET_SCALE[w] ?? 100) : value === 'min' ? Number(await range.getAttribute('min')) : Number(await range.getAttribute('max'));
       await range.evaluate((el, v) => {
         const set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set;
         set.call(el, String(v));
@@ -296,7 +307,7 @@ for (const w of names) {
           fs.writeFileSync(`${f}.now.png`, shotNow); fs.writeFileSync(`${f}.fresh.png`, shotFresh);
         }
       }
-      const known = diffs.filter((d) => (KNOWN[w] || []).some((re) => re.test(d)));
+      const known = diffs.filter((d) => (KNOWN[w] || []).some((k) => (typeof k === 'function' ? k(d) : k.test(d))));
       for (const d of known) notes.push(`  [${label}] known: ${d}`);
       const real = diffs.filter((d) => !known.includes(d));
       if (real.length) { bad++; report.push(`  [${label}]\n    ${real.join('\n    ')}`); }

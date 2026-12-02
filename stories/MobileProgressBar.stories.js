@@ -1,5 +1,6 @@
 import React from 'react';
 import { useArgs, useEffect, useRef } from 'storybook/preview-api';
+import { parameters as reactArgTypes } from '@storybook/react/entry-preview-argtypes';
 
 import { ProgressBar } from './ProgressBar';
 import {
@@ -105,20 +106,94 @@ const renderVariants = () =>
   );
 
 // progress_bar_configurator.dart: _label, _supportingText, stepLabels and the value.
-const withCatalogTexts = (args) => {
+// `current` is the clamped step (1..total); Vrednost is 1..10 in the panel, 0..1 for the widget.
+const withCatalogTexts = (args, current) => {
   const vertical = args.variant === 'stepped' && args.orientation === 'vertical';
   const total = Number(args.totalSteps);
-  const current = Number(args.currentStep);
   const text = Boolean(args.showText) && args.variant !== 'segmented';
   const linearUsesSteps = args.variant === 'linear' && Boolean(args.showText);
   return {
-    ...args,
-    value: linearUsesSteps ? current / total : args.value,
+    variant: args.variant,
+    orientation: args.orientation,
+    showText: args.showText,
+    currentStep: current,
+    totalSteps: total,
+    value: linearUsesSteps ? current / total : Number(args.value) / 10,
     label: !text ? '' : vertical ? stepsHeading(total) : `Korak ${current} od ${total}`,
     supportingText: linearUsesSteps ? linearSupporting(current, total) : '',
     // the vertical step labels do not depend on Besedilo
     stepLabels: vertical ? verticalLabels(total, current) : undefined,
   };
+};
+
+const MIN_STEPS = 2;
+const MAX_STEPS = 10;
+const clamp = (v, lo, hi) => Math.min(Math.max(Math.round(Number(v)) || lo, lo), hi);
+const stepKey = (total) => `currentStep${total}`;
+const snapshot = (args) => {
+  const totalSteps = clamp(args.totalSteps, MIN_STEPS, MAX_STEPS);
+  return {
+    variant: args.variant,
+    orientation: args.orientation,
+    totalSteps,
+    currentStep: Number(args.currentStep),
+    shown: Number(args[stepKey(totalSteps)]),
+  };
+};
+
+/**
+ * The catalog state the args stand for, before any arg is written back:
+ * - Različica / Usmerjenost reset the step counts (_setVariant / _setOrientation: 6/10/3, 10/6 or 3);
+ * - the visible "Trenutni korak" (currentStep<N>, a slider 1..N for Skupaj korakov N) sets the step;
+ * - Skupaj korakov clamps the step (its slider handler).
+ * `currentStep` stays the arg the URL and the reference maps use.
+ */
+const catalogState = (args, before) => {
+  const now = snapshot(args);
+  let total = now.totalSteps;
+  let current = now.currentStep;
+  const vertical = args.variant === 'stepped' && args.orientation === 'vertical';
+  if (before.variant !== now.variant) {
+    total = { segmented: 6, linear: 10, stepped: vertical ? 10 : 3 }[args.variant];
+  } else if (before.orientation !== now.orientation) {
+    if (vertical) {
+      total = 10;
+      current = 6;
+    } else total = 3;
+  } else if (
+    before.totalSteps === now.totalSteps &&
+    before.currentStep === now.currentStep &&
+    before.shown !== now.shown
+  ) {
+    current = now.shown;
+  }
+  return { total, current: clamp(current, 1, total) };
+};
+
+const TOTALS = Array.from({ length: MAX_STEPS - MIN_STEPS + 1 }, (_, i) => MIN_STEPS + i);
+const currentStepArgs = (v) => Object.fromEntries(TOTALS.map((n) => [stepKey(n), v]));
+const currentStepArgTypes = Object.fromEntries(
+  TOTALS.map((n) => [
+    stepKey(n),
+    {
+      name: 'Trenutni korak',
+      type: { name: 'number' },
+      control: { type: 'range', min: 1, max: n, step: 1 },
+      if: { arg: 'stepMax', eq: n },
+    },
+  ]),
+);
+
+// Controls order = the twin's propTypes order (docgen first, then args docgen does not know).
+// The per-total "Trenutni korak" sliders go where the catalog has them: before Skupaj korakov.
+const extractArgTypes = (component) => {
+  const docgen = reactArgTypes.docs.extractArgTypes(component) || {};
+  const out = {};
+  for (const [key, argType] of Object.entries(docgen)) {
+    if (key === 'totalSteps') TOTALS.forEach((n) => (out[stepKey(n)] = { name: stepKey(n) }));
+    out[key] = argType;
+  }
+  return out;
 };
 
 export default {
@@ -130,47 +205,48 @@ export default {
     design: { type: 'figma', url: figmaMobileUrl('3911:6870') },
     platformCode: { component: 'progress-bar' },
     mobileWidth: 361,
+    docs: { extractArgTypes },
   },
   tags: ['autodocs'],
-  render: (args) => {
-    // Catalog (_setVariant / _setOrientation): switching the variant or the orientation
-    // resets the step counts to the Figma specimen of that variant.
+  render: (shownArgs, context) => {
+    // Storybook leaves out of `args` every arg whose `if` is false (Skupaj korakov with Vrednost,
+    // the per-total Trenutni korak sliders); the catalog state needs all of them.
+    const args = context.unmappedArgs ?? shownArgs;
     const [, updateArgs] = useArgs();
-    const previous = useRef({ variant: args.variant, orientation: args.orientation });
-    useEffect(() => {
-      const before = previous.current;
-      previous.current = { variant: args.variant, orientation: args.orientation };
-      const vertical = args.variant === 'stepped' && args.orientation === 'vertical';
-      if (before.variant !== args.variant) {
-        const totalSteps = { segmented: 6, linear: 10, stepped: vertical ? 10 : 3 }[args.variant];
-        updateArgs({ totalSteps, currentStep: Math.min(Math.max(args.currentStep, 1), totalSteps) });
-      } else if (before.orientation !== args.orientation) {
-        updateArgs(
-          args.orientation === 'vertical'
-            ? { totalSteps: 10, currentStep: 6 }
-            : { totalSteps: 3, currentStep: Math.min(Math.max(args.currentStep, 1), 3) },
-        );
-      }
-    }, [args.variant, args.orientation]);
-    // Skupaj korakov clamps the current step (the catalog's slider handler).
-    // (also when Trenutni korak itself goes past it: its Storybook range ends at 10)
-    useEffect(() => {
-      if (Number(args.currentStep) > Number(args.totalSteps)) updateArgs({ currentStep: Number(args.totalSteps) });
-    }, [args.totalSteps, args.currentStep]);
+    const previous = useRef(null);
+    if (!previous.current) previous.current = snapshot(args);
+    // Computed during render, so the preview never shows a step above the total (not even
+    // for the frame before the args below are written back).
+    const { total, current } = catalogState(args, previous.current);
     // The plain linear bar (Besedilo off) is set by Vrednost, every other one by the steps.
     const byValue = args.variant === 'linear' && !args.showText;
+    const stepMax = byValue ? 0 : total;
+    const shownKey = stepKey(total);
     useEffect(() => {
-      if (args.byValue !== byValue) updateArgs({ byValue });
-    }, [byValue]);
-    return React.createElement(ProgressBar, withCatalogTexts(args));
+      // the hidden per-total sliders go back to their initial 1 (they stay out of the URL)
+      const target = {
+        ...currentStepArgs(1),
+        totalSteps: total,
+        currentStep: current,
+        [shownKey]: current,
+        stepMax,
+        byValue,
+      };
+      const patch = Object.fromEntries(Object.entries(target).filter(([k, v]) => args[k] !== v));
+      previous.current = snapshot({ ...args, ...target });
+      if (Object.keys(patch).length) updateArgs(patch);
+    });
+    return React.createElement(ProgressBar, withCatalogTexts({ ...args, totalSteps: total }, current));
   },
   args: {
     variant: 'segmented',
     orientation: 'horizontal',
     showText: true,
-    value: 0.5,
+    value: 5,
     currentStep: 1,
+    ...currentStepArgs(1),
     totalSteps: 6,
+    stepMax: 6,
     byValue: false,
   },
   argTypes: {
@@ -193,23 +269,23 @@ export default {
       control: { type: 'boolean' },
       if: { arg: 'variant', neq: 'segmented' },
     },
-    // Catalog sliders. The catalog's "Trenutni korak" slider ends at Skupaj korakov; a Storybook
-    // control has a fixed range, so it ends at 10 and the story clamps to Skupaj korakov.
+    // Catalog sliders. Vrednost: 1..10 here (designer), the catalog's 0..1; the widget gets value / 10.
     value: {
       name: 'Vrednost',
-      control: { type: 'range', min: 0, max: 1, step: 0.01 },
+      control: { type: 'range', min: 1, max: 10, step: 1 },
       if: { arg: 'byValue' },
     },
-    currentStep: {
-      name: 'Trenutni korak',
-      control: { type: 'range', min: 1, max: 10, step: 1 },
-      if: { arg: 'byValue', truthy: false },
-    },
+    // The catalog's "Trenutni korak" slider ends at Skupaj korakov. A Storybook control has a fixed
+    // range, so there is one per total (shown for stepMax = N); `currentStep` is the arg the story
+    // renders (and the URL / reference maps set), kept in sync by the render.
+    currentStep: { type: { name: 'number' }, table: { disable: true } },
+    ...currentStepArgTypes,
     totalSteps: {
       name: 'Skupaj korakov',
-      control: { type: 'range', min: 2, max: 10, step: 1 },
+      control: { type: 'range', min: MIN_STEPS, max: MAX_STEPS, step: 1 },
       if: { arg: 'byValue', truthy: false },
     },
+    stepMax: { type: { name: 'number' }, table: { disable: true } },
     byValue: { type: { name: 'boolean' }, table: { disable: true } },
     label: { table: { disable: true } },
     supportingText: { table: { disable: true } },

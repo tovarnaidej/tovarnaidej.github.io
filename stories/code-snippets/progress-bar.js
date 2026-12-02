@@ -21,10 +21,12 @@ const stepsHeading = (n) => {
 const resolve = (args = {}) => {
   const variant = args.variant || 'segmented';
   const vertical = variant === 'stepped' && args.orientation === 'vertical';
-  const total = Number(args.totalSteps) || 6;
-  const current = Number(args.currentStep) || 1;
+  const total = Math.min(Math.max(Math.round(Number(args.totalSteps)) || 6, 2), 10);
+  // the story keeps the step within Skupaj korakov; so does the snippet
+  const current = Math.min(Math.max(Math.round(Number(args.currentStep)) || 1, 1), total);
   const texts = args.showText !== false && variant !== 'segmented';
-  const rawValue = Number(args.value);
+  // Vrednost is 1..10 in the Storybook panel; the widget (and the snippet) get value / 10
+  const rawValue = Number(args.value) / 10;
   const value =
     variant === 'linear' && texts
       ? current / total
