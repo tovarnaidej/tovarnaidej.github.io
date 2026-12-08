@@ -126,14 +126,18 @@
   box-sizing: border-box;
   /* In flow below the row (Storybook preview); native shows it as a sheet. */
   position: relative;
-  /* pickerInlineGap 12; as wide as the field (pickerWidth 374 at most), pickerMaxHeight 317 */
+  /* pickerInlineGap 12; as wide as the field (pickerWidth 374 at most).
+     Corrected Figma (UI kit copy 4D9kFLhtBo1gax58lyHMW8, Search View Modal 3911:7092, 8. 12.):
+     no top padding, so the search text has 16 above (header 4 + 12) and 16 below (12 + 4) to the
+     divider; bottom padding 16 stays. 301 = the library's pickerMaxHeight 317 - its top
+     pickerPaddingVertical 16 (the library still has it: user's decision, Figma wins here). */
   margin-top: 12px;
   display: flex;
   flex-direction: column;
   width: 100%;
   max-width: 374px;
-  height: 317px;
-  padding: 16px 0;
+  height: 301px;
+  padding: 0 0 16px;
   border: 1px solid #3c7b94;
   border-radius: 16px;
   background: #ffffff;
