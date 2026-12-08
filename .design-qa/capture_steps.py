@@ -6,9 +6,21 @@ load the story's iframe with the case's args, give the page the catalog's backgr
 case's steps (compare.mjs syntax: click:, click?:, key:, keys:, wait:), then move the widget to
 (pad, pad) so the viewport (frameWidth x frameHeight = widget + 2 x pad) shows the same crop as
 the design image (.design-qa/state/flutter_designs.py).
+
+The browser's clock is set to the day the reference was rendered: the catalog's calendars open on
+today and mark it, so a capture after midnight showed 9 selected against the reference's 8.
 """
+from datetime import datetime
+from pathlib import Path
 
 PAD = 16
+REF = Path(__file__).resolve().parents[1] / '.flutter-ref'
+
+
+def _ref_day(s):
+    """Noon of the day the screen's Flutter reference was rendered (its file time)."""
+    png = REF / s['refDir'] / 'test' / 'out' / f"{s['ref']}.full.png"
+    return datetime.fromtimestamp(png.stat().st_mtime).replace(hour=12, minute=0, second=0, microsecond=0)
 
 
 async def _click(page, spec):
@@ -46,6 +58,7 @@ async def _shot(page, ctx):
     # a wide viewport while the story lays out (Privzeto has the catalog's 361 width), the frame's
     # size only for the shot
     await page.set_viewport_size({'width': 1000, 'height': max(900, int(s['frameHeight']) + 100)})
+    await page.clock.set_fixed_time(_ref_day(s))
     await page.goto(ctx.url(url), wait_until='networkidle')
     await page.add_style_tag(content=(
         f"#storybook-root{{margin:48px !important}} html,body{{background:{s['bg']} !important;overflow:hidden !important}}"

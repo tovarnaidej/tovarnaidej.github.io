@@ -117,6 +117,9 @@ paths:
   zastareli kopiji components, kjer sta bila prosojna). Obroč se v Privzeto ne vidi v nobenem slogu,
   ker je izbran današnji dan. Namensko v knjižnici (ne "popravljaj" dvojčka): Obvestila brez
   "Zapri": desni odmik 8 namesto 4 in gumb dejanja na robu (`si_action.dart`).
+- Opozorila iOS, Obrobljeno je od 11. 11. kot Android: bela ploskev in obroba 1 px `primary`,
+  narisana znotraj mere (361 × 91 kot Zapolnjeno; Android jo prišteje, 363 × 93). Veja je v
+  Storybooku skrita (`platform:ios` samo v URL); preveri jo z iOS izrisi (`.flutter-ref/ios`).
 - Telefon, iskalno okno: vir je popravljena Figma (kopija UI kita `4D9kFLhtBo1gax58lyHMW8`, node
   `3911:7092`, odločitev uporabnika 8. 12.): brez zgornjega odmika, višina 301. Knjižnica ima še
   `pickerPaddingVertical` 16 tudi zgoraj (317), zato so primeri z odprtim oknom (`phone__search-*`)
@@ -128,6 +131,9 @@ paths:
 - Pred vsako primerjavo s Flutterjem mora biti `components` na `origin/main`: `setup.sh` to preveri
   (`git ls-remote`) in se ustavi; `fullpass.sh` izpiše revizijo reference (`REFERENCE components …`,
   `STALE REFERENCE`). Zastarela kopija da ujemanje dvojčka z zastarelo knjižnico (Koledar iOS, 8. 12.).
+- Koledar in odprt koledar Vnosnega polja za datum se odpreta na današnjem dnevu in ga označita:
+  referenca in dvojček morata biti z istega dne. Po polnoči izriši Koledar znova (ali nastavi uro
+  brskalnika na dan izrisa, kot `.design-qa/capture_steps.py`), sicer je izbran drug dan (9 proti 8).
 
 ## Konfigurator = Controls (obvezno, vsaka kontrola in vsaka interakcija)
 Storybook kontrole so katalogov konfigurator. Dosedanje napake: kontrola po izrisu ni naredila nič

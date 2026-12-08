@@ -477,3 +477,97 @@ flows:
     frameWidth: 393
     frameHeight: 414
     state: 'Koledar iOS: Zapolnjeno (bele puščice in obroč današnjega dne, knjižnica od 13. 11.)'
+- id: pripombe-8-12
+  title: 3. Stanja s pripomb 8. 12.
+  screens:
+  - n: 37
+    title: 'Kartica: kompaktna, S senco (kot v Storybooku, z vzorčno sliko)'
+    source: flutter
+    ref: card__compact-elevated
+    refDir: cat
+    story: gradniki-mobile-kartica--default
+    selector: .si-card
+    args: platform:android;style:elevated;layout:compact
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 392
+    frameHeight: 114
+    state: 'Kartica: kompaktna, S senco, z vzorčno sliko (katalog ima ravno #F5F5F5).'
+  - n: 38
+    title: 'Kartica: kompaktna, S senco (brez vzorčne slike, kot katalog)'
+    source: flutter
+    ref: card__compact-elevated
+    refDir: cat
+    story: gradniki-mobile-kartica--default
+    selector: .si-card
+    args: platform:android;style:elevated;layout:compact;sampleMedia:!false
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 392
+    frameHeight: 114
+    state: 'Kartica: kompaktna, S senco, medij kot v katalogu (ravna ploskev #F5F5F5).'
+  - n: 39
+    title: 'Kartica: kompaktna, Zapolnjeno (brez vzorčne slike)'
+    source: flutter
+    ref: card__compact-filled
+    refDir: cat
+    story: gradniki-mobile-kartica--default
+    selector: .si-card
+    args: platform:android;style:filled;layout:compact;sampleMedia:!false
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 392
+    frameHeight: 114
+    state: 'Kartica: kompaktna, Zapolnjeno, medij kot v katalogu.'
+  - n: 40
+    title: 'Kartica: kompaktna, Obrobljeno (brez vzorčne slike)'
+    source: flutter
+    ref: card__layout-compact
+    refDir: cat
+    story: gradniki-mobile-kartica--default
+    selector: .si-card
+    args: sampleMedia:!false;layout:compact
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 392
+    frameHeight: 114
+    state: 'Kartica: kompaktna, Obrobljeno, medij kot v katalogu.'
+  - n: 41
+    title: 'Koledar iOS: Obrobljeno'
+    source: flutter
+    ref: calendar
+    refDir: ios/cat
+    story: gradniki-mobile-koledar--default
+    selector: .si-cal-ios
+    args: platform:ios
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 393
+    frameHeight: 416
+    state: 'Koledar iOS: Obrobljeno (privzeti slog).'
+  - n: 42
+    title: 'Koledar iOS: S senco'
+    source: flutter
+    ref: calendar__style-elevated
+    refDir: ios/cat
+    story: gradniki-mobile-koledar--default
+    selector: .si-cal-ios
+    args: platform:ios;style:elevated
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 393
+    frameHeight: 414
+    state: 'Koledar iOS: S senco.'
+  - n: 43
+    title: 'Opozorila iOS: obrobljeno (skrita veja, samo z args v URL)'
+    source: flutter
+    ref: alert__style-stroke
+    refDir: ios/cat
+    story: gradniki-mobile-opozorila--default
+    selector: .si-alert
+    args: platform:ios;style:stroke
+    steps: ''
+    bg: '#e6e7e9'
+    frameWidth: 393
+    frameHeight: 123
+    state: 'Opozorila iOS: obrobljeno kot Android, obroba 1 px znotraj mere (knjižnica od 11. 11.).'
