@@ -22,6 +22,11 @@ Things that made screens hard to match, and what fixed them.
   Zapolnjeno (#036) matched 0.0 % with both sides missing the arrows the library had again since
   13. 11. setup.sh now stops unless components is at origin/main; fullpass.sh prints the reference
   revision. Check `.flutter-ref/components-rev.txt` before a run.
+- 2026-12-08: no `uv` on this machine. The system Python has Playwright 1.52; with the
+  auto-updated Chrome every second `page.screenshot` hung (Timeout 30000ms, same screens each
+  time). Run qa.py / capture.py with a venv that has a current Playwright (1.65 worked):
+  `python -m venv <scratch>/qa-venv && <scratch>/qa-venv/Scripts/python -m pip install playwright pyyaml pillow numpy`.
+  Set `PYTHONUTF8=1` (cp1252 cannot read the Slovenian flows.yaml).
 - Render the Flutter references before a run (tools/flutter-reference/README.md: setup.sh, all / man /
   interact / var tests, `IOS=1` for Koledar iOS) - the design images are crops of them.
 - A centred story moves when the viewport changes: capture_steps.py sets the frame size first, then
