@@ -107,7 +107,8 @@
     ]);
 
     /*
-      Hide noisy addon tabs, keep Nastavitve / Dostopnost / Koda.
+      Hide noisy addon tabs, keep Nastavitve / Koda. Dostopnost (addon-a11y) is no longer
+      registered; it stays in the hidden list in case an addon brings it back.
       Match labels with startsWith — Storybook badges concatenate
       ("Nastavitve15"), so exact equality fails and used to leave
       Interactions selected while its tab was display:none.
@@ -123,6 +124,8 @@
       'Interakcije',
       'Visual tests',
       'Vizualni testi',
+      'Accessibility',
+      'Dostopnost',
       'Code',
     ];
     const preferredPanelLabels = [
@@ -130,8 +133,6 @@
       'Nastavitve',
       'HTML',
       'Koda',
-      'Accessibility',
-      'Dostopnost',
     ];
     const keptPanelLabels = preferredPanelLabels;
 
@@ -162,8 +163,6 @@
         tab.dataset.msPanelKind = 'platform';
       } else if (labelMatches(label, ['Controls', 'Nastavitve'])) {
         tab.dataset.msPanelKind = 'controls';
-      } else if (labelMatches(label, ['Accessibility', 'Dostopnost'])) {
-        tab.dataset.msPanelKind = 'a11y';
       } else {
         tab.dataset.msPanelKind = 'other';
       }

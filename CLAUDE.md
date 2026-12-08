@@ -4,6 +4,9 @@ Storybook (React 19 + Vite, Storybook 10) knjižnice gradnikov mSlovenija,
 objavljen na https://tovarnaidej.github.io/.
 
 - `Gradniki/…` — spletni gradniki (WebButton, WebHeader, Search, Obvestilo …); vir je Figma.
+  **Zaenkrat skriti** (odločitev uporabnika 8. 12.): `.storybook/main.js` naloži samo
+  `Mobile*.stories.js`, tudi na objavi. Spletne zgodbe, Primeri in Dokumentacija/Nastavitev
+  projekta se vrnejo z `SB_WEB=1` (npr. `cmd /c "set SB_WEB=1&& npm run storybook"`).
 - `Gradniki - mobile/…` — React dvojčki mobilnih gradnikov iz `d:\projekti_tovarna\components`
   (Flutter / Android / iOS), z zavihkom **Koda** za vse tri platforme. Vir resnice je mobilna knjižnica.
 
