@@ -170,6 +170,32 @@ const catalogState = (args, before) => {
   return { total, current: clamp(current, 1, total) };
 };
 
+/**
+ * The story writes Storybook args back (the canonical `currentStep`, the slider of the shown total,
+ * `stepMax`). updateArgs reaches the args only a render or two later, and a fast drag of a slider
+ * renders several times before the effects run. A write-back that landed late used to read as a
+ * change from outside (the URL, a map) and was written over the slider being dragged: Trenutni
+ * korak and the step went back and forth for seconds. So:
+ * - only the effect of the newest render writes (an older render's effect has old args);
+ * - `inflight`: arg -> { latest, stale } - the value sent last and the values the arg can still
+ *   show until it arrives (the value before the first of these writes, every value sent since).
+ *   A render reads a stale value as the latest write; any other value came from outside and wins.
+ */
+const withOwnWrites = (args, inflight) => {
+  const out = { ...args };
+  for (const [key, write] of Object.entries(inflight)) {
+    if (write.stale.has(args[key])) out[key] = write.latest;
+  }
+  return out;
+};
+
+/** After a write arrived (or a value from outside replaced it), it is no longer on its way. */
+const settleOwnWrites = (args, inflight) => {
+  for (const [key, write] of Object.entries(inflight)) {
+    if (args[key] === write.latest || !write.stale.has(args[key])) delete inflight[key];
+  }
+};
+
 const TOTALS = Array.from({ length: MAX_STEPS - MIN_STEPS + 1 }, (_, i) => MIN_STEPS + i);
 const currentStepArgs = (v) => Object.fromEntries(TOTALS.map((n) => [stepKey(n), v]));
 const currentStepArgTypes = Object.fromEntries(
@@ -211,8 +237,12 @@ export default {
   render: (shownArgs, context) => {
     // Storybook leaves out of `args` every arg whose `if` is false (Skupaj korakov with Vrednost,
     // the per-total Trenutni korak sliders); the catalog state needs all of them.
-    const args = context.unmappedArgs ?? shownArgs;
+    const raw = context.unmappedArgs ?? shownArgs;
     const [, updateArgs] = useArgs();
+    const inflight = useRef({});
+    const renders = useRef(0);
+    const render = ++renders.current;
+    const args = withOwnWrites(raw, inflight.current);
     const previous = useRef(null);
     if (!previous.current) previous.current = snapshot(args);
     // Computed during render, so the preview never shows a step above the total (not even
@@ -223,6 +253,8 @@ export default {
     const stepMax = byValue ? 0 : total;
     const shownKey = stepKey(total);
     useEffect(() => {
+      if (render !== renders.current) return; // a newer render has newer args; its effect writes
+      settleOwnWrites(raw, inflight.current);
       // the hidden per-total sliders go back to their initial 1 (they stay out of the URL)
       const target = {
         ...currentStepArgs(1),
@@ -232,9 +264,16 @@ export default {
         stepMax,
         byValue,
       };
+      // against the args with the writes on their way: a value already sent is not sent again
       const patch = Object.fromEntries(Object.entries(target).filter(([k, v]) => args[k] !== v));
       previous.current = snapshot({ ...args, ...target });
-      if (Object.keys(patch).length) updateArgs(patch);
+      if (!Object.keys(patch).length) return;
+      for (const [key, value] of Object.entries(patch)) {
+        const write = (inflight.current[key] ??= { stale: new Set([raw[key]]) });
+        write.latest = value;
+        write.stale.add(value);
+      }
+      updateArgs(patch);
     });
     return React.createElement(ProgressBar, withCatalogTexts({ ...args, totalSteps: total }, current));
   },
