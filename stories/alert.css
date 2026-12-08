@@ -3,8 +3,9 @@
  * radius 8, padding 16, icon 24, icon–text gap 16, title 22/28 bold,
  * message 17/25 +0.1, title–message gap 6.
  *   filled → #EDF5F8
- *   stroke Android → white + 1px #3C7B94 border
- *   stroke iOS → white + 4px #EDF5F8 border painted inside (no layout change)
+ *   stroke Android → white + 1px #3C7B94 border (adds to the layout: 363 x 93)
+ *   stroke iOS → the same 1px #3C7B94 border painted inside (no layout change, 361 x 91;
+ *     library since 11. 11. — the 4px #EDF5F8 border of 10. 11. is gone)
  * Leading icon top inset: Android 3 (optical), iOS 4 (centred in 32 slot).
  * Close icon: 24, top inset 4.
  */
@@ -34,7 +35,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  border: 4px solid var(--si-input-primary);
+  border: 1px solid var(--si-primary);
   border-radius: inherit;
   pointer-events: none;
 }
