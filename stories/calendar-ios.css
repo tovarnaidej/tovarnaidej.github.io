@@ -1,9 +1,11 @@
 /*
  * SIDatePickerIOS twin — components/flutter/lib/src/components/datepicker/datepicker_tokens.dart (ios*)
  * Container 361, radius 16, padding 24/16; outlined 1px primary, elevated = elevation 2,
- * filled primary (white texts, no chevrons, no today ring).
+ * filled primary (white texts, chevrons and today ring: iosFilledChevronColor /
+ *   iosFilledDayTodayBorderColor = onPrimary since 13. 11.).
  * Header (25 high): month/year Bold 17/1 + 8 + 24 dropdown chevron; arrows 25 boxes, gap 4;
- *   both rows padded 18. Section gap 30.
+ *   both rows padded 18. Section gap 30. Chevrons iosHeaderChevronOffsetY +5/6 lower, selected
+ *   day digit iosDayDigitOffsetY 2/3 higher (see --si-cal-digit-offset).
  * Weekdays Bold 13/17 uppercase, #000 @ 50% (filled #FFF @ 90%), row 17.
  * Days: 40 circles, Regular 22/28 (selected Bold), row gap 8, space-between;
  *   today ring 1.2 primary, selected primary / white text (filled: white / primary).
@@ -21,6 +23,12 @@
   font-family: var(--si-font);
   --si-cal-accent: var(--si-primary);
   --si-cal-weekday: rgba(0, 0, 0, 0.5);
+  /* TokenDatePickerV2.iosHeaderChevronOffsetY (+5/6). iosDayDigitOffsetY (-2/3) moves every
+     day in Flutter; measured on the render (8. 12.), the Regular days of the twin already sat
+     there (layout +0.45, within 0.6; ink equal only at 0), the selected Bold day was +0.67 low. */
+  --si-cal-chevron-offset: 0.8333px;
+  --si-cal-digit-offset: 0px;
+  --si-cal-digit-offset-selected: -0.6667px;
 }
 
 .si-cal-ios *,
@@ -86,12 +94,15 @@
   height: 24px;
 }
 
-.si-cal-ios__dropdown--open .si-cal-ios__chevron {
-  transform: rotate(90deg);
+/* AnimatedRotation > Center > Transform.translate(iosHeaderChevronOffsetY): the offset turns
+   with the chevron, so it goes after the rotation (inside it). */
+.si-cal-ios__dropdown .si-cal-ios__chevron {
+  transform: translateY(var(--si-cal-chevron-offset));
+  transition: transform 200ms;
 }
 
-.si-cal-ios__dropdown .si-cal-ios__chevron {
-  transition: transform 200ms;
+.si-cal-ios__dropdown--open .si-cal-ios__chevron {
+  transform: rotate(90deg) translateY(var(--si-cal-chevron-offset));
 }
 
 .si-cal-ios__arrows {
@@ -115,14 +126,15 @@
   display: block;
   width: 7px;
   height: 12px;
-  background-color: var(--si-primary);
+  /* iosPrimaryColor; filled: iosFilledChevronColor (onPrimary) */
+  background-color: var(--si-cal-accent);
   -webkit-mask: var(--si-icon) center / contain no-repeat;
   mask: var(--si-icon) center / contain no-repeat;
 }
 
-.si-cal-ios--filled .si-cal-ios__chevron {
-  /* iosFilledChevronColor is transparent: the slots stay, the glyphs do not */
-  background-color: transparent;
+/* _MonthYearArrows: Transform.translate(iosHeaderChevronOffsetY) around Transform.flip */
+.si-cal-ios__arrow .si-cal-ios__chevron {
+  translate: 0 var(--si-cal-chevron-offset);
 }
 
 .si-cal-ios__chevron--flip {
@@ -179,28 +191,25 @@
   cursor: pointer;
 }
 
-/* Day numbers are painted with a TextPainter: proportional leading. */
+/* Day numbers: proportional leading; iosDayDigitOffsetY (Transform.translate around the Text)
+   as measured, see --si-cal-digit-offset. */
 .si-cal-ios__day-number {
   display: block;
   position: relative;
-  top: var(--si-lead-regular);
+  top: calc(var(--si-lead-regular) + var(--si-cal-digit-offset));
 }
 
 .si-cal-ios__day--selected .si-cal-ios__day-number {
   /* + 0.64: Chromium rounds Bold 22/28's negative half-leading down */
-  top: calc(var(--si-lead-bold) + 0.64px);
+  top: calc(var(--si-lead-bold) + 0.64px + var(--si-cal-digit-offset-selected));
 }
 
 /* iosDayTodayBorderWidth 1.2: Chromium floors a border width to whole pixels (1.2 -> 1), an
-   inset shadow keeps it; the ring is symmetric, so the centred number does not move. */
+   inset shadow keeps it; the ring is symmetric, so the centred number does not move.
+   iosDefault / iosFilled DayTodayBorderColor and TextColor: primary / onPrimary (accent). */
 .si-cal-ios__day--today {
-  box-shadow: inset 0 0 0 1.2px var(--si-primary);
-  color: var(--si-primary);
-}
-
-.si-cal-ios--filled .si-cal-ios__day--today {
-  box-shadow: none;
-  color: var(--si-on-primary);
+  box-shadow: inset 0 0 0 1.2px var(--si-cal-accent);
+  color: var(--si-cal-accent);
 }
 
 .si-cal-ios__day--selected {
