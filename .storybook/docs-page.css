@@ -32,3 +32,18 @@
 .sb-story > [id$='-inner'] > .web-header:has(.web-header__dropdown) {
   margin-bottom: 283px;
 }
+
+/* Prikaz korakov: the widget changes its height while a slider of the table below is dragged
+   (Koračni: 83 with the step labels up to 5 steps, 61 from 6; Navpično: 44 per step, 473 with 10
+   steps and the heading), and the table moved with it under the pointer. The block keeps the
+   height of the tallest state of the orientation, the widget is centred in it as in the canvas
+   (and in the catalog), so the table moves only when Usmerjenost changes. */
+.sb-story > [id$='-inner']:has(> .mobile-showcase__width > .si-progress) {
+  display: flex;
+  align-items: center;
+  min-height: 83px;
+}
+
+.sb-story > [id$='-inner']:has(> .mobile-showcase__width > .si-progress--vertical) {
+  min-height: 473px;
+}

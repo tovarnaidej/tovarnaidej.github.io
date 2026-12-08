@@ -44,6 +44,8 @@ description: Uporaba obstoječe knjižnice gradnikov in Storybooka
   Zgodba, ki v pogledu zgodbe zapolni okno, ima razred `story-fill`, ne `min-height: 100vh`, sicer
   je tabela na strani Dokumentacija cel zaslon pod gradnikom. Gradnik, širši od stolpca (1000 px),
   dobi pravilo v `.storybook/docs-page.css`: Header je narisan v 1440 px in pomanjšan na stolpec.
+  Gradnik, ki mu drsnik iz tabele spremeni višino (Prikaz korakov: 61 / 83, Navpično 44 na korak),
+  ima tam rezervirano višino najvišjega stanja, da tabela med vlečenjem ne beži izpod kazalca.
   Pravila CSS so samo za Storybook (`.sb-story`), oznake zgodbe pa ostanejo enake kot v pogledu
   zgodbe.
   Preverjanje: `DOCS=1 node tools/flutter-reference/webcontrols.mjs` (`MOBILE=1` za mobilne).
