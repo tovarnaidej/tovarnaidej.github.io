@@ -5,8 +5,9 @@
  * Header: height 74 iOS / 70 Android (+3.33 bottom inset), padding 0 16,
  *   avatar 40, gap 16, title 17/25 bold, subtitle 15/21; more 48 box, 24 #49454F.
  * Actions: SIButton small (h40, 8/16, 15/21 bold), padding 12 16, bottom 24 iOS / 19.33 Android.
- * Compact: height 80 iOS / 82 Android, media 80 - centred, so on Android the card's own
- *   colour shows 1px above and below the media (hidden by the stroke only when outlined).
+ * Compact: height 80 iOS / 82 Android, media 80. The library centres it, so on Android the
+ *   card's own colour shows 1px above and below the media; the stroke covers it when outlined.
+ *   Filled / elevated: the media fills the card's height (user's decision 8. 12.).
  */
 .si-card {
   box-sizing: border-box;
@@ -171,6 +172,15 @@
   height: 80px;
   flex-shrink: 0;
   border-radius: 0 16px 16px 0;
+}
+
+/* Filled / elevated have no stroke over the media's edges: the media fills the card's height
+   (82 Android / 80 iOS), and the card's own corners round it (overflow: hidden, one antialiased
+   edge). The library's 80 media in the 82 card left a white (elevated) / light (filled) line
+   above, below and along the right corners (user's decision 8. 12.). */
+.si-card--compact:not(.si-card--outlined) .si-card__media--compact {
+  height: 100%;
+  border-radius: 0;
 }
 
 .si-card__headline {
