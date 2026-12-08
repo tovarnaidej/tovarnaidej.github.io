@@ -6,6 +6,18 @@
 cd "$(dirname "$0")" || exit 1
 export FLUTTER_REF_WORK="${FLUTTER_REF_WORK:-$PWD}"
 : > "$2"
+# The references are renders of the library revision setup.sh saw (components-rev.txt).
+COMPONENTS="${COMPONENTS:-/d/projekti_tovarna/components}"
+REV_FILE="$FLUTTER_REF_WORK/components-rev.txt"
+[ -f "$REV_FILE" ] || REV_FILE="$FLUTTER_REF_WORK/../components-rev.txt"
+if [ -f "$REV_FILE" ]; then
+  echo "REFERENCE components $(cut -c1-7,41- "$REV_FILE")" >> "$2"
+  if [ "$(cut -d' ' -f1 "$REV_FILE")" != "$(git -C "$COMPONENTS" rev-parse HEAD 2>/dev/null)" ]; then
+    echo "STALE REFERENCE: components moved since setup.sh - run setup.sh and render again <<<" >> "$2"
+  fi
+else
+  echo "UNKNOWN REFERENCE: no components-rev.txt (run setup.sh) <<<" >> "$2"
+fi
 while IFS='|' read -r name id sel args click; do
   [ -z "$name" ] && continue
   echo "=== $name" >> "$2"

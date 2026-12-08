@@ -18,6 +18,10 @@ Things that made screens hard to match, and what fixed them.
 
 - Storybook must run from `D:\` (capital letter), see CLAUDE.md; a server started from `d:\` renders
   "importers[path] is not a function" for every story.
+- 2026-12-08: the run of 2. 12. compared against a components clone left at 11. 11.: Koledar iOS
+  Zapolnjeno (#036) matched 0.0 % with both sides missing the arrows the library had again since
+  13. 11. setup.sh now stops unless components is at origin/main; fullpass.sh prints the reference
+  revision. Check `.flutter-ref/components-rev.txt` before a run.
 - Render the Flutter references before a run (tools/flutter-reference/README.md: setup.sh, all / man /
   interact / var tests, `IOS=1` for Koledar iOS) - the design images are crops of them.
 - A centred story moves when the viewport changes: capture_steps.py sets the frame size first, then

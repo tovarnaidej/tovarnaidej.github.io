@@ -106,16 +106,28 @@ paths:
   (viden rezultat je enak Androidu), zato primer `filter__filters-badge` v iOS prehodu odstopa za 1 px.
 - Kazalnik napredka: "Animacija" (`value: null`) je isti določni kazalnik, ki se polni 0 → 1
   (easeInOut, 1600 ms), počaka 350 ms in začne znova - ne vrtenje ali drseča črta.
-- Kartica, kompaktna na Androidu (82): medij 80 je centriran, zato se nad in pod njim vidi 1 px
-  barve kartice (pri obrobljeni ga prekrije obroba). To je lastnost knjižnice, ne napaka dvojčka.
+- Kartica, kompaktna na Androidu (82): knjižnica medij 80 centrira, zato se nad in pod njim vidi
+  1 px barve kartice (pri obrobljeni ga prekrije obroba). Odločitev uporabnika (8. 12.): pri
+  Zapolnjeno in S senco medij v dvojčku zapolni celo višino kartice, zaobli ga kartica
+  (`overflow: hidden`); obrobljena ostane kot knjižnica. Vzorčna slika `media-compact.png` je brez
+  zapečene obrobe Figme (vogale zaobli CSS).
 - Lokalizacija (vnos v `main.dart`) namenoma ni v Storybooku: ni gradnik (odločitev uporabnika).
-- Namensko v knjižnici (ne "popravljaj" dvojčka): Koledar iOS Zapolnjeno nima puščic in obroča
-  današnjega dne (`datepicker_tokens.dart` `iosFilledChevronColor`, `iosFilledDayTodayBorderColor`
-  prosojna); obroč se v Privzeto ne vidi v nobenem slogu, ker je izbran današnji dan. Obvestila brez
+- Koledar iOS Zapolnjeno ima od 13. 11. bele puščice in bel obroč današnjega dne
+  (`iosFilledChevronColor`, `iosFilledDayTodayBorderColor` = onPrimary; do 8. 12. je dvojček sledil
+  zastareli kopiji components, kjer sta bila prosojna). Obroč se v Privzeto ne vidi v nobenem slogu,
+  ker je izbran današnji dan. Namensko v knjižnici (ne "popravljaj" dvojčka): Obvestila brez
   "Zapri": desni odmik 8 namesto 4 in gumb dejanja na robu (`si_action.dart`).
+- Telefon, iskalno okno: vir je popravljena Figma (kopija UI kita `4D9kFLhtBo1gax58lyHMW8`, node
+  `3911:7092`, odločitev uporabnika 8. 12.): brez zgornjega odmika, višina 301. Knjižnica ima še
+  `pickerPaddingVertical` 16 tudi zgoraj (317), zato so primeri z odprtim oknom (`phone__search-*`)
+  za 16 px krajši in zamaknjeni - pričakovano. Glava je znotraj 1 px obrobe (kot Flutterjev
+  `Container`), v Figmi pod njo: besedilo je 1 px nižje, razmik do obrobe in do črte je 16 / 16.
 - Pripomba z zaslonsko sliko (oblikovalka): vsako stanje s slike primerjaj s Flutter izrisom tega
   stanja (dodaj primer, če ga ni), preden odgovoriš "enako kot knjižnica". Številke agenta ali branje
   kode niso dovolj (Telefon: namig iskanja brez proporcionalnega leadinga, 1,45 px).
+- Pred vsako primerjavo s Flutterjem mora biti `components` na `origin/main`: `setup.sh` to preveri
+  (`git ls-remote`) in se ustavi; `fullpass.sh` izpiše revizijo reference (`REFERENCE components …`,
+  `STALE REFERENCE`). Zastarela kopija da ujemanje dvojčka z zastarelo knjižnico (Koledar iOS, 8. 12.).
 
 ## Konfigurator = Controls (obvezno, vsaka kontrola in vsaka interakcija)
 Storybook kontrole so katalogov konfigurator. Dosedanje napake: kontrola po izrisu ni naredila nič

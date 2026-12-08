@@ -52,3 +52,5 @@ notIssues:
   - "Storybook kaže samo Android; izbira platforme je samo pri Koledarju (odločitev uporabnika, 2. 12.)."
   - "Kazalnik napredka (animacija) se ponavlja: izris dvojčka in Flutterja sta različna trenutka."
   - "Gradnik za prisilno posodobitev, Pojavno okno: Privzeto kaže okno odprto na zaslonu telefona; zunaj zaobljenih vogalov je zato drugo ozadje kot zavesa kataloga."
+  - "Telefon, odprt seznam držav: iskalno okno je po popravljeni Figmi (3911:7092, 8. 12.) brez zgornjega odmika 16 in visoko 301; knjižnica ima še 317 z odmikom zgoraj, zato je vse pod glavo 16 px višje."
+  - "Kartica, kompaktna, Zapolnjeno / S senco: medij zapolni celo višino kartice (odločitev uporabnika 8. 12.); knjižnica pusti 1 px barve kartice nad in pod medijem."

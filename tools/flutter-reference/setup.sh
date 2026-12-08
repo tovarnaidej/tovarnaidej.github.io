@@ -6,7 +6,28 @@ set -euo pipefail
 COMPONENTS="${COMPONENTS:-/d/projekti_tovarna/components}"
 WORK="${WORK:-$(cd "$(dirname "$0")/../.." && pwd)/.flutter-ref}"
 HERE="$(cd "$(dirname "$0")" && pwd)"
+# The references must be the library as published. A clone left at 11. 11. rendered Koledar iOS
+# Zapolnjeno without the arrows the library had again since 13. 11., and design QA reported the
+# twin (also without them) as a match. OFFLINE=1 renders the local copy without the check.
+HEAD_REV="$(git -C "$COMPONENTS" rev-parse HEAD)"
+if [ "${OFFLINE:-0}" != "1" ]; then
+  REMOTE_REV="$(git -C "$COMPONENTS" ls-remote origin refs/heads/main | cut -f1)"
+  if [ -z "$REMOTE_REV" ]; then
+    echo "setup.sh: origin of $COMPONENTS not reachable (OFFLINE=1 renders the local copy)" >&2
+    exit 1
+  fi
+  if [ "$HEAD_REV" != "$REMOTE_REV" ]; then
+    echo "setup.sh: $COMPONENTS is at ${HEAD_REV:0:7}, origin/main at ${REMOTE_REV:0:7}." >&2
+    echo "  Update it first (git -C $COMPONENTS pull --ff-only) or render the local copy with OFFLINE=1." >&2
+    exit 1
+  fi
+fi
+if [ -n "$(git -C "$COMPONENTS" status --porcelain)" ]; then
+  echo "setup.sh: warning - $COMPONENTS has uncommitted changes, they are rendered too" >&2
+fi
 mkdir -p "$WORK/cat/test" "$WORK/cat/fonts"
+# fullpass.sh prints it and warns when the library has moved since
+git -C "$COMPONENTS" log -1 --format="%H %cd %s" --date=short > "$WORK/components-rev.txt"
 cp -r "$COMPONENTS/flutter/catalog_app/lib" "$COMPONENTS/flutter/catalog_app/assets" "$COMPONENTS/flutter/catalog_app/pubspec.yaml" "$WORK/cat/"
 WINCOMP="$(cygpath -m "$COMPONENTS" 2>/dev/null || echo "$COMPONENTS")"
 sed -i "s#path: ../#path: $WINCOMP/flutter#" "$WORK/cat/pubspec.yaml"

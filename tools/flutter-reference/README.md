@@ -9,6 +9,13 @@ The components repo is only read; everything is written to the work dir
 
     bash tools/flutter-reference/setup.sh      # needs flutter, python + fontTools + Pillow
 
+`setup.sh` stops when `components` is not at `origin/main` (`git ls-remote`): references rendered
+from a stale clone agree with a stale twin, and the checks below report a match (Koledar iOS
+Zapolnjeno, 8. 12.: clone at 11. 11., arrows back in the library since 13. 11.). Pull first, or
+render the local copy on purpose with `OFFLINE=1`. The revision goes to `components-rev.txt`;
+`fullpass.sh` prints it as `REFERENCE components ...` and flags `STALE REFERENCE` when the library
+has moved since.
+
 ## Render the references
 
     cd .flutter-ref/cat
@@ -113,7 +120,8 @@ field), `type:`, `drag:<sel>@fx,fy>fx2,fy2`, `scroll:`, `args:` (a control chang
 The Flutter side clicks text fields with a mouse (a finger also gets selection handles) and taps
 bar chips without `ensureVisible` (it scrolls a horizontal bar).
 
-The stories outside Gradniki - mobile have no catalog to compare with: `node webcontrols.mjs
+The stories outside Gradniki - mobile (hidden for now: run Storybook with `SB_WEB=1` to load them)
+have no catalog to compare with: `node webcontrols.mjs
 [id-part ...]` sets every control of every story to each of its other values in the panel
 (sliders to both ends; also the args without a value: "Nastavi logično vrednost / besedilo /
 število" first) and requires
