@@ -57,6 +57,8 @@ const BY_DESIGN = [
   ['obvestilo', 'Pogled', 'Samodejno', 'sledi širini okna, ki je tu namizna'],
   // the web Storybook (.storybook-web, PORT=6007)
   ['gradniki-vnosno-polje', 'Stanje', 'Lebdenje', 'Figma: State=Hover je enak State=Default'],
+  ['gradniki-pregled-pred-oddajo', 'Raven naslova', null, 'element naslova (h2 / h3 / h4), videz ostane enak'],
+  ['gradniki-večvrstično-vnosno-polje', 'Stanje', 'Lebdenje', 'Figma: State=Hover je enak State=Default'],
   // as in all three catalog apps
   ['gradniki-mobile-iskalno-polje', 'Avatarji rezultatov', null, 'kot v katalogih: vpliva, ko so rezultati prikazani'],
   ['gradniki-mobile-iskalno-polje', 'Zapri', null, 'kot v katalogih: gumb x in vzorčno besedilo, ko so rezultati prikazani'],

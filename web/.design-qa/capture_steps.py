@@ -53,6 +53,17 @@ async def _shot(page, ctx):
         [r['x'], r['y'], PAD],
     )
     await page.set_viewport_size({'width': int(s['frameWidth']), 'height': int(s['frameHeight'])})
+    await page.wait_for_timeout(100)
+    # the smaller viewport can move the widget (captions of "Vse različice" wrap): measure again
+    r2 = await el.bounding_box()
+    await page.evaluate(
+        """([dx, dy]) => {
+          const root = document.getElementById('storybook-root');
+          const [tx, ty] = (root.style.translate || '0px 0px').split(' ').map(parseFloat);
+          root.style.translate = `${(tx || 0) + dx}px ${(ty || 0) + dy}px`;
+        }""",
+        [PAD - r2['x'], PAD - r2['y']],
+    )
     if 'hover:' in (s.get('steps') or ''):
         await page.mouse.move(PAD + r['width'] / 2, PAD + r['height'] - 24)
     await page.wait_for_timeout(200)

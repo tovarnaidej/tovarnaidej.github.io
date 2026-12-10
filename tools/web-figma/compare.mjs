@@ -190,7 +190,10 @@ try {
       check(cs.name, np, 'opacity', fo, w.opacity, Math.abs(fo - w.opacity) < 0.01);
       if (n.type === 'TEXT') {
         const t = n.text;
-        if (w.text !== t.characters) { console.log(`DIFF ${cs.name} ${np} text: figma "${t.characters}" web "${w.text}" (ink check skipped)`); diffs++; continue; }
+        // another text than Figma's: reported (a map can accept it with a reason: a live character
+        // count against Figma's static one), and its style and ink are not compared
+        const ft = t.characters.replace(/\s+/g, ' ').trim();
+        if (w.text !== ft) { check(cs.name, np, 'text', `"${ft}"`, `"${w.text}"`, false); continue; }
         check(cs.name, np, 'font-family', t.family, w.family, t.family === w.family);
         check(cs.name, np, 'font-weight', t.weight, Number(w.weight), t.weight === Number(w.weight));
         check(cs.name, np, 'font-size', t.size, w.size, near(t.size, w.size, 0.01));
@@ -207,10 +210,13 @@ try {
         inks.push(`${np.split('/').pop()} L${r2(d.l)} T${r2(d.t)} R${r2(d.r)} B${r2(d.b)}`);
         for (const e of ['l', 't', 'r', 'b']) check(cs.name, np, `ink ${{ l: 'left', t: 'top', r: 'right', b: 'bottom' }[e]}`, a[e], b[e], near(a[e], b[e]));
       } else if (n.type !== 'LINE') {
+        // "skip": ["background", "border", "radius"]: a style the element does not carry itself (a
+        // dashed stroke drawn with SVG, a fill on a child); the pixels outside the texts still cover it
+        const skip = new Set(m.skip ?? []);
         const fb = paint(n.fills), wb = parseCss(w.bg);
-        check(cs.name, np, 'background-color', showPaint(fb), showPaint(wb), samePaint(fb, wb));
+        if (!skip.has('background')) check(cs.name, np, 'background-color', showPaint(fb), showPaint(wb), samePaint(fb, wb));
         const stroke = n.strokes?.[0];
-        for (const bd of w.border) {
+        for (const bd of skip.has('border') ? [] : w.border) {
           if (stroke && n.strokeAlign === 'INSIDE') {
             check(cs.name, np, `border-${bd.s}-width`, n.strokeWeight, bd.w, bd.w === n.strokeWeight);
             const sc = paint(n.strokes), bc = parseCss(bd.c);
@@ -218,7 +224,7 @@ try {
           } else if (!stroke) check(cs.name, np, `border-${bd.s}-width`, 0, bd.w, bd.w === 0);
         }
         const fr = n.radius ?? 0;
-        ['top-left', 'top-right', 'bottom-right', 'bottom-left'].forEach((c, i) => check(cs.name, np, `border-${c}-radius`, fr, parseFloat(w.radius[i]), near(fr, parseFloat(w.radius[i]), 0.01)));
+        if (!skip.has('radius')) ['top-left', 'top-right', 'bottom-right', 'bottom-left'].forEach((c, i) => check(cs.name, np, `border-${c}-radius`, fr, parseFloat(w.radius[i]), near(fr, parseFloat(w.radius[i]), 0.01)));
       }
     }
     // pixels

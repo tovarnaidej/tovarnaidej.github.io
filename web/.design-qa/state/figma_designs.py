@@ -5,7 +5,9 @@ usage: python web/.design-qa/state/figma_designs.py RUN_DIR
 For every screen in web/.design-qa/flows.yaml: the export named by `ref` (.web-ref/<ref>, made
 with figma-bridge save_screenshots at 2x, clip: true, transparent background) flattened on the
 screen's background (`bg`) with `pad` px around it, written to RUN_DIR/design/NNN.png. The capture
-(capture_steps.py) shows the widget with the same pad on the same background.
+(capture_steps.py) shows the widget with the same pad on the same background. `refOutset`: the
+export has that many px around the widget's box (a crop of the set for a stroke outside the box);
+the pad is then that much smaller, so the widget is at (pad, pad) all the same.
 """
 import json
 import sys
@@ -29,12 +31,13 @@ for flow in flows['flows']:
             missing.append(s['ref'])
             continue
         im = Image.open(png).convert('RGBA')
-        w, h = im.width // SCALE + 2 * PAD, im.height // SCALE + 2 * PAD
+        outset = int(s.get('refOutset', 0))
+        w, h = im.width // SCALE + 2 * (PAD - outset), im.height // SCALE + 2 * (PAD - outset)
         if (w, h) != (int(s['frameWidth']), int(s['frameHeight'])):
             wrong.append(f"{s['n']}: flows.yaml {s['frameWidth']}x{s['frameHeight']}, export + pad {w}x{h}")
         bg = tuple(int(s['bg'][i:i + 2], 16) for i in (1, 3, 5)) + (255,)
         tile = Image.new('RGBA', (w * SCALE, h * SCALE), bg)
-        tile.alpha_composite(im, (PAD * SCALE, PAD * SCALE))
+        tile.alpha_composite(im, ((PAD - outset) * SCALE, (PAD - outset) * SCALE))
         tile.convert('RGB').save(run / 'design' / f"{s['n']:03d}.png")
 total = sum(len(f['screens']) for f in flows['flows'])
 print(json.dumps({'written': total - len(missing), 'missing': missing, 'sizeMismatch': wrong}, ensure_ascii=False))

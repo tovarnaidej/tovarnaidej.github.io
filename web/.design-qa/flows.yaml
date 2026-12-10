@@ -265,3 +265,618 @@ flows:
     frameHeight: 130
     state: "Primerek v okviru »Mobile · 390 px«: Napaka, polje zapolni 342 px."
     reach: "Privzeto z args state:error;width:mobile."
+- id: textarea-privzeto
+  title: "4. Večvrstično vnosno polje: Privzeto (kontrole)"
+  screens:
+  - n: 19
+    title: "Večvrstično vnosno polje · State=Default"
+    node: "3604:9038"
+    source: figma
+    ref: textarea/state-default.png
+    story: gradniki-večvrstično-vnosno-polje--default
+    selector: ".ms-textarea"
+    args: "state:default"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Default."
+    reach: "Zgodba Privzeto z args state:default."
+  - n: 20
+    title: "Večvrstično vnosno polje · State=Hover"
+    node: "3604:9045"
+    source: figma
+    ref: textarea/state-hover.png
+    story: gradniki-večvrstično-vnosno-polje--default
+    selector: ".ms-textarea"
+    args: "state:hover"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Hover."
+    reach: "Zgodba Privzeto z args state:hover."
+  - n: 21
+    title: "Večvrstično vnosno polje · State=Focus"
+    node: "3604:9052"
+    source: figma
+    ref: textarea/state-focus.png
+    story: gradniki-večvrstično-vnosno-polje--default
+    selector: ".ms-textarea"
+    args: "state:focus"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Focus."
+    reach: "Zgodba Privzeto z args state:focus."
+  - n: 22
+    title: "Večvrstično vnosno polje · State=Filled"
+    node: "3604:9059"
+    source: figma
+    ref: textarea/state-filled.png
+    story: gradniki-večvrstično-vnosno-polje--default
+    selector: ".ms-textarea"
+    args: "state:filled"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Filled."
+    reach: "Zgodba Privzeto z args state:filled."
+  - n: 23
+    title: "Večvrstično vnosno polje · State=Valid"
+    node: "3604:9066"
+    source: figma
+    ref: textarea/state-valid.png
+    story: gradniki-večvrstično-vnosno-polje--default
+    selector: ".ms-textarea"
+    args: "state:valid"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Valid."
+    reach: "Zgodba Privzeto z args state:valid."
+  - n: 24
+    title: "Večvrstično vnosno polje · State=Error"
+    node: "3604:9073"
+    source: figma
+    ref: textarea/state-error.png
+    story: gradniki-večvrstično-vnosno-polje--default
+    selector: ".ms-textarea"
+    args: "state:error"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Error."
+    reach: "Zgodba Privzeto z args state:error."
+  - n: 25
+    title: "Večvrstično vnosno polje · State=Disabled"
+    node: "3604:9080"
+    source: figma
+    ref: textarea/state-disabled.png
+    story: gradniki-večvrstično-vnosno-polje--default
+    selector: ".ms-textarea"
+    args: "state:disabled"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Disabled."
+    reach: "Zgodba Privzeto z args state:disabled."
+- id: textarea-vse-razlicice
+  title: "5. Večvrstično vnosno polje: Vse različice"
+  screens:
+  - n: 26
+    title: "Večvrstično vnosno polje · Vse različice · State=Default"
+    node: "3604:9038"
+    source: figma
+    ref: textarea/state-default.png
+    story: gradniki-večvrstično-vnosno-polje--variants
+    selector: "[data-variant='State=Default'] .ms-textarea"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 27
+    title: "Večvrstično vnosno polje · Vse različice · State=Hover"
+    node: "3604:9045"
+    source: figma
+    ref: textarea/state-hover.png
+    story: gradniki-večvrstično-vnosno-polje--variants
+    selector: "[data-variant='State=Hover'] .ms-textarea"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 28
+    title: "Večvrstično vnosno polje · Vse različice · State=Focus"
+    node: "3604:9052"
+    source: figma
+    ref: textarea/state-focus.png
+    story: gradniki-večvrstično-vnosno-polje--variants
+    selector: "[data-variant='State=Focus'] .ms-textarea"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 29
+    title: "Večvrstično vnosno polje · Vse različice · State=Filled"
+    node: "3604:9059"
+    source: figma
+    ref: textarea/state-filled.png
+    story: gradniki-večvrstično-vnosno-polje--variants
+    selector: "[data-variant='State=Filled'] .ms-textarea"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Filled."
+    reach: "Zgodba Vse različice."
+  - n: 30
+    title: "Večvrstično vnosno polje · Vse različice · State=Valid"
+    node: "3604:9066"
+    source: figma
+    ref: textarea/state-valid.png
+    story: gradniki-večvrstično-vnosno-polje--variants
+    selector: "[data-variant='State=Valid'] .ms-textarea"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Valid."
+    reach: "Zgodba Vse različice."
+  - n: 31
+    title: "Večvrstično vnosno polje · Vse različice · State=Error"
+    node: "3604:9073"
+    source: figma
+    ref: textarea/state-error.png
+    story: gradniki-večvrstično-vnosno-polje--variants
+    selector: "[data-variant='State=Error'] .ms-textarea"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Error."
+    reach: "Zgodba Vse različice."
+  - n: 32
+    title: "Večvrstično vnosno polje · Vse različice · State=Disabled"
+    node: "3604:9080"
+    source: figma
+    ref: textarea/state-disabled.png
+    story: gradniki-večvrstično-vnosno-polje--variants
+    selector: "[data-variant='State=Disabled'] .ms-textarea"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: textarea-interakcija
+  title: "6. Večvrstično vnosno polje: prava interakcija in širine iz Figme"
+  screens:
+  - n: 33
+    title: "Večvrstično vnosno polje · prava interakcija · State=Hover"
+    node: "3604:9045"
+    source: figma
+    ref: textarea/state-hover.png
+    story: gradniki-večvrstično-vnosno-polje--default
+    selector: ".ms-textarea"
+    args: "state:default"
+    steps: "hover:.ms-textarea__control"
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Hover, dosežen s koraki: hover:.ms-textarea__control."
+    reach: "Zgodba Privzeto z args state:default; koraki hover:.ms-textarea__control."
+  - n: 34
+    title: "Večvrstično vnosno polje · prava interakcija · State=Focus"
+    node: "3604:9052"
+    source: figma
+    ref: textarea/state-focus.png
+    story: gradniki-večvrstično-vnosno-polje--default
+    selector: ".ms-textarea"
+    args: "state:default"
+    steps: "click:.ms-textarea__control ;; keys:V"
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 199
+    state: "State=Focus, dosežen s koraki: click:.ms-textarea__control ;; keys:V."
+    reach: "Zgodba Privzeto z args state:default; koraki click:.ms-textarea__control ;; keys:V."
+  - n: 35
+    title: "Večvrstično vnosno polje · obrazec 720 (polje 672)"
+    node: "3604:8969"
+    source: figma
+    ref: textarea/example-desktop-672.png
+    story: gradniki-večvrstično-vnosno-polje--default
+    selector: ".ms-textarea"
+    args: "state:default;width:desktop"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 704
+    frameHeight: 199
+    state: "Primerek v okviru »Desktop · 720 px« (starejša komponenta Form / Textarea): Privzeto, polje zapolni 672 px."
+    reach: "Privzeto z args state:default;width:desktop."
+  - n: 36
+    title: "Večvrstično vnosno polje · obrazec 390 (polje 342)"
+    node: "3604:8975"
+    source: figma
+    ref: textarea/example-mobile-342.png
+    story: gradniki-večvrstično-vnosno-polje--default
+    selector: ".ms-textarea"
+    args: "state:default;width:mobile"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 374
+    frameHeight: 199
+    state: "Primerek v okviru »Mobile · 390 px« (starejša komponenta Form / Textarea): Privzeto, polje zapolni 342 px."
+    reach: "Privzeto z args state:default;width:mobile."
+- id: review-privzeto
+  title: "7. Pregled pred oddajo: Privzeto (kontrole)"
+  screens:
+  - n: 37
+    title: "Pregled pred oddajo · Layout=Desktop, State=Complete"
+    node: "3604:9090"
+    source: figma
+    ref: review/layout-desktop-state-complete.png
+    story: gradniki-pregled-pred-oddajo--default
+    selector: ".ms-review"
+    args: "state:complete;layout:desktop"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 672
+    frameHeight: 366
+    state: "Layout=Desktop, State=Complete."
+    reach: "Zgodba Privzeto z args state:complete;layout:desktop."
+  - n: 38
+    title: "Pregled pred oddajo · Layout=Desktop, State=Missing"
+    node: "3604:9107"
+    source: figma
+    ref: review/layout-desktop-state-missing.png
+    story: gradniki-pregled-pred-oddajo--default
+    selector: ".ms-review"
+    args: "state:missing;layout:desktop"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 672
+    frameHeight: 364
+    state: "Layout=Desktop, State=Missing."
+    reach: "Zgodba Privzeto z args state:missing;layout:desktop."
+  - n: 39
+    title: "Pregled pred oddajo · Layout=Mobile, State=Complete"
+    node: "3604:9124"
+    source: figma
+    ref: review/layout-mobile-state-complete.png
+    story: gradniki-pregled-pred-oddajo--default
+    selector: ".ms-review"
+    args: "state:complete;layout:mobile"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 422
+    frameHeight: 474
+    state: "Layout=Mobile, State=Complete."
+    reach: "Zgodba Privzeto z args state:complete;layout:mobile."
+  - n: 40
+    title: "Pregled pred oddajo · Layout=Mobile, State=Missing"
+    node: "3604:9141"
+    source: figma
+    ref: review/layout-mobile-state-missing.png
+    story: gradniki-pregled-pred-oddajo--default
+    selector: ".ms-review"
+    args: "state:missing;layout:mobile"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 422
+    frameHeight: 472
+    state: "Layout=Mobile, State=Missing."
+    reach: "Zgodba Privzeto z args state:missing;layout:mobile."
+- id: review-vse-razlicice
+  title: "8. Pregled pred oddajo: Vse različice"
+  screens:
+  - n: 41
+    title: "Pregled pred oddajo · Vse različice · Layout=Desktop, State=Complete"
+    node: "3604:9090"
+    source: figma
+    ref: review/layout-desktop-state-complete.png
+    story: gradniki-pregled-pred-oddajo--variants
+    selector: "[data-variant='Layout=Desktop, State=Complete'] .ms-review"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 672
+    frameHeight: 366
+    state: "Layout=Desktop, State=Complete."
+    reach: "Zgodba Vse različice."
+  - n: 42
+    title: "Pregled pred oddajo · Vse različice · Layout=Desktop, State=Missing"
+    node: "3604:9107"
+    source: figma
+    ref: review/layout-desktop-state-missing.png
+    story: gradniki-pregled-pred-oddajo--variants
+    selector: "[data-variant='Layout=Desktop, State=Missing'] .ms-review"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 672
+    frameHeight: 364
+    state: "Layout=Desktop, State=Missing."
+    reach: "Zgodba Vse različice."
+  - n: 43
+    title: "Pregled pred oddajo · Vse različice · Layout=Mobile, State=Complete"
+    node: "3604:9124"
+    source: figma
+    ref: review/layout-mobile-state-complete.png
+    story: gradniki-pregled-pred-oddajo--variants
+    selector: "[data-variant='Layout=Mobile, State=Complete'] .ms-review"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 422
+    frameHeight: 474
+    state: "Layout=Mobile, State=Complete."
+    reach: "Zgodba Vse različice."
+  - n: 44
+    title: "Pregled pred oddajo · Vse različice · Layout=Mobile, State=Missing"
+    node: "3604:9141"
+    source: figma
+    ref: review/layout-mobile-state-missing.png
+    story: gradniki-pregled-pred-oddajo--variants
+    selector: "[data-variant='Layout=Mobile, State=Missing'] .ms-review"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 422
+    frameHeight: 472
+    state: "Layout=Mobile, State=Missing."
+    reach: "Zgodba Vse različice."
+- id: file-upload-privzeto
+  title: "9. Nalaganje datoteke: Privzeto (kontrole)"
+  screens:
+  - n: 45
+    title: "Nalaganje datoteke · State=Empty"
+    node: "3604:9159"
+    source: figma
+    ref: file-upload/state-empty.png
+    story: gradniki-nalaganje-datoteke--default
+    selector: ".ms-file-upload"
+    args: "state:empty"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 179
+    state: "State=Empty."
+    reach: "Zgodba Privzeto z args state:empty."
+  - n: 46
+    title: "Nalaganje datoteke · State=Hover"
+    node: "3604:9165"
+    source: figma
+    ref: file-upload/state-hover.outer.png
+    refOutset: 2
+    story: gradniki-nalaganje-datoteke--default
+    selector: ".ms-file-upload"
+    args: "state:hover"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 177
+    state: "State=Hover."
+    reach: "Zgodba Privzeto z args state:hover."
+  - n: 47
+    title: "Nalaganje datoteke · State=Uploading"
+    node: "3604:9171"
+    source: figma
+    ref: file-upload/state-uploading.png
+    story: gradniki-nalaganje-datoteke--default
+    selector: ".ms-file-upload"
+    args: "state:uploading"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 199
+    state: "State=Uploading."
+    reach: "Zgodba Privzeto z args state:uploading."
+  - n: 48
+    title: "Nalaganje datoteke · State=Uploading, napredek 60,2 % (trak 307 px kot v Figmi)"
+    node: "3604:9171"
+    source: figma
+    ref: file-upload/state-uploading.png
+    story: gradniki-nalaganje-datoteke--default
+    selector: ".ms-file-upload"
+    args: "state:uploading;progress:60.2"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 199
+    state: "State=Uploading."
+    reach: "Zgodba Privzeto z args state:uploading;progress:60.2."
+  - n: 49
+    title: "Nalaganje datoteke · State=Uploaded"
+    node: "3604:9179"
+    source: figma
+    ref: file-upload/state-uploaded.png
+    story: gradniki-nalaganje-datoteke--default
+    selector: ".ms-file-upload"
+    args: "state:uploaded"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 179
+    state: "State=Uploaded."
+    reach: "Zgodba Privzeto z args state:uploaded."
+  - n: 50
+    title: "Nalaganje datoteke · State=Error"
+    node: "3604:9185"
+    source: figma
+    ref: file-upload/state-error.png
+    story: gradniki-nalaganje-datoteke--default
+    selector: ".ms-file-upload"
+    args: "state:error"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 181
+    state: "State=Error."
+    reach: "Zgodba Privzeto z args state:error."
+  - n: 51
+    title: "Nalaganje datoteke · State=Disabled"
+    node: "3604:9191"
+    source: figma
+    ref: file-upload/state-disabled.png
+    story: gradniki-nalaganje-datoteke--default
+    selector: ".ms-file-upload"
+    args: "state:disabled"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 179
+    state: "State=Disabled."
+    reach: "Zgodba Privzeto z args state:disabled."
+- id: file-upload-vse-razlicice
+  title: "10. Nalaganje datoteke: Vse različice"
+  screens:
+  - n: 52
+    title: "Nalaganje datoteke · Vse različice · State=Empty"
+    node: "3604:9159"
+    source: figma
+    ref: file-upload/state-empty.png
+    story: gradniki-nalaganje-datoteke--variants
+    selector: "[data-variant='State=Empty'] .ms-file-upload"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 179
+    state: "State=Empty."
+    reach: "Zgodba Vse različice."
+  - n: 53
+    title: "Nalaganje datoteke · Vse različice · State=Hover"
+    node: "3604:9165"
+    source: figma
+    ref: file-upload/state-hover.outer.png
+    refOutset: 2
+    story: gradniki-nalaganje-datoteke--variants
+    selector: "[data-variant='State=Hover'] .ms-file-upload"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 177
+    state: "State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 54
+    title: "Nalaganje datoteke · Vse različice · State=Uploading"
+    node: "3604:9171"
+    source: figma
+    ref: file-upload/state-uploading.png
+    story: gradniki-nalaganje-datoteke--variants
+    selector: "[data-variant='State=Uploading'] .ms-file-upload"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 199
+    state: "State=Uploading."
+    reach: "Zgodba Vse različice."
+  - n: 55
+    title: "Nalaganje datoteke · Vse različice · State=Uploaded"
+    node: "3604:9179"
+    source: figma
+    ref: file-upload/state-uploaded.png
+    story: gradniki-nalaganje-datoteke--variants
+    selector: "[data-variant='State=Uploaded'] .ms-file-upload"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 179
+    state: "State=Uploaded."
+    reach: "Zgodba Vse različice."
+  - n: 56
+    title: "Nalaganje datoteke · Vse različice · State=Error"
+    node: "3604:9185"
+    source: figma
+    ref: file-upload/state-error.png
+    story: gradniki-nalaganje-datoteke--variants
+    selector: "[data-variant='State=Error'] .ms-file-upload"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 181
+    state: "State=Error."
+    reach: "Zgodba Vse različice."
+  - n: 57
+    title: "Nalaganje datoteke · Vse različice · State=Disabled"
+    node: "3604:9191"
+    source: figma
+    ref: file-upload/state-disabled.png
+    story: gradniki-nalaganje-datoteke--variants
+    selector: "[data-variant='State=Disabled'] .ms-file-upload"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 179
+    state: "State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: file-upload-interakcija
+  title: "11. Nalaganje datoteke: prava interakcija in širine iz Figme"
+  screens:
+  - n: 58
+    title: "Nalaganje datoteke · prava interakcija · State=Hover"
+    node: "3604:9165"
+    source: figma
+    ref: file-upload/state-hover.outer.png
+    refOutset: 2
+    story: gradniki-nalaganje-datoteke--default
+    selector: ".ms-file-upload"
+    args: "state:empty"
+    steps: "hover:.ms-file-upload"
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 177
+    state: "State=Hover, dosežen s koraki: hover:.ms-file-upload."
+    reach: "Zgodba Privzeto z args state:empty; koraki hover:.ms-file-upload."
+  - n: 59
+    title: "Nalaganje datoteke · obrazec 720 (cona 672)"
+    node: "3604:8970"
+    source: figma
+    ref: file-upload/example-desktop-672.png
+    story: gradniki-nalaganje-datoteke--default
+    selector: ".ms-file-upload"
+    args: "state:empty;width:desktop"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 704
+    frameHeight: 179
+    state: "Primerek v okviru »Desktop · 720 px« (starejša komponenta Form / File upload, visoka 140): Prazno, cona zapolni 672 px."
+    reach: "Privzeto z args state:empty;width:desktop."
+  - n: 60
+    title: "Nalaganje datoteke · obrazec 390 (cona 342)"
+    node: "3604:8976"
+    source: figma
+    ref: file-upload/example-mobile-342.png
+    story: gradniki-nalaganje-datoteke--default
+    selector: ".ms-file-upload"
+    args: "state:empty;width:mobile"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 374
+    frameHeight: 202
+    state: "Primerek v okviru »Mobile · 390 px« (starejša komponenta Form / File upload, visoka 156): Prazno, cona zapolni 342 px, naslov v dveh vrsticah."
+    reach: "Privzeto z args state:empty;width:mobile."

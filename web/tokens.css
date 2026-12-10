@@ -9,11 +9,19 @@
 :root {
   /* Colours (Figma paint styles) */
   --ms-color-text-primary: #000000; /* Color/Text/Primary */
+  --ms-color-text-action: #3c7b94; /* Color/Text/Action */
   --ms-color-action-primary: #3c7b94; /* Color/Action/Primary */
   --ms-color-surface-base: #ffffff; /* Color/Surface/Base */
+  --ms-color-border-primary: #3c7b94; /* Color/Border/Primary */
+  --ms-color-status-error: #d32f2f; /* Color/Status/Error */
   --ms-color-status-success: #2e7d32; /* Color/Status/Success */
+  --ms-color-brand-black: #000000; /* Color/Brand/Black */
   --ms-color-brand-gray-700: #57585a; /* Color/Brand/Gray/700 */
   --ms-color-components-neutral-d9dde5: #d9dde5; /* Color/Components/Neutral/D9DDE5 */
+  --ms-color-components-neutral-f7f8fa: #f7f8fa; /* Color/Components/Neutral/F7F8FA / Variant 2 */
+  --ms-color-components-blue-162033: #162033; /* Color/Components/Blue/162033 */
+  --ms-color-components-blue-667085: #667085; /* Color/Components/Blue/667085 */
+  --ms-color-components-green-137a42: #137a42; /* Color/Components/Green/137A42 */
   --ms-color-components-red-c5221f: #c5221f; /* Color/Components/Red/C5221F */
 
   /*
@@ -23,10 +31,22 @@
    * (size × (hhea ascent + descent) / unitsPerEm, rounded): the browser's `normal` rounds ascent
    * and descent separately (Bold 14: 21, Figma 20), and Medium has pinned metrics
    * (public/fonts/republika-web.css).
+   *
+   * A style with a "-top" token: the browser draws its glyphs that much higher in the line box than
+   * Figma does (it rounds ascent and descent separately and then centres them: Regular 14 in a
+   * 16 px line has its baseline at 12.5, Figma at 13.75). Measured by the ink. Where the style is
+   * used, the text gets `position: relative; top: var(--…-top)` on an inner element, so that the
+   * glyphs move and the box stays where Figma has it. Styles without the token need nothing.
    */
   --ms-font-family: 'Republika', Arial, sans-serif;
+  --ms-type-title-22-auto-bold: 700 22px/32px var(--ms-font-family); /* Republika/Components/Title/22–Auto/Bold */
+  --ms-type-title-22-auto-bold-top: 1px;
   --ms-type-label-14-auto-bold: 700 14px/20px var(--ms-font-family); /* Republika/Components/Label/14–Auto/Bold */
+  --ms-type-label-16-auto-bold: 700 16px/23px var(--ms-font-family); /* Republika/Components/Label/16–Auto/Bold */
   --ms-type-label-16-auto-medium: 500 16px/16px var(--ms-font-family); /* Republika/Components/Label/16–Auto/Medium */
   --ms-type-body-16-auto-regular: 400 16px/19px var(--ms-font-family); /* Republika/Components/Body/16–Auto/Regular */
+  --ms-type-body-14-auto-regular: 400 14px/16px var(--ms-font-family); /* Republika/Components/Body/14–Auto/Regular */
+  --ms-type-body-14-auto-regular-top: 1.25px;
+  --ms-type-body-13-auto-regular: 400 13px/15px var(--ms-font-family); /* Republika/Components/Body/13–Auto/Regular */
   --ms-type-body-13-18-regular: 400 13px/18px var(--ms-font-family); /* Republika/Components/Body/13–18/Regular */
 }

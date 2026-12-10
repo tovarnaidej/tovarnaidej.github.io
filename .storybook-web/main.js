@@ -38,7 +38,12 @@ const config = {
 ${readFileSync(join(here, '../.storybook/manager-head.html'), 'utf8')}`,
   viteFinal: async (viteConfig) => {
     const { mergeConfig } = await import('vite');
-    return mergeConfig(viteConfig, { plugins: [webStorybookCss()] });
+    return mergeConfig(viteConfig, {
+      plugins: [webStorybookCss()],
+      // The checks write pages and images into the repo (.web-ref/<widget>/out, design-qa runs, the
+      // static build): Vite reloaded every open story on each of them, also in the middle of a check.
+      server: { watch: { ignored: ['**/.web-ref/**', '**/.design-qa/**', '**/storybook-static/**'] } },
+    });
   },
 };
 export default config;

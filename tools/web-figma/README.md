@@ -3,7 +3,9 @@
 Checks of the web widgets (web/components, the web Storybook on :6007) against Figma:
 - `compare.mjs`: a rendered widget against its Figma reference, numerically and by pixels;
 - `standalone.mjs`: the code of the Koda tab, outside Storybook, against the story;
-- `figref.mjs`: the reference (`ref.json`) from the figma-bridge dumps.
+- `figref.mjs`: the reference (`ref.json`) from the figma-bridge dumps;
+- `outline.mjs`: a compact outline of a node of the page dump with the values that matter
+  (`node tools/web-figma/outline.mjs <page dump> <styles dump> <node id> [depth]`).
 
 ## compare.mjs
 
@@ -25,7 +27,8 @@ Playwright (`channel: 'msedge'`, `--disable-lcd-text`, `deviceScaleFactor = ref.
   "url": null,                                       // OR a URL (http, file:///, or a path relative to the map file); `args` is then ignored
   "root": ".text-field",                             // element = the variant frame, origin of all coordinates
   "nodes": { "Control/Value": ".text-field__input",  // Figma layer path -> CSS selector, or
-             "Label": { "selector": ".x", "box": false } },   // box:false skips the x/y/w/h check
+             "Label": { "selector": ".x", "box": false },     // box:false skips the x/y/w/h check
+             "Zone": { "selector": ".y", "skip": ["border"] } },   // skip: background | border | radius (drawn another way; pixels still cover it)
   "ignore": ["Control/Typo"],                        // layers knowingly not compared (also left out of the pixel count)
   "accept": [ { "node": "Control/Value", "prop": "ink bottom", "max": 1, "reason": "…" } ],   // known deviations
   "css": ["web/components/text-field/text-field.css"],   // standalone.mjs: the widget CSS of the Koda tab

@@ -51,4 +51,7 @@ report:
 notIssues:
   - "Kazalec v polju je brskalnikov (1 px, barva Color/Action/Primary); Figma ga pri State=Focus nariše kot črto 2 × 20. Zajemi so brez kazalca."
   - "State=Hover je v Figmi enak State=Default (izvoza sta enaka do bajta), zato lebdenje videza ne spremeni."
+  - "Večvrstično vnosno polje: števec znakov sledi vnosu (»1 / 500«, »14 / 500«); Figma ima v vseh stanjih »0 / 500«."
+  - "Nalaganje datoteke: ikona je originalni SVG iz Figme; Chromium robove poti zgladi drugače kot Figma (do 11 pik na robovih)."
+  - "Nalaganje datoteke, Lebdenje: obroba je v Figmi zunaj okvirja (cona je 145 namesto 147), zato zaslon zajame 2 px okrog gradnika."
   - "Besedilo riše Figma brez hintinga, Chromium na Windows z njim: robovi črk se razlikujejo za delček pike, položaj besedila je enak (tools/web-figma/compare.mjs: robovi črnila do 0,5 px)."
