@@ -1,0 +1,117 @@
+/*
+ * Gumb za prenos (download button). Figma: "FINAL / Button / Download" (3604:9543); every value
+ * here is on the checklist in FIGMA.md. Needs web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <a class="ms-download-button ms-download-button--medium" href="…" download>
+ *   <svg class="ms-download-button__icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false">…</svg>
+ *   <span class="ms-download-button__label">Prenesi</span>
+ * </a>
+ * (or <button type="button" class="ms-download-button …">; disabled: the disabled attribute, a
+ * link without href and with aria-disabled="true")
+ *
+ * Own CSS, not a modifier of Gumb (button.css): the box and the Default / Hover colours are those
+ * of the Outline button, but the label is one step smaller (Medium 15, Large 16), the focus ring
+ * is 2 px #246bfd and Pressed is dark blue (FIGMA.md, Odločitev).
+ */
+
+/* The frame: Auto Layout horizontal, gap 8, centred both ways, fixed height, width hugs the
+   content. Fill, stroke and label colour per state are local custom properties of this file. The
+   stroke is OUTSIDE the size: an outline (outer radius 8 + stroke). The fill also lies 1 px wide
+   under it (a box-shadow, painted below the outline): Figma blends the fill's anti-aliased
+   corners into the stroke, the browser would blend both with what is behind the button. */
+.ms-download-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  border: 0;
+  border-radius: 8px;
+  --ms-download-button-fill: var(--ms-color-surface-base);
+  --ms-download-button-stroke: var(--ms-color-border-primary);
+  background-color: var(--ms-download-button-fill);
+  box-shadow: 0 0 0 1px var(--ms-download-button-fill);
+  outline: 1px solid var(--ms-download-button-stroke);
+  outline-offset: 0;
+  color: var(--ms-color-action-primary);
+  font: var(--ms-type-label-15-auto-bold);
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* Size: height (Figma FIXED, here the minimum), horizontal padding, the label's text style. */
+.ms-download-button--small {
+  min-height: 40px;
+  padding: 0 16px;
+  font: var(--ms-type-label-14-auto-bold);
+}
+
+.ms-download-button--medium {
+  min-height: 48px;
+  padding: 0 20px;
+  font: var(--ms-type-label-15-auto-bold);
+}
+
+.ms-download-button--large {
+  min-height: 56px;
+  padding: 0 24px;
+  font: var(--ms-type-label-16-auto-bold);
+}
+
+/* Not a Figma variant (as Gumb): fills the column, the content stays centred. */
+.ms-download-button--full-width {
+  display: flex;
+  width: 100%;
+}
+
+/* The original icon of the Figma instance "Download icon" (20 × 20, strokes 1.8, round caps and
+   joins; assets/download.svg), stroked in the label's colour (in Pressed its own).
+   will-change: an inline <svg> in the button makes Chromium anti-alias the button's outline
+   corners lighter than Figma (measured: 8–16 px per variant); on its own layer it does not (0). */
+.ms-download-button__icon {
+  display: block;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  will-change: transform;
+}
+
+/* The label hugs its text, a whole px rounded up as Figma's hug box (47 / 50 / 54 for "Prenesi");
+   the text starts at the box's left edge (Figma LEFT). */
+.ms-download-button__label {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: 100%;
+  text-align: left;
+}
+
+.ms-download-button:is(:enabled, :any-link):hover {
+  --ms-download-button-fill: var(--ms-color-components-neutral-f7f8fa-variant-2);
+  --ms-download-button-stroke: var(--ms-color-brand-blue-700);
+  color: var(--ms-color-brand-blue-700);
+}
+
+/* Figma Focus: stroke 2 px #246bfd instead of the 1 px one */
+.ms-download-button:focus-visible {
+  outline: 2px solid var(--ms-color-border-focus);
+}
+
+.ms-download-button:is(:enabled, :any-link):active {
+  --ms-download-button-fill: var(--ms-color-components-neutral-f7f8fa-variant-2);
+  --ms-download-button-stroke: var(--ms-color-components-layered-174859-100-000000-20);
+  color: var(--ms-color-components-layered-174859-100-000000-20);
+}
+
+.ms-download-button:is(:enabled, :any-link):active .ms-download-button__icon {
+  color: var(--ms-color-components-blue-162033);
+}
+
+/* Disabled: the Default look at opacity 45 % */
+.ms-download-button:is(:disabled, [aria-disabled='true']) {
+  opacity: 0.45;
+  cursor: default;
+}

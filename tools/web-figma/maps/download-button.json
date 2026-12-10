@@ -1,0 +1,646 @@
+{
+  "ref": ".web-ref/gumbi/download/ref.json",
+  "story": "gradniki-gumb-za-prenos--default",
+  "root": ".ms-download-button",
+  "css": [
+    "web/components/download-button/download-button.css"
+  ],
+  "nodes": {
+    "Label": ".ms-download-button__label",
+    "Download icon": ".ms-download-button__icon",
+    "Download icon/Download": ".ms-download-button__icon",
+    "Download icon/Download/Vector": {
+      "selector": ".ms-download-button__icon",
+      "box": false
+    }
+  },
+  "cases": [
+    {
+      "name": "small-default",
+      "variant": "Size=Small, State=Default",
+      "args": "size:small;state:default",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "small-hover",
+      "variant": "Size=Small, State=Hover",
+      "args": "size:small;state:hover",
+      "standalone": [
+        "hover:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 73,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "small-hover-real",
+      "variant": "Size=Small, State=Hover",
+      "args": "size:small;state:default",
+      "steps": [
+        "hover:.ms-download-button"
+      ],
+      "standalone": [
+        "hover:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 73,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "small-focus",
+      "variant": "Size=Small, State=Focus",
+      "args": "size:small;state:focus",
+      "standalone": [
+        "focus:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "small-focus-real",
+      "variant": "Size=Small, State=Focus",
+      "args": "size:small;state:default",
+      "steps": [
+        "key:Tab"
+      ],
+      "standalone": [
+        "focus:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "small-pressed",
+      "variant": "Size=Small, State=Pressed",
+      "args": "size:small;state:pressed",
+      "standalone": [
+        "down:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 77,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3). Pressed: še 4 pike v vogalih obrobe: Figma obrobo Layered nariše kot dve zglajeni plasti, delno pokrite pike so temnejše od sploščene barve (Figma 48,83,94, splet 72,103,113, vsota 63 pri pragu 60)."
+        },
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Figma: barva Layered (#174859 + 20 % črne), compare.mjs bere le prvo plast; token je sploščena barva #123a47 (FIGMA.md, Prilagoditve 4)."
+        }
+      ]
+    },
+    {
+      "name": "small-pressed-real",
+      "variant": "Size=Small, State=Pressed",
+      "args": "size:small;state:default",
+      "steps": [
+        "down:.ms-download-button"
+      ],
+      "standalone": [
+        "down:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 77,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3). Pressed: še 4 pike v vogalih obrobe: Figma obrobo Layered nariše kot dve zglajeni plasti, delno pokrite pike so temnejše od sploščene barve (Figma 48,83,94, splet 72,103,113, vsota 63 pri pragu 60)."
+        },
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Figma: barva Layered (#174859 + 20 % črne), compare.mjs bere le prvo plast; token je sploščena barva #123a47 (FIGMA.md, Prilagoditve 4)."
+        }
+      ]
+    },
+    {
+      "name": "small-disabled",
+      "variant": "Size=Small, State=Disabled",
+      "args": "size:small;state:disabled"
+    },
+    {
+      "name": "medium-default",
+      "variant": "Size=Medium, State=Default",
+      "args": "size:medium;state:default",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "medium-hover",
+      "variant": "Size=Medium, State=Hover",
+      "args": "size:medium;state:hover",
+      "standalone": [
+        "hover:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 73,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "medium-hover-real",
+      "variant": "Size=Medium, State=Hover",
+      "args": "size:medium;state:default",
+      "steps": [
+        "hover:.ms-download-button"
+      ],
+      "standalone": [
+        "hover:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 73,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "medium-focus",
+      "variant": "Size=Medium, State=Focus",
+      "args": "size:medium;state:focus",
+      "standalone": [
+        "focus:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "medium-focus-real",
+      "variant": "Size=Medium, State=Focus",
+      "args": "size:medium;state:default",
+      "steps": [
+        "key:Tab"
+      ],
+      "standalone": [
+        "focus:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "medium-pressed",
+      "variant": "Size=Medium, State=Pressed",
+      "args": "size:medium;state:pressed",
+      "standalone": [
+        "down:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 77,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3). Pressed: še 4 pike v vogalih obrobe: Figma obrobo Layered nariše kot dve zglajeni plasti, delno pokrite pike so temnejše od sploščene barve (Figma 48,83,94, splet 72,103,113, vsota 63 pri pragu 60)."
+        },
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Figma: barva Layered (#174859 + 20 % črne), compare.mjs bere le prvo plast; token je sploščena barva #123a47 (FIGMA.md, Prilagoditve 4)."
+        }
+      ]
+    },
+    {
+      "name": "medium-pressed-real",
+      "variant": "Size=Medium, State=Pressed",
+      "args": "size:medium;state:default",
+      "steps": [
+        "down:.ms-download-button"
+      ],
+      "standalone": [
+        "down:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 77,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3). Pressed: še 4 pike v vogalih obrobe: Figma obrobo Layered nariše kot dve zglajeni plasti, delno pokrite pike so temnejše od sploščene barve (Figma 48,83,94, splet 72,103,113, vsota 63 pri pragu 60)."
+        },
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Figma: barva Layered (#174859 + 20 % črne), compare.mjs bere le prvo plast; token je sploščena barva #123a47 (FIGMA.md, Prilagoditve 4)."
+        }
+      ]
+    },
+    {
+      "name": "medium-disabled",
+      "variant": "Size=Medium, State=Disabled",
+      "args": "size:medium;state:disabled"
+    },
+    {
+      "name": "large-default",
+      "variant": "Size=Large, State=Default",
+      "args": "size:large;state:default",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "large-hover",
+      "variant": "Size=Large, State=Hover",
+      "args": "size:large;state:hover",
+      "standalone": [
+        "hover:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 73,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "large-hover-real",
+      "variant": "Size=Large, State=Hover",
+      "args": "size:large;state:default",
+      "steps": [
+        "hover:.ms-download-button"
+      ],
+      "standalone": [
+        "hover:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 73,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "large-focus",
+      "variant": "Size=Large, State=Focus",
+      "args": "size:large;state:focus",
+      "standalone": [
+        "focus:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "large-focus-real",
+      "variant": "Size=Large, State=Focus",
+      "args": "size:large;state:default",
+      "steps": [
+        "key:Tab"
+      ],
+      "standalone": [
+        "focus:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "large-pressed",
+      "variant": "Size=Large, State=Pressed",
+      "args": "size:large;state:pressed",
+      "standalone": [
+        "down:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 77,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3). Pressed: še 4 pike v vogalih obrobe: Figma obrobo Layered nariše kot dve zglajeni plasti, delno pokrite pike so temnejše od sploščene barve (Figma 48,83,94, splet 72,103,113, vsota 63 pri pragu 60)."
+        },
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Figma: barva Layered (#174859 + 20 % črne), compare.mjs bere le prvo plast; token je sploščena barva #123a47 (FIGMA.md, Prilagoditve 4)."
+        }
+      ]
+    },
+    {
+      "name": "large-pressed-real",
+      "variant": "Size=Large, State=Pressed",
+      "args": "size:large;state:default",
+      "steps": [
+        "down:.ms-download-button"
+      ],
+      "standalone": [
+        "down:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 77,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3). Pressed: še 4 pike v vogalih obrobe: Figma obrobo Layered nariše kot dve zglajeni plasti, delno pokrite pike so temnejše od sploščene barve (Figma 48,83,94, splet 72,103,113, vsota 63 pri pragu 60)."
+        },
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Figma: barva Layered (#174859 + 20 % črne), compare.mjs bere le prvo plast; token je sploščena barva #123a47 (FIGMA.md, Prilagoditve 4)."
+        }
+      ]
+    },
+    {
+      "name": "large-disabled",
+      "variant": "Size=Large, State=Disabled",
+      "args": "size:large;state:disabled"
+    },
+    {
+      "name": "all-small-default",
+      "variant": "Size=Small, State=Default",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Small, State=Default'] .ms-download-button",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "all-small-hover",
+      "variant": "Size=Small, State=Hover",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Small, State=Hover'] .ms-download-button",
+      "standalone": [
+        "hover:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 73,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "all-small-focus",
+      "variant": "Size=Small, State=Focus",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Small, State=Focus'] .ms-download-button",
+      "standalone": [
+        "focus:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "all-small-pressed",
+      "variant": "Size=Small, State=Pressed",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Small, State=Pressed'] .ms-download-button",
+      "standalone": [
+        "down:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 77,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3). Pressed: še 4 pike v vogalih obrobe: Figma obrobo Layered nariše kot dve zglajeni plasti, delno pokrite pike so temnejše od sploščene barve (Figma 48,83,94, splet 72,103,113, vsota 63 pri pragu 60)."
+        },
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Figma: barva Layered (#174859 + 20 % črne), compare.mjs bere le prvo plast; token je sploščena barva #123a47 (FIGMA.md, Prilagoditve 4)."
+        }
+      ]
+    },
+    {
+      "name": "all-small-disabled",
+      "variant": "Size=Small, State=Disabled",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Small, State=Disabled'] .ms-download-button"
+    },
+    {
+      "name": "all-medium-default",
+      "variant": "Size=Medium, State=Default",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Medium, State=Default'] .ms-download-button",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "all-medium-hover",
+      "variant": "Size=Medium, State=Hover",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Medium, State=Hover'] .ms-download-button",
+      "standalone": [
+        "hover:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 73,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "all-medium-focus",
+      "variant": "Size=Medium, State=Focus",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Medium, State=Focus'] .ms-download-button",
+      "standalone": [
+        "focus:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "all-medium-pressed",
+      "variant": "Size=Medium, State=Pressed",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Medium, State=Pressed'] .ms-download-button",
+      "standalone": [
+        "down:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 77,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3). Pressed: še 4 pike v vogalih obrobe: Figma obrobo Layered nariše kot dve zglajeni plasti, delno pokrite pike so temnejše od sploščene barve (Figma 48,83,94, splet 72,103,113, vsota 63 pri pragu 60)."
+        },
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Figma: barva Layered (#174859 + 20 % črne), compare.mjs bere le prvo plast; token je sploščena barva #123a47 (FIGMA.md, Prilagoditve 4)."
+        }
+      ]
+    },
+    {
+      "name": "all-medium-disabled",
+      "variant": "Size=Medium, State=Disabled",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Medium, State=Disabled'] .ms-download-button"
+    },
+    {
+      "name": "all-large-default",
+      "variant": "Size=Large, State=Default",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Large, State=Default'] .ms-download-button",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "all-large-hover",
+      "variant": "Size=Large, State=Hover",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Large, State=Hover'] .ms-download-button",
+      "standalone": [
+        "hover:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 73,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "all-large-focus",
+      "variant": "Size=Large, State=Focus",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Large, State=Focus'] .ms-download-button",
+      "standalone": [
+        "focus:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3)."
+        }
+      ]
+    },
+    {
+      "name": "all-large-pressed",
+      "variant": "Size=Large, State=Pressed",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Large, State=Pressed'] .ms-download-button",
+      "standalone": [
+        "down:.ms-download-button"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 77,
+          "reason": "Ikona: Chromium poti SVG zgladi v stopnjah po 1/4 pokritosti, Figma finejše (geometrija ista: premik 0,25 px ali obroba 1,7 / 2,0 da več razlik); vse razlike so v okvirju ikone 20 x 20 (FIGMA.md, Prilagoditve 3). Pressed: še 4 pike v vogalih obrobe: Figma obrobo Layered nariše kot dve zglajeni plasti, delno pokrite pike so temnejše od sploščene barve (Figma 48,83,94, splet 72,103,113, vsota 63 pri pragu 60)."
+        },
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Figma: barva Layered (#174859 + 20 % črne), compare.mjs bere le prvo plast; token je sploščena barva #123a47 (FIGMA.md, Prilagoditve 4)."
+        }
+      ]
+    },
+    {
+      "name": "all-large-disabled",
+      "variant": "Size=Large, State=Disabled",
+      "story": "gradniki-gumb-za-prenos--variants",
+      "root": "[data-variant='Size=Large, State=Disabled'] .ms-download-button"
+    }
+  ]
+}
