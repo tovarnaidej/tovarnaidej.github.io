@@ -194,6 +194,7 @@
   --ms-type-title-18-22-bold: 700 18px/22px var(--ms-font-family); /* Republika/Components/Title/18–22/Bold */
   --ms-type-title-18-25-bold-tracking-0_1px: 700 18px/25px var(--ms-font-family); /* Republika/Components/Title/18–25/Bold · tracking 0.1px */
   --ms-type-title-18-25-bold-tracking-0_1px-letter-spacing: 0.1px;
+  --ms-type-title-18-25-bold-tracking-0_1px-top: 1px;
   --ms-type-title-18-26-bold: 700 18px/26px var(--ms-font-family); /* Republika/Components/Title/18–26/Bold */
   --ms-type-title-18-27-bold: 700 18px/27px var(--ms-font-family); /* Republika/Components/Title/18–27/Bold */
   --ms-type-title-18-27-bold-top: 1px;

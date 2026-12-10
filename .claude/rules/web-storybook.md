@@ -35,7 +35,8 @@ paths:
 - Bridge ima enega lastnika (glavna seja); agenti berejo izvoze v `.web-ref/`.
 - `get_document` vrne stran (shrani izpis v `.web-ref/<gradnik>/page.raw.txt`), `get_styles` sloge
   (`.web-ref/styles.raw.txt`), `save_screenshots` (2×, `clip: true`) slike variant.
-  `node tools/web-figma/figref.mjs` iz tega naredi `ref.json`. `get_node` vrne enak povzetek kot
+  `node tools/web-figma/figref.mjs` iz tega naredi `ref.json` (otroci skupine, GROUP, so v izpisu v
+  koordinatah njenega starša; figref to upošteva). `get_node` vrne enak povzetek kot
   `get_document`; `get_variable_defs` pada na časovni omejitvi.
 - Bridge ne vrne učinkov (senc), definicij lastnosti komponent, vezav besedilnih slogov in
   skritih plasti. Sence preveri s primerjavo pikslov; kar manjka, zapiši v `FIGMA.md`.
@@ -72,7 +73,11 @@ prilagodljivosti brskalnika z izračunom, predpostavke. V CSS ni vrednosti, ki j
   - kazalec je brskalnikov (`caret-color`), 1 px.
 - **Okvir besedila po vsebini je v Figmi cela pika, zaokrožena navzgor** (69,0015 → 70). Kjer za
   takim besedilom stoji drug element, širino zaokroži s `calc-size(max-content, round(up, size +
-  0.01px, 1px))`.
+  0.01px, 1px))`. Chromium izmeri besedilo lahko do 0,05 px ožje kot Figma (Glava: »Naslov 3«
+  58,98, v Figmi okvir 60): tam `+ 0.05px`.
+- **Slika ali SVG na pol pike:** Chromium nariše `<img>` in `<svg>` na celo CSS piko. Grafiko, ki je v
+  Figmi na pol pike (y 13,5), postavi na celo piko, polovico pa dodaj s `transform: translateY(0.5px)`
+  (slika) ali v `viewBox` (SVG).
 - **Premik črk za slog (`--ms-type-…-top`):** brskalnik vzpon in spust zaokroži posebej in ju
   centrira v vrstici, zato nekatere sloge nariše višje kot Figma (Regular 14 v vrstici 16: 1,25 px,
   Bold 22 v 32: 1 px). Izmeri z robom navpičnega stebla; premik gre v token sloga, uporabi ga

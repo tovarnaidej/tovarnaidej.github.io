@@ -46,7 +46,9 @@ function flat(node, path, ox, oy, out) {
       };
     }
     out.push(n);
-    flat(c, p, x, y, out);
+    // a group has no coordinate space of its own: the dump gives its children in the group's parent
+    const own = c.type !== 'GROUP' && c.type !== 'BOOLEAN_OPERATION';
+    flat(c, p, own ? x : ox, own ? y : oy, out);
   }
   return out;
 }

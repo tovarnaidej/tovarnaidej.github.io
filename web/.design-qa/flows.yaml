@@ -5966,3 +5966,478 @@ flows:
     frameHeight: 119
     state: "State=Prompt, dosežen s koraki: click:.ms-feedback__button--cancel ;; wait:300."
     reach: "Zgodba Privzeto z args state:form; koraki click:.ms-feedback__button--cancel ;; wait:300."
+- id: desktop-inline-vse-razlicice
+  title: "58. Glava, V vrstici: Vse različice"
+  screens:
+  - n: 401
+    title: "Glava, V vrstici · Vse različice · Theme=Light"
+    node: "5188:168"
+    source: figma
+    ref: glava/desktop-inline/theme-light.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Inline / Theme=Light'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 143
+    state: "Theme=Light."
+    reach: "Zgodba Vse različice."
+  - n: 402
+    title: "Glava, V vrstici · Vse različice · Theme=Blue"
+    node: "5189:172"
+    source: figma
+    ref: glava/desktop-inline/theme-blue.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Inline / Theme=Blue'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 143
+    state: "Theme=Blue."
+    reach: "Zgodba Vse različice."
+- id: desktop-dropdown-vse-razlicice
+  title: "59. Glava, S podmeniji: Vse različice"
+  screens:
+  - n: 403
+    title: "Glava, S podmeniji · Vse različice · Theme=Light, State=Closed"
+    node: "5190:1817"
+    source: figma
+    ref: glava/desktop-dropdown/hdr-theme-light-state-closed.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Dropdown / Theme=Light, State=Closed'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 143
+    state: "Theme=Light, State=Closed."
+    reach: "Zgodba Vse različice."
+  - n: 404
+    title: "Glava, S podmeniji · Vse različice · Theme=Blue, State=Closed"
+    node: "5190:1820"
+    source: figma
+    ref: glava/desktop-dropdown/theme-blue-state-closed.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Dropdown / Theme=Blue, State=Closed'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 143
+    state: "Theme=Blue, State=Closed."
+    reach: "Zgodba Vse različice."
+  - n: 405
+    title: "Glava, S podmeniji · Vse različice · Theme=Light, State=Open"
+    node: "5190:1823"
+    source: figma
+    ref: glava/desktop-dropdown/theme-light-state-open.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Dropdown / Theme=Light, State=Open'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 305
+    state: "Theme=Light, State=Open."
+    reach: "Zgodba Vse različice."
+  - n: 406
+    title: "Glava, S podmeniji · Vse različice · Theme=Blue, State=Open"
+    node: "5190:1826"
+    source: figma
+    ref: glava/desktop-dropdown/theme-blue-state-open.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Dropdown / Theme=Blue, State=Open'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 305
+    state: "Theme=Blue, State=Open."
+    reach: "Zgodba Vse različice."
+  - n: 407
+    title: "Glava, S podmeniji · Vse različice · Theme=Light, State=Active"
+    node: "5190:1829"
+    source: figma
+    ref: glava/desktop-dropdown/theme-light-state-active.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Dropdown / Theme=Light, State=Active'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 305
+    state: "Theme=Light, State=Active."
+    reach: "Zgodba Vse različice."
+  - n: 408
+    title: "Glava, S podmeniji · Vse različice · Theme=Blue, State=Active"
+    node: "5190:1832"
+    source: figma
+    ref: glava/desktop-dropdown/theme-blue-state-active.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Dropdown / Theme=Blue, State=Active'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 305
+    state: "Theme=Blue, State=Active."
+    reach: "Zgodba Vse različice."
+- id: desktop-dropdown-interakcija
+  title: "60. Glava, S podmeniji: prava interakcija in širine iz Figme"
+  screens:
+  - n: 409
+    title: "Glava, S podmeniji · prava interakcija · Theme=Light, State=Open"
+    node: "5190:1823"
+    source: figma
+    ref: glava/desktop-dropdown/theme-light-state-open.png
+    story: gradniki-glava--default
+    selector: ".ms-header"
+    args: "view:dropdown;theme:light;dropdownState:closed"
+    steps: "click:.ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link ;; hover:.ms-header__desktop .ms-header__logo--gov"
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 305
+    state: "Theme=Light, State=Open, dosežen s koraki: click:.ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link ;; hover:.ms-header__desktop .ms-header__logo--gov."
+    reach: "Zgodba Privzeto z args view:dropdown;theme:light;dropdownState:closed; koraki click:.ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link ;; hover:.ms-header__desktop .ms-header__logo--gov."
+  - n: 410
+    title: "Glava, S podmeniji · prava interakcija · Theme=Blue, State=Open"
+    node: "5190:1826"
+    source: figma
+    ref: glava/desktop-dropdown/theme-blue-state-open.png
+    story: gradniki-glava--default
+    selector: ".ms-header"
+    args: "view:dropdown;theme:blue;dropdownState:closed"
+    steps: "click:.ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link ;; hover:.ms-header__desktop .ms-header__logo--gov"
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 305
+    state: "Theme=Blue, State=Open, dosežen s koraki: click:.ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link ;; hover:.ms-header__desktop .ms-header__logo--gov."
+    reach: "Zgodba Privzeto z args view:dropdown;theme:blue;dropdownState:closed; koraki click:.ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link ;; hover:.ms-header__desktop .ms-header__logo--gov."
+  - n: 411
+    title: "Glava, S podmeniji · prava interakcija · Theme=Light, State=Active"
+    node: "5190:1829"
+    source: figma
+    ref: glava/desktop-dropdown/theme-light-state-active.png
+    story: gradniki-glava--default
+    selector: ".ms-header"
+    args: "view:dropdown;theme:light;dropdownState:open"
+    steps: "hover:.ms-header__desktop .ms-header__item:nth-child(1) .ms-header__subitem:nth-child(2) .ms-header__sublink"
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 305
+    state: "Theme=Light, State=Active, dosežen s koraki: hover:.ms-header__desktop .ms-header__item:nth-child(1) .ms-header__subitem:nth-child(2) .ms-header__sublink."
+    reach: "Zgodba Privzeto z args view:dropdown;theme:light;dropdownState:open; koraki hover:.ms-header__desktop .ms-header__item:nth-child(1) .ms-header__subitem:nth-child(2) .ms-header__sublink."
+  - n: 412
+    title: "Glava, S podmeniji · prava interakcija · Theme=Blue, State=Active"
+    node: "5190:1832"
+    source: figma
+    ref: glava/desktop-dropdown/theme-blue-state-active.png
+    story: gradniki-glava--default
+    selector: ".ms-header"
+    args: "view:dropdown;theme:blue;dropdownState:open"
+    steps: "hover:.ms-header__desktop .ms-header__item:nth-child(1) .ms-header__subitem:nth-child(2) .ms-header__sublink"
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 305
+    state: "Theme=Blue, State=Active, dosežen s koraki: hover:.ms-header__desktop .ms-header__item:nth-child(1) .ms-header__subitem:nth-child(2) .ms-header__sublink."
+    reach: "Zgodba Privzeto z args view:dropdown;theme:blue;dropdownState:open; koraki hover:.ms-header__desktop .ms-header__item:nth-child(1) .ms-header__subitem:nth-child(2) .ms-header__sublink."
+- id: desktop-compact-vse-razlicice
+  title: "61. Glava, Strnjena: Vse različice"
+  screens:
+  - n: 413
+    title: "Glava, Strnjena · Vse različice · Theme=Light, State=Closed"
+    node: "5190:1836"
+    source: figma
+    ref: glava/desktop-compact/theme-light-state-closed.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Compact / Theme=Light, State=Closed'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 104
+    state: "Theme=Light, State=Closed."
+    reach: "Zgodba Vse različice."
+  - n: 414
+    title: "Glava, Strnjena · Vse različice · Theme=Blue, State=Closed"
+    node: "5190:1839"
+    source: figma
+    ref: glava/desktop-compact/theme-blue-state-closed.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Compact / Theme=Blue, State=Closed'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 104
+    state: "Theme=Blue, State=Closed."
+    reach: "Zgodba Vse različice."
+  - n: 415
+    title: "Glava, Strnjena · Vse različice · Theme=Light, State=Open"
+    node: "5190:1842"
+    source: figma
+    ref: glava/desktop-compact/theme-light-state-open.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Compact / Theme=Light, State=Open'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 458
+    state: "Theme=Light, State=Open."
+    reach: "Zgodba Vse različice."
+  - n: 416
+    title: "Glava, Strnjena · Vse različice · Theme=Blue, State=Open"
+    node: "5190:1845"
+    source: figma
+    ref: glava/desktop-compact/theme-blue-state-open.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Compact / Theme=Blue, State=Open'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 458
+    state: "Theme=Blue, State=Open."
+    reach: "Zgodba Vse različice."
+- id: desktop-compact-interakcija
+  title: "62. Glava, Strnjena: prava interakcija in širine iz Figme"
+  screens:
+  - n: 417
+    title: "Glava, Strnjena · prava interakcija · Theme=Light, State=Open"
+    node: "5190:1842"
+    source: figma
+    ref: glava/desktop-compact/theme-light-state-open.png
+    story: gradniki-glava--default
+    selector: ".ms-header"
+    args: "view:compact;theme:light;compactState:closed"
+    steps: "click:.ms-header__desktop .ms-header__toggle"
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 458
+    state: "Theme=Light, State=Open, dosežen s koraki: click:.ms-header__desktop .ms-header__toggle."
+    reach: "Zgodba Privzeto z args view:compact;theme:light;compactState:closed; koraki click:.ms-header__desktop .ms-header__toggle."
+  - n: 418
+    title: "Glava, Strnjena · prava interakcija · Theme=Blue, State=Open"
+    node: "5190:1845"
+    source: figma
+    ref: glava/desktop-compact/theme-blue-state-open.png
+    story: gradniki-glava--default
+    selector: ".ms-header"
+    args: "view:compact;theme:blue;compactState:closed"
+    steps: "click:.ms-header__desktop .ms-header__toggle"
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 458
+    state: "Theme=Blue, State=Open, dosežen s koraki: click:.ms-header__desktop .ms-header__toggle."
+    reach: "Zgodba Privzeto z args view:compact;theme:blue;compactState:closed; koraki click:.ms-header__desktop .ms-header__toggle."
+- id: desktop-two-rows-vse-razlicice
+  title: "63. Glava, V dveh vrsticah: Vse različice"
+  screens:
+  - n: 419
+    title: "Glava, V dveh vrsticah · Vse različice · Navigation=White"
+    node: "5190:1864"
+    source: figma
+    ref: glava/desktop-two-rows/navigation-white.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Two rows / Navigation=White'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 200
+    state: "Navigation=White."
+    reach: "Zgodba Vse različice."
+  - n: 420
+    title: "Glava, V dveh vrsticah · Vse različice · Navigation=Blue"
+    node: "5190:1865"
+    source: figma
+    ref: glava/desktop-two-rows/navigation-blue.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Two rows / Navigation=Blue'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 200
+    state: "Navigation=Blue."
+    reach: "Zgodba Vse različice."
+- id: menu-item-vse-razlicice
+  title: "64. Glava, postavka menija: Vse različice"
+  screens:
+  - n: 421
+    title: "Glava, postavka menija · Vse različice · FINAL / Header / Menu item / A bela"
+    node: "5169:49"
+    source: figma
+    ref: glava/menu-item/final-header-menu-item-a-bela.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Two rows / Navigation=White'] .ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 109
+    frameHeight: 89
+    state: "FINAL / Header / Menu item / A bela."
+    reach: "Zgodba Vse različice."
+  - n: 422
+    title: "Glava, postavka menija · Vse različice · FINAL / Header / Menu item / B modri pas"
+    node: "5169:52"
+    source: figma
+    ref: glava/menu-item/final-header-menu-item-b-modri-pas.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Desktop / Two rows / Navigation=Blue'] .ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 109
+    frameHeight: 89
+    state: "FINAL / Header / Menu item / B modri pas."
+    reach: "Zgodba Vse različice."
+- id: mobile-vse-razlicice
+  title: "65. Glava, mobilna: Vse različice"
+  screens:
+  - n: 423
+    title: "Glava, mobilna · Vse različice · Theme=Light, State=Closed"
+    node: "5190:1849"
+    source: figma
+    ref: glava/mobile/hdr-theme-light-state-closed.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Mobile / Theme=Light, State=Closed'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 88
+    state: "Theme=Light, State=Closed."
+    reach: "Zgodba Vse različice."
+  - n: 424
+    title: "Glava, mobilna · Vse različice · Theme=Blue, State=Closed"
+    node: "5190:1852"
+    source: figma
+    ref: glava/mobile/hdr-theme-blue-state-closed.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Mobile / Theme=Blue, State=Closed'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 88
+    state: "Theme=Blue, State=Closed."
+    reach: "Zgodba Vse različice."
+  - n: 425
+    title: "Glava, mobilna · Vse različice · Theme=Light, State=Open"
+    node: "5190:1855"
+    source: figma
+    ref: glava/mobile/hdr-theme-light-state-open.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Mobile / Theme=Light, State=Open'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 690
+    state: "Theme=Light, State=Open."
+    reach: "Zgodba Vse različice."
+  - n: 426
+    title: "Glava, mobilna · Vse različice · Theme=Blue, State=Open"
+    node: "5190:1856"
+    source: figma
+    ref: glava/mobile/hdr-theme-blue-state-open.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Mobile / Theme=Blue, State=Open'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 690
+    state: "Theme=Blue, State=Open."
+    reach: "Zgodba Vse različice."
+  - n: 427
+    title: "Glava, mobilna · Vse različice · Theme=Light, State=Submenu"
+    node: "5190:1859"
+    source: figma
+    ref: glava/mobile/hdr-theme-light-state-submenu.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Mobile / Theme=Light, State=Submenu'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 690
+    state: "Theme=Light, State=Submenu."
+    reach: "Zgodba Vse različice."
+  - n: 428
+    title: "Glava, mobilna · Vse različice · Theme=Blue, State=Submenu"
+    node: "5190:1860"
+    source: figma
+    ref: glava/mobile/hdr-theme-blue-state-submenu.png
+    story: gradniki-glava--variants
+    selector: "[data-variant='Mobile / Theme=Blue, State=Submenu'] .ms-header"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 690
+    state: "Theme=Blue, State=Submenu."
+    reach: "Zgodba Vse različice."
+- id: mobile-interakcija
+  title: "66. Glava, mobilna: prava interakcija in širine iz Figme"
+  screens:
+  - n: 429
+    title: "Glava, mobilna · prava interakcija · Theme=Light, State=Open"
+    node: "5190:1855"
+    source: figma
+    ref: glava/mobile/hdr-theme-light-state-open.png
+    story: gradniki-glava--default
+    selector: ".ms-header"
+    args: "view:mobile;theme:light;mobileState:closed"
+    steps: "click:.ms-header__mobile .ms-header__toggle"
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 690
+    state: "Theme=Light, State=Open, dosežen s koraki: click:.ms-header__mobile .ms-header__toggle."
+    reach: "Zgodba Privzeto z args view:mobile;theme:light;mobileState:closed; koraki click:.ms-header__mobile .ms-header__toggle."
+  - n: 430
+    title: "Glava, mobilna · prava interakcija · Theme=Blue, State=Open"
+    node: "5190:1856"
+    source: figma
+    ref: glava/mobile/hdr-theme-blue-state-open.png
+    story: gradniki-glava--default
+    selector: ".ms-header"
+    args: "view:mobile;theme:blue;mobileState:closed"
+    steps: "click:.ms-header__mobile .ms-header__toggle"
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 690
+    state: "Theme=Blue, State=Open, dosežen s koraki: click:.ms-header__mobile .ms-header__toggle."
+    reach: "Zgodba Privzeto z args view:mobile;theme:blue;mobileState:closed; koraki click:.ms-header__mobile .ms-header__toggle."
+  - n: 431
+    title: "Glava, mobilna · prava interakcija · Theme=Light, State=Submenu"
+    node: "5190:1859"
+    source: figma
+    ref: glava/mobile/hdr-theme-light-state-submenu.png
+    story: gradniki-glava--default
+    selector: ".ms-header"
+    args: "view:mobile;theme:light;mobileState:closed"
+    steps: "click:.ms-header__mobile .ms-header__toggle ;; wait:300 ;; click:.ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link ;; wait:300"
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 690
+    state: "Theme=Light, State=Submenu, dosežen s koraki: click:.ms-header__mobile .ms-header__toggle ;; wait:300 ;; click:.ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link ;; wait:300."
+    reach: "Zgodba Privzeto z args view:mobile;theme:light;mobileState:closed; koraki click:.ms-header__mobile .ms-header__toggle ;; wait:300 ;; click:.ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link ;; wait:300."
+  - n: 432
+    title: "Glava, mobilna · prava interakcija · Theme=Blue, State=Submenu"
+    node: "5190:1860"
+    source: figma
+    ref: glava/mobile/hdr-theme-blue-state-submenu.png
+    story: gradniki-glava--default
+    selector: ".ms-header"
+    args: "view:mobile;theme:blue;mobileState:closed"
+    steps: "click:.ms-header__mobile .ms-header__toggle ;; wait:300 ;; click:.ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link ;; wait:300"
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 690
+    state: "Theme=Blue, State=Submenu, dosežen s koraki: click:.ms-header__mobile .ms-header__toggle ;; wait:300 ;; click:.ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link ;; wait:300."
+    reach: "Zgodba Privzeto z args view:mobile;theme:blue;mobileState:closed; koraki click:.ms-header__mobile .ms-header__toggle ;; wait:300 ;; click:.ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link ;; wait:300."

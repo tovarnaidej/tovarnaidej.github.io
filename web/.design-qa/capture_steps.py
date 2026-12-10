@@ -73,8 +73,15 @@ async def _shot(page, ctx):
         }""",
         [PAD - r2['x'], PAD - r2['y']],
     )
-    if 'hover:' in (s.get('steps') or '') or 'down:' in (s.get('steps') or ''):
-        await page.mouse.move(PAD + r['width'] / 2, PAD + r['height'] - 24)
+    steps = s.get('steps') or ''
+    if 'hover:' in steps or 'down:' in steps:
+        x, y = PAD + r['width'] / 2, PAD + r['height'] - 24
+        await page.mouse.move(x, y)
+        # the pointer must stay over the hovered element itself (Glava: a link of an open submenu)
+        last = [t.partition(':')[2] for t in steps.split(' ;; ') if t.startswith(('hover:', 'down:'))][-1]
+        target = page.locator(last).first
+        if not await target.evaluate('(el, [x, y]) => el.contains(document.elementFromPoint(x, y))', [x, y]):
+            await target.hover()
     await page.wait_for_timeout(200)
 
 

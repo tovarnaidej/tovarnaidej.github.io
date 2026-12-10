@@ -26,3 +26,14 @@
 .sb-story > [id$='-inner'] .sb-frame__view:has(> .sb-frame__code > .ms-feedback)[style*='width: 1440px'] {
   zoom: 0.65;
 }
+
+/* Glava: drawn at its Figma width (1440) and scaled to the story column (≈ 0.65); the container
+   query still sees 1440, so the layout stays desktop. The mobile menu fills the window below its
+   bar (100dvh): on a docs page it gets the height of Figma's phone frame instead. */
+.sb-story > [id$='-inner'] .sb-frame__view:has(> .sb-frame__code > .ms-header)[style*='width: 1440px'] {
+  zoom: 0.65;
+}
+
+.sb-story .ms-header {
+  --ms-header-menu-min-height: 602px;
+}
