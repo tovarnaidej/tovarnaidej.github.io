@@ -1,0 +1,209 @@
+/*
+ * Kartica novice (news card). Figma: "FINAL / Card / News" (5054:2487); every value here is on the
+ * checklist in FIGMA.md. Needs web/tokens.css, public/fonts/republika-web.css and the card action
+ * (web/components/card-action/card-action.css).
+ *
+ * <article class="ms-news-card [ms-news-card--media] [ms-news-card--disabled]">
+ *   <div class="ms-news-card__media"><img class="ms-news-card__image" src="…" alt="…"></div>
+ *   <div class="ms-news-card__content">
+ *     <p class="ms-news-card__meta">
+ *       <span class="ms-news-card__category">Novice</span>
+ *       <time class="ms-news-card__date" datetime="…">6. oktober 2026</time>
+ *     </p>
+ *     <h3 class="ms-news-card__title"><a class="ms-news-card__link" href="…">…</a></h3>
+ *     <p class="ms-news-card__excerpt">…</p>
+ *     <span class="ms-card-action" aria-hidden="true">…</span>
+ *   </div>
+ * </article>
+ *
+ * The card fills its column. The title's link covers the whole card (::after), so the card is one
+ * link with the title as its name; hover, focus and press are the link's, shown on the card.
+ */
+
+/* Stroke 1 INSIDE that takes part in the layout (image at 1, 1). Without an image the card is
+   274 high in Figma in every state (the stroke does not add to it): the least height here. */
+.ms-news-card {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: 274px;
+  border: 1px solid var(--ms-color-components-neutral-d9dde5);
+  border-radius: 12px;
+  background: var(--ms-color-surface-base);
+}
+
+/* "Image": 176 high, the width of the card inside the stroke, top corners 11, fill
+   Color/Surface/Subtle under the picture. The picture covers it (object-fit). */
+.ms-news-card__media {
+  flex: none;
+  height: 176px;
+  border-radius: 11px 11px 0 0;
+  overflow: hidden;
+  background: var(--ms-color-surface-subtle);
+}
+
+.ms-news-card__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* "Content": padding 24, gap 12. The texts keep the width of the card without stroke
+   (360 − 2 × 24 = 312), so they reach into the right padding: 24 − 2 × 1 = 22. */
+.ms-news-card__content {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px 22px 24px 24px;
+}
+
+/* With an image, "Content" is 274 high (its texts need 270): the card is 1 + 176 + 274 + 1 = 452. */
+.ms-news-card--media .ms-news-card__content {
+  min-height: 274px;
+}
+
+/* "Metadata": 312 × 20, category left and date right (SPACE_BETWEEN), both at the top. */
+.ms-news-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0 12px;
+  min-height: 20px;
+  margin: 0;
+}
+
+/* Figma sizes a hug text box in whole px, rounded up ("Novice" → 39, "6. oktober 2026" → 87); the
+   date's place at the right follows. The 0.01 px: a browser measures in 1/64 px. */
+.ms-news-card__category,
+.ms-news-card__date {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+}
+
+.ms-news-card__category {
+  font: var(--ms-type-label-13-18-bold);
+  color: var(--ms-color-text-action);
+}
+
+.ms-news-card__date {
+  font: var(--ms-type-body-13-18-regular);
+  color: var(--ms-color-text-primary);
+}
+
+/* Title: two lines high in Figma (312 × 56). A longer title wraps and makes the card taller. */
+.ms-news-card__title {
+  min-height: 56px;
+  margin: 0;
+  font: var(--ms-type-title-20-28-bold);
+  color: var(--ms-color-text-primary);
+  overflow-wrap: anywhere;
+}
+
+.ms-news-card__link {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* The link covers the card: a click anywhere on it follows the link. Above the texts and the
+   image (z-index), so that the pointer over any of them is over the link. */
+.ms-news-card__link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* Excerpt: three lines high in Figma (312 × 66, "Truncate text"); a longer text ends with an
+   ellipsis on the third line. */
+.ms-news-card__excerpt {
+  display: -webkit-box;
+  min-height: 66px;
+  margin: 0;
+  overflow: hidden;
+  font: var(--ms-type-body-15-22-regular);
+  color: var(--ms-color-text-primary);
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+
+/* State=Hover: fill Color/Components/Neutral/F7F8FA / Variant 2, the title in Color/Text/Action,
+   drop shadow 0 8 24 0 #0f1729 at 14 % (no effect style in Figma). With an image Figma has the
+   card 450 high (fixed) instead of 452: "Content" 272 here. */
+.ms-news-card:has(.ms-news-card__link:hover) {
+  background: var(--ms-color-components-neutral-f7f8fa-variant-2);
+  box-shadow: var(--ms-shadow-card-hover);
+}
+
+.ms-news-card:has(.ms-news-card__link:hover) .ms-news-card__title {
+  color: var(--ms-color-text-action);
+}
+
+.ms-news-card--media:has(.ms-news-card__link:hover) .ms-news-card__content {
+  min-height: 272px;
+}
+
+/* State=Focused (from the keyboard): no inner stroke (image at 0, 0, 360 wide; texts at 24), a
+   3 px OUTSIDE stroke in Color/Border/Focus: a shadow ring (outside the size, it follows the radius:
+   12 + 3), under the image as in Figma, whose corner (radius 11) reaches 0.3 px over it; an
+   outline would cover the image. The transparent outline shows in forced colours (Windows
+   contrast themes), where shadows are not drawn. The link's own ring gives way to it. */
+.ms-news-card:has(.ms-news-card__link:focus-visible) {
+  border-width: 0;
+  outline: 3px solid transparent;
+  background: var(--ms-color-surface-base);
+  box-shadow: 0 0 0 3px var(--ms-color-border-focus);
+}
+
+.ms-news-card:has(.ms-news-card__link:focus-visible) .ms-news-card__content {
+  padding-right: 24px;
+}
+
+.ms-news-card--media:has(.ms-news-card__link:focus-visible) .ms-news-card__content {
+  min-height: 274px;
+}
+
+.ms-news-card:has(.ms-news-card__link:focus-visible) .ms-news-card__title {
+  color: var(--ms-color-text-primary);
+}
+
+.ms-news-card:has(.ms-news-card__link:focus-visible) .ms-news-card__link {
+  outline: 0;
+}
+
+/* State=Active (pressed): stroke 2 INSIDE in Color/Border/Primary, fill
+   Color/Components/Neutral/F7F8FA / Variant 2. Figma keeps the image 358 wide at 2, 2 (over the
+   right stroke) and the texts at 26 (right padding 24 − 2 × 2 = 20); with an image the card is
+   2 + 176 + 274 + 2 = 454. */
+.ms-news-card:has(.ms-news-card__link:active) {
+  border: 2px solid var(--ms-color-border-primary);
+  outline: 0;
+  background: var(--ms-color-components-neutral-f7f8fa-variant-2);
+  box-shadow: none;
+}
+
+.ms-news-card:has(.ms-news-card__link:active) .ms-news-card__media {
+  margin-right: -2px;
+}
+
+.ms-news-card:has(.ms-news-card__link:active) .ms-news-card__content {
+  padding-right: 20px;
+}
+
+.ms-news-card--media:has(.ms-news-card__link:active) .ms-news-card__content {
+  min-height: 274px;
+}
+
+.ms-news-card:has(.ms-news-card__link:active) .ms-news-card__title {
+  color: var(--ms-color-text-primary);
+}
+
+/* State=Disabled: no link, fill Color/Components/Neutral/F7F8FA / Variant 2, opacity 48 %. */
+.ms-news-card--disabled {
+  background: var(--ms-color-components-neutral-f7f8fa-variant-2);
+  opacity: 0.48;
+}

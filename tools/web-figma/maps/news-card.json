@@ -1,0 +1,279 @@
+{
+  "ref": ".web-ref/kartica/news/ref.json",
+  "story": "gradniki-kartica-novice--default",
+  "root": ".ms-news-card",
+  "css": [
+    "web/components/card-action/card-action.css",
+    "web/components/news-card/news-card.css"
+  ],
+  "nodes": {
+    "Image": {
+      "selector": ".ms-news-card__media",
+      "skip": [
+        "radius"
+      ]
+    },
+    "Content": {
+      "selector": ".ms-news-card__content",
+      "box": false
+    },
+    "Content/Metadata": ".ms-news-card__meta",
+    "Content/Metadata/Category": ".ms-news-card__category",
+    "Content/Metadata/Date": ".ms-news-card__date",
+    "Content/Title": ".ms-news-card__title",
+    "Content/Excerpt": ".ms-news-card__excerpt",
+    "Content/Action": ".ms-card-action",
+    "Content/Action/CTA": ".ms-card-action__label",
+    "Content/Action/Icon / →": ".ms-card-action__icon",
+    "Content/Action/Icon / →/Arrow": {
+      "selector": ".ms-card-action__icon path",
+      "skip": [
+        "background"
+      ]
+    }
+  },
+  "ignore": [
+    "Image/Sun",
+    "Image/Landscape"
+  ],
+  "accept": [
+    {
+      "node": "(png)",
+      "prop": "pixels outside text",
+      "max": 2,
+      "reason": "the arrow (Icon / →) is the original SVG path; Chromium anti-aliases its two tips differently from Figma: 2 device px (2x) at the tip of the head and at the lower barb, channel sum 80-90 above the threshold 60"
+    }
+  ],
+  "cases": [
+    {
+      "name": "image-default",
+      "variant": "Media=Image, State=Default",
+      "args": "state:default;media:image"
+    },
+    {
+      "name": "image-hover",
+      "variant": "Media=Image, State=Hover",
+      "args": "state:hover;media:image",
+      "standalone": [
+        "hover:.ms-news-card"
+      ]
+    },
+    {
+      "name": "image-hover-real",
+      "variant": "Media=Image, State=Hover",
+      "args": "state:default;media:image",
+      "steps": [
+        "hover:.ms-news-card"
+      ],
+      "standalone": [
+        "hover:.ms-news-card"
+      ]
+    },
+    {
+      "name": "image-focused",
+      "variant": "Media=Image, State=Focused",
+      "args": "state:focused;media:image",
+      "standalone": [
+        "focus:.ms-news-card__link"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 46,
+          "reason": "without the inner stroke the image is 360 wide (Figma too); the sample picture is 358 x 176 and object-fit: cover scales it by 360 / 358 (+0.56 %), while Figma pins its shapes to the left and shows 2 px more of them: 40 device px at the right edge of the sun (x 325-325.5, y 42-53.5), 4 at the image corners (anti-aliasing against the focus ring), 2 at the arrow tips"
+        }
+      ]
+    },
+    {
+      "name": "image-focused-real",
+      "variant": "Media=Image, State=Focused",
+      "args": "state:default;media:image",
+      "steps": [
+        "focus:.ms-news-card__link"
+      ],
+      "standalone": [
+        "focus:.ms-news-card__link"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 46,
+          "reason": "without the inner stroke the image is 360 wide (Figma too); the sample picture is 358 x 176 and object-fit: cover scales it by 360 / 358 (+0.56 %), while Figma pins its shapes to the left and shows 2 px more of them: 40 device px at the right edge of the sun (x 325-325.5, y 42-53.5), 4 at the image corners (anti-aliasing against the focus ring), 2 at the arrow tips"
+        }
+      ]
+    },
+    {
+      "name": "image-active",
+      "variant": "Media=Image, State=Active",
+      "args": "state:active;media:image",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 3,
+          "reason": "arrow tips (2 px, see above) and 1 device px at the top right corner of the image (356.5, 5), which Figma keeps 358 wide at 2, 2 over the right stroke: anti-aliasing of the image corner (radius 11) against the card corner (radius 12)"
+        }
+      ],
+      "standalone": [
+        "down:.ms-news-card"
+      ]
+    },
+    {
+      "name": "image-disabled",
+      "variant": "Media=Image, State=Disabled",
+      "args": "state:disabled;media:image"
+    },
+    {
+      "name": "none-default",
+      "variant": "Media=None, State=Default",
+      "args": "state:default;media:none"
+    },
+    {
+      "name": "none-hover",
+      "variant": "Media=None, State=Hover",
+      "args": "state:hover;media:none",
+      "standalone": [
+        "hover:.ms-news-card"
+      ]
+    },
+    {
+      "name": "none-hover-real",
+      "variant": "Media=None, State=Hover",
+      "args": "state:default;media:none",
+      "steps": [
+        "hover:.ms-news-card"
+      ],
+      "standalone": [
+        "hover:.ms-news-card"
+      ]
+    },
+    {
+      "name": "none-focused",
+      "variant": "Media=None, State=Focused",
+      "args": "state:focused;media:none",
+      "standalone": [
+        "focus:.ms-news-card__link"
+      ]
+    },
+    {
+      "name": "none-focused-real",
+      "variant": "Media=None, State=Focused",
+      "args": "state:default;media:none",
+      "steps": [
+        "focus:.ms-news-card__link"
+      ],
+      "standalone": [
+        "focus:.ms-news-card__link"
+      ]
+    },
+    {
+      "name": "none-active",
+      "variant": "Media=None, State=Active",
+      "args": "state:active;media:none",
+      "standalone": [
+        "down:.ms-news-card"
+      ]
+    },
+    {
+      "name": "none-disabled",
+      "variant": "Media=None, State=Disabled",
+      "args": "state:disabled;media:none"
+    },
+    {
+      "name": "all-image-default",
+      "variant": "Media=Image, State=Default",
+      "story": "gradniki-kartica-novice--variants",
+      "root": "[data-variant='Media=Image, State=Default'] .ms-news-card"
+    },
+    {
+      "name": "all-image-hover",
+      "variant": "Media=Image, State=Hover",
+      "story": "gradniki-kartica-novice--variants",
+      "root": "[data-variant='Media=Image, State=Hover'] .ms-news-card",
+      "standalone": [
+        "hover:.ms-news-card"
+      ]
+    },
+    {
+      "name": "all-image-focused",
+      "variant": "Media=Image, State=Focused",
+      "story": "gradniki-kartica-novice--variants",
+      "root": "[data-variant='Media=Image, State=Focused'] .ms-news-card",
+      "standalone": [
+        "focus:.ms-news-card__link"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 46,
+          "reason": "without the inner stroke the image is 360 wide (Figma too); the sample picture is 358 x 176 and object-fit: cover scales it by 360 / 358 (+0.56 %), while Figma pins its shapes to the left and shows 2 px more of them: 40 device px at the right edge of the sun (x 325-325.5, y 42-53.5), 4 at the image corners (anti-aliasing against the focus ring), 2 at the arrow tips"
+        }
+      ]
+    },
+    {
+      "name": "all-image-active",
+      "variant": "Media=Image, State=Active",
+      "story": "gradniki-kartica-novice--variants",
+      "root": "[data-variant='Media=Image, State=Active'] .ms-news-card",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 3,
+          "reason": "arrow tips (2 px, see above) and 1 device px at the top right corner of the image (356.5, 5), which Figma keeps 358 wide at 2, 2 over the right stroke: anti-aliasing of the image corner (radius 11) against the card corner (radius 12)"
+        }
+      ],
+      "standalone": [
+        "down:.ms-news-card"
+      ]
+    },
+    {
+      "name": "all-image-disabled",
+      "variant": "Media=Image, State=Disabled",
+      "story": "gradniki-kartica-novice--variants",
+      "root": "[data-variant='Media=Image, State=Disabled'] .ms-news-card"
+    },
+    {
+      "name": "all-none-default",
+      "variant": "Media=None, State=Default",
+      "story": "gradniki-kartica-novice--variants",
+      "root": "[data-variant='Media=None, State=Default'] .ms-news-card"
+    },
+    {
+      "name": "all-none-hover",
+      "variant": "Media=None, State=Hover",
+      "story": "gradniki-kartica-novice--variants",
+      "root": "[data-variant='Media=None, State=Hover'] .ms-news-card",
+      "standalone": [
+        "hover:.ms-news-card"
+      ]
+    },
+    {
+      "name": "all-none-focused",
+      "variant": "Media=None, State=Focused",
+      "story": "gradniki-kartica-novice--variants",
+      "root": "[data-variant='Media=None, State=Focused'] .ms-news-card",
+      "standalone": [
+        "focus:.ms-news-card__link"
+      ]
+    },
+    {
+      "name": "all-none-active",
+      "variant": "Media=None, State=Active",
+      "story": "gradniki-kartica-novice--variants",
+      "root": "[data-variant='Media=None, State=Active'] .ms-news-card",
+      "standalone": [
+        "down:.ms-news-card"
+      ]
+    },
+    {
+      "name": "all-none-disabled",
+      "variant": "Media=None, State=Disabled",
+      "story": "gradniki-kartica-novice--variants",
+      "root": "[data-variant='Media=None, State=Disabled'] .ms-news-card"
+    }
+  ]
+}
