@@ -6,7 +6,8 @@ description: Uporaba obstoječe knjižnice gradnikov in Storybooka
 
 ## Pred implementacijo
 - Preveri projektno knjižnico in njen Storybook
-  (objavljeno: https://tovarnaidej.github.io/ ali lokalni `npm run storybook`).
+  (mobilni: https://tovarnaidej.github.io/ ali lokalni `npm run storybook`; spletni:
+  https://tovarnaidej.github.io/web/ ali lokalni `npm run storybook:web`).
 - Najprej poišči ustrezen gradnik, varianto, velikost in stanje.
 - Če gradnik že obstaja, ga uporabi. Ne ustvarjaj vzporedne kopije.
 - Uporabi izvorno komponento oziroma projektni paket.
@@ -31,11 +32,12 @@ description: Uporaba obstoječe knjižnice gradnikov in Storybooka
   - vrednost, ki jo komponenta prebere le ob izrisu (`defaultValue`), poveži s `key`;
   - ID-ji in povezave so izbira med veljavnimi vrednostmi, ne prosto besedilo (`#` ne gre v URL:
     `mapping`).
-  - Preverjanje: `node tools/flutter-reference/webcontrols.mjs` (STALE + NO EFFECT).
+  - Preverjanje: `node tools/flutter-reference/webcontrols.mjs` (STALE + NO EFFECT); spletni
+    Storybook: `PORT=6007`.
 - Enako velja za tabelo kontrol na strani **Dokumentacija** (sem pripelje klik na gradnik v stranski
   vrstici). Storybookova privzeta stran tabelo veže na prvo zgodbo datoteke; to je pregled, ki
   argumentov ne bere, zato je bila tabela mrtva na vseh straneh. Lastna stran (`DocsPage` v
-  `.storybook/preview.jsx`) postavi:
+  `.storybook/docs-page.jsx`, skupna obema Storybookoma) postavi:
   - zgoraj prvo zgodbo s kontrolami (en gradnik: Privzeto, Primarni …);
   - takoj pod njo tabelo, vezano nanjo;
   - pod tabelo ostale zgodbe (Vse različice, Pregled …), vsako enkrat.

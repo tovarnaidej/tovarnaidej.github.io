@@ -84,7 +84,7 @@ paths:
   imena kontrol dobesedno; notranje props skrij). Privzeto ima širino predogleda kataloga
   (`mobileWidth` 361, polna širina 393 za Razdelilnik / Drsnik). V stranski vrstici je Vse različice
   prva. Na strani Dokumentacija je zgoraj Privzeto s tabelo kontrol, ki ga krmili, pod njo Vse
-  različice (`DocsPage` v `.storybook/preview.jsx`; glej `component-library.md`).
+  različice (`DocsPage` v `.storybook/docs-page.jsx`; glej `component-library.md`).
 - iOS veje (`Platform.isIOS`): `IOS=1 bash tools/flutter-reference/setup.sh` naredi kopijo knjižnice in
   kataloga z vklopljenimi iOS vejami (`.flutter-ref/ios`); dvojček primerjaj s `platform:ios`. Ker je
   izbira platforme le pri Koledarju, `iosmaps.py` napiše iOS primere samo zanj.
