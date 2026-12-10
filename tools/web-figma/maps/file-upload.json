@@ -1,0 +1,161 @@
+{
+  "ref": ".web-ref/file-upload/ref.json",
+  "story": "gradniki-nalaganje-datoteke--default",
+  "root": ".ms-file-upload",
+  "css": [
+    "web/components/file-upload/file-upload.css"
+  ],
+  "nodes": {
+    "Upload icon": ".ms-file-upload__icon",
+    "Upload icon/Vector": {
+      "selector": ".ms-file-upload__icon",
+      "box": false
+    },
+    "Heading": ".ms-file-upload__heading",
+    "Message": ".ms-file-upload__message",
+    "Progress track": ".ms-file-upload__progress",
+    "Progress track/Progress 60%": ".ms-file-upload__bar"
+  },
+  "accept": [
+    {
+      "node": "(png)",
+      "prop": "pixels outside text",
+      "max": 11,
+      "reason": "11 px = the icon: Chromium (Edge 158) draws paths with 4 samples per pixel, so the round caps and the join of its 2.4 px stroke are antialiased in steps of 25 %; 7 px at 50 % coverage where Figma has 87-88 % (channel-sum difference 153-163) and 4 px on the caps of the base line (62-68, threshold 60); all inside the icon box"
+    }
+  ],
+  "cases": [
+    {
+      "name": "empty",
+      "variant": "State=Empty",
+      "args": "state:empty"
+    },
+    {
+      "name": "hover",
+      "variant": "State=Hover",
+      "args": "state:hover",
+      "standalone": [
+        "hover:.ms-file-upload"
+      ]
+    },
+    {
+      "name": "hover-real",
+      "variant": "State=Hover",
+      "args": "state:empty",
+      "steps": [
+        "hover:.ms-file-upload"
+      ],
+      "standalone": [
+        "hover:.ms-file-upload"
+      ]
+    },
+    {
+      "name": "uploading",
+      "variant": "State=Uploading",
+      "args": "state:uploading",
+      "accept": [
+        {
+          "node": "Progress track/Progress 60%",
+          "prop": "box w",
+          "max": 1,
+          "reason": "Figma draws the bar 307 px wide, which is 60 % of 512 (the content width without the 1 px stroke); 60 % of the track (510) is 306"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 55,
+          "reason": "55 px = 44 px at the end of the bar, which is 1 px (2 device px) longer in Figma (307 vs 306, see box w; with a bar of 307 px, case uploading-307, they are 0) + 11 px on the icon (its round caps, antialiased in steps of 25 %)"
+        }
+      ]
+    },
+    {
+      "name": "uploading-307",
+      "variant": "State=Uploading",
+      "args": "state:uploading;progress:60.2"
+    },
+    {
+      "name": "uploaded",
+      "variant": "State=Uploaded",
+      "args": "state:uploaded"
+    },
+    {
+      "name": "error",
+      "variant": "State=Error",
+      "args": "state:error",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 13,
+          "reason": "13 px = 11 px on the icon (its round caps, antialiased in steps of 25 %) + 2 px with a channel-sum difference of 61 (threshold 60) on the inner arc of the 2 px stroke at the two left corners: Figma 19 % coverage, its own mirrored pixels on the right 25 %, web 31 % on both sides"
+        }
+      ]
+    },
+    {
+      "name": "disabled",
+      "variant": "State=Disabled",
+      "args": "state:disabled"
+    },
+    {
+      "name": "all-empty",
+      "variant": "State=Empty",
+      "story": "gradniki-nalaganje-datoteke--variants",
+      "root": "[data-variant='State=Empty'] .ms-file-upload"
+    },
+    {
+      "name": "all-hover",
+      "variant": "State=Hover",
+      "story": "gradniki-nalaganje-datoteke--variants",
+      "root": "[data-variant='State=Hover'] .ms-file-upload",
+      "standalone": [
+        "hover:.ms-file-upload"
+      ]
+    },
+    {
+      "name": "all-uploading",
+      "variant": "State=Uploading",
+      "story": "gradniki-nalaganje-datoteke--variants",
+      "root": "[data-variant='State=Uploading'] .ms-file-upload",
+      "accept": [
+        {
+          "node": "Progress track/Progress 60%",
+          "prop": "box w",
+          "max": 1,
+          "reason": "Figma draws the bar 307 px wide, which is 60 % of 512 (the content width without the 1 px stroke); 60 % of the track (510) is 306"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 55,
+          "reason": "55 px = 44 px at the end of the bar, which is 1 px (2 device px) longer in Figma (307 vs 306, see box w; with a bar of 307 px, case uploading-307, they are 0) + 11 px on the icon (its round caps, antialiased in steps of 25 %)"
+        }
+      ]
+    },
+    {
+      "name": "all-uploaded",
+      "variant": "State=Uploaded",
+      "story": "gradniki-nalaganje-datoteke--variants",
+      "root": "[data-variant='State=Uploaded'] .ms-file-upload"
+    },
+    {
+      "name": "all-error",
+      "variant": "State=Error",
+      "story": "gradniki-nalaganje-datoteke--variants",
+      "root": "[data-variant='State=Error'] .ms-file-upload",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 13,
+          "reason": "13 px = 11 px on the icon (its round caps, antialiased in steps of 25 %) + 2 px with a channel-sum difference of 61 (threshold 60) on the inner arc of the 2 px stroke at the two left corners: Figma 19 % coverage, its own mirrored pixels on the right 25 %, web 31 % on both sides"
+        }
+      ]
+    },
+    {
+      "name": "all-disabled",
+      "variant": "State=Disabled",
+      "story": "gradniki-nalaganje-datoteke--variants",
+      "root": "[data-variant='State=Disabled'] .ms-file-upload"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+/*
+ * Nalaganje datoteke (file upload drop zone). Figma: "FINAL / Form / File upload" (3604:9158); every
+ * value here is on the checklist in FIGMA.md. Needs web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <label class="ms-file-upload ms-file-upload--empty">   (--empty | --uploading | --uploaded | --error | --disabled; + --dragover)
+ *   <input class="ms-file-upload__input" type="file" aria-labelledby="…" aria-describedby="…">
+ *   <span class="ms-file-upload__dashes" aria-hidden="true">
+ *     <span class="ms-file-upload__dash-arcs"></span>
+ *     <svg class="ms-file-upload__dash-lines ms-file-upload__dash-lines--x">
+ *       <line x2="100%" pathLength="532"/><line y1="100%" x2="100%" y2="100%" pathLength="532"/>
+ *     </svg>
+ *     <svg class="ms-file-upload__dash-lines ms-file-upload__dash-lines--y">
+ *       <line y2="100%" pathLength="126"/><line x1="100%" x2="100%" y2="100%" pathLength="126"/>
+ *     </svg>
+ *   </span>
+ *   <img class="ms-file-upload__icon" src="assets/icon-upload.svg" alt="" width="32" height="32">
+ *   <span class="ms-file-upload__text" aria-live="polite" aria-atomic="true">
+ *     <span class="ms-file-upload__heading" id="…">…</span>
+ *     <span class="ms-file-upload__message" id="…">…</span>
+ *   </span>
+ *   <span class="ms-file-upload__progress" role="progressbar" aria-label="…" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60">
+ *     <span class="ms-file-upload__bar" style="width: 60%"></span>
+ *   </span>
+ * </label>
+ *
+ * pathLength of a dashed line is 14 x the number of dash periods on that side:
+ * max(1, round((side - 24) / 14)). The component sets it (FileUpload.jsx); without it the dashes
+ * are 8 / 6 px, not fitted to the side.
+ */
+
+/* The zone fills its column (Figma: 560 in the component set, 672 / 342 in the form examples). Its
+   stroke is inside the box and takes part in the layout (Figma: content at 25, 25 with the 1 px
+   stroke, at 26, 26 with the 2 px one), which is what border-box with a real border does. */
+.ms-file-upload {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  border: 1px solid var(--ms-color-components-neutral-d9dde5);
+  border-radius: 12px;
+  background: var(--ms-color-surface-base);
+  cursor: pointer;
+}
+
+/* Empty: the 1 px stroke is dashed. It keeps its place in the layout; the dashes are drawn by
+   .ms-file-upload__dashes. */
+.ms-file-upload--empty {
+  border-color: transparent;
+}
+
+.ms-file-upload--uploaded {
+  border-color: var(--ms-color-status-success);
+}
+
+.ms-file-upload--error {
+  border-width: 2px;
+  border-color: var(--ms-color-components-red-c5221f);
+}
+
+.ms-file-upload--disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* Hover (Figma: State=Hover, a variant of the empty zone), and a file dragged over the zone in any
+   state: no stroke inside the box (the content moves to 24, 24 and the zone is 2 px lower), a 2 px
+   dashed stroke outside it. After the state rules: a dragged file shows this look in every state.
+   :hover only where the pointer can hover: on a touch screen it would stay after a tap. */
+.ms-file-upload--dragover {
+  border-width: 0;
+  background: var(--ms-color-components-neutral-f7f8fa);
+}
+
+@media (hover: hover) {
+  .ms-file-upload--empty:hover {
+    border-width: 0;
+    background: var(--ms-color-components-neutral-f7f8fa);
+  }
+}
+
+/* Keyboard focus is on the visually hidden input; the zone shows it. Figma has no focus variant:
+   a solid ring outside the place of the hover stroke (FIGMA.md, Predpostavke). */
+.ms-file-upload:has(.ms-file-upload__input:focus-visible) {
+  outline: 2px solid var(--ms-color-action-primary);
+  outline-offset: 2px;
+}
+
+/* Visually hidden, still focusable and announced. */
+.ms-file-upload__input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/*
+ * The dashed stroke. Figma does not run one 8 / 6 pattern around the outline: it dashes every
+ * straight side and every corner arc on its own, with the pattern scaled so that the piece holds a
+ * whole number of periods (round(length / 14), at least 1) and starts and ends with half a dash.
+ * Measured in the Figma PNGs (FIGMA.md): top side 536 px = 38 periods of 14.105 (dash 8.06), left
+ * side 123 px = 9 periods of 13.667 (dash 7.81), a corner arc = 1 period: 26.1 deg of dash,
+ * 37.8 deg of gap, 26.1 deg of dash.
+ *
+ * Here: the sides are SVG lines whose pathLength is 14 x the number of periods, so that "8 6" with
+ * an offset of 4 is that fitted pattern at any length; the arcs are a ring (border + border-radius,
+ * drawn as the solid strokes of the other states are) clipped to the two dash sectors of a corner.
+ */
+.ms-file-upload__dashes {
+  /* private: the stroke's weight, and how far its outer edge lies outside the zone's box */
+  --_stroke: 1px;
+  --_outset: 0px;
+  display: none;
+  position: absolute;
+  inset: -1px; /* the zone's border box: its padding box and the 1 px border */
+  color: var(--ms-color-components-neutral-d9dde5);
+  pointer-events: none;
+}
+
+.ms-file-upload--empty .ms-file-upload__dashes {
+  display: block;
+}
+
+.ms-file-upload--dragover .ms-file-upload__dashes {
+  --_stroke: 2px;
+  --_outset: 2px;
+  display: block;
+  inset: 0; /* no border in this state */
+  color: var(--ms-color-border-primary);
+}
+
+@media (hover: hover) {
+  .ms-file-upload--empty:hover .ms-file-upload__dashes {
+    --_stroke: 2px;
+    --_outset: 2px;
+    inset: 0;
+    color: var(--ms-color-border-primary);
+  }
+}
+
+/* Corner arcs: a ring whose outer edge is the stroke's outer edge, clipped to a polygon: the
+   rectangle between the four corner centres with two wedges at every centre. A wedge starts at the
+   end of a straight side (1 px over it, so that no seam shows between the arc and the line); its
+   far points are 20 px from the centre.
+   The wedge is 25.85 deg wide (20 x sin = 8.72, 20 x cos = 17.999). Figma's dash measures 26.04 to
+   26.12 deg (26.08 is 2 / 7 along a Bezier quarter circle). Chromium (Edge 158) antialiases a clip
+   edge with 4 samples per pixel and draws the sector about 0.2 deg wider than the polygon: with
+   25.8 to 25.9 deg no pixel differs from Figma's, with 26.08 deg 12 do. */
+.ms-file-upload__dash-arcs {
+  --_c: calc(12px + var(--_outset)); /* a corner centre from the near edges of the ring's box */
+  --_f: calc(100% - var(--_c)); /* and from the far ones */
+  position: absolute;
+  inset: calc(-1 * var(--_outset));
+  border: var(--_stroke) solid;
+  border-radius: var(--_c);
+  clip-path: polygon(
+    var(--_c) calc(var(--_c) + 1px),
+    calc(var(--_c) - 20px) calc(var(--_c) + 1px),
+    calc(var(--_c) - 17.999px) calc(var(--_c) - 8.72px),
+    var(--_c) var(--_c),
+    calc(var(--_c) - 8.72px) calc(var(--_c) - 17.999px),
+    calc(var(--_c) + 1px) calc(var(--_c) - 20px),
+    calc(var(--_c) + 1px) var(--_c),
+    calc(var(--_f) - 1px) var(--_c),
+    calc(var(--_f) - 1px) calc(var(--_c) - 20px),
+    calc(var(--_f) + 8.72px) calc(var(--_c) - 17.999px),
+    var(--_f) var(--_c),
+    calc(var(--_f) + 17.999px) calc(var(--_c) - 8.72px),
+    calc(var(--_f) + 20px) calc(var(--_c) + 1px),
+    var(--_f) calc(var(--_c) + 1px),
+    var(--_f) calc(var(--_f) - 1px),
+    calc(var(--_f) + 20px) calc(var(--_f) - 1px),
+    calc(var(--_f) + 17.999px) calc(var(--_f) + 8.72px),
+    var(--_f) var(--_f),
+    calc(var(--_f) + 8.72px) calc(var(--_f) + 17.999px),
+    calc(var(--_f) - 1px) calc(var(--_f) + 20px),
+    calc(var(--_f) - 1px) var(--_f),
+    calc(var(--_c) + 1px) var(--_f),
+    calc(var(--_c) + 1px) calc(var(--_f) + 20px),
+    calc(var(--_c) - 8.72px) calc(var(--_f) + 17.999px),
+    var(--_c) var(--_f),
+    calc(var(--_c) - 17.999px) calc(var(--_f) + 8.72px),
+    calc(var(--_c) - 20px) calc(var(--_f) - 1px),
+    var(--_c) calc(var(--_f) - 1px)
+  );
+}
+
+/* Straight sides: two SVGs as long as the sides between the corners (12 px from each end), a line
+   on each of their two edges. A line lies on the zone's outline and is moved to the middle of the
+   stroke: half the weight inwards, less the outset (0.5 px in, or 1 px out). */
+.ms-file-upload__dash-lines {
+  --_shift: calc(var(--_stroke) / 2 - var(--_outset));
+  position: absolute;
+  overflow: visible;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--_stroke);
+  stroke-dasharray: 8 6;
+  stroke-dashoffset: 4;
+}
+
+.ms-file-upload__dash-lines--x {
+  top: 0;
+  left: 12px;
+  width: calc(100% - 24px);
+  height: 100%;
+}
+
+.ms-file-upload__dash-lines--y {
+  top: 12px;
+  left: 0;
+  width: 100%;
+  height: calc(100% - 24px);
+}
+
+.ms-file-upload__dash-lines--x > :first-child {
+  transform: translateY(var(--_shift));
+}
+
+.ms-file-upload__dash-lines--x > :last-child {
+  transform: translateY(calc(-1 * var(--_shift)));
+}
+
+.ms-file-upload__dash-lines--y > :first-child {
+  transform: translateX(var(--_shift));
+}
+
+.ms-file-upload__dash-lines--y > :last-child {
+  transform: translateX(calc(-1 * var(--_shift)));
+}
+
+.ms-file-upload__icon {
+  display: block;
+  flex: none;
+  width: 32px;
+  height: 32px;
+}
+
+.ms-file-upload__text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ms-file-upload__heading {
+  font: var(--ms-type-label-16-auto-bold);
+  color: var(--ms-color-text-primary);
+}
+
+.ms-file-upload--uploaded .ms-file-upload__heading {
+  color: var(--ms-color-status-success);
+}
+
+.ms-file-upload--error .ms-file-upload__heading {
+  color: var(--ms-color-components-red-c5221f);
+}
+
+.ms-file-upload__message {
+  font: var(--ms-type-body-13-18-regular);
+  color: var(--ms-color-brand-gray-700);
+}
+
+.ms-file-upload__progress {
+  display: block;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--ms-color-components-neutral-f7f8fa);
+  overflow: hidden;
+}
+
+.ms-file-upload__bar {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--ms-color-action-primary);
+}
