@@ -1,0 +1,3845 @@
+{
+  "ref": ".web-ref/koracnik/stepper/ref.json",
+  "story": "gradniki-koračnik--default",
+  "root": ".ms-stepper",
+  "css": [
+    "web/components/stepper/stepper.css"
+  ],
+  "nodes": {},
+  "ignore": [],
+  "accept": [],
+  "cases": [
+    {
+      "name": "h-completed-1",
+      "variant": "Orientation=Horizontal, State=Completed, Active step=1",
+      "args": "state:completed;current:step1;orientation:auto;width:desktop",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/4 od 4 opravljenih": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "color",
+          "reason": "Figma: Completed ima nazive iz In progress / Active step 2 (zadnji #57585a, Upcoming); gradnik vse nazive zaključenega postopka nariše kot Complete (#000000, Regular 13 / 18), kot Vertical Completed. FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "line-height",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete ima Regular 13 / 18 (Figma tu Upcoming 13 / 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box y",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je pri y 103 (Figma tu Upcoming, 101). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box h",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je visok 18 (Figma tu Upcoming, 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete (13 / 18 pri y 103) ima črke 1,5 px niže kot Figmin Upcoming in je centriran pod oznako (2 px levo). FIGMA.md, Nedoslednosti 1, 2."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 225,
+          "reason": "Figma: naziva 2 in 3 sta iz In progress / Active step 2 (2 Bold s sredino pri 452,5, 3 pri x 784 namesto pod oznako); gradnik ju nariše kot Complete pod oznako: 225 pikslov v [411,5 … 413] in [797,5 … 804,5] × [107 … 116,5]. FIGMA.md, Nedoslednosti 1, 2."
+        }
+      ]
+    },
+    {
+      "name": "all-h-completed-1",
+      "variant": "Orientation=Horizontal, State=Completed, Active step=1",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Horizontal, State=Completed, Active step=1'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/4 od 4 opravljenih": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "color",
+          "reason": "Figma: Completed ima nazive iz In progress / Active step 2 (zadnji #57585a, Upcoming); gradnik vse nazive zaključenega postopka nariše kot Complete (#000000, Regular 13 / 18), kot Vertical Completed. FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "line-height",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete ima Regular 13 / 18 (Figma tu Upcoming 13 / 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box y",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je pri y 103 (Figma tu Upcoming, 101). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box h",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je visok 18 (Figma tu Upcoming, 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete (13 / 18 pri y 103) ima črke 1,5 px niže kot Figmin Upcoming in je centriran pod oznako (2 px levo). FIGMA.md, Nedoslednosti 1, 2."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 225,
+          "reason": "Figma: naziva 2 in 3 sta iz In progress / Active step 2 (2 Bold s sredino pri 452,5, 3 pri x 784 namesto pod oznako); gradnik ju nariše kot Complete pod oznako: 225 pikslov v [411,5 … 413] in [797,5 … 804,5] × [107 … 116,5]. FIGMA.md, Nedoslednosti 1, 2."
+        }
+      ]
+    },
+    {
+      "name": "h-completed-2",
+      "variant": "Orientation=Horizontal, State=Completed, Active step=2",
+      "args": "state:completed;current:step2;orientation:auto;width:desktop",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/4 od 4 opravljenih": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "color",
+          "reason": "Figma: Completed ima nazive iz In progress / Active step 2 (zadnji #57585a, Upcoming); gradnik vse nazive zaključenega postopka nariše kot Complete (#000000, Regular 13 / 18), kot Vertical Completed. FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "line-height",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete ima Regular 13 / 18 (Figma tu Upcoming 13 / 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box y",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je pri y 103 (Figma tu Upcoming, 101). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box h",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je visok 18 (Figma tu Upcoming, 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete (13 / 18 pri y 103) ima črke 1,5 px niže kot Figmin Upcoming in je centriran pod oznako (2 px levo). FIGMA.md, Nedoslednosti 1, 2."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 225,
+          "reason": "Figma: naziva 2 in 3 sta iz In progress / Active step 2 (2 Bold s sredino pri 452,5, 3 pri x 784 namesto pod oznako); gradnik ju nariše kot Complete pod oznako: 225 pikslov v [411,5 … 413] in [797,5 … 804,5] × [107 … 116,5]. FIGMA.md, Nedoslednosti 1, 2."
+        }
+      ]
+    },
+    {
+      "name": "all-h-completed-2",
+      "variant": "Orientation=Horizontal, State=Completed, Active step=2",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Horizontal, State=Completed, Active step=2'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/4 od 4 opravljenih": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "color",
+          "reason": "Figma: Completed ima nazive iz In progress / Active step 2 (zadnji #57585a, Upcoming); gradnik vse nazive zaključenega postopka nariše kot Complete (#000000, Regular 13 / 18), kot Vertical Completed. FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "line-height",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete ima Regular 13 / 18 (Figma tu Upcoming 13 / 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box y",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je pri y 103 (Figma tu Upcoming, 101). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box h",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je visok 18 (Figma tu Upcoming, 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete (13 / 18 pri y 103) ima črke 1,5 px niže kot Figmin Upcoming in je centriran pod oznako (2 px levo). FIGMA.md, Nedoslednosti 1, 2."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 225,
+          "reason": "Figma: naziva 2 in 3 sta iz In progress / Active step 2 (2 Bold s sredino pri 452,5, 3 pri x 784 namesto pod oznako); gradnik ju nariše kot Complete pod oznako: 225 pikslov v [411,5 … 413] in [797,5 … 804,5] × [107 … 116,5]. FIGMA.md, Nedoslednosti 1, 2."
+        }
+      ]
+    },
+    {
+      "name": "h-completed-3",
+      "variant": "Orientation=Horizontal, State=Completed, Active step=3",
+      "args": "state:completed;current:step3;orientation:auto;width:desktop",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/4 od 4 opravljenih": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "color",
+          "reason": "Figma: Completed ima nazive iz In progress / Active step 2 (zadnji #57585a, Upcoming); gradnik vse nazive zaključenega postopka nariše kot Complete (#000000, Regular 13 / 18), kot Vertical Completed. FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "line-height",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete ima Regular 13 / 18 (Figma tu Upcoming 13 / 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box y",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je pri y 103 (Figma tu Upcoming, 101). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box h",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je visok 18 (Figma tu Upcoming, 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete (13 / 18 pri y 103) ima črke 1,5 px niže kot Figmin Upcoming in je centriran pod oznako (2 px levo). FIGMA.md, Nedoslednosti 1, 2."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 225,
+          "reason": "Figma: naziva 2 in 3 sta iz In progress / Active step 2 (2 Bold s sredino pri 452,5, 3 pri x 784 namesto pod oznako); gradnik ju nariše kot Complete pod oznako: 225 pikslov v [411,5 … 413] in [797,5 … 804,5] × [107 … 116,5]. FIGMA.md, Nedoslednosti 1, 2."
+        }
+      ]
+    },
+    {
+      "name": "all-h-completed-3",
+      "variant": "Orientation=Horizontal, State=Completed, Active step=3",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Horizontal, State=Completed, Active step=3'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/4 od 4 opravljenih": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "color",
+          "reason": "Figma: Completed ima nazive iz In progress / Active step 2 (zadnji #57585a, Upcoming); gradnik vse nazive zaključenega postopka nariše kot Complete (#000000, Regular 13 / 18), kot Vertical Completed. FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "line-height",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete ima Regular 13 / 18 (Figma tu Upcoming 13 / 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box y",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je pri y 103 (Figma tu Upcoming, 101). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box h",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je visok 18 (Figma tu Upcoming, 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete (13 / 18 pri y 103) ima črke 1,5 px niže kot Figmin Upcoming in je centriran pod oznako (2 px levo). FIGMA.md, Nedoslednosti 1, 2."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 225,
+          "reason": "Figma: naziva 2 in 3 sta iz In progress / Active step 2 (2 Bold s sredino pri 452,5, 3 pri x 784 namesto pod oznako); gradnik ju nariše kot Complete pod oznako: 225 pikslov v [411,5 … 413] in [797,5 … 804,5] × [107 … 116,5]. FIGMA.md, Nedoslednosti 1, 2."
+        }
+      ]
+    },
+    {
+      "name": "h-completed-4",
+      "variant": "Orientation=Horizontal, State=Completed, Active step=4",
+      "args": "state:completed;current:step4;orientation:auto;width:desktop",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/4 od 4 opravljenih": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "color",
+          "reason": "Figma: Completed ima nazive iz In progress / Active step 2 (zadnji #57585a, Upcoming); gradnik vse nazive zaključenega postopka nariše kot Complete (#000000, Regular 13 / 18), kot Vertical Completed. FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "line-height",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete ima Regular 13 / 18 (Figma tu Upcoming 13 / 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box y",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je pri y 103 (Figma tu Upcoming, 101). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box h",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je visok 18 (Figma tu Upcoming, 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete (13 / 18 pri y 103) ima črke 1,5 px niže kot Figmin Upcoming in je centriran pod oznako (2 px levo). FIGMA.md, Nedoslednosti 1, 2."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 225,
+          "reason": "Figma: naziva 2 in 3 sta iz In progress / Active step 2 (2 Bold s sredino pri 452,5, 3 pri x 784 namesto pod oznako); gradnik ju nariše kot Complete pod oznako: 225 pikslov v [411,5 … 413] in [797,5 … 804,5] × [107 … 116,5]. FIGMA.md, Nedoslednosti 1, 2."
+        }
+      ]
+    },
+    {
+      "name": "all-h-completed-4",
+      "variant": "Orientation=Horizontal, State=Completed, Active step=4",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Horizontal, State=Completed, Active step=4'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/4 od 4 opravljenih": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "color",
+          "reason": "Figma: Completed ima nazive iz In progress / Active step 2 (zadnji #57585a, Upcoming); gradnik vse nazive zaključenega postopka nariše kot Complete (#000000, Regular 13 / 18), kot Vertical Completed. FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "line-height",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete ima Regular 13 / 18 (Figma tu Upcoming 13 / 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box y",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je pri y 103 (Figma tu Upcoming, 101). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box h",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete je visok 18 (Figma tu Upcoming, 20). FIGMA.md, Nedoslednosti 1."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink",
+          "max": 2,
+          "reason": "Kot barva: naziv Complete (13 / 18 pri y 103) ima črke 1,5 px niže kot Figmin Upcoming in je centriran pod oznako (2 px levo). FIGMA.md, Nedoslednosti 1, 2."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 225,
+          "reason": "Figma: naziva 2 in 3 sta iz In progress / Active step 2 (2 Bold s sredino pri 452,5, 3 pri x 784 namesto pod oznako); gradnik ju nariše kot Complete pod oznako: 225 pikslov v [411,5 … 413] in [797,5 … 804,5] × [107 … 116,5]. FIGMA.md, Nedoslednosti 1, 2."
+        }
+      ]
+    },
+    {
+      "name": "h-error-1",
+      "variant": "Orientation=Horizontal, State=Error, Active step=1",
+      "args": "state:error;current:step1;orientation:auto;width:desktop",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 1. koraku": ".ms-stepper__title",
+        "Progress summary/Potrebna je dopolnitev": ".ms-stepper__summary--horizontal",
+        "Frame 3": ".ms-stepper__list",
+        "Frame 3/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 3/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 3/Frame 1/Marker / Error": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Error/!": ".ms-stepper__step:nth-child(1) .ms-stepper__number",
+        "Frame 3/Frame 1/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 3/Frame 1/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        }
+      ]
+    },
+    {
+      "name": "all-h-error-1",
+      "variant": "Orientation=Horizontal, State=Error, Active step=1",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Horizontal, State=Error, Active step=1'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 1. koraku": ".ms-stepper__title",
+        "Progress summary/Potrebna je dopolnitev": ".ms-stepper__summary--horizontal",
+        "Frame 3": ".ms-stepper__list",
+        "Frame 3/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 3/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 3/Frame 1/Marker / Error": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Error/!": ".ms-stepper__step:nth-child(1) .ms-stepper__number",
+        "Frame 3/Frame 1/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 3/Frame 1/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        }
+      ]
+    },
+    {
+      "name": "h-error-2",
+      "variant": "Orientation=Horizontal, State=Error, Active step=2",
+      "args": "state:error;current:step2;orientation:auto;width:desktop",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 2. koraku": ".ms-stepper__title",
+        "Progress summary/Potrebna je dopolnitev": ".ms-stepper__summary--horizontal",
+        "Frame 3": ".ms-stepper__list",
+        "Frame 3/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 3/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 3/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 3/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__connector",
+        "Frame 3/Frame 1/Marker / Error": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Error/!": ".ms-stepper__step:nth-child(2) .ms-stepper__number",
+        "Frame 3/Frame 1/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 3/Frame 1/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        }
+      ]
+    },
+    {
+      "name": "all-h-error-2",
+      "variant": "Orientation=Horizontal, State=Error, Active step=2",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Horizontal, State=Error, Active step=2'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 2. koraku": ".ms-stepper__title",
+        "Progress summary/Potrebna je dopolnitev": ".ms-stepper__summary--horizontal",
+        "Frame 3": ".ms-stepper__list",
+        "Frame 3/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 3/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 3/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 3/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__connector",
+        "Frame 3/Frame 1/Marker / Error": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Error/!": ".ms-stepper__step:nth-child(2) .ms-stepper__number",
+        "Frame 3/Frame 1/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 3/Frame 1/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        }
+      ]
+    },
+    {
+      "name": "h-error-3",
+      "variant": "Orientation=Horizontal, State=Error, Active step=3",
+      "args": "state:error;current:step3;orientation:auto;width:desktop",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 3. koraku": ".ms-stepper__title",
+        "Progress summary/Potrebna je dopolnitev": ".ms-stepper__summary--horizontal",
+        "Frame 3": ".ms-stepper__list",
+        "Frame 3/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 3/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 3/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 3/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__connector",
+        "Frame 3/Frame 1/Marker / Error": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Error/!": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Frame 3/Frame 1/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 3/Frame 1/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        }
+      ]
+    },
+    {
+      "name": "all-h-error-3",
+      "variant": "Orientation=Horizontal, State=Error, Active step=3",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Horizontal, State=Error, Active step=3'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 3. koraku": ".ms-stepper__title",
+        "Progress summary/Potrebna je dopolnitev": ".ms-stepper__summary--horizontal",
+        "Frame 3": ".ms-stepper__list",
+        "Frame 3/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 3/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 3/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 3/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__connector",
+        "Frame 3/Frame 1/Marker / Error": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Error/!": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Frame 3/Frame 1/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 3/Frame 1/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        }
+      ]
+    },
+    {
+      "name": "h-error-4",
+      "variant": "Orientation=Horizontal, State=Error, Active step=4",
+      "args": "state:error;current:step4;orientation:auto;width:desktop",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 4. koraku": ".ms-stepper__title",
+        "Progress summary/Potrebna je dopolnitev": ".ms-stepper__summary--horizontal",
+        "Frame 3": ".ms-stepper__list",
+        "Frame 3/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 3/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 3/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 3/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 3/Frame 1/Marker / Error": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Error/!": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        }
+      ]
+    },
+    {
+      "name": "all-h-error-4",
+      "variant": "Orientation=Horizontal, State=Error, Active step=4",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Horizontal, State=Error, Active step=4'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 4. koraku": ".ms-stepper__title",
+        "Progress summary/Potrebna je dopolnitev": ".ms-stepper__summary--horizontal",
+        "Frame 3": ".ms-stepper__list",
+        "Frame 3/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 3/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 3/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 3/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 3/Frame 1/Marker / Error": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 3/Frame 1/Marker / Error/!": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 3/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        }
+      ]
+    },
+    {
+      "name": "h-progress-1",
+      "variant": "Orientation=Horizontal, State=In progress, Active step=1",
+      "args": "state:progress;current:step1;orientation:auto;width:desktop",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 1 od 4": ".ms-stepper__title",
+        "Progress summary/25 % postopka": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Current": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Current/2": ".ms-stepper__step:nth-child(1) .ms-stepper__number",
+        "Frame 2/Frame 1/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 2/Frame 1/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 103,
+          "reason": "Figma: drugi naziv ima sredino pri 452,5, oznaka pri 446; gradnik ga centrira pod oznako (6,5 px levo): 77–103 pikslov v [409,5 … 414,5] × [103,5 … 113]. FIGMA.md, Nedoslednosti 2."
+        }
+      ]
+    },
+    {
+      "name": "all-h-progress-1",
+      "variant": "Orientation=Horizontal, State=In progress, Active step=1",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Horizontal, State=In progress, Active step=1'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 1 od 4": ".ms-stepper__title",
+        "Progress summary/25 % postopka": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Current": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Current/2": ".ms-stepper__step:nth-child(1) .ms-stepper__number",
+        "Frame 2/Frame 1/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 2/Frame 1/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 103,
+          "reason": "Figma: drugi naziv ima sredino pri 452,5, oznaka pri 446; gradnik ga centrira pod oznako (6,5 px levo): 77–103 pikslov v [409,5 … 414,5] × [103,5 … 113]. FIGMA.md, Nedoslednosti 2."
+        }
+      ]
+    },
+    {
+      "name": "h-progress-2",
+      "variant": "Orientation=Horizontal, State=In progress, Active step=2",
+      "args": "state:progress;current:step2;orientation:auto;width:desktop",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 2 od 4": ".ms-stepper__title",
+        "Progress summary/50 % postopka": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__connector",
+        "Frame 2/Frame 1/Marker / Current": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Current/2": ".ms-stepper__step:nth-child(2) .ms-stepper__number",
+        "Frame 2/Frame 1/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 2/Frame 1/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 103,
+          "reason": "Figma: drugi naziv ima sredino pri 452,5, oznaka pri 446; gradnik ga centrira pod oznako (6,5 px levo): 77–103 pikslov v [409,5 … 414,5] × [103,5 … 113]. FIGMA.md, Nedoslednosti 2."
+        }
+      ]
+    },
+    {
+      "name": "all-h-progress-2",
+      "variant": "Orientation=Horizontal, State=In progress, Active step=2",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Horizontal, State=In progress, Active step=2'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 2 od 4": ".ms-stepper__title",
+        "Progress summary/50 % postopka": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__connector",
+        "Frame 2/Frame 1/Marker / Current": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Current/2": ".ms-stepper__step:nth-child(2) .ms-stepper__number",
+        "Frame 2/Frame 1/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 2/Frame 1/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 103,
+          "reason": "Figma: drugi naziv ima sredino pri 452,5, oznaka pri 446; gradnik ga centrira pod oznako (6,5 px levo): 77–103 pikslov v [409,5 … 414,5] × [103,5 … 113]. FIGMA.md, Nedoslednosti 2."
+        }
+      ]
+    },
+    {
+      "name": "h-progress-3",
+      "variant": "Orientation=Horizontal, State=In progress, Active step=3",
+      "args": "state:progress;current:step3;orientation:auto;width:desktop",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 3 od 4": ".ms-stepper__title",
+        "Progress summary/75 % postopka": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__connector",
+        "Frame 2/Frame 1/Marker / Current": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Current/2": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Frame 2/Frame 1/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 2/Frame 1/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 103,
+          "reason": "Figma: drugi naziv ima sredino pri 452,5, oznaka pri 446; gradnik ga centrira pod oznako (6,5 px levo): 77–103 pikslov v [409,5 … 414,5] × [103,5 … 113]. FIGMA.md, Nedoslednosti 2."
+        }
+      ]
+    },
+    {
+      "name": "all-h-progress-3",
+      "variant": "Orientation=Horizontal, State=In progress, Active step=3",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Horizontal, State=In progress, Active step=3'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 3 od 4": ".ms-stepper__title",
+        "Progress summary/75 % postopka": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__connector",
+        "Frame 2/Frame 1/Marker / Current": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Current/2": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Frame 2/Frame 1/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 2/Frame 1/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 103,
+          "reason": "Figma: drugi naziv ima sredino pri 452,5, oznaka pri 446; gradnik ga centrira pod oznako (6,5 px levo): 77–103 pikslov v [409,5 … 414,5] × [103,5 … 113]. FIGMA.md, Nedoslednosti 2."
+        }
+      ]
+    },
+    {
+      "name": "h-progress-4",
+      "variant": "Orientation=Horizontal, State=In progress, Active step=4",
+      "args": "state:progress;current:step4;orientation:auto;width:desktop",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 4 od 4": ".ms-stepper__title",
+        "Progress summary/100 % postopka": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 2/Frame 1/Marker / Current": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Current/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 103,
+          "reason": "Figma: drugi naziv ima sredino pri 452,5, oznaka pri 446; gradnik ga centrira pod oznako (6,5 px levo): 77–103 pikslov v [409,5 … 414,5] × [103,5 … 113]. FIGMA.md, Nedoslednosti 2."
+        }
+      ]
+    },
+    {
+      "name": "all-h-progress-4",
+      "variant": "Orientation=Horizontal, State=In progress, Active step=4",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Horizontal, State=In progress, Active step=4'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 4 od 4": ".ms-stepper__title",
+        "Progress summary/100 % postopka": ".ms-stepper__summary--horizontal",
+        "Frame 2": ".ms-stepper__list",
+        "Frame 2/Naziv koraka": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Frame 2/Frame 1": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Frame 2/Frame 1/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Complete/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Frame 2/Frame 1/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Frame 2/Frame 1/Marker / Current": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Frame 2/Frame 1/Marker / Current/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number"
+      },
+      "accept": [
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "box x",
+          "max": 2,
+          "reason": "Figma: zadnji naziv ima sredino pri 1220, njegova oznaka pri 1218; gradnik naziv centrira pod oznako (izmerjeno 1,5–1,73 px levo). FIGMA.md, Nedoslednosti 2."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink left",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 1,5–2 px)."
+        },
+        {
+          "node": "Frame 2/Naziv koraka",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Kot box x: zadnji naziv je centriran pod oznako (1218), v Figmi pri 1220 (izmerjeno 2 px)."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 103,
+          "reason": "Figma: drugi naziv ima sredino pri 452,5, oznaka pri 446; gradnik ga centrira pod oznako (6,5 px levo): 77–103 pikslov v [409,5 … 414,5] × [103,5 … 113]. FIGMA.md, Nedoslednosti 2."
+        }
+      ]
+    },
+    {
+      "name": "v-completed-1",
+      "variant": "Orientation=Vertical, State=Completed, Active step=1",
+      "args": "state:completed;current:step1;orientation:auto;width:mobile",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/Vsi koraki so opravljeni.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 3 / Complete/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Complete/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 4 / Complete/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Complete/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 4,
+          "reason": "oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px): 4 piksli pri 4 oznakah."
+        }
+      ]
+    },
+    {
+      "name": "all-v-completed-1",
+      "variant": "Orientation=Vertical, State=Completed, Active step=1",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Vertical, State=Completed, Active step=1'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/Vsi koraki so opravljeni.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 3 / Complete/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Complete/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 4 / Complete/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Complete/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 4,
+          "reason": "oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px): 4 piksli pri 4 oznakah."
+        }
+      ]
+    },
+    {
+      "name": "v-completed-2",
+      "variant": "Orientation=Vertical, State=Completed, Active step=2",
+      "args": "state:completed;current:step2;orientation:auto;width:mobile",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/Vsi koraki so opravljeni.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 3 / Complete/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Complete/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 4 / Complete/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Complete/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 4,
+          "reason": "oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px): 4 piksli pri 4 oznakah."
+        }
+      ]
+    },
+    {
+      "name": "all-v-completed-2",
+      "variant": "Orientation=Vertical, State=Completed, Active step=2",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Vertical, State=Completed, Active step=2'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/Vsi koraki so opravljeni.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 3 / Complete/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Complete/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 4 / Complete/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Complete/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 4,
+          "reason": "oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px): 4 piksli pri 4 oznakah."
+        }
+      ]
+    },
+    {
+      "name": "v-completed-3",
+      "variant": "Orientation=Vertical, State=Completed, Active step=3",
+      "args": "state:completed;current:step3;orientation:auto;width:mobile",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/Vsi koraki so opravljeni.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 3 / Complete/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Complete/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 4 / Complete/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Complete/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 4,
+          "reason": "oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px): 4 piksli pri 4 oznakah."
+        }
+      ]
+    },
+    {
+      "name": "all-v-completed-3",
+      "variant": "Orientation=Vertical, State=Completed, Active step=3",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Vertical, State=Completed, Active step=3'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/Vsi koraki so opravljeni.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 3 / Complete/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Complete/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 4 / Complete/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Complete/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 4,
+          "reason": "oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px): 4 piksli pri 4 oznakah."
+        }
+      ]
+    },
+    {
+      "name": "v-completed-4",
+      "variant": "Orientation=Vertical, State=Completed, Active step=4",
+      "args": "state:completed;current:step4;orientation:auto;width:mobile",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/Vsi koraki so opravljeni.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 3 / Complete/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Complete/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 4 / Complete/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Complete/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 4,
+          "reason": "oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px): 4 piksli pri 4 oznakah."
+        }
+      ]
+    },
+    {
+      "name": "all-v-completed-4",
+      "variant": "Orientation=Vertical, State=Completed, Active step=4",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Vertical, State=Completed, Active step=4'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Postopek zaključen": ".ms-stepper__title",
+        "Progress summary/Vsi koraki so opravljeni.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 3 / Complete/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Complete/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 4 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(4) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 4 / Complete/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Complete/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 4,
+          "reason": "oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px): 4 piksli pri 4 oznakah."
+        }
+      ]
+    },
+    {
+      "name": "v-error-1",
+      "variant": "Orientation=Vertical, State=Error, Active step=1",
+      "args": "state:error;current:step1;orientation:auto;width:mobile",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 1. koraku": ".ms-stepper__title",
+        "Progress summary/Odpravite napako in nadaljujte.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Error": ".ms-stepper__step:nth-child(1)",
+        "Steps list/Step 1 / Error/Marker / Error": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Error/Marker / Error/!": ".ms-stepper__step:nth-child(1) .ms-stepper__number",
+        "Steps list/Step 1 / Error/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Error/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Step 1 / Error/Step label/Potrebna je dopolnitev": ".ms-stepper__step:nth-child(1) .ms-stepper__description",
+        "Steps list/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(2) .ms-stepper__number",
+        "Steps list/Step 2 / Upcoming/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Upcoming/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Steps list/Step 3 / Upcoming/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Upcoming/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Upcoming/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Upcoming/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Upcoming",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 179,
+          "reason": "Povezave so v Figmi ročno premaknjene do 3 px (129 / 199, 193,23 / 262,77, 130,89 / 257,15): 76–176 pikslov v x 42,5 … 45; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    },
+    {
+      "name": "all-v-error-1",
+      "variant": "Orientation=Vertical, State=Error, Active step=1",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Vertical, State=Error, Active step=1'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 1. koraku": ".ms-stepper__title",
+        "Progress summary/Odpravite napako in nadaljujte.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Error": ".ms-stepper__step:nth-child(1)",
+        "Steps list/Step 1 / Error/Marker / Error": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Error/Marker / Error/!": ".ms-stepper__step:nth-child(1) .ms-stepper__number",
+        "Steps list/Step 1 / Error/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Error/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Step 1 / Error/Step label/Potrebna je dopolnitev": ".ms-stepper__step:nth-child(1) .ms-stepper__description",
+        "Steps list/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(2) .ms-stepper__number",
+        "Steps list/Step 2 / Upcoming/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Upcoming/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Steps list/Step 3 / Upcoming/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Upcoming/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Upcoming/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Upcoming/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Upcoming",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 179,
+          "reason": "Povezave so v Figmi ročno premaknjene do 3 px (129 / 199, 193,23 / 262,77, 130,89 / 257,15): 76–176 pikslov v x 42,5 … 45; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    },
+    {
+      "name": "v-error-2",
+      "variant": "Orientation=Vertical, State=Error, Active step=2",
+      "args": "state:error;current:step2;orientation:auto;width:mobile",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 2. koraku": ".ms-stepper__title",
+        "Progress summary/Odpravite napako in nadaljujte.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__connector",
+        "Steps list/Step 2 / Current": ".ms-stepper__step:nth-child(2)",
+        "Steps list/Step 2 / Current/Marker / Error": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Current/Marker / Error/!": ".ms-stepper__step:nth-child(2) .ms-stepper__number",
+        "Steps list/Step 2 / Current/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Current/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 2 / Current/Step label/Potrebna je dopolnitev": ".ms-stepper__step:nth-child(2) .ms-stepper__description",
+        "Steps list/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 3 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Steps list/Step 3 / Upcoming/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Upcoming/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Upcoming/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Upcoming/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Upcoming",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 179,
+          "reason": "Povezave so v Figmi ročno premaknjene do 3 px (129 / 199, 193,23 / 262,77, 130,89 / 257,15): 76–176 pikslov v x 42,5 … 45; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    },
+    {
+      "name": "all-v-error-2",
+      "variant": "Orientation=Vertical, State=Error, Active step=2",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Vertical, State=Error, Active step=2'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 2. koraku": ".ms-stepper__title",
+        "Progress summary/Odpravite napako in nadaljujte.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__connector",
+        "Steps list/Step 2 / Current": ".ms-stepper__step:nth-child(2)",
+        "Steps list/Step 2 / Current/Marker / Error": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Current/Marker / Error/!": ".ms-stepper__step:nth-child(2) .ms-stepper__number",
+        "Steps list/Step 2 / Current/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Current/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 2 / Current/Step label/Potrebna je dopolnitev": ".ms-stepper__step:nth-child(2) .ms-stepper__description",
+        "Steps list/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 3 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Steps list/Step 3 / Upcoming/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Upcoming/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Upcoming/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Upcoming/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Upcoming",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 179,
+          "reason": "Povezave so v Figmi ročno premaknjene do 3 px (129 / 199, 193,23 / 262,77, 130,89 / 257,15): 76–176 pikslov v x 42,5 … 45; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    },
+    {
+      "name": "v-error-3",
+      "variant": "Orientation=Vertical, State=Error, Active step=3",
+      "args": "state:error;current:step3;orientation:auto;width:mobile",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 3. koraku": ".ms-stepper__title",
+        "Progress summary/Odpravite napako in nadaljujte.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Error": ".ms-stepper__step:nth-child(3)",
+        "Steps list/Step 3 / Error/Marker / Error": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Error/Marker / Error/!": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Steps list/Step 3 / Error/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Error/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 3 / Error/Step label/Potrebna je dopolnitev": ".ms-stepper__step:nth-child(3) .ms-stepper__description",
+        "Steps list/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 4 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Upcoming/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Upcoming/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Upcoming",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 179,
+          "reason": "Povezave so v Figmi ročno premaknjene do 3 px (129 / 199, 193,23 / 262,77, 130,89 / 257,15): 76–176 pikslov v x 42,5 … 45; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    },
+    {
+      "name": "all-v-error-3",
+      "variant": "Orientation=Vertical, State=Error, Active step=3",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Vertical, State=Error, Active step=3'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 3. koraku": ".ms-stepper__title",
+        "Progress summary/Odpravite napako in nadaljujte.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Error": ".ms-stepper__step:nth-child(3)",
+        "Steps list/Step 3 / Error/Marker / Error": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Error/Marker / Error/!": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Steps list/Step 3 / Error/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Error/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 3 / Error/Step label/Potrebna je dopolnitev": ".ms-stepper__step:nth-child(3) .ms-stepper__description",
+        "Steps list/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 4 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Upcoming/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Upcoming/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Upcoming",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 179,
+          "reason": "Povezave so v Figmi ročno premaknjene do 3 px (129 / 199, 193,23 / 262,77, 130,89 / 257,15): 76–176 pikslov v x 42,5 … 45; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    },
+    {
+      "name": "v-error-4",
+      "variant": "Orientation=Vertical, State=Error, Active step=4",
+      "args": "state:error;current:step4;orientation:auto;width:mobile",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 4. koraku": ".ms-stepper__title",
+        "Progress summary/Odpravite napako in nadaljujte.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 3 / Complete/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Complete/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Error": ".ms-stepper__step:nth-child(4)",
+        "Steps list/Step 4 / Error/Marker / Error": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Error/Marker / Error/!": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Error/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Error/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Steps list/Step 4 / Error/Step label/Potrebna je dopolnitev": ".ms-stepper__step:nth-child(4) .ms-stepper__description"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Upcoming",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 179,
+          "reason": "Povezave so v Figmi ročno premaknjene do 3 px (129 / 199, 193,23 / 262,77, 130,89 / 257,15): 76–176 pikslov v x 42,5 … 45; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    },
+    {
+      "name": "all-v-error-4",
+      "variant": "Orientation=Vertical, State=Error, Active step=4",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Vertical, State=Error, Active step=4'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Napaka v 4. koraku": ".ms-stepper__title",
+        "Progress summary/Odpravite napako in nadaljujte.": ".ms-stepper__summary--vertical",
+        "Steps list": ".ms-stepper__list",
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 3 / Complete/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Complete/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Error": ".ms-stepper__step:nth-child(4)",
+        "Steps list/Step 4 / Error/Marker / Error": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Error/Marker / Error/!": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Error/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Error/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Steps list/Step 4 / Error/Step label/Potrebna je dopolnitev": ".ms-stepper__step:nth-child(4) .ms-stepper__description"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Upcoming",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 179,
+          "reason": "Povezave so v Figmi ročno premaknjene do 3 px (129 / 199, 193,23 / 262,77, 130,89 / 257,15): 76–176 pikslov v x 42,5 … 45; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    },
+    {
+      "name": "v-progress-1",
+      "variant": "Orientation=Vertical, State=In progress, Active step=1",
+      "args": "state:progress;current:step1;orientation:auto;width:mobile",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 1 od 4": ".ms-stepper__title",
+        "Progress summary/Naslednji korak: Podatki vlagatelja": ".ms-stepper__summary--vertical",
+        "Steps list": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Steps list/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Frame 4": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Steps list/Frame 4/Step 1 / Current": ".ms-stepper__step:nth-child(1)",
+        "Steps list/Frame 4/Step 1 / Current/Marker / Current": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Frame 4/Step 1 / Current/Marker / Current/2": ".ms-stepper__step:nth-child(1) .ms-stepper__number",
+        "Steps list/Frame 4/Step 1 / Current/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Frame 4/Step 1 / Current/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Frame 4/Step 1 / Current/Step label/Trenutni korak": ".ms-stepper__step:nth-child(1) .ms-stepper__description",
+        "Steps list/Frame 4/Step 2 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Frame 4/Step 2 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Frame 4/Step 2 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(2) .ms-stepper__number",
+        "Steps list/Frame 4/Step 2 / Upcoming/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Frame 4/Step 2 / Upcoming/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Frame 4/Step 3 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Frame 4/Step 3 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Frame 4/Step 3 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Steps list/Frame 4/Step 3 / Upcoming/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Frame 4/Step 3 / Upcoming/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Frame 4/Step 4 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Frame 4/Step 4 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Frame 4/Step 4 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Frame 4/Step 4 / Upcoming/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Frame 4/Step 4 / Upcoming/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 107,
+          "reason": "Povezavi 1 in 2 sta v Figmi 3 px višje / niže (y 129 / 199, gradnik 132 / 196): 96–104 pikslov v x 35 … 37; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    },
+    {
+      "name": "all-v-progress-1",
+      "variant": "Orientation=Vertical, State=In progress, Active step=1",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Vertical, State=In progress, Active step=1'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 1 od 4": ".ms-stepper__title",
+        "Progress summary/Naslednji korak: Podatki vlagatelja": ".ms-stepper__summary--vertical",
+        "Steps list": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Steps list/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Frame 4": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Steps list/Frame 4/Step 1 / Current": ".ms-stepper__step:nth-child(1)",
+        "Steps list/Frame 4/Step 1 / Current/Marker / Current": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Frame 4/Step 1 / Current/Marker / Current/2": ".ms-stepper__step:nth-child(1) .ms-stepper__number",
+        "Steps list/Frame 4/Step 1 / Current/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Frame 4/Step 1 / Current/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Frame 4/Step 1 / Current/Step label/Trenutni korak": ".ms-stepper__step:nth-child(1) .ms-stepper__description",
+        "Steps list/Frame 4/Step 2 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Frame 4/Step 2 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Frame 4/Step 2 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(2) .ms-stepper__number",
+        "Steps list/Frame 4/Step 2 / Upcoming/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Frame 4/Step 2 / Upcoming/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Frame 4/Step 3 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Frame 4/Step 3 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Frame 4/Step 3 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Steps list/Frame 4/Step 3 / Upcoming/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Frame 4/Step 3 / Upcoming/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Frame 4/Step 4 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Frame 4/Step 4 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Frame 4/Step 4 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Frame 4/Step 4 / Upcoming/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Frame 4/Step 4 / Upcoming/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 107,
+          "reason": "Povezavi 1 in 2 sta v Figmi 3 px višje / niže (y 129 / 199, gradnik 132 / 196): 96–104 pikslov v x 35 … 37; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    },
+    {
+      "name": "v-progress-2",
+      "variant": "Orientation=Vertical, State=In progress, Active step=2",
+      "args": "state:progress;current:step2;orientation:auto;width:mobile",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 2 od 4": ".ms-stepper__title",
+        "Progress summary/Naslednji korak: Priloge": ".ms-stepper__summary--vertical",
+        "Steps list": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__connector",
+        "Steps list/Step 2 / Current": ".ms-stepper__step:nth-child(2)",
+        "Steps list/Step 2 / Current/Marker / Current": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Current/Marker / Current/2": ".ms-stepper__step:nth-child(2) .ms-stepper__number",
+        "Steps list/Step 2 / Current/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Current/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 2 / Current/Step label/Trenutni korak": ".ms-stepper__step:nth-child(2) .ms-stepper__description",
+        "Steps list/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 3 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Steps list/Step 3 / Upcoming/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Upcoming/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Upcoming/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Upcoming/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 107,
+          "reason": "Povezavi 1 in 2 sta v Figmi 3 px višje / niže (y 129 / 199, gradnik 132 / 196): 96–104 pikslov v x 35 … 37; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    },
+    {
+      "name": "all-v-progress-2",
+      "variant": "Orientation=Vertical, State=In progress, Active step=2",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Vertical, State=In progress, Active step=2'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 2 od 4": ".ms-stepper__title",
+        "Progress summary/Naslednji korak: Priloge": ".ms-stepper__summary--vertical",
+        "Steps list": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__connector",
+        "Steps list/Step 2 / Current": ".ms-stepper__step:nth-child(2)",
+        "Steps list/Step 2 / Current/Marker / Current": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Current/Marker / Current/2": ".ms-stepper__step:nth-child(2) .ms-stepper__number",
+        "Steps list/Step 2 / Current/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Current/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 2 / Current/Step label/Trenutni korak": ".ms-stepper__step:nth-child(2) .ms-stepper__description",
+        "Steps list/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 3 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Steps list/Step 3 / Upcoming/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Upcoming/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Upcoming/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Upcoming/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 107,
+          "reason": "Povezavi 1 in 2 sta v Figmi 3 px višje / niže (y 129 / 199, gradnik 132 / 196): 96–104 pikslov v x 35 … 37; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    },
+    {
+      "name": "v-progress-3",
+      "variant": "Orientation=Vertical, State=In progress, Active step=3",
+      "args": "state:progress;current:step3;orientation:auto;width:mobile",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 3 od 4": ".ms-stepper__title",
+        "Progress summary/Naslednji korak: Pregled in oddaja": ".ms-stepper__summary--vertical",
+        "Steps list": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Current": ".ms-stepper__step:nth-child(3)",
+        "Steps list/Step 3 / Current/Marker / Current": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Current/Marker / Current/2": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Steps list/Step 3 / Current/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Current/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 3 / Current/Step label/Trenutni korak": ".ms-stepper__step:nth-child(3) .ms-stepper__description",
+        "Steps list/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 4 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Upcoming/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Upcoming/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 107,
+          "reason": "Povezavi 1 in 2 sta v Figmi 3 px višje / niže (y 129 / 199, gradnik 132 / 196): 96–104 pikslov v x 35 … 37; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        },
+        {
+          "node": "Progress summary",
+          "prop": "box w",
+          "max": 1.1,
+          "reason": "Figma meri »Naslednji korak: Pregled in oddaja« nekaj stotink nad 190 px (okvir 191), brskalnik 189,94; desni rob črnila je enak (0 px)."
+        },
+        {
+          "node": "Progress summary/Naslednji korak: Pregled in oddaja",
+          "prop": "box w",
+          "max": 1.1,
+          "reason": "Figma meri besedilo nekaj stotink nad 190 px (okvir 191), brskalnik 189,94; desni rob črnila je enak (0 px)."
+        }
+      ]
+    },
+    {
+      "name": "all-v-progress-3",
+      "variant": "Orientation=Vertical, State=In progress, Active step=3",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Vertical, State=In progress, Active step=3'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 3 od 4": ".ms-stepper__title",
+        "Progress summary/Naslednji korak: Pregled in oddaja": ".ms-stepper__summary--vertical",
+        "Steps list": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Current": ".ms-stepper__step:nth-child(3)",
+        "Steps list/Step 3 / Current/Marker / Current": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Current/Marker / Current/2": ".ms-stepper__step:nth-child(3) .ms-stepper__number",
+        "Steps list/Step 3 / Current/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Current/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 3 / Current/Step label/Trenutni korak": ".ms-stepper__step:nth-child(3) .ms-stepper__description",
+        "Steps list/Connector / Upcoming": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 4 / Upcoming": {
+          "selector": ".ms-stepper__step:nth-child(4)",
+          "box": false
+        },
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Upcoming/Marker / Upcoming/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Upcoming/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Upcoming/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 107,
+          "reason": "Povezavi 1 in 2 sta v Figmi 3 px višje / niže (y 129 / 199, gradnik 132 / 196): 96–104 pikslov v x 35 … 37; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        },
+        {
+          "node": "Progress summary",
+          "prop": "box w",
+          "max": 1.1,
+          "reason": "Figma meri »Naslednji korak: Pregled in oddaja« nekaj stotink nad 190 px (okvir 191), brskalnik 189,94; desni rob črnila je enak (0 px)."
+        },
+        {
+          "node": "Progress summary/Naslednji korak: Pregled in oddaja",
+          "prop": "box w",
+          "max": 1.1,
+          "reason": "Figma meri besedilo nekaj stotink nad 190 px (okvir 191), brskalnik 189,94; desni rob črnila je enak (0 px)."
+        }
+      ]
+    },
+    {
+      "name": "v-progress-4",
+      "variant": "Orientation=Vertical, State=In progress, Active step=4",
+      "args": "state:progress;current:step4;orientation:auto;width:mobile",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 4 od 4": ".ms-stepper__title",
+        "Progress summary/Zadnji korak": ".ms-stepper__summary--vertical",
+        "Steps list": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 3 / Complete/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Complete/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Current": ".ms-stepper__step:nth-child(4)",
+        "Steps list/Step 4 / Current/Marker / Current": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Current/Marker / Current/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Current/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Current/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Steps list/Step 4 / Current/Step label/Trenutni korak": ".ms-stepper__step:nth-child(4) .ms-stepper__description"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 107,
+          "reason": "Povezavi 1 in 2 sta v Figmi 3 px višje / niže (y 129 / 199, gradnik 132 / 196): 96–104 pikslov v x 35 … 37; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    },
+    {
+      "name": "all-v-progress-4",
+      "variant": "Orientation=Vertical, State=In progress, Active step=4",
+      "story": "gradniki-koračnik--variants",
+      "root": "[data-variant='Orientation=Vertical, State=In progress, Active step=4'] .ms-stepper",
+      "nodes": {
+        "Progress summary": ".ms-stepper__header",
+        "Progress summary/Korak 4 od 4": ".ms-stepper__title",
+        "Progress summary/Zadnji korak": ".ms-stepper__summary--vertical",
+        "Steps list": {
+          "selector": ".ms-stepper__list",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(1)",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(1) .ms-stepper__marker",
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 1 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(1) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 1 / Complete/Step label": ".ms-stepper__step:nth-child(1) .ms-stepper__text",
+        "Steps list/Step 1 / Complete/Step label/Osnovni podatki": ".ms-stepper__step:nth-child(1) .ms-stepper__label",
+        "Steps list/Connector / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__connector",
+        "Steps list/Step 2 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(2)",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(2) .ms-stepper__marker",
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 2 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(2) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 2 / Complete/Step label": ".ms-stepper__step:nth-child(2) .ms-stepper__text",
+        "Steps list/Step 2 / Complete/Step label/Podatki vlagatelja": ".ms-stepper__step:nth-child(2) .ms-stepper__label",
+        "Steps list/Step 3 / Complete": {
+          "selector": ".ms-stepper__step:nth-child(3)",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete": ".ms-stepper__step:nth-child(3) .ms-stepper__marker",
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check",
+          "box": false
+        },
+        "Steps list/Step 3 / Complete/Marker / Complete/Icon / ✓/✓": {
+          "selector": ".ms-stepper__step:nth-child(3) .ms-stepper__check path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Steps list/Step 3 / Complete/Step label": ".ms-stepper__step:nth-child(3) .ms-stepper__text",
+        "Steps list/Step 3 / Complete/Step label/Priloge": ".ms-stepper__step:nth-child(3) .ms-stepper__label",
+        "Steps list/Step 4 / Current": ".ms-stepper__step:nth-child(4)",
+        "Steps list/Step 4 / Current/Marker / Current": ".ms-stepper__step:nth-child(4) .ms-stepper__marker",
+        "Steps list/Step 4 / Current/Marker / Current/2": ".ms-stepper__step:nth-child(4) .ms-stepper__number",
+        "Steps list/Step 4 / Current/Step label": ".ms-stepper__step:nth-child(4) .ms-stepper__text",
+        "Steps list/Step 4 / Current/Step label/Pregled in oddaja": ".ms-stepper__step:nth-child(4) .ms-stepper__label",
+        "Steps list/Step 4 / Current/Step label/Trenutni korak": ".ms-stepper__step:nth-child(4) .ms-stepper__description"
+      },
+      "accept": [
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "box y",
+          "max": 3,
+          "reason": "Figma: povezave v In progress / Error so ročno premaknjene (y 129 / 199, 193,23 / 262,77, 257,15); gradnik jih postavi v razmik med vrsticama kot Completed (132 / 196 / 260). FIGMA.md, Nedoslednosti 3."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-top-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-right-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "Steps list/Connector / Complete",
+          "prop": "border-bottom-left-radius",
+          "max": 900,
+          "reason": "Figma: prva povezava ima radij 999, druge 99; na širini 2 px sta oba 1 px (enak izris). FIGMA.md, Nedoslednosti 6."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 107,
+          "reason": "Povezavi 1 in 2 sta v Figmi 3 px višje / niže (y 129 / 199, gradnik 132 / 196): 96–104 pikslov v x 35 … 37; oznaka ✓ v Vertical: 1 piksel na oznako (Chromium in Figma vektor zgladita drugače; najboljši zamik, izmerjen na 1/8 px)."
+        }
+      ]
+    }
+  ]
+}

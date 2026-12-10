@@ -1,0 +1,405 @@
+/*
+ * Koračnik (process stepper). Figma: "FINAL / Process navigation / Stepper / Blue" (5210:281) and
+ * its "Step marker" (5272:268); every value here is on the checklist in FIGMA.md. Needs
+ * web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <div class="ms-stepper ms-stepper--auto|horizontal|vertical ms-stepper--in-progress|completed|error">
+ *   <div class="ms-stepper__body">
+ *     <div class="ms-stepper__header">
+ *       <p class="ms-stepper__title" id="…">Korak 2 od 4</p>
+ *       <p class="ms-stepper__summary ms-stepper__summary--horizontal">50 % postopka</p>
+ *       <p class="ms-stepper__summary ms-stepper__summary--vertical">Naslednji korak: …</p>
+ *     </div>
+ *     <ol class="ms-stepper__list" aria-labelledby="…">
+ *       <li class="ms-stepper__step ms-stepper__step--complete|current|error|upcoming" [aria-current="step"]>
+ *         <span class="ms-stepper__marker" aria-hidden="true">
+ *           <svg class="ms-stepper__check" …> or
+ *           <span class="ms-stepper__number"><span class="ms-stepper__number-text">2</span></span>
+ *         </span>
+ *         <span class="ms-stepper__text">
+ *           <span class="ms-stepper__label"><span class="ms-stepper__label-text">…</span></span>
+ *           <span class="ms-stepper__description">Trenutni korak</span>   (current / error step)
+ *           <span class="ms-stepper__status">zaključeno</span>            (visually hidden)
+ *         </span>
+ *         <span class="ms-stepper__connector" aria-hidden="true"></span>   (all but the last step)
+ *       </li>
+ *     </ol>
+ *   </div>
+ * </div>
+ *
+ * Orientation: the base rules are Vertical; Horizontal is the @container ms-stepper-horizontal
+ * block at the end. The body becomes that container when the widget is horizontal: always with
+ * --horizontal, and with --auto when the widget is at least 768 px wide (a container query on the
+ * widget's own width, not the window's). The widget fills its parent's width: in a shrink-to-fit
+ * parent (inline-block, a flex row item) give it a width.
+ */
+
+.ms-stepper {
+  container: ms-stepper / inline-size;
+  background: var(--ms-color-surface-base);
+}
+
+.ms-stepper__body {
+  display: flex;
+  flex-direction: column;
+  container-type: inline-size;
+}
+
+@container ms-stepper (min-width: 768px) {
+  .ms-stepper--auto > .ms-stepper__body {
+    container-name: ms-stepper-horizontal;
+  }
+}
+
+.ms-stepper--horizontal > .ms-stepper__body {
+  container-name: ms-stepper-horizontal;
+}
+
+/* ---- Vertical (Figma 375 x 348: padding 20 / 16, gap 12; the list ends 24 above the bottom,
+   as the variant's fixed height leaves it) */
+
+/* Progress summary: title over the summary, gap 4, as wide as its texts. */
+.ms-stepper__header {
+  display: flex;
+  flex-direction: column;
+  align-self: flex-start;
+  align-items: flex-start;
+  gap: 4px;
+  margin: 20px 16px 0;
+}
+
+.ms-stepper__title {
+  margin: 0;
+  font: var(--ms-type-label-16-24-bold);
+  color: var(--ms-color-stepper-primary);
+}
+
+.ms-stepper--error .ms-stepper__title {
+  color: var(--ms-color-stepper-dark);
+}
+
+.ms-stepper__summary {
+  margin: 0;
+  font: var(--ms-type-body-13-20-regular);
+  color: var(--ms-color-text-secondary);
+}
+
+.ms-stepper__summary--horizontal {
+  display: none;
+}
+
+/* Steps list: rows 52 high, 12 apart. */
+.ms-stepper__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 12px 16px 24px;
+  padding: 0;
+  list-style: none;
+}
+
+/* A row: marker and text, gap 12, centred. In progress / Completed: the marker is on the title's
+   line (x 16) and the row reaches 8 px into the left padding, where the current row's fill starts
+   (8 ... 359). Error: Figma moves everything 8 px right (marker 24, fill 16 ... 359). FIGMA.md. */
+.ms-stepper__step {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  margin-left: -8px;
+  padding: 0 8px;
+  border-radius: 8px;
+}
+
+.ms-stepper--error .ms-stepper__step {
+  margin-left: 0;
+}
+
+.ms-stepper__step--current {
+  background: var(--ms-color-stepper-light-8);
+}
+
+.ms-stepper__step--error {
+  background: var(--ms-color-stepper-dark-8);
+}
+
+/* Step marker: 40 x 40 circle, stroke inside, content centred. */
+.ms-stepper__marker {
+  box-sizing: border-box;
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--ms-color-stepper-primary);
+  border-radius: 20px;
+  background: var(--ms-color-surface-base);
+}
+
+.ms-stepper__step--complete .ms-stepper__marker {
+  background: var(--ms-color-stepper-primary);
+}
+
+.ms-stepper__step--upcoming .ms-stepper__marker {
+  border: 1px solid var(--ms-color-stepper-light-65);
+}
+
+.ms-stepper__step--error .ms-stepper__marker {
+  border-color: var(--ms-color-stepper-dark);
+}
+
+/* Icon / Check / Stepper, 13 x 20, centred (Step marker Variant 1). The SVG is the marker's whole
+   inside (36 x 36, viewBox -11.5 -8): an SVG box at a half pixel (13.5) is drawn 0.5 px off. */
+.ms-stepper__check {
+  display: block;
+  flex: none;
+  fill: var(--ms-color-surface-base);
+}
+
+.ms-stepper__number {
+  font: var(--ms-type-label-14-20-bold);
+  color: var(--ms-color-stepper-dark);
+}
+
+.ms-stepper__step--current .ms-stepper__number {
+  color: var(--ms-color-stepper-primary);
+}
+
+.ms-stepper__number-text {
+  position: relative;
+}
+
+/* Step label: the name, and under it the description of the current / failed step. */
+/* As wide as its texts, rounded up to a whole px as Figma's hug frame is (FIGMA.md). */
+.ms-stepper__text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: 100%;
+  min-width: 0;
+}
+
+.ms-stepper__label {
+  display: block;
+  font: var(--ms-type-body-14-20-regular);
+  color: var(--ms-color-text-secondary);
+}
+
+.ms-stepper__step--complete .ms-stepper__label {
+  color: var(--ms-color-components-blue-162033);
+}
+
+/* Regular 14 in a 20 px line: the browser draws the glyphs 1.25 px higher than Figma (as in a
+   16 px line, --ms-type-body-14-auto-regular-top), measured by the ink. The box stays. */
+.ms-stepper__label-text {
+  position: relative;
+  top: var(--ms-type-body-14-20-regular-top);
+}
+
+.ms-stepper__step--current .ms-stepper__label-text,
+.ms-stepper__step--error .ms-stepper__label-text {
+  top: 0;
+}
+
+.ms-stepper__step--current .ms-stepper__label,
+.ms-stepper__step--error .ms-stepper__label {
+  font: var(--ms-type-label-14-20-bold);
+  color: var(--ms-color-stepper-dark);
+}
+
+.ms-stepper__description {
+  display: block;
+  font: var(--ms-type-body-12-20-regular);
+  color: var(--ms-color-stepper-dark);
+}
+
+/* The step's state for screen readers: visually hidden, still announced. */
+.ms-stepper__status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Connector to the next step: 2 x 12 in the gap below the row, under the marker's centre
+   (padding 8 + 20 − 1 = 27). Complete when this step is complete. */
+.ms-stepper__connector {
+  position: absolute;
+  top: 100%;
+  left: 27px;
+  width: 2px;
+  height: 12px;
+  border-radius: 99px;
+  background: var(--ms-color-stepper-light-40);
+}
+
+.ms-stepper__step--complete .ms-stepper__connector {
+  background: var(--ms-color-stepper-primary);
+}
+
+/* ---- Horizontal (Figma 1280 x 132: padding 16 / 24, gap 16; In progress centres its 105 px of
+   content in the 100 px between the paddings, so it starts at 13.5 and ends 13.5 above the
+   bottom; Completed and Error start at 16 and end 11 above the bottom) */
+
+@container ms-stepper-horizontal (min-width: 0px) {
+  /* Progress summary 24 high: the title left, the summary right, both at its top. */
+  .ms-stepper__header {
+    flex-direction: row;
+    align-self: stretch;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0;
+    min-height: 24px;
+    margin: 16px 24px 0;
+  }
+
+  .ms-stepper--in-progress .ms-stepper__header {
+    margin-top: 13.5px;
+  }
+
+  .ms-stepper__title {
+    font: var(--ms-type-label-14-20-bold);
+  }
+
+  /* Right-aligned: its box is a whole px wide, as Figma's hug box (rounded up), so the text
+     starts where Figma's does. */
+  .ms-stepper__summary--horizontal {
+    display: block;
+    width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  }
+
+  .ms-stepper__summary--vertical {
+    display: none;
+  }
+
+  /* Frame 2 (1232 x 65): the row of markers starts 16 px in (Frame 1 at x 16) and, as Figma's
+     fixed gaps leave it at 1280, ends 18 px before the right edge; the markers are spread evenly
+     between (40 / 426 / 812 / 1198 at 1280). */
+  .ms-stepper__list {
+    flex-direction: row;
+    gap: 0;
+    align-items: flex-start;
+    margin: 16px 24px 10.5px;
+    padding: 0 18px 0 16px;
+  }
+
+  /* In progress: everything 2.5 px higher, so the markers are on a whole pixel (53) and the list
+     (Frame 2, 53.5) starts there: 13.5 + 24 + 15.5. */
+  .ms-stepper--in-progress .ms-stepper__list {
+    margin-top: 15.5px;
+    margin-bottom: 13.5px;
+  }
+
+  /* A step: the marker, the connector centred in the space to the next marker, the label centred
+     under the marker. Frame 1 is at y −0.5 in Frame 2: a transform, as Chromium paints a box laid
+     out at a half pixel on the next whole one; the list's bottom margin is 0.5 smaller instead
+     (11 − 0.5). */
+  .ms-stepper__step,
+  .ms-stepper--error .ms-stepper__step {
+    display: grid;
+    flex: 1 1 0;
+    grid-template-columns: 40px minmax(0, 1fr);
+    align-content: start;
+    align-items: start;
+    gap: 0;
+    min-width: 40px;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    transform: translateY(-0.5px);
+    border-radius: 0;
+    background: none;
+  }
+
+  .ms-stepper--in-progress .ms-stepper__step {
+    transform: none;
+  }
+
+  .ms-stepper__step:last-child {
+    flex: 0 0 40px;
+  }
+
+  .ms-stepper__marker {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  /* Step marker Variant 5: the check's vector centred in the marker, (0.097, −0.389) from where
+     the centred 13 x 20 icon has it. */
+  .ms-stepper__check path {
+    transform: translate(0.097px, -0.389px);
+  }
+
+  /* Medium 14 / 20: drawn 1 px higher than Figma, measured by the ink; the box stays. */
+  .ms-stepper__step--upcoming .ms-stepper__number {
+    font: var(--ms-type-label-14-20-medium);
+  }
+
+  .ms-stepper__step--upcoming .ms-stepper__number-text {
+    top: var(--ms-type-label-14-20-medium-top);
+  }
+
+  /* Connector 112 x 2 at the marker's centre line (y 19); never closer than 16 px to a marker. */
+  .ms-stepper__connector {
+    position: static;
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+    justify-self: center;
+    width: 112px;
+    max-width: calc(100% - 32px);
+    height: 2px;
+  }
+
+  /* The label under the marker, centred on it; its top depends on its style (y 44 / 45 / 47 in
+     Frame 2, the marker ends at 39.5). */
+  .ms-stepper__text {
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: center;
+    width: max-content;
+    max-width: 120px;
+    margin-top: 5.5px;
+    text-align: center;
+  }
+
+  .ms-stepper__step--complete .ms-stepper__text {
+    margin-top: 7.5px;
+  }
+
+  .ms-stepper__step--current .ms-stepper__text,
+  .ms-stepper__step--error .ms-stepper__text {
+    margin-top: 4.5px;
+  }
+
+  .ms-stepper__label {
+    font: var(--ms-type-body-13-20-regular);
+  }
+
+  .ms-stepper__label-text {
+    top: 0;
+  }
+
+  .ms-stepper__step--complete .ms-stepper__label {
+    font: var(--ms-type-body-13-18-regular);
+    color: var(--ms-color-text-primary);
+  }
+
+  .ms-stepper__step--current .ms-stepper__label,
+  .ms-stepper__step--error .ms-stepper__label {
+    font: var(--ms-type-label-13-20-bold);
+  }
+
+  .ms-stepper__description {
+    display: none;
+  }
+}
