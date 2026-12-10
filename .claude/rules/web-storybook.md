@@ -39,6 +39,13 @@ paths:
   `get_document`; `get_variable_defs` pada na časovni omejitvi.
 - Bridge ne vrne učinkov (senc), definicij lastnosti komponent, vezav besedilnih slogov in
   skritih plasti. Sence preveri s primerjavo pikslov; kar manjka, zapiši v `FIGMA.md`.
+- `get_node` na id strani vrne celo stran tudi, če v Figmi ni odprta (preklop ni potreben).
+  Pregled plasti: `node tools/web-figma/outline.mjs <izpis strani> .web-ref/styles.raw.txt <node>`.
+- Obroba OUTSIDE v izvozu s `clip: true` ni vidna: izreži varianto iz izvoza celega seta z
+  obrobo vred (`state-hover.outer.png` Nalaganja datoteke).
+- **Primerki na strani** (»Sestavljeni primeri«, obrazci 720 / 390) so lahko starejše komponente
+  (drugo ime, druga tipografija). Velja set FINAL; primerek pove le, kako gradnik zapolni širino.
+  Razliko zapiši v `FIGMA.md` in v poročilo.
 
 ## Pred kodo: `FIGMA.md`
 Kontrolni seznam točnih vrednosti (`figma-implementation.md`): variante z node ID-ji, postavitev,
@@ -66,6 +73,20 @@ prilagodljivosti brskalnika z izračunom, predpostavke. V CSS ni vrednosti, ki j
 - **Okvir besedila po vsebini je v Figmi cela pika, zaokrožena navzgor** (69,0015 → 70). Kjer za
   takim besedilom stoji drug element, širino zaokroži s `calc-size(max-content, round(up, size +
   0.01px, 1px))`.
+- **Premik črk za slog (`--ms-type-…-top`):** brskalnik vzpon in spust zaokroži posebej in ju
+  centrira v vrstici, zato nekatere sloge nariše višje kot Figma (Regular 14 v vrstici 16: 1,25 px,
+  Bold 22 v 32: 1 px). Izmeri z robom navpičnega stebla; premik gre v token sloga, uporabi ga
+  notranji `span` (`position: relative; top: var(--…-top)`), da okvir ostane na Figminem mestu.
+- **Postavitev po razpoložljivi širini:** container query na gradniku samem (`container: <ime> /
+  inline-size` + `@container <ime> (min-width: …)`), ne `@media`. `@media` sledi oknu, zato
+  kopirana koda v stolpcu ostane v namizni postavitvi. Cena: gradnik dobi širino od starša (v
+  staršu, ki se skrči na vsebino, mu jo daj). Prepis `@media` v `@container sb-view` velja le za
+  gradnike, vezane na okno (glava, noga).
+- **Črtkana obroba kot v Figmi:** Figma vsako ravno stranico in vsak lok vogala črtka posebej, s
+  celim številom period (`round(dolžina / (črta + presledek))`, vsaj 1), vsak kos se začne in konča
+  s pol črte. CSS `dashed` tega ne zna. Recept (Nalaganje datoteke, `file-upload.css`): stranice
+  so SVG `<line>` s `pathLength` = perioda × število period, loki obroč (`border` +
+  `border-radius`) obrezan s `clip-path: polygon()`. V mapi primerjave `"skip": ["border"]`.
 - Stanje, ki ga Figma ne določa (fokus na polju z napako), je predpostavka: zapiši jo v `FIGMA.md`
   in v zaključku.
 
@@ -90,6 +111,11 @@ prilagodljivosti brskalnika z izračunom, predpostavke. V CSS ni vrednosti, ki j
 - Vsaka zgodba riše v `StoryFrame` (`width` = širina iz Figme, `props` = lastnosti gradnika za
   zavihek React). Širinski `@media` v CSS gradnika v Storybooku postane `@container sb-view`
   (velja samo znotraj `StoryFrame`).
+- Sestavljen gradnik (Gumb v Modalnem oknu) **uvozi obstoječi gradnik** iz `web/components/` in ga
+  ne kopira. Manjkajočo varianto doda lastnik tistega gradnika (glavna seja), ne tuj agent.
+- Kontrola, ki namenoma ne spremeni videza (raven naslova, `accept`), gre v `BY_DESIGN` v
+  `tools/flutter-reference/webcontrols.mjs` z razlogom; lastnost brez vidnega učinka je lahko tudi
+  fiksna v zgodbi.
 - Pravila za kontrole in stran Dokumentacija: `component-library.md`.
 
 ## Zavihek Koda (HTML | CSS | React)
@@ -104,7 +130,8 @@ prilagodljivosti brskalnika z izračunom, predpostavke. V CSS ni vrednosti, ki j
 1. `node tools/web-figma/compare.mjs --map tools/web-figma/maps/<ime>.json`: vsaka varianta v
    Privzeto in v Vse različice, psevdo-stanja tudi s pravim `hover` / fokusom. Merilo: mere, obrobe,
    radiji, barve, slogi besedil enaki; robovi črnila besedil do 0,5 px; zunaj besedil 0 različnih
-   pikslov. Odstopanje, ki ostane, gre v mapo pod `accept` z razlogom in v zaključek.
+   pikslov. Odstopanje, ki ostane, gre v mapo pod `accept` z razlogom, mejo (`max`) in v zaključek;
+   tudi drugačno besedilo (živ števec znakov proti Figminemu »0 / 500«).
 2. `node tools/web-figma/standalone.mjs --map …`: HTML in CSS iz zavihka Koda na prazni strani
    morata dati enak izris kot zgodba.
 3. `PORT=6007 node tools/flutter-reference/webcontrols.mjs` in z `DOCS=1`: brez STALE / NO EFFECT;
@@ -112,11 +139,18 @@ prilagodljivosti brskalnika z izračunom, predpostavke. V CSS ni vrednosti, ki j
 4. Robove besedil meri, ne ocenjuj: okvir črnila pove premalo (hinting podaljša črke za pol pike),
    osnovnico pokaže rob navpičnega stebla (`n`, `i`) na delček pike.
 5. Po **vsakem na novo dodanem gradniku** zaženi `/design-qa`; ob popravkih obstoječega samo na
-   izrecno zahtevo. Spletna nastavitev je ločena od mobilne (`.design-qa/` je mobilna).
+   izrecno zahtevo. Spletna nastavitev je `web/.design-qa/` (`qa.py … web`), ločena od mobilne.
+   Zaslone novega gradnika doda `node web/.design-qa/state/flows_from_map.mjs <mapa> "<Ime>"
+   [širine.json]` (iz primerov mape primerjave); poročilo se objavi v isti artefakt
+   (`report.artifactUrl`), z vsemi zasloni.
 6. Firefox in Safari: Playwrightova brskalnika nista nameščena; v zaključku povej, da nista
    preverjena.
 
 ## Commit in objava
 - Commit na gradnik: `Add Gradniki/<Ime> (web) from Figma`. Brez `node_modules/`, `.web-ref/`,
   `.sb-cache-web/`, `storybook-static/`.
-- Push objavi `/web/` javno: samo po potrditvi uporabnika.
+- Push objavi `/web/` javno. Odločitev uporabnika (10. 12.): po vsakem preverjenem in
+  commitanem valu spletnih gradnikov push brez vprašanja, nato povezave (objava, design QA).
+- Vzporedni agenti: vsak svoj gradnik (`web/components/<ime>/`, `maps/<ime>.json`), svoj
+  Storybook (`SB_ONLY=<ime>`, vrata 6101+, svoj `CACHE_DIR`), brez bridga in brez skupnih datotek
+  (tokeni, `web/storybook/`, `.storybook-web/`, orodja); potrebe javijo, uredi jih glavna seja.
