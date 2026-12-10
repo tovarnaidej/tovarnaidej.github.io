@@ -40,5 +40,9 @@ Things that made screens hard to match, and what fixed them.
   (one screen per case of its tools/web-figma map; extra.json for the widths of the examples).
 - A stroke OUTSIDE the variant's box (File upload, Hover): the design is the set export cropped with
   2 px around the variant (`*.outer.png`) and the screen has `refOutset: 2`.
+- 2026-12-10: the outer crop (`flows_from_map.mjs --outer <px>`) only for strokes OUTSIDE the box.
+  Where the set export has a shadow or a neighbouring variant within those pixels (Obvestila, Pas
+  za piškotke, gumb Iskalnika), the crop brings them in and the screen gets worse: keep the
+  clipped export there.
 - 2026-12-10: "Vse različice" (Pregled pred oddajo) moved by up to 6 px when the viewport shrank to
   the frame: captions wrap. capture_steps.py measures the widget again after the resize.

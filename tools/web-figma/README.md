@@ -41,7 +41,8 @@ A case may override `story`, `url`, `root`, `nodes` (merged over the top-level o
 the widget at its top left and nothing below it (Drobtinice: 48 / 80 high for 22 px of content); the
 screenshot is the frame's area from the root's origin and the root's size is only printed. Node selectors are looked up inside the root, so a case can point at one variant of a
 page that shows several (`"root": "[data-variant='State=Error'] .ms-text-field"` in "Vse
-različice"). A mapped layer that the case's variant does not have is skipped. `accept`: a failing
+različice"); `standalone.mjs` drops the leading `[data-variant=…]` of such a root, since the
+Koda tab has the widget alone. A mapped layer that the case's variant does not have is skipped. `accept`: a failing
 check of that layer whose name starts with `prop` (and, with `max`, is no further off than that)
 is printed as `KNOWN` with its reason and not counted; keep the list short and say each entry in
 the widget's FIGMA.md. Steps: `click:<sel>`, `hover:<sel>`, `down:<sel>` (hover and
