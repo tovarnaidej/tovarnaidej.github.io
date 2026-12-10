@@ -1,0 +1,171 @@
+{
+  "ref": ".web-ref/iskalnik/action/ref.json",
+  "story": "gradniki-iskalnik--default",
+  "root": ".ms-search__action",
+  "css": [
+    "web/components/search/search.css"
+  ],
+  "accept": [
+    {
+      "node": "Action label",
+      "prop": "box w",
+      "max": 1,
+      "reason": "Figma hugs \"Iskanje\" Bold 15 in 49 (its width above 48, rounded up); the browser measures 47.97 and rounds to 48; the label is centred, its box within 0.5 px and its ink within 0.5 px of Figma"
+    },
+    {
+      "node": "Iskanje",
+      "prop": "box w",
+      "max": 1,
+      "reason": "Figma hugs \"Iskanje\" Bold 15 in 49 (its width above 48, rounded up); the browser measures 47.97 and rounds to 48; the label is centred, its box within 0.5 px and its ink within 0.5 px of Figma"
+    },
+    {
+      "node": "Icon / →",
+      "prop": "box",
+      "max": 1,
+      "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+    }
+  ],
+  "nodes": {
+    "Iskanje": ".ms-search__action-label",
+    "Action label": ".ms-search__action-label",
+    "Icon / →": ".ms-search__action-icon",
+    "Icon / →/→": {
+      "selector": ".ms-search__action-icon path",
+      "box": false,
+      "skip": [
+        "background",
+        "border",
+        "radius"
+      ]
+    },
+    "Search icon": ".ms-search__action-icon",
+    "Search icon/Vector": {
+      "selector": ".ms-search__action-icon path",
+      "box": false,
+      "skip": [
+        "background",
+        "border",
+        "radius"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "name": "v1-default-48-17",
+      "variant": "State=Default, Size=48px, Text=17px Medium, Variant=1",
+      "args": "variant:universal;state:default"
+    },
+    {
+      "name": "v2-hover-48-17",
+      "variant": "State=Hover, Size=48px, Text=17px Medium, Variant=2",
+      "args": "variant:universal;state:hover",
+      "standalone": [
+        "hover:.ms-search__form"
+      ]
+    },
+    {
+      "name": "v2-hover-48-17-real",
+      "variant": "State=Hover, Size=48px, Text=17px Medium, Variant=2",
+      "args": "variant:universal;state:default",
+      "steps": [
+        "hover:.ms-search__action"
+      ],
+      "standalone": [
+        "hover:.ms-search__action"
+      ]
+    },
+    {
+      "name": "v3-default-48-arrow",
+      "variant": "State=Default, Size=48px, Text=None, Variant=3",
+      "args": "variant:compact;state:default",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "v4-hover-48-arrow",
+      "variant": "State=Hover, Size=48px, Text=None, Variant=4",
+      "args": "variant:compact;state:hover",
+      "standalone": [
+        "hover:.ms-search__form"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 52,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "v5-default-56-15",
+      "variant": "State=Default, Size=56px, Text=15px Bold, Variant=5",
+      "args": "variant:embedded;size:large;state:filled",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 14,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill; with Embedded action the root is the button in the field: behind its rounded corners is the field's white and stroke, not Figma's transparent background"
+        }
+      ]
+    },
+    {
+      "name": "v6-hover-56-15",
+      "variant": "State=Hover, Size=56px, Text=15px Bold, Variant=6",
+      "args": "variant:embedded;size:large;state:hover",
+      "standalone": [
+        "hover:.ms-search__form"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 30,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill; with Embedded action the root is the button in the field: behind its rounded corners is the field's white and stroke, not Figma's transparent background"
+        }
+      ]
+    },
+    {
+      "name": "v7-default-48-search",
+      "variant": "State=Default, Size=48px, Text=None, Variant=7",
+      "args": "variant:embedded;size:compact;state:default",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 50,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill; with Embedded action the root is the button in the field: behind its rounded corners is the field's white and stroke, not Figma's transparent background"
+        }
+      ]
+    },
+    {
+      "name": "v8-hover-48-search",
+      "variant": "State=Hover, Size=48px, Text=None, Variant=8",
+      "args": "variant:embedded;size:compact;state:hover",
+      "standalone": [
+        "hover:.ms-search__form"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 143,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill; with Embedded action the root is the button in the field: behind its rounded corners is the field's white and stroke, not Figma's transparent background"
+        }
+      ]
+    },
+    {
+      "name": "v9-loading-48-15",
+      "variant": "State=Loading, Size=48px, Text=15px Bold, Variant=9",
+      "args": "resultsState:loading",
+      "story": "gradniki-iskalnik--results"
+    }
+  ]
+}

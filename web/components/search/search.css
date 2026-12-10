@@ -1,0 +1,470 @@
+/*
+ * Iskalnik (search). Figma: "FINAL / Search / Universal | Compact | Embedded action" (3604:8278,
+ * 3604:8338, 3604:8439), "… / Action" (5267:128), "… / Suggestion(s)" (5267:129, 5272:3208) and
+ * "… / Results" (3604:8512); every value here is on the checklist in FIGMA.md. Needs
+ * web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <div class="ms-search ms-search--universal | --compact | --embedded ms-search--size-large | --size-compact
+ *             [ms-search--error] [ms-search--disabled] [ms-search--with-results]">
+ *   <form class="ms-search__form" role="search">
+ *     <div class="ms-search__field">
+ *       <svg class="ms-search__icon">…</svg>                 (not in Embedded)
+ *       <label class="ms-search__label" for="…">…</label>    (visually hidden)
+ *       <input class="ms-search__input" type="search" role="combobox" placeholder="…" …>
+ *     </div>
+ *     <button class="ms-search__action" type="submit"><span class="ms-search__action-label">Iskanje</span></button>
+ *   </form>
+ *   <ul class="ms-search__suggestions" role="listbox">
+ *     <li class="ms-search__suggestion" role="option" aria-selected="true|false"><span class="ms-search__suggestion-text">…</span></li>
+ *   </ul>
+ *   <section class="ms-search__results ms-search__results--loading | --results | --empty | --error">
+ *     <div class="ms-search__status" role="status"><h2 class="ms-search__heading">…</h2><p class="ms-search__text">…</p></div>
+ *     <div class="ms-search__skeleton"><span class="ms-search__skeleton-bar"></span> ×3</div>   (loading)
+ *     <ol class="ms-search__hits"><li class="ms-search__hit"><a class="ms-search__hit-title">…</a><p class="ms-search__hit-description">…</p></li></ol>
+ *   </section>
+ * </div>
+ *
+ * Hover is the whole row's (Figma State=Hover changes the field and the button together), Focus
+ * the input's, Filled a value in the input (:placeholder-shown: the field needs a placeholder);
+ * Error, Disabled and Results are classes from the props.
+ */
+
+/* The widget fills its column up to 760 px (the page: "največja uporabna širina 760 px"). A
+   column of its own, so that the gaps below the row (8 to the suggestions, 24 to the results) are
+   plain margins. */
+.ms-search {
+  display: flex;
+  flex-direction: column;
+  max-width: 760px;
+}
+
+/* ---- The row: Figma variant, Auto Layout horizontal, gap 12, centred, 56 high */
+.ms-search__form {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 56px;
+  margin: 0;
+}
+
+.ms-search--disabled .ms-search__form {
+  opacity: 0.45;
+}
+
+/* Field: 48 high, fills the row; padding 0 / 16, gap 12 between the icon and the text, radius 8,
+   white, clips. The stroke takes part in the layout (icon at x 16 / 17 / 18 with a stroke of
+   0 / 1 / 2): a border in a border-box. */
+.ms-search__field {
+  box-sizing: border-box;
+  display: flex;
+  flex: 1 1 0;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  height: 48px;
+  padding: 0 16px;
+  border: 1px solid var(--ms-color-components-neutral-d9dde5);
+  border-radius: 8px;
+  background-color: var(--ms-color-surface-base);
+  overflow: hidden;
+}
+
+.ms-search__icon {
+  display: block;
+  flex: none;
+  color: var(--ms-color-action-primary);
+}
+
+.ms-search__label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The input fills the rest of the field; the field draws the stroke. */
+.ms-search__input {
+  box-sizing: border-box;
+  flex: 1 1 0;
+  align-self: stretch;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: var(--ms-type-label-16-auto-medium);
+  color: var(--ms-color-brand-gray-700);
+  caret-color: var(--ms-color-action-primary);
+  outline: 0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* Figma has no clear button and no search decoration. */
+.ms-search__input::-webkit-search-cancel-button,
+.ms-search__input::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* Figma centres the placeholder's box (Regular, 19 high, ascent 15) and the value's box (Medium,
+   16 high, ascent 12) each on its own: baselines at (48 − 19) / 2 + 15 = 29.5 and
+   (48 − 16) / 2 + 12 = 28. A browser puts the placeholder on the value's baseline, so it goes
+   1.5 px down (a transform: Chromium rounds a placeholder's `top` to a whole px). */
+.ms-search__input::placeholder {
+  transform: translateY(1.5px);
+  font: var(--ms-type-body-16-auto-regular);
+  color: var(--ms-color-brand-gray-700);
+  opacity: 1;
+}
+
+/* Filled: the value's colour per set (Universal and Embedded #57585a, Compact #162033, the
+   Universal row of the Results set #000000). */
+.ms-search--compact .ms-search__input {
+  color: var(--ms-color-components-blue-162033);
+}
+
+.ms-search--universal.ms-search--with-results .ms-search__input {
+  color: var(--ms-color-brand-black);
+}
+
+/* Focused, the typed text is Regular 16 #57585a (Figma "Suggestions row": "Dig"), on the line the
+   placeholder has: no shift. Universal Focus shows no placeholder, only the caret. */
+.ms-search .ms-search__input:focus {
+  font: var(--ms-type-body-16-auto-regular);
+  color: var(--ms-color-brand-gray-700);
+}
+
+.ms-search__input:focus::placeholder {
+  transform: none;
+}
+
+.ms-search--universal .ms-search__input:focus::placeholder {
+  color: transparent;
+}
+
+/* ---- The button (Figma "Search / Action"): 48 high, fixed width (108 with a label, 60 with
+   the arrow; a longer label makes it wider), padding 0 / 22, radius 8, the content centred. */
+.ms-search__action {
+  box-sizing: border-box;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  min-width: 108px;
+  height: 48px;
+  margin: 0;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 8px;
+  background-color: var(--ms-color-action-primary);
+  font: var(--ms-type-label-17-auto-medium);
+  color: var(--ms-color-text-on-primary);
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.ms-search__action:disabled {
+  cursor: default;
+}
+
+/* The label hugs its text; Figma's hug box is a whole px, rounded up ("Iskanje" 53), the text at
+   its left edge. */
+.ms-search__action-label {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  white-space: nowrap;
+  text-align: left;
+}
+
+.ms-search__action-icon {
+  display: block;
+  flex: none;
+}
+
+.ms-search--compact .ms-search__action {
+  min-width: 60px;
+}
+
+/* With results the Universal button is Action variant 9 (Bold 15, Color/Text/Action), as in every
+   state of the Figma Results set. */
+.ms-search--universal.ms-search--with-results .ms-search__action {
+  background-color: var(--ms-color-text-action);
+  font: var(--ms-type-label-15-auto-bold);
+}
+
+/* ---- Universal: the field's stroke per state. Default has none (Figma: the stroke style is
+   hidden); Filled, Disabled and Results 1 px #d9dde5. */
+.ms-search--universal .ms-search__field {
+  border-width: 0;
+}
+
+.ms-search--universal:is(.ms-search--disabled, .ms-search--with-results) .ms-search__field,
+.ms-search--universal .ms-search__field:has(.ms-search__input:not(:placeholder-shown)) {
+  border-width: 1px;
+}
+
+/* Hover (whole row): field 1 px #174859, icon #306276; the button's fill for every set below. */
+.ms-search--universal:not(.ms-search--disabled) .ms-search__form:hover .ms-search__field {
+  border-width: 1px;
+  border-color: var(--ms-color-brand-blue-700);
+}
+
+.ms-search--universal:not(.ms-search--disabled) .ms-search__form:hover .ms-search__icon {
+  color: var(--ms-color-action-hover);
+}
+
+/* Error: 2 px #d32f2f (after Hover: an error stays visible under the pointer) */
+.ms-search--universal.ms-search--error:not(.ms-search--disabled) .ms-search__form .ms-search__field {
+  border-width: 2px;
+  border-color: var(--ms-color-status-error);
+}
+
+/* ---- Compact: 1 px #d9dde5 in every state but these */
+.ms-search--compact:not(.ms-search--disabled) .ms-search__form:hover .ms-search__field {
+  border-color: var(--ms-color-brand-teal-700);
+}
+
+.ms-search--compact.ms-search--error:not(.ms-search--disabled) .ms-search__form .ms-search__field {
+  border-width: 2px;
+  border-color: var(--ms-color-components-red-c5221f);
+}
+
+/* Focus (Universal, Compact): 2 px #3c7b94, before every other state. */
+.ms-search:not(.ms-search--disabled, .ms-search--embedded) .ms-search__form .ms-search__field:has(.ms-search__input:focus) {
+  border-width: 2px;
+  border-color: var(--ms-color-action-primary);
+}
+
+/* Hover: the button #174859 (every set). */
+.ms-search:not(.ms-search--disabled) .ms-search__form:hover .ms-search__action {
+  background-color: var(--ms-color-brand-blue-700);
+}
+
+/* ---- Embedded action: the row is the field (stroke, radius 8, white), the input area fills it
+   and the button sits at its right end, over the top and bottom stroke (Figma: 56 high in a
+   56 high frame with a 1 px stroke; centred, it reaches over both). Large 56 / Compact 48. */
+.ms-search--embedded .ms-search__form {
+  gap: 0;
+  border: 1px solid var(--ms-color-components-neutral-d9dde5);
+  border-radius: 8px;
+  background-color: var(--ms-color-surface-base);
+}
+
+.ms-search--embedded.ms-search--size-compact .ms-search__form {
+  height: 48px;
+}
+
+/* Input area: no stroke, fill or radius of its own, padding 0 / 16, clips; 54 high (Compact 46),
+   centred in every state (also over the 2 px stroke of Focus, and with the OUTSIDE stroke of
+   Error, where the row has no border: y 1). */
+.ms-search--embedded .ms-search__field {
+  height: 54px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.ms-search--embedded.ms-search--size-compact .ms-search__field {
+  height: 46px;
+}
+
+/* Large: 120 wide, Bold 15. Figma Default: 54 high inside the stroke, radius 0 / 7 / 7 / 0; every
+   other state 56 (over the stroke), Hover radius 0 / 8 / 8 / 0. */
+.ms-search--embedded.ms-search--size-large .ms-search__action {
+  min-width: 120px;
+  height: 54px;
+  padding: 0;
+  border-radius: 0 7px 7px 0;
+  font: var(--ms-type-label-15-auto-bold);
+}
+
+.ms-search--embedded.ms-search--size-large:is(.ms-search--error, .ms-search--disabled) .ms-search__action,
+.ms-search--embedded.ms-search--size-large .ms-search__form:has(.ms-search__input:focus) .ms-search__action,
+.ms-search--embedded.ms-search--size-large .ms-search__form:has(.ms-search__input:not(:placeholder-shown)) .ms-search__action {
+  height: 56px;
+}
+
+.ms-search--embedded.ms-search--size-large:not(.ms-search--disabled) .ms-search__form:hover .ms-search__action {
+  height: 56px;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Compact: 52 × 48, radius 0 / 8 / 8 / 0, the 22 px search icon. */
+.ms-search--embedded.ms-search--size-compact .ms-search__action {
+  min-width: 52px;
+  height: 48px;
+  padding: 0;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Error: 2 px #c5221f OUTSIDE the size, the input area starts at x 0. A spread shadow: it follows
+   the radius and is painted below the button, whose corners (radius 7) cover it where Figma's
+   do (an outline would be painted over them). */
+.ms-search--embedded.ms-search--error:not(.ms-search--disabled) .ms-search__form {
+  border-width: 0;
+  box-shadow: 0 0 0 2px var(--ms-color-components-red-c5221f);
+}
+
+/* Focus: 2 px INSIDE, Large #3c7b94, Compact #246bfd (Color/Border/Focus). */
+.ms-search--embedded:not(.ms-search--disabled) .ms-search__form:has(.ms-search__input:focus) {
+  border-width: 2px;
+  border-color: var(--ms-color-action-primary);
+  box-shadow: none;
+}
+
+.ms-search--embedded.ms-search--size-compact:not(.ms-search--disabled) .ms-search__form:has(.ms-search__input:focus) {
+  border-color: var(--ms-color-border-focus);
+}
+
+/* ---- Suggestions (Figma "Suggestions panel"): 8 below the row; stroke 1 #d9dee5 (in the layout,
+   drawn over the rows), radius 8, white, padding 8 / 0, clips; rows 44 high. */
+.ms-search__suggestions {
+  box-sizing: border-box;
+  margin: 8px 0 0;
+  padding: 8px 0;
+  border: 1px solid var(--ms-color-components-neutral-d9dee5);
+  border-radius: 8px;
+  background-color: var(--ms-color-surface-base);
+  box-shadow: var(--ms-shadow-search-suggestions);
+  overflow: hidden;
+  list-style: none;
+}
+
+/* A row: padding 12 / 16, Regular 14 / 20 black; the active one (keyboard or pointer) #f7f8fa,
+   Medium 14 / 20. */
+.ms-search__suggestion {
+  box-sizing: border-box;
+  display: flex;
+  min-height: 44px;
+  padding: 12px 16px;
+  font: var(--ms-type-body-14-20-regular);
+  color: var(--ms-color-text-primary);
+  cursor: pointer;
+}
+
+.ms-search__suggestion[aria-selected='true'] {
+  background-color: var(--ms-color-components-neutral-f7f8fa);
+  font: var(--ms-type-label-14-20-medium);
+}
+
+/* ---- Results (Figma "Results content"): 24 below the row; stroke 1 #d9dde5 (Error #d32f2f),
+   radius 12, white, padding 24, gap 12, clips. */
+.ms-search__results {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid var(--ms-color-components-neutral-d9dde5);
+  border-radius: 12px;
+  background-color: var(--ms-color-surface-base);
+  overflow: hidden;
+}
+
+.ms-search__results--error {
+  border-color: var(--ms-color-status-error);
+}
+
+.ms-search__status {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ms-search__heading {
+  margin: 0;
+  font: var(--ms-type-title-20-29-bold);
+  color: var(--ms-color-text-primary);
+}
+
+.ms-search__results--results .ms-search__heading {
+  font: var(--ms-type-title-22-32-bold);
+}
+
+.ms-search__results--error .ms-search__heading {
+  color: var(--ms-color-status-error);
+}
+
+.ms-search__text,
+.ms-search__hit-description {
+  margin: 0;
+  font: var(--ms-type-body-14-20-regular);
+  color: var(--ms-color-brand-gray-700);
+}
+
+/* Loading: three bars 520 / 640 / 640 × 16, radius 8, #e6e7e9, gap 12 (narrower in a narrower
+   panel). */
+.ms-search__skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ms-search__skeleton-bar {
+  display: block;
+  width: 640px;
+  max-width: 100%;
+  height: 16px;
+  border-radius: 8px;
+  background-color: var(--ms-color-brand-gray-100);
+}
+
+.ms-search__skeleton-bar:first-child {
+  width: 520px;
+}
+
+/* Hits: gap 12; a hit is padding 14 / 0, gap 4, a title link (Bold 16 / 23 #3c7b94) and a
+   description. */
+.ms-search__hits {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ms-search__hit {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 0;
+}
+
+.ms-search__hit-title {
+  font: var(--ms-type-label-16-23-bold);
+  color: var(--ms-color-text-action);
+  text-decoration: none;
+}
+
+/* Not in Figma: Hover and Focus of Povezava z akcijo (link-action). */
+.ms-search__hit-title:hover {
+  color: var(--ms-color-brand-blue-700);
+  text-decoration: underline;
+}
+
+.ms-search__hit-title:focus-visible {
+  outline: 2px solid var(--ms-color-border-focus);
+}
+
+/* ---- Glyph offsets: the browser draws these styles higher in their line than Figma (it rounds
+   ascent and descent separately and centres them). Measured by the ink at 2x (vertical profile
+   against the Figma export): Regular 14 / 20 and Medium 14 / 20 1.19–1.25 px, Bold 22 / 32
+   1.06 px. The inner span moves, the box stays where Figma has it. */
+.ms-search__glyphs {
+  position: relative;
+  /* Regular and Medium 14 / 20 have the same offset (--ms-type-label-14-20-medium-top too) */
+  top: var(--ms-type-body-14-20-regular-top);
+}
+
+.ms-search__results--results .ms-search__heading-text {
+  position: relative;
+  top: var(--ms-type-title-22-32-bold-top);
+}

@@ -1,0 +1,382 @@
+{
+  "ref": ".web-ref/iskalnik/compact/ref.json",
+  "story": "gradniki-iskalnik--default",
+  "root": ".ms-search__form",
+  "css": [
+    "web/components/search/search.css"
+  ],
+  "nodes": {
+    "Field": ".ms-search__field",
+    "Field/Search icon": ".ms-search__icon",
+    "Field/Search icon/Vector": {
+      "selector": ".ms-search__icon path",
+      "box": false,
+      "skip": [
+        "background",
+        "border",
+        "radius"
+      ]
+    },
+    "Field/Query": {
+      "selector": ".ms-search__input",
+      "box": false
+    },
+    "Field/Frame 1": {
+      "selector": ".ms-search__input",
+      "box": false
+    },
+    "Action": ".ms-search__action",
+    "Action/Iskanje": ".ms-search__action-label",
+    "Action/Icon / →": ".ms-search__action-icon",
+    "Action/Icon / →/→": {
+      "selector": ".ms-search__action-icon path",
+      "box": false,
+      "skip": [
+        "background",
+        "border",
+        "radius"
+      ]
+    }
+  },
+  "ignore": [
+    "Field/Frame 1/Typo",
+    "Field/Frame 1/Typo/Line 1"
+  ],
+  "cases": [
+    {
+      "name": "default",
+      "variant": "State=Default",
+      "args": "variant:compact;state:default",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 6,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-default",
+      "variant": "State=Default",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='compact'] [data-variant='State=Default'] .ms-search__form",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 6,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "hover",
+      "variant": "State=Hover",
+      "args": "variant:compact;state:hover",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 61,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ],
+      "standalone": [
+        "hover:.ms-search__form"
+      ]
+    },
+    {
+      "name": "hover-real",
+      "variant": "State=Hover",
+      "args": "variant:compact;state:default",
+      "steps": [
+        "hover:.ms-search__form"
+      ],
+      "standalone": [
+        "hover:.ms-search__form"
+      ],
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 61,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-hover",
+      "variant": "State=Hover",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='compact'] [data-variant='State=Hover'] .ms-search__form",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 61,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ],
+      "standalone": [
+        "hover:.ms-search__form"
+      ]
+    },
+    {
+      "name": "focus",
+      "variant": "State=Focus",
+      "args": "variant:compact;state:focus",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 6,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ],
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    },
+    {
+      "name": "focus-real",
+      "variant": "State=Focus",
+      "args": "variant:compact;state:default",
+      "steps": [
+        "focus:.ms-search__input"
+      ],
+      "standalone": [
+        "focus:.ms-search__input"
+      ],
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 6,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-focus",
+      "variant": "State=Focus",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='compact'] [data-variant='State=Focus'] .ms-search__form",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 6,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ],
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    },
+    {
+      "name": "filled",
+      "variant": "State=Filled",
+      "args": "variant:compact;state:filled",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 6,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-filled",
+      "variant": "State=Filled",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='compact'] [data-variant='State=Filled'] .ms-search__form",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 6,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "error",
+      "variant": "State=Error",
+      "args": "variant:compact;state:error",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 6,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-error",
+      "variant": "State=Error",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='compact'] [data-variant='State=Error'] .ms-search__form",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 6,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "disabled",
+      "variant": "State=Disabled",
+      "args": "variant:compact;state:disabled",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-disabled",
+      "variant": "State=Disabled",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='compact'] [data-variant='State=Disabled'] .ms-search__form",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "results",
+      "variant": "State=Results",
+      "args": "variant:compact;state:results",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 6,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-results",
+      "variant": "State=Results",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='compact'] [data-variant='State=Results'] .ms-search__form",
+      "accept": [
+        {
+          "node": "Action/Icon / →",
+          "prop": "box",
+          "max": 1,
+          "reason": "the arrow's svg is 16 wide at x 22 with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the arrow itself is at Figma x 22.5"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 6,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "ref": ".web-ref/iskalnik/embedded-action/ref.json",
+  "story": "gradniki-iskalnik--default",
+  "root": ".ms-search__form",
+  "css": [
+    "web/components/search/search.css"
+  ],
+  "accept": [
+    {
+      "node": "Embedded action/Action label",
+      "prop": "box w",
+      "max": 1,
+      "reason": "Figma hugs \"Iskanje\" Bold 15 in 49 (its width above 48, rounded up); the browser measures 47.97 and rounds to 48; the label is centred, its box within 0.5 px and its ink within 0.5 px of Figma"
+    }
+  ],
+  "nodes": {
+    "Input area": ".ms-search__field",
+    "Input area/Query": {
+      "selector": ".ms-search__input",
+      "box": false
+    },
+    "Embedded action": {
+      "selector": ".ms-search__action",
+      "skip": [
+        "radius"
+      ]
+    },
+    "Embedded action/Action label": ".ms-search__action-label",
+    "Embedded action/Search icon": ".ms-search__action-icon",
+    "Embedded action/Search icon/Vector": {
+      "selector": ".ms-search__action-icon path",
+      "box": false,
+      "skip": [
+        "background",
+        "border",
+        "radius"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "name": "large-default",
+      "variant": "Size=Large, State=Default",
+      "args": "variant:embedded;size:large;state:default"
+    },
+    {
+      "name": "all-large-default",
+      "variant": "Size=Large, State=Default",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='embedded'] [data-variant='Size=Large, State=Default'] .ms-search__form"
+    },
+    {
+      "name": "large-hover",
+      "variant": "Size=Large, State=Hover",
+      "args": "variant:embedded;size:large;state:hover",
+      "standalone": [
+        "hover:.ms-search__form"
+      ]
+    },
+    {
+      "name": "large-hover-real",
+      "variant": "Size=Large, State=Hover",
+      "args": "variant:embedded;size:large;state:default",
+      "steps": [
+        "hover:.ms-search__form"
+      ],
+      "standalone": [
+        "hover:.ms-search__form"
+      ]
+    },
+    {
+      "name": "all-large-hover",
+      "variant": "Size=Large, State=Hover",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='embedded'] [data-variant='Size=Large, State=Hover'] .ms-search__form",
+      "standalone": [
+        "hover:.ms-search__form"
+      ]
+    },
+    {
+      "name": "large-focus",
+      "variant": "Size=Large, State=Focus",
+      "args": "variant:embedded;size:large;state:focus",
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    },
+    {
+      "name": "large-focus-real",
+      "variant": "Size=Large, State=Focus",
+      "args": "variant:embedded;size:large;state:default",
+      "steps": [
+        "focus:.ms-search__input"
+      ],
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    },
+    {
+      "name": "all-large-focus",
+      "variant": "Size=Large, State=Focus",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='embedded'] [data-variant='Size=Large, State=Focus'] .ms-search__form",
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    },
+    {
+      "name": "large-filled",
+      "variant": "Size=Large, State=Filled",
+      "args": "variant:embedded;size:large;state:filled"
+    },
+    {
+      "name": "all-large-filled",
+      "variant": "Size=Large, State=Filled",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='embedded'] [data-variant='Size=Large, State=Filled'] .ms-search__form"
+    },
+    {
+      "name": "large-error",
+      "variant": "Size=Large, State=Error",
+      "args": "variant:embedded;size:large;state:error",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 3,
+          "reason": "the corners: the OUTSIDE stroke (a spread shadow) meets the anti-aliased edge of the button's corner over the white field (Compact: radius 8 on radius 8, 18 + 18 px; Large: radius 7, 2 px); and the icon edges: the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-large-error",
+      "variant": "Size=Large, State=Error",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='embedded'] [data-variant='Size=Large, State=Error'] .ms-search__form",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 3,
+          "reason": "the corners: the OUTSIDE stroke (a spread shadow) meets the anti-aliased edge of the button's corner over the white field (Compact: radius 8 on radius 8, 18 + 18 px; Large: radius 7, 2 px); and the icon edges: the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "large-disabled",
+      "variant": "Size=Large, State=Disabled",
+      "args": "variant:embedded;size:large;state:disabled"
+    },
+    {
+      "name": "all-large-disabled",
+      "variant": "Size=Large, State=Disabled",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='embedded'] [data-variant='Size=Large, State=Disabled'] .ms-search__form"
+    },
+    {
+      "name": "compact-default",
+      "variant": "Size=Compact, State=Default",
+      "args": "variant:embedded;size:compact;state:default",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 18,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-compact-default",
+      "variant": "Size=Compact, State=Default",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='embedded'] [data-variant='Size=Compact, State=Default'] .ms-search__form",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 18,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "compact-hover",
+      "variant": "Size=Compact, State=Hover",
+      "args": "variant:embedded;size:compact;state:hover",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 114,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ],
+      "standalone": [
+        "hover:.ms-search__form"
+      ]
+    },
+    {
+      "name": "compact-hover-real",
+      "variant": "Size=Compact, State=Hover",
+      "args": "variant:embedded;size:compact;state:default",
+      "steps": [
+        "hover:.ms-search__form"
+      ],
+      "standalone": [
+        "hover:.ms-search__form"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 114,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-compact-hover",
+      "variant": "Size=Compact, State=Hover",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='embedded'] [data-variant='Size=Compact, State=Hover'] .ms-search__form",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 114,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ],
+      "standalone": [
+        "hover:.ms-search__form"
+      ]
+    },
+    {
+      "name": "compact-focus",
+      "variant": "Size=Compact, State=Focus",
+      "args": "variant:embedded;size:compact;state:focus",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 20,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ],
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    },
+    {
+      "name": "compact-focus-real",
+      "variant": "Size=Compact, State=Focus",
+      "args": "variant:embedded;size:compact;state:default",
+      "steps": [
+        "focus:.ms-search__input"
+      ],
+      "standalone": [
+        "focus:.ms-search__input"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 20,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-compact-focus",
+      "variant": "Size=Compact, State=Focus",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='embedded'] [data-variant='Size=Compact, State=Focus'] .ms-search__form",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 20,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ],
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    },
+    {
+      "name": "compact-filled",
+      "variant": "Size=Compact, State=Filled",
+      "args": "variant:embedded;size:compact;state:filled",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 18,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-compact-filled",
+      "variant": "Size=Compact, State=Filled",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='embedded'] [data-variant='Size=Compact, State=Filled'] .ms-search__form",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 18,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "compact-error",
+      "variant": "Size=Compact, State=Error",
+      "args": "variant:embedded;size:compact;state:error",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 55,
+          "reason": "the corners: the OUTSIDE stroke (a spread shadow) meets the anti-aliased edge of the button's corner over the white field (Compact: radius 8 on radius 8, 18 + 18 px; Large: radius 7, 2 px); and the icon edges: the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-compact-error",
+      "variant": "Size=Compact, State=Error",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='embedded'] [data-variant='Size=Compact, State=Error'] .ms-search__form",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 55,
+          "reason": "the corners: the OUTSIDE stroke (a spread shadow) meets the anti-aliased edge of the button's corner over the white field (Compact: radius 8 on radius 8, 18 + 18 px; Large: radius 7, 2 px); and the icon edges: the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "compact-disabled",
+      "variant": "Size=Compact, State=Disabled",
+      "args": "variant:embedded;size:compact;state:disabled"
+    },
+    {
+      "name": "all-compact-disabled",
+      "variant": "Size=Compact, State=Disabled",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='embedded'] [data-variant='Size=Compact, State=Disabled'] .ms-search__form"
+    }
+  ]
+}

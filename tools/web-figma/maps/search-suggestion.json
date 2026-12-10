@@ -1,0 +1,49 @@
+{
+  "ref": ".web-ref/iskalnik/suggestion/ref.json",
+  "story": "gradniki-iskalnik--suggestions",
+  "root": ".ms-search__suggestion:nth-child(1)",
+  "css": [
+    "web/components/search/search.css"
+  ],
+  "nodes": {
+    "Digitalno potrdilo": ".ms-search__suggestion-text"
+  },
+  "cases": [
+    {
+      "name": "active",
+      "variant": "State=Active, Text=14px Medium",
+      "args": "active:first",
+      "standalone": [
+        "focus:.ms-search__input"
+      ],
+      "accept": [
+        {
+          "node": "(root)",
+          "prop": "width",
+          "max": 1,
+          "reason": "Figma: the active row is 759 wide, 1 px under the panel's right stroke; the web row ends at the stroke (758)"
+        },
+        {
+          "node": "(png)",
+          "prop": "size",
+          "reason": "the row is 758 wide, Figma 759 (above)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 176,
+          "reason": "the 759th column of Figma's row is outside the 758 wide web row: 2 × 88 pixels at 2x"
+        }
+      ]
+    },
+    {
+      "name": "default",
+      "variant": "State=Default, Text=14px Regular",
+      "args": "active:none",
+      "frame": true,
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "ref": ".web-ref/iskalnik/suggestions/ref.json",
+  "story": "gradniki-iskalnik--suggestions",
+  "css": [
+    "web/components/search/search.css"
+  ],
+  "root": ".ms-search__suggestions",
+  "nodes": {
+    "Suggestion / Primary": ".ms-search__suggestion:nth-child(1)",
+    "Suggestion / Primary/Digitalno potrdilo": ".ms-search__suggestion:nth-child(1) .ms-search__suggestion-text",
+    "Suggestion": ".ms-search__suggestion:nth-child(3)",
+    "Suggestion/Digitalno potrdilo": ".ms-search__suggestion:nth-child(3) .ms-search__suggestion-text"
+  },
+  "accept": [
+    {
+      "node": "Suggestion / Primary",
+      "prop": "box w",
+      "max": 1,
+      "reason": "Figma: the active row is 759 wide and reaches 1 px under the panel's right stroke (drawn over it); the web row ends at the stroke"
+    },
+    {
+      "node": "Suggestion",
+      "prop": "box w",
+      "max": 551,
+      "reason": "Figma: a default row hugs its text (no fill); the web row fills the list, the whole row is the pointer target (same pixels)"
+    }
+  ],
+  "cases": [
+    {
+      "name": "panel",
+      "variant": "FINAL / Search / Suggestions panel",
+      "args": "active:first",
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    }
+  ]
+}

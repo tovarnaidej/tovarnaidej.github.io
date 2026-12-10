@@ -1,0 +1,61 @@
+{
+  "ref": ".web-ref/iskalnik/suggestions/ref.json",
+  "story": "gradniki-iskalnik--suggestions",
+  "css": [
+    "web/components/search/search.css"
+  ],
+  "root": ".ms-search__form",
+  "nodes": {
+    "Field": ".ms-search__field",
+    "Field/Search icon": ".ms-search__icon",
+    "Field/Search icon/Vector": {
+      "selector": ".ms-search__icon path",
+      "box": false,
+      "skip": [
+        "background",
+        "border",
+        "radius"
+      ]
+    },
+    "Field/Query": {
+      "selector": ".ms-search__input",
+      "box": false
+    },
+    "Action": ".ms-search__action",
+    "Action/Iskanje": ".ms-search__action-label"
+  },
+  "ignore": [
+    "Field/Typo",
+    "Field/Typo/Line 1"
+  ],
+  "accept": [
+    {
+      "node": "Field/Query",
+      "prop": "ink top",
+      "max": 4,
+      "reason": "Figma's caret (Typo, x 72–76, y 18–38) is inside the region of \"Dig\"; the web caret is the browser's (hidden in screenshots): the ink of the text itself is within 0.5 px"
+    },
+    {
+      "node": "Field/Query",
+      "prop": "ink right",
+      "max": 4,
+      "reason": "Figma's caret (Typo, x 72–76, y 18–38) is inside the region of \"Dig\"; the web caret is the browser's (hidden in screenshots): the ink of the text itself is within 0.5 px"
+    },
+    {
+      "node": "(png)",
+      "prop": "pixels outside text",
+      "max": 5,
+      "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+    }
+  ],
+  "cases": [
+    {
+      "name": "row",
+      "variant": "FINAL / Search / Suggestions row",
+      "args": "active:first",
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    }
+  ]
+}

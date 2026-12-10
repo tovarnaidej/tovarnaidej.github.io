@@ -1,0 +1,314 @@
+{
+  "ref": ".web-ref/iskalnik/universal/ref.json",
+  "story": "gradniki-iskalnik--default",
+  "root": ".ms-search__form",
+  "css": [
+    "web/components/search/search.css"
+  ],
+  "nodes": {
+    "Field": ".ms-search__field",
+    "Field/Search icon": ".ms-search__icon",
+    "Field/Search icon/Vector": {
+      "selector": ".ms-search__icon path",
+      "box": false,
+      "skip": [
+        "background",
+        "border",
+        "radius"
+      ]
+    },
+    "Field/Query": {
+      "selector": ".ms-search__input",
+      "box": false
+    },
+    "Field/Frame 1": {
+      "selector": ".ms-search__input",
+      "box": false
+    },
+    "Action": ".ms-search__action",
+    "Action/Iskanje": ".ms-search__action-label",
+    "Action/Icon / →": ".ms-search__action-icon",
+    "Action/Icon / →/→": {
+      "selector": ".ms-search__action-icon path",
+      "box": false,
+      "skip": [
+        "background",
+        "border",
+        "radius"
+      ]
+    }
+  },
+  "ignore": [
+    "Field/Frame 1/Typo",
+    "Field/Frame 1/Typo/Line 1"
+  ],
+  "cases": [
+    {
+      "name": "default",
+      "variant": "State=Default",
+      "args": "variant:universal;state:default",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-default",
+      "variant": "State=Default",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='universal'] [data-variant='State=Default'] .ms-search__form",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "hover",
+      "variant": "State=Hover",
+      "args": "variant:universal;state:hover",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 72,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ],
+      "standalone": [
+        "hover:.ms-search__form"
+      ]
+    },
+    {
+      "name": "hover-real",
+      "variant": "State=Hover",
+      "args": "variant:universal;state:default",
+      "steps": [
+        "hover:.ms-search__form"
+      ],
+      "standalone": [
+        "hover:.ms-search__form"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 72,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-hover",
+      "variant": "State=Hover",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='universal'] [data-variant='State=Hover'] .ms-search__form",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 72,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ],
+      "standalone": [
+        "hover:.ms-search__form"
+      ]
+    },
+    {
+      "name": "focus",
+      "variant": "State=Focus",
+      "args": "variant:universal;state:focus",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ],
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    },
+    {
+      "name": "focus-real",
+      "variant": "State=Focus",
+      "args": "variant:universal;state:default",
+      "steps": [
+        "focus:.ms-search__input"
+      ],
+      "standalone": [
+        "focus:.ms-search__input"
+      ],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-focus",
+      "variant": "State=Focus",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='universal'] [data-variant='State=Focus'] .ms-search__form",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ],
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    },
+    {
+      "name": "filled",
+      "variant": "State=Filled",
+      "args": "variant:universal;state:filled",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-filled",
+      "variant": "State=Filled",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='universal'] [data-variant='State=Filled'] .ms-search__form",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "error",
+      "variant": "State=Error",
+      "args": "variant:universal;state:error",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-error",
+      "variant": "State=Error",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='universal'] [data-variant='State=Error'] .ms-search__form",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "disabled",
+      "variant": "State=Disabled",
+      "args": "variant:universal;state:disabled"
+    },
+    {
+      "name": "all-disabled",
+      "variant": "State=Disabled",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='universal'] [data-variant='State=Disabled'] .ms-search__form"
+    },
+    {
+      "name": "results",
+      "variant": "State=Results",
+      "args": "variant:universal;state:results",
+      "accept": [
+        {
+          "node": "Action/Iskanje",
+          "prop": "font-weight",
+          "reason": "with results the button is Action variant 9 (Bold 15), as in every state of the Figma Results set; Universal State=Results draws variant 1 (Medium 17). FIGMA.md, Predpostavke"
+        },
+        {
+          "node": "Action/Iskanje",
+          "prop": "font-size",
+          "reason": "with results the button is Action variant 9 (Bold 15), as in every state of the Figma Results set; Universal State=Results draws variant 1 (Medium 17). FIGMA.md, Predpostavke"
+        },
+        {
+          "node": "Action/Iskanje",
+          "prop": "box",
+          "max": 5,
+          "reason": "with results the button is Action variant 9 (Bold 15), as in every state of the Figma Results set; Universal State=Results draws variant 1 (Medium 17). FIGMA.md, Predpostavke"
+        },
+        {
+          "node": "Action/Iskanje",
+          "prop": "ink",
+          "max": 4,
+          "reason": "with results the button is Action variant 9 (Bold 15), as in every state of the Figma Results set; Universal State=Results draws variant 1 (Medium 17). FIGMA.md, Predpostavke"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-results",
+      "variant": "State=Results",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='universal'] [data-variant='State=Results'] .ms-search__form",
+      "accept": [
+        {
+          "node": "Action/Iskanje",
+          "prop": "font-weight",
+          "reason": "with results the button is Action variant 9 (Bold 15), as in every state of the Figma Results set; Universal State=Results draws variant 1 (Medium 17). FIGMA.md, Predpostavke"
+        },
+        {
+          "node": "Action/Iskanje",
+          "prop": "font-size",
+          "reason": "with results the button is Action variant 9 (Bold 15), as in every state of the Figma Results set; Universal State=Results draws variant 1 (Medium 17). FIGMA.md, Predpostavke"
+        },
+        {
+          "node": "Action/Iskanje",
+          "prop": "box",
+          "max": 5,
+          "reason": "with results the button is Action variant 9 (Bold 15), as in every state of the Figma Results set; Universal State=Results draws variant 1 (Medium 17). FIGMA.md, Predpostavke"
+        },
+        {
+          "node": "Action/Iskanje",
+          "prop": "ink",
+          "max": 4,
+          "reason": "with results the button is Action variant 9 (Bold 15), as in every state of the Figma Results set; Universal State=Results draws variant 1 (Medium 17). FIGMA.md, Predpostavke"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    }
+  ]
+}

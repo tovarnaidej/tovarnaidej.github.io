@@ -1,0 +1,103 @@
+{
+  "ref": ".web-ref/iskalnik/suggestions/ref.json",
+  "story": "gradniki-iskalnik--suggestions",
+  "css": [
+    "web/components/search/search.css"
+  ],
+  "root": ".ms-search",
+  "nodes": {
+    "Search row": ".ms-search__form",
+    "Search row/Field": ".ms-search__field",
+    "Search row/Field/Search icon": ".ms-search__icon",
+    "Search row/Field/Search icon/Vector": {
+      "selector": ".ms-search__icon path",
+      "box": false,
+      "skip": [
+        "background",
+        "border",
+        "radius"
+      ]
+    },
+    "Search row/Field/Query": {
+      "selector": ".ms-search__input",
+      "box": false
+    },
+    "Search row/Action": ".ms-search__action",
+    "Search row/Action/Iskanje": ".ms-search__action-label",
+    "Suggestions panel": ".ms-search__suggestions",
+    "Suggestions panel/Suggestion / Primary": ".ms-search__suggestion:nth-child(1)",
+    "Suggestions panel/Suggestion / Primary/Digitalno potrdilo": ".ms-search__suggestion:nth-child(1) .ms-search__suggestion-text",
+    "Suggestions panel/Suggestion": ".ms-search__suggestion:nth-child(3)",
+    "Suggestions panel/Suggestion/Digitalno potrdilo": ".ms-search__suggestion:nth-child(3) .ms-search__suggestion-text"
+  },
+  "ignore": [
+    "Search row/Field/Typo",
+    "Search row/Field/Typo/Line 1"
+  ],
+  "accept": [
+    {
+      "node": "Suggestions panel/Suggestion / Primary",
+      "prop": "box w",
+      "max": 1,
+      "reason": "Figma: the active row is 759 wide and reaches 1 px under the panel's right stroke (drawn over it); the web row ends at the stroke"
+    },
+    {
+      "node": "Suggestions panel/Suggestion",
+      "prop": "box w",
+      "max": 551,
+      "reason": "Figma: a default row hugs its text (no fill); the web row fills the list, the whole row is the pointer target (same pixels)"
+    },
+    {
+      "node": "Search row/Field/Query",
+      "prop": "ink top",
+      "max": 4,
+      "reason": "Figma's caret (Typo, x 72–76, y 18–38) is inside the region of \"Dig\"; the web caret is the browser's (hidden in screenshots): the ink of the text itself is within 0.5 px"
+    },
+    {
+      "node": "Search row/Field/Query",
+      "prop": "ink right",
+      "max": 4,
+      "reason": "Figma's caret (Typo, x 72–76, y 18–38) is inside the region of \"Dig\"; the web caret is the browser's (hidden in screenshots): the ink of the text itself is within 0.5 px"
+    },
+    {
+      "node": "(png)",
+      "prop": "pixels outside text",
+      "max": 5,
+      "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+    }
+  ],
+  "cases": [
+    {
+      "name": "full",
+      "variant": "FINAL / Search / Suggestions",
+      "args": "active:first",
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    },
+    {
+      "name": "full-real",
+      "variant": "FINAL / Search / Suggestions",
+      "args": "value:;active:none",
+      "steps": [
+        "focus:.ms-search__input",
+        "key:D",
+        "key:i",
+        "key:g",
+        "key:ArrowDown"
+      ],
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    },
+    {
+      "name": "all-full",
+      "variant": "FINAL / Search / Suggestions",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='suggestions'] .ms-search",
+      "standalone": [
+        "focus:.ms-search__input"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "ref": ".web-ref/iskalnik/results/ref.json",
+  "story": "gradniki-iskalnik--results",
+  "root": ".ms-search",
+  "css": [
+    "web/components/search/search.css"
+  ],
+  "accept": [
+    {
+      "node": "Search row/Action/Iskanje",
+      "prop": "box w",
+      "max": 1,
+      "reason": "Figma hugs \"Iskanje\" Bold 15 in 49 (its width above 48, rounded up); the browser measures 47.97 and rounds to 48; the label is centred, its box within 0.5 px and its ink within 0.5 px of Figma"
+    },
+    {
+      "node": "Results content/Status heading",
+      "prop": "box w",
+      "max": 2,
+      "reason": "Figma: the content is fixed 712 wide at x 25 and reaches 2 px past the content box of the panel (760 − 2 × 24 padding − 2 × 1 stroke = 710); the web content fills the 710; texts left aligned, same line breaks"
+    },
+    {
+      "node": "Results content/Results heading",
+      "prop": "box w",
+      "max": 2,
+      "reason": "Figma: the content is fixed 712 wide at x 25 and reaches 2 px past the content box of the panel (760 − 2 × 24 padding − 2 × 1 stroke = 710); the web content fills the 710; texts left aligned, same line breaks"
+    },
+    {
+      "node": "Results content/Empty heading",
+      "prop": "box w",
+      "max": 2,
+      "reason": "Figma: the content is fixed 712 wide at x 25 and reaches 2 px past the content box of the panel (760 − 2 × 24 padding − 2 × 1 stroke = 710); the web content fills the 710; texts left aligned, same line breaks"
+    },
+    {
+      "node": "Results content/Error heading",
+      "prop": "box w",
+      "max": 2,
+      "reason": "Figma: the content is fixed 712 wide at x 25 and reaches 2 px past the content box of the panel (760 − 2 × 24 padding − 2 × 1 stroke = 710); the web content fills the 710; texts left aligned, same line breaks"
+    },
+    {
+      "node": "Results content/Results count",
+      "prop": "box w",
+      "max": 2,
+      "reason": "Figma: the content is fixed 712 wide at x 25 and reaches 2 px past the content box of the panel (760 − 2 × 24 padding − 2 × 1 stroke = 710); the web content fills the 710; texts left aligned, same line breaks"
+    },
+    {
+      "node": "Results content/Empty help",
+      "prop": "box w",
+      "max": 2,
+      "reason": "Figma: the content is fixed 712 wide at x 25 and reaches 2 px past the content box of the panel (760 − 2 × 24 padding − 2 × 1 stroke = 710); the web content fills the 710; texts left aligned, same line breaks"
+    },
+    {
+      "node": "Results content/Error help",
+      "prop": "box w",
+      "max": 2,
+      "reason": "Figma: the content is fixed 712 wide at x 25 and reaches 2 px past the content box of the panel (760 − 2 × 24 padding − 2 × 1 stroke = 710); the web content fills the 710; texts left aligned, same line breaks"
+    },
+    {
+      "node": "Results content/Search result",
+      "prop": "box w",
+      "max": 2,
+      "reason": "Figma: the content is fixed 712 wide at x 25 and reaches 2 px past the content box of the panel (760 − 2 × 24 padding − 2 × 1 stroke = 710); the web content fills the 710; texts left aligned, same line breaks"
+    },
+    {
+      "node": "Results content/Search result/Result title",
+      "prop": "box w",
+      "max": 2,
+      "reason": "Figma: the content is fixed 712 wide at x 25 and reaches 2 px past the content box of the panel (760 − 2 × 24 padding − 2 × 1 stroke = 710); the web content fills the 710; texts left aligned, same line breaks"
+    },
+    {
+      "node": "Results content/Search result/Result description",
+      "prop": "box w",
+      "max": 2,
+      "reason": "Figma: the content is fixed 712 wide at x 25 and reaches 2 px past the content box of the panel (760 − 2 × 24 padding − 2 × 1 stroke = 710); the web content fills the 710; texts left aligned, same line breaks"
+    }
+  ],
+  "nodes": {
+    "Search row": ".ms-search__form",
+    "Search row/Field": ".ms-search__field",
+    "Search row/Field/Search icon": ".ms-search__icon",
+    "Search row/Field/Search icon/Vector": {
+      "selector": ".ms-search__icon path",
+      "box": false,
+      "skip": [
+        "background",
+        "border",
+        "radius"
+      ]
+    },
+    "Search row/Field/Query": {
+      "selector": ".ms-search__input",
+      "box": false
+    },
+    "Search row/Action": ".ms-search__action",
+    "Search row/Action/Iskanje": ".ms-search__action-label",
+    "Results content": ".ms-search__results",
+    "Results content/Status heading": ".ms-search__heading",
+    "Results content/Results heading": ".ms-search__heading",
+    "Results content/Empty heading": ".ms-search__heading",
+    "Results content/Error heading": ".ms-search__heading",
+    "Results content/Results count": ".ms-search__text",
+    "Results content/Empty help": ".ms-search__text",
+    "Results content/Error help": ".ms-search__text",
+    "Results content/Loading skeleton": ".ms-search__skeleton-bar:last-child",
+    "Results content/Search result": ".ms-search__hit:last-child",
+    "Results content/Search result/Result title": ".ms-search__hit:last-child .ms-search__hit-title",
+    "Results content/Search result/Result description": ".ms-search__hit:last-child .ms-search__hit-description"
+  },
+  "cases": [
+    {
+      "name": "loading",
+      "variant": "State=Loading",
+      "args": "resultsState:loading",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-loading",
+      "variant": "State=Loading",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='results'] [data-variant='State=Loading'] .ms-search",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "results",
+      "variant": "State=Results",
+      "args": "resultsState:results",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-results",
+      "variant": "State=Results",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='results'] [data-variant='State=Results'] .ms-search",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "empty",
+      "variant": "State=Empty",
+      "args": "resultsState:empty",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-empty",
+      "variant": "State=Empty",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='results'] [data-variant='State=Empty'] .ms-search",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "error",
+      "variant": "State=Error",
+      "args": "resultsState:error",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    },
+    {
+      "name": "all-error",
+      "variant": "State=Error",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='results'] [data-variant='State=Error'] .ms-search",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "the icon edges: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels (centroid within 0.06 px, same total ink); more pixels pass the threshold on the darker Hover fill"
+        }
+      ]
+    }
+  ]
+}
