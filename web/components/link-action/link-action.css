@@ -1,0 +1,66 @@
+/*
+ * Povezava z dejanjem (action link). Figma: "FINAL / Link / Action" (3604:9524); every value here
+ * is on the checklist in FIGMA.md. Needs web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <a class="ms-link-action" href="…"><span class="ms-link-action__label">Preberi več</span></a>
+ * (disabled: no href, role="link", aria-disabled="true")
+ *
+ * Hover, Focus (keyboard), Pressed and Visited are the link's own states (:hover, :focus-visible,
+ * :active, :visited); Disabled is a link without href.
+ */
+
+/* The frame: Auto Layout horizontal, label at the start, centred vertically, fixed height 40,
+   padding 0 / 4; the radius only shows with the focus ring (2 px OUTSIDE, an outline). */
+.ms-link-action {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 4px;
+  border-radius: 8px;
+  color: var(--ms-color-text-action);
+  font: var(--ms-type-label-16-auto-bold);
+  text-decoration: none;
+  /* where Figma draws the underline: the font's own position and thickness (Republika Bold, post
+     table: underlinePosition −562, underlineThickness 102 of 2048 units). Chromium's auto offset
+     puts it 3 px higher (measured at 16 px). */
+  text-underline-offset: 0.2744em;
+  text-decoration-thickness: from-font;
+  vertical-align: middle;
+}
+
+/* The label hugs its text, a whole px rounded up as Figma's hug box (79 for "Preberi več"). */
+.ms-link-action__label {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: 100%;
+}
+
+/* Order: visited, hover, focus, active (a visited link shows Hover and Pressed when they apply).
+   Figma Visited is also underlined; a browser lets :visited change colours only, and takes their
+   alpha from the unvisited colour (a transparent underline stays transparent), so a visited link
+   shows its colour without the underline (FIGMA.md, Prilagoditve). */
+.ms-link-action:visited {
+  color: var(--ms-color-brand-teal-700);
+}
+
+.ms-link-action:any-link:hover {
+  color: var(--ms-color-brand-blue-700);
+  text-decoration: underline;
+}
+
+.ms-link-action:focus-visible {
+  outline: 2px solid var(--ms-color-border-focus);
+  outline-offset: 0;
+}
+
+.ms-link-action:any-link:active {
+  color: var(--ms-color-components-layered-174859-100-000000-20);
+  text-decoration: underline;
+}
+
+/* Disabled: grey text at opacity 45 % */
+.ms-link-action[aria-disabled='true'] {
+  opacity: 0.45;
+  color: var(--ms-color-brand-gray-500);
+  cursor: default;
+}

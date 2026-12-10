@@ -1,0 +1,189 @@
+{
+  "ref": ".web-ref/gumbi/link-action/ref.json",
+  "story": "gradniki-povezava-z-dejanjem--default",
+  "root": ".ms-link-action",
+  "css": [
+    "web/components/link-action/link-action.css"
+  ],
+  "nodes": {
+    "Label": ".ms-link-action__label"
+  },
+  "cases": [
+    {
+      "name": "default",
+      "variant": "Type=Link, State=Default",
+      "args": "state:default"
+    },
+    {
+      "name": "hover",
+      "variant": "Type=Link, State=Hover",
+      "args": "state:hover",
+      "standalone": [
+        "hover:.ms-link-action"
+      ]
+    },
+    {
+      "name": "hover-real",
+      "variant": "Type=Link, State=Hover",
+      "args": "state:default",
+      "steps": [
+        "hover:.ms-link-action"
+      ],
+      "standalone": [
+        "hover:.ms-link-action"
+      ]
+    },
+    {
+      "name": "focus",
+      "variant": "Type=Link, State=Focus",
+      "args": "state:focus",
+      "standalone": [
+        "focus:.ms-link-action"
+      ]
+    },
+    {
+      "name": "focus-real",
+      "variant": "Type=Link, State=Focus",
+      "args": "state:default",
+      "steps": [
+        "key:Tab"
+      ],
+      "standalone": [
+        "focus:.ms-link-action"
+      ]
+    },
+    {
+      "name": "pressed",
+      "variant": "Type=Link, State=Pressed",
+      "args": "state:pressed",
+      "standalone": [
+        "down:.ms-link-action"
+      ],
+      "accept": [
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Figma: barva Layered (#174859 + 20 % črne), compare.mjs bere le prvo plast; token je sploščena barva #123a47 (FIGMA.md, Prilagoditve 4)."
+        }
+      ]
+    },
+    {
+      "name": "pressed-real",
+      "variant": "Type=Link, State=Pressed",
+      "args": "state:default",
+      "steps": [
+        "down:.ms-link-action"
+      ],
+      "standalone": [
+        "down:.ms-link-action"
+      ],
+      "accept": [
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Figma: barva Layered (#174859 + 20 % črne), compare.mjs bere le prvo plast; token je sploščena barva #123a47 (FIGMA.md, Prilagoditve 4)."
+        }
+      ]
+    },
+    {
+      "name": "visited",
+      "variant": "Type=Link, State=Visited",
+      "args": "state:visited",
+      "accept": [
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Brskalnik :visited dovoli le barve (alfa iz neobiskanega stanja): obiskana povezava je #1b4741 brez podčrtaja, Figma podčrtana. getComputedStyle vrne neobiskano barvo; v pikslih je barva #1b4741 (FIGMA.md, Prilagoditve 3)."
+        },
+        {
+          "node": "Label",
+          "prop": "ink left",
+          "max": 1.5,
+          "reason": "Brskalnik :visited dovoli le barve (alfa iz neobiskanega stanja): obiskana povezava je #1b4741 brez podčrtaja, Figma podčrtana. getComputedStyle vrne neobiskano barvo; v pikslih je barva #1b4741 (FIGMA.md, Prilagoditve 3). Podčrtaj se začne pri 4, črka pri 5,5."
+        },
+        {
+          "node": "Label",
+          "prop": "ink bottom",
+          "max": 5,
+          "reason": "Brskalnik :visited dovoli le barve (alfa iz neobiskanega stanja): obiskana povezava je #1b4741 brez podčrtaja, Figma podčrtana. getComputedStyle vrne neobiskano barvo; v pikslih je barva #1b4741 (FIGMA.md, Prilagoditve 3). Podčrtaj sega do 32, črke do 27."
+        }
+      ]
+    },
+    {
+      "name": "disabled",
+      "variant": "Type=Link, State=Disabled",
+      "args": "state:disabled"
+    },
+    {
+      "name": "all-default",
+      "variant": "Type=Link, State=Default",
+      "story": "gradniki-povezava-z-dejanjem--variants",
+      "root": "[data-variant='Type=Link, State=Default'] .ms-link-action"
+    },
+    {
+      "name": "all-hover",
+      "variant": "Type=Link, State=Hover",
+      "story": "gradniki-povezava-z-dejanjem--variants",
+      "root": "[data-variant='Type=Link, State=Hover'] .ms-link-action",
+      "standalone": [
+        "hover:.ms-link-action"
+      ]
+    },
+    {
+      "name": "all-focus",
+      "variant": "Type=Link, State=Focus",
+      "story": "gradniki-povezava-z-dejanjem--variants",
+      "root": "[data-variant='Type=Link, State=Focus'] .ms-link-action",
+      "standalone": [
+        "focus:.ms-link-action"
+      ]
+    },
+    {
+      "name": "all-pressed",
+      "variant": "Type=Link, State=Pressed",
+      "story": "gradniki-povezava-z-dejanjem--variants",
+      "root": "[data-variant='Type=Link, State=Pressed'] .ms-link-action",
+      "standalone": [
+        "down:.ms-link-action"
+      ],
+      "accept": [
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Figma: barva Layered (#174859 + 20 % črne), compare.mjs bere le prvo plast; token je sploščena barva #123a47 (FIGMA.md, Prilagoditve 4)."
+        }
+      ]
+    },
+    {
+      "name": "all-visited",
+      "variant": "Type=Link, State=Visited",
+      "story": "gradniki-povezava-z-dejanjem--variants",
+      "root": "[data-variant='Type=Link, State=Visited'] .ms-link-action",
+      "accept": [
+        {
+          "node": "Label",
+          "prop": "color",
+          "reason": "Brskalnik :visited dovoli le barve (alfa iz neobiskanega stanja): obiskana povezava je #1b4741 brez podčrtaja, Figma podčrtana. getComputedStyle vrne neobiskano barvo; v pikslih je barva #1b4741 (FIGMA.md, Prilagoditve 3)."
+        },
+        {
+          "node": "Label",
+          "prop": "ink left",
+          "max": 1.5,
+          "reason": "Brskalnik :visited dovoli le barve (alfa iz neobiskanega stanja): obiskana povezava je #1b4741 brez podčrtaja, Figma podčrtana. getComputedStyle vrne neobiskano barvo; v pikslih je barva #1b4741 (FIGMA.md, Prilagoditve 3). Podčrtaj se začne pri 4, črka pri 5,5."
+        },
+        {
+          "node": "Label",
+          "prop": "ink bottom",
+          "max": 5,
+          "reason": "Brskalnik :visited dovoli le barve (alfa iz neobiskanega stanja): obiskana povezava je #1b4741 brez podčrtaja, Figma podčrtana. getComputedStyle vrne neobiskano barvo; v pikslih je barva #1b4741 (FIGMA.md, Prilagoditve 3). Podčrtaj sega do 32, črke do 27."
+        }
+      ]
+    },
+    {
+      "name": "all-disabled",
+      "variant": "Type=Link, State=Disabled",
+      "story": "gradniki-povezava-z-dejanjem--variants",
+      "root": "[data-variant='Type=Link, State=Disabled'] .ms-link-action"
+    }
+  ]
+}
