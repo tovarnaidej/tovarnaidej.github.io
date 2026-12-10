@@ -24,6 +24,72 @@
   --ms-color-components-green-137a42: #137a42; /* Color/Components/Green/137A42 */
   --ms-color-components-red-c5221f: #c5221f; /* Color/Components/Red/C5221F */
 
+  --ms-color-action-hover: #306276; /* Color/Action/Hover */
+  --ms-color-action-secondary: #447972; /* Color/Action/Secondary */
+  --ms-color-border-default: #d1d2d4; /* Color/Border/Default */
+  --ms-color-border-focus: #246bfd; /* Color/Border/Focus */
+  --ms-color-border-primary-31: rgb(60 123 148 / 0.31); /* Color/Border/Primary / 31% */
+  --ms-color-brand-blue-700: #174859; /* Color/Brand/Blue/700 */
+  --ms-color-brand-gray-100: #e6e7e9; /* Color/Brand/Gray/100 */
+  --ms-color-brand-gray-200: #d1d2d4; /* Color/Brand/Gray/200 */
+  --ms-color-brand-gray-300: #bcbdc0; /* Color/Brand/Gray/300 */
+  --ms-color-brand-gray-500: #949598; /* Color/Brand/Gray/500 */
+  --ms-color-brand-si-pass-orange: #f26627; /* Color/Brand/Si-pass/Orange */
+  --ms-color-brand-teal-300: #5a9b91; /* Color/Brand/Teal/300 */
+  --ms-color-brand-teal-500: #447972; /* Color/Brand/Teal/500 */
+  --ms-color-brand-teal-700: #1b4741; /* Color/Brand/Teal/700 */
+  --ms-color-components-amber-b57000: #b57000; /* Color/Components/Amber/B57000 */
+  --ms-color-components-amber-fff8e1: #fff8e1; /* Color/Components/Amber/FFF8E1 */
+  --ms-color-components-blue-005fcc: #005fcc; /* Color/Components/Blue/005FCC */
+  --ms-color-components-blue-184252: #184252; /* Color/Components/Blue/184252 */
+  --ms-color-components-blue-1d4b5c: #1d4b5c; /* Color/Components/Blue/1D4B5C */
+  --ms-color-components-blue-225669: #225669; /* Color/Components/Blue/225669 */
+  --ms-color-components-blue-245b70-variant-2: #245b70; /* Color/Components/Blue/245B70 / Variant 2 */
+  --ms-color-components-blue-30677d: #30677d; /* Color/Components/Blue/30677D */
+  --ms-color-components-blue-8cb8c7: #8cb8c7; /* Color/Components/Blue/8CB8C7 */
+  --ms-color-components-green-268650-variant-2: #268650; /* Color/Components/Green/268650 / Variant 2 */
+  --ms-color-components-layered-174859-100-000000-20: #123a47; /* Color/Components/Layered/174859-100+000000-20 (layers flattened) */
+  --ms-color-components-layered-3c7b94-100-000000-20: #306276; /* Color/Components/Layered/3C7B94-100+000000-20 (layers flattened) */
+  --ms-color-components-layered-447972-100-000000-20: #36615b; /* Color/Components/Layered/447972-100+000000-20 (layers flattened) */
+  --ms-color-components-neutral-182125: #182125; /* Color/Components/Neutral/182125 */
+  --ms-color-components-neutral-192226: #192226; /* Color/Components/Neutral/192226 */
+  --ms-color-components-neutral-252525: #252525; /* Color/Components/Neutral/252525 */
+  --ms-color-components-neutral-535e63: #535e63; /* Color/Components/Neutral/535E63 */
+  --ms-color-components-neutral-5b666b: #5b666b; /* Color/Components/Neutral/5B666B */
+  --ms-color-components-neutral-5f6368: #5f6368; /* Color/Components/Neutral/5F6368 */
+  --ms-color-components-neutral-757e82: #757e82; /* Color/Components/Neutral/757E82 */
+  --ms-color-components-neutral-979ea2: #979ea2; /* Color/Components/Neutral/979EA2 */
+  --ms-color-components-neutral-a1a1a1: #a1a1a1; /* Color/Components/Neutral/A1A1A1 */
+  --ms-color-components-neutral-b1b6b9: #b1b6b9; /* Color/Components/Neutral/B1B6B9 */
+  --ms-color-components-neutral-d9dee5: #d9dee5; /* Color/Components/Neutral/D9DEE5 */
+  --ms-color-components-neutral-dadada: #dadada; /* Color/Components/Neutral/DADADA */
+  --ms-color-components-neutral-e0edf2: #e0edf2; /* Color/Components/Neutral/E0EDF2 */
+  --ms-color-components-neutral-e8ebed: #e8ebed; /* Color/Components/Neutral/E8EBED */
+  --ms-color-components-neutral-ebf4f8: #ebf4f8; /* Color/Components/Neutral/EBF4F8 */
+  --ms-color-components-neutral-ebf7f0: #ebf7f0; /* Color/Components/Neutral/EBF7F0 */
+  --ms-color-components-neutral-edf7fa: #edf7fa; /* Color/Components/Neutral/EDF7FA */
+  --ms-color-components-neutral-f0f0f0: #f0f0f0; /* Color/Components/Neutral/F0F0F0 */
+  --ms-color-components-neutral-f0f7fa: #f0f7fa; /* Color/Components/Neutral/F0F7FA */
+  --ms-color-components-neutral-f1f7f9: #f1f7f9; /* Color/Components/Neutral/F1F7F9 */
+  --ms-color-components-neutral-f2f7f9: #f2f7f9; /* Color/Components/Neutral/F2F7F9 */
+  --ms-color-components-neutral-f7f8fa-variant-2: #f7f8fa; /* Color/Components/Neutral/F7F8FA / Variant 2 */
+  --ms-color-components-neutral-f9f9f9: #f9f9f9; /* Color/Components/Neutral/F9F9F9 */
+  --ms-color-components-neutral-fdefef: #fdefef; /* Color/Components/Neutral/FDEFEF */
+  --ms-color-components-teal-5a9b91-10: rgb(90 155 145 / 0.1); /* Color/Components/Teal/5A9B91 / 10% */
+  --ms-color-stepper-dark: #1b495a; /* Color/Stepper/Dark */
+  --ms-color-stepper-dark-8: rgb(27 73 90 / 0.08); /* Color/Stepper/Dark / 8% */
+  --ms-color-stepper-light: #529dba; /* Color/Stepper/Light */
+  --ms-color-stepper-light-40: rgb(82 157 186 / 0.4); /* Color/Stepper/Light / 40% */
+  --ms-color-stepper-light-65: rgb(82 157 186 / 0.65); /* Color/Stepper/Light / 65% */
+  --ms-color-stepper-light-8: rgb(82 157 186 / 0.08); /* Color/Stepper/Light / 8% */
+  --ms-color-stepper-primary: #3e7c94; /* Color/Stepper/Primary */
+  --ms-color-surface-base-0: rgb(255 255 255 / 0); /* Color/Surface/Base / 0% */
+  --ms-color-surface-base-31: rgb(255 255 255 / 0.31); /* Color/Surface/Base / 31% */
+  --ms-color-surface-base-45: rgb(255 255 255 / 0.45); /* Color/Surface/Base / 45% */
+  --ms-color-surface-input: #edf5f8; /* Color/Surface/Input */
+  --ms-color-surface-subtle: #e6e7e9; /* Color/Surface/Subtle */
+  --ms-color-text-on-primary: #ffffff; /* Color/Text/On primary */
+  --ms-color-text-secondary: #57585a; /* Color/Text/Secondary */
   /*
    * Typography (Figma text styles) as `font` shorthands: weight size/line-height family.
    * Figma has only Republika; Arial and sans-serif are the fallback while the font loads.
@@ -49,4 +115,80 @@
   --ms-type-body-14-auto-regular-top: 1.25px;
   --ms-type-body-13-auto-regular: 400 13px/15px var(--ms-font-family); /* Republika/Components/Body/13–Auto/Regular */
   --ms-type-body-13-18-regular: 400 13px/18px var(--ms-font-family); /* Republika/Components/Body/13–18/Regular */
+  --ms-type-regular-15-22: 400 15px/22px var(--ms-font-family); /* no text style (Kontaktni in podporni blok) */
+  --ms-type-bold-20-auto: 700 20px/29px var(--ms-font-family); /* no text style (Filtri in sortiranje) */
+  --ms-type-body-10_00012-14_66684-regular: 400 10px/14.67px var(--ms-font-family); /* Republika/Components/Body/10.00012–14.66684/Regular */
+  --ms-type-body-10_90908-15_99999-regular: 400 10.91px/16px var(--ms-font-family); /* Republika/Components/Body/10.90908–15.99999/Regular */
+  --ms-type-body-10_92857-16_02857-regular: 400 10.93px/16.03px var(--ms-font-family); /* Republika/Components/Body/10.92857–16.02857/Regular */
+  --ms-type-body-12-20-regular: 400 12px/20px var(--ms-font-family); /* Republika/Components/Body/12–20/Regular */
+  --ms-type-body-12-auto-regular: 400 12px/14px var(--ms-font-family); /* Republika/Components/Body/12–Auto/Regular */
+  --ms-type-body-13-19-regular: 400 13px/19px var(--ms-font-family); /* Republika/Components/Body/13–19/Regular */
+  --ms-type-body-13-20-regular: 400 13px/20px var(--ms-font-family); /* Republika/Components/Body/13–20/Regular */
+  --ms-type-body-13-22-regular: 400 13px/22px var(--ms-font-family); /* Republika/Components/Body/13–22/Regular */
+  --ms-type-body-14-20-regular: 400 14px/20px var(--ms-font-family); /* Republika/Components/Body/14–20/Regular */
+  --ms-type-body-14-21-regular: 400 14px/21px var(--ms-font-family); /* Republika/Components/Body/14–21/Regular */
+  --ms-type-body-14-25-regular-tracking-0_1px: 400 14px/25px var(--ms-font-family); /* Republika/Components/Body/14–25/Regular · tracking 0.1px */
+  --ms-type-body-14-25-regular-tracking-0_1px-letter-spacing: 0.1px;
+  --ms-type-body-15-22-regular: 400 15px/22px var(--ms-font-family); /* Republika/Components/Body/15–22/Regular */
+  --ms-type-body-15-23-regular: 400 15px/23px var(--ms-font-family); /* Republika/Components/Body/15–23/Regular */
+  --ms-type-body-16-17-regular-tracking-0_1px: 400 16px/17px var(--ms-font-family); /* Republika/Components/Body/16–17/Regular · tracking 0.1px */
+  --ms-type-body-16-17-regular-tracking-0_1px-letter-spacing: 0.1px;
+  --ms-type-body-16-23-regular: 400 16px/23px var(--ms-font-family); /* Republika/Components/Body/16–23/Regular */
+  --ms-type-body-16-24-regular: 400 16px/24px var(--ms-font-family); /* Republika/Components/Body/16–24/Regular */
+  --ms-type-body-16-24-regular-tracking-0_1px: 400 16px/24px var(--ms-font-family); /* Republika/Components/Body/16–24/Regular · tracking 0.1px */
+  --ms-type-body-16-24-regular-tracking-0_1px-letter-spacing: 0.1px;
+  --ms-type-body-16-25-regular-tracking-0_1px: 400 16px/25px var(--ms-font-family); /* Republika/Components/Body/16–25/Regular · tracking 0.1px */
+  --ms-type-body-16-25-regular-tracking-0_1px-letter-spacing: 0.1px;
+  --ms-type-heading-24-36-regular: 400 24px/36px var(--ms-font-family); /* Republika/Components/Heading/24–36/Regular */
+  --ms-type-heading-26-38-bold: 700 26px/38px var(--ms-font-family); /* Republika/Components/Heading/26–38/Bold */
+  --ms-type-label-10_00012-14_66684-medium: 500 10px/14.67px var(--ms-font-family); /* Republika/Components/Label/10.00012–14.66684/Medium */
+  --ms-type-label-10_90908-15_99999-medium: 500 10.91px/16px var(--ms-font-family); /* Republika/Components/Label/10.90908–15.99999/Medium */
+  --ms-type-label-10_92857-16_02857-medium: 500 10.93px/16.03px var(--ms-font-family); /* Republika/Components/Label/10.92857–16.02857/Medium */
+  --ms-type-label-12-17-bold: 700 12px/17px var(--ms-font-family); /* Republika/Components/Label/12–17/Bold */
+  --ms-type-label-13-18-bold: 700 13px/18px var(--ms-font-family); /* Republika/Components/Label/13–18/Bold */
+  --ms-type-label-13-19-bold: 700 13px/19px var(--ms-font-family); /* Republika/Components/Label/13–19/Bold */
+  --ms-type-label-13-20-bold: 700 13px/20px var(--ms-font-family); /* Republika/Components/Label/13–20/Bold */
+  --ms-type-label-13_94-21_32-bold: 700 13.94px/21.32px var(--ms-font-family); /* Republika/Components/Label/13.94–21.32/Bold */
+  --ms-type-label-14-20-bold: 700 14px/20px var(--ms-font-family); /* Republika/Components/Label/14–20/Bold */
+  --ms-type-label-14-20-medium: 500 14px/20px var(--ms-font-family); /* Republika/Components/Label/14–20/Medium */
+  --ms-type-label-14-21-bold: 700 14px/21px var(--ms-font-family); /* Republika/Components/Label/14–21/Bold */
+  --ms-type-label-14-21-medium: 500 14px/21px var(--ms-font-family); /* Republika/Components/Label/14–21/Medium */
+  --ms-type-label-15-20-bold: 700 15px/20px var(--ms-font-family); /* Republika/Components/Label/15–20/Bold */
+  --ms-type-label-15-20-bold-tracking-0_24px: 700 15px/20px var(--ms-font-family); /* Republika/Components/Label/15–20/Bold · tracking -0.24px */
+  --ms-type-label-15-20-bold-tracking-0_24px-letter-spacing: -0.24px;
+  --ms-type-label-15-22-bold: 700 15px/22px var(--ms-font-family); /* Republika/Components/Label/15–22/Bold */
+  --ms-type-label-15-22-medium: 500 15px/22px var(--ms-font-family); /* Republika/Components/Label/15–22/Medium */
+  --ms-type-label-15-23-bold: 700 15px/23px var(--ms-font-family); /* Republika/Components/Label/15–23/Bold */
+  --ms-type-label-15-auto-bold: 700 15px/21px var(--ms-font-family); /* Republika/Components/Label/15–Auto/Bold */
+  --ms-type-label-16-23-bold: 700 16px/23px var(--ms-font-family); /* Republika/Components/Label/16–23/Bold */
+  --ms-type-label-16-23-medium: 500 16px/23px var(--ms-font-family); /* Republika/Components/Label/16–23/Medium */
+  --ms-type-label-16-24-bold: 700 16px/24px var(--ms-font-family); /* Republika/Components/Label/16–24/Bold */
+  --ms-type-label-16-25-bold-tracking-0_1px: 700 16px/25px var(--ms-font-family); /* Republika/Components/Label/16–25/Bold · tracking 0.1px */
+  --ms-type-label-16-25-bold-tracking-0_1px-letter-spacing: 0.1px;
+  --ms-type-label-17-21-bold: 700 17px/21px var(--ms-font-family); /* Republika/Components/Label/17–21/Bold */
+  --ms-type-label-17-25-bold: 700 17px/25px var(--ms-font-family); /* Republika/Components/Label/17–25/Bold */
+  --ms-type-label-17-26-bold: 700 17px/26px var(--ms-font-family); /* Republika/Components/Label/17–26/Bold */
+  --ms-type-label-17-30-bold: 700 17px/30px var(--ms-font-family); /* Republika/Components/Label/17–30/Bold */
+  --ms-type-label-17-auto-medium: 500 17px/17px var(--ms-font-family); /* Republika/Components/Label/17–Auto/Medium */
+  --ms-type-link-10_90908-15_99999-regular-underline: 400 10.91px/16px var(--ms-font-family); /* Republika/Components/Link/10.90908–15.99999/Regular · underline, underline */
+  --ms-type-link-14-20-bold-underline: 700 14px/20px var(--ms-font-family); /* Republika/Components/Link/14–20/Bold · underline, underline */
+  --ms-type-link-14-21-bold-underline: 700 14px/21px var(--ms-font-family); /* Republika/Components/Link/14–21/Bold · underline, underline */
+  --ms-type-link-15-22-regular-underline: 400 15px/22px var(--ms-font-family); /* Republika/Components/Link/15–22/Regular · underline, underline */
+  --ms-type-link-15-23-bold-underline: 700 15px/23px var(--ms-font-family); /* Republika/Components/Link/15–23/Bold · underline, underline */
+  --ms-type-link-16-auto-bold-underline: 700 16px/23px var(--ms-font-family); /* Republika/Components/Link/16–Auto/Bold · underline, underline */
+  --ms-type-title-18-22-bold: 700 18px/22px var(--ms-font-family); /* Republika/Components/Title/18–22/Bold */
+  --ms-type-title-18-25-bold-tracking-0_1px: 700 18px/25px var(--ms-font-family); /* Republika/Components/Title/18–25/Bold · tracking 0.1px */
+  --ms-type-title-18-25-bold-tracking-0_1px-letter-spacing: 0.1px;
+  --ms-type-title-18-26-bold: 700 18px/26px var(--ms-font-family); /* Republika/Components/Title/18–26/Bold */
+  --ms-type-title-18-27-bold: 700 18px/27px var(--ms-font-family); /* Republika/Components/Title/18–27/Bold */
+  --ms-type-title-18-27-medium: 500 18px/27px var(--ms-font-family); /* Republika/Components/Title/18–27/Medium */
+  --ms-type-title-18-auto-bold: 700 18px/26px var(--ms-font-family); /* Republika/Components/Title/18–Auto/Bold */
+  --ms-type-title-20-28-bold: 700 20px/28px var(--ms-font-family); /* Republika/Components/Title/20–28/Bold */
+  --ms-type-title-20-29-bold: 700 20px/29px var(--ms-font-family); /* Republika/Components/Title/20–29/Bold */
+  --ms-type-title-20-29-regular: 400 20px/29px var(--ms-font-family); /* Republika/Components/Title/20–29/Regular */
+  --ms-type-title-22-32-bold: 700 22px/32px var(--ms-font-family); /* Republika/Components/Title/22–32/Bold */
+  --ms-type-title-22-33-bold: 700 22px/33px var(--ms-font-family); /* Republika/Components/Title/22–33/Bold */
+  --ms-type-title-22-33-regular: 400 22px/33px var(--ms-font-family); /* Republika/Components/Title/22–33/Regular */
+  --ms-type-title-medium-regular: 400 17px/25px var(--ms-font-family); /* Republika/Title/Medium/Regular */
+  --ms-type-title-medium-regular-letter-spacing: 0.1px;
 }

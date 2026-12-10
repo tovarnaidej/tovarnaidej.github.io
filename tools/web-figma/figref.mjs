@@ -9,8 +9,13 @@ const page = JSON.parse(fs.readFileSync(pageFile, 'utf8'));
 const styles = JSON.parse(fs.readFileSync(stylesFile, 'utf8'));
 const paintName = Object.fromEntries(styles.paints.map((p) => [p.id, p.name]));
 const find = (n, id) => { if (n.id === id) return n; for (const c of n.children ?? []) { const f = find(c, id); if (f) return f; } return null; };
-const set = find(page, setId);
-if (!set) throw new Error(`no node ${setId}`);
+// a component set, one component, or several components joined with "+" (a "set" a page has as
+// separate components, e.g. FINAL / Alert / Responsive/Light/…): each component is a variant
+const nodes = setId.split('+').map((id) => find(page, id));
+if (nodes.some((n) => !n)) throw new Error(`no node ${setId}`);
+const set = nodes.length === 1 && nodes[0].type === 'COMPONENT_SET'
+  ? nodes[0]
+  : { id: setId, name: nodes.map((n) => n.name).join(' + '), children: nodes };
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const r = (v) => Math.round(v * 1000) / 1000;
 const paints = (list) => (list ?? []).map((p) => ({ type: p.type, color: p.color, opacity: p.opacity }));
