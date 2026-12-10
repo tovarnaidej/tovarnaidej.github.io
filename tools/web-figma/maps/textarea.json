@@ -1,0 +1,231 @@
+{
+  "ref": ".web-ref/textarea/ref.json",
+  "story": "gradniki-večvrstično-vnosno-polje--default",
+  "root": ".ms-textarea",
+  "css": [
+    "web/components/textarea/textarea.css"
+  ],
+  "nodes": {
+    "Label": ".ms-textarea__label",
+    "Textarea control": ".ms-textarea__control",
+    "Textarea control/Value": {
+      "selector": ".ms-textarea__control",
+      "box": false
+    },
+    "Message row": ".ms-textarea__message-row",
+    "Message row/Message": ".ms-textarea__message"
+  },
+  "cases": [
+    {
+      "name": "default",
+      "variant": "State=Default",
+      "args": "state:default",
+      "nodes": {
+        "Message row/Character count": ".ms-textarea__count"
+      }
+    },
+    {
+      "name": "hover",
+      "variant": "State=Hover",
+      "args": "state:hover",
+      "standalone": [
+        "hover:.ms-textarea__control"
+      ],
+      "nodes": {
+        "Message row/Character count": ".ms-textarea__count"
+      }
+    },
+    {
+      "name": "hover-real",
+      "variant": "State=Hover",
+      "args": "state:default",
+      "steps": [
+        "hover:.ms-textarea__control"
+      ],
+      "standalone": [
+        "hover:.ms-textarea__control"
+      ],
+      "nodes": {
+        "Message row/Character count": ".ms-textarea__count"
+      }
+    },
+    {
+      "name": "focus",
+      "variant": "State=Focus",
+      "args": "state:focus",
+      "standalone": [
+        "focus:.ms-textarea__control"
+      ],
+      "ignore": [
+        "Message row/Character count"
+      ],
+      "accept": [
+        {
+          "node": "Message row/Message",
+          "prop": "box w",
+          "max": 3,
+          "reason": "the count is \"1 / 500\" (the value \"V\" has 1 character; Figma keeps \"0 / 500\"): its box is 38 px, not 41, and the message fills the rest (434, not 431)"
+        }
+      ]
+    },
+    {
+      "name": "focus-real",
+      "variant": "State=Focus",
+      "args": "state:default",
+      "steps": [
+        "type:.ms-textarea__control=V"
+      ],
+      "standalone": [
+        "focus:.ms-textarea__control"
+      ],
+      "ignore": [
+        "Message row/Character count"
+      ],
+      "accept": [
+        {
+          "node": "Message row/Message",
+          "prop": "box w",
+          "max": 3,
+          "reason": "the count is \"1 / 500\" (the value \"V\" has 1 character; Figma keeps \"0 / 500\"): its box is 38 px, not 41, and the message fills the rest (434, not 431)"
+        }
+      ]
+    },
+    {
+      "name": "filled",
+      "variant": "State=Filled",
+      "args": "state:filled",
+      "ignore": [
+        "Message row/Character count"
+      ],
+      "accept": [
+        {
+          "node": "Message row/Message",
+          "prop": "box w",
+          "max": 4,
+          "reason": "the count is \"14 / 500\" (the value \"Vnešen podatek\" has 14 characters; Figma keeps \"0 / 500\"): its box is 45 px, not 41, and the message fills the rest (427, not 431)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 9,
+          "reason": "the first digit of \"14 / 500\" starts at x 435, 4 px left of the box of Figma's \"0 / 500\" (439): 9 px of it are outside the compared text regions"
+        }
+      ]
+    },
+    {
+      "name": "valid",
+      "variant": "State=Valid",
+      "args": "state:valid",
+      "nodes": {
+        "Message row/Character count": ".ms-textarea__count"
+      }
+    },
+    {
+      "name": "error",
+      "variant": "State=Error",
+      "args": "state:error",
+      "nodes": {
+        "Message row/Character count": ".ms-textarea__count"
+      }
+    },
+    {
+      "name": "disabled",
+      "variant": "State=Disabled",
+      "args": "state:disabled",
+      "nodes": {
+        "Message row/Character count": ".ms-textarea__count"
+      }
+    },
+    {
+      "name": "all-default",
+      "variant": "State=Default",
+      "story": "gradniki-večvrstično-vnosno-polje--variants",
+      "root": "[data-variant='State=Default'] .ms-textarea",
+      "nodes": {
+        "Message row/Character count": ".ms-textarea__count"
+      }
+    },
+    {
+      "name": "all-hover",
+      "variant": "State=Hover",
+      "story": "gradniki-večvrstično-vnosno-polje--variants",
+      "root": "[data-variant='State=Hover'] .ms-textarea",
+      "standalone": [
+        "hover:.ms-textarea__control"
+      ],
+      "nodes": {
+        "Message row/Character count": ".ms-textarea__count"
+      }
+    },
+    {
+      "name": "all-focus",
+      "variant": "State=Focus",
+      "story": "gradniki-večvrstično-vnosno-polje--variants",
+      "root": "[data-variant='State=Focus'] .ms-textarea",
+      "standalone": [
+        "focus:.ms-textarea__control"
+      ],
+      "ignore": [
+        "Message row/Character count"
+      ],
+      "accept": [
+        {
+          "node": "Message row/Message",
+          "prop": "box w",
+          "max": 3,
+          "reason": "the count is \"1 / 500\" (the value \"V\" has 1 character; Figma keeps \"0 / 500\"): its box is 38 px, not 41, and the message fills the rest (434, not 431)"
+        }
+      ]
+    },
+    {
+      "name": "all-filled",
+      "variant": "State=Filled",
+      "story": "gradniki-večvrstično-vnosno-polje--variants",
+      "root": "[data-variant='State=Filled'] .ms-textarea",
+      "ignore": [
+        "Message row/Character count"
+      ],
+      "accept": [
+        {
+          "node": "Message row/Message",
+          "prop": "box w",
+          "max": 4,
+          "reason": "the count is \"14 / 500\" (the value \"Vnešen podatek\" has 14 characters; Figma keeps \"0 / 500\"): its box is 45 px, not 41, and the message fills the rest (427, not 431)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 9,
+          "reason": "the first digit of \"14 / 500\" starts at x 435, 4 px left of the box of Figma's \"0 / 500\" (439): 9 px of it are outside the compared text regions"
+        }
+      ]
+    },
+    {
+      "name": "all-valid",
+      "variant": "State=Valid",
+      "story": "gradniki-večvrstično-vnosno-polje--variants",
+      "root": "[data-variant='State=Valid'] .ms-textarea",
+      "nodes": {
+        "Message row/Character count": ".ms-textarea__count"
+      }
+    },
+    {
+      "name": "all-error",
+      "variant": "State=Error",
+      "story": "gradniki-večvrstično-vnosno-polje--variants",
+      "root": "[data-variant='State=Error'] .ms-textarea",
+      "nodes": {
+        "Message row/Character count": ".ms-textarea__count"
+      }
+    },
+    {
+      "name": "all-disabled",
+      "variant": "State=Disabled",
+      "story": "gradniki-večvrstično-vnosno-polje--variants",
+      "root": "[data-variant='State=Disabled'] .ms-textarea",
+      "nodes": {
+        "Message row/Character count": ".ms-textarea__count"
+      }
+    }
+  ]
+}

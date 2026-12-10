@@ -1,0 +1,123 @@
+/*
+ * Večvrstično vnosno polje (textarea). Figma: "FINAL / Form / Textarea" (3604:9037); every value
+ * here is on the checklist in FIGMA.md. Needs web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <div class="ms-textarea [ms-textarea--valid | --error] [ms-textarea--disabled]">
+ *   <label class="ms-textarea__label" for="…">… <span class="ms-textarea__required" aria-hidden="true">*</span></label>
+ *   <textarea class="ms-textarea__control" id="…" maxlength="500"></textarea>
+ *   <div class="ms-textarea__message-row">
+ *     <p class="ms-textarea__message" id="…">…</p>
+ *     <p class="ms-textarea__count" id="…">0 / 500</p>
+ *   </div>
+ * </div>
+ */
+
+/* The field fills its column (Figma: 480 in the component set, 672 / 342 in the form examples). */
+.ms-textarea {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.ms-textarea--disabled {
+  opacity: 0.45;
+}
+
+/* One text in Figma ("Opis *"): the asterisk is part of the label, in the label's colour. */
+.ms-textarea__label {
+  display: block;
+  font: var(--ms-type-label-14-auto-bold);
+  color: var(--ms-color-components-blue-162033);
+}
+
+/* Control: the stroke is inside the 120 px and takes part in the layout (Figma: text at 17, 13
+   with the 1 px stroke, at 18, 14 with the 2 px one), which is what border-box with a real border
+   does. The text starts at the top; longer text scrolls inside the fixed height. Lines are 16 px
+   apart, the height of Figma's box for Medium 16 with line-height AUTO (Figma has one line only;
+   FIGMA.md, "Predpostavke"). No resize handle: Figma shows none. */
+.ms-textarea__control {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 120px;
+  margin: 0;
+  padding: 12px 16px;
+  border: 1px solid var(--ms-color-components-neutral-d9dde5);
+  border-radius: 8px;
+  background: var(--ms-color-surface-base);
+  font: var(--ms-type-label-16-auto-medium);
+  color: var(--ms-color-brand-black);
+  caret-color: var(--ms-color-action-primary);
+  outline: 0;
+  appearance: none;
+  resize: none;
+}
+
+/* A textarea lays its placeholder out as a block of its own at the top of the content box, so
+   the Regular line (19 px, Figma's box) starts where Figma's box does (y 13 / 14) and needs no
+   correction (the text field's <input> does: there the placeholder sits on the value's baseline). */
+.ms-textarea__control::placeholder {
+  font: var(--ms-type-body-16-auto-regular);
+  color: var(--ms-color-brand-gray-700);
+  opacity: 1;
+}
+
+.ms-textarea--valid .ms-textarea__control {
+  border-color: var(--ms-color-components-green-137a42);
+}
+
+.ms-textarea--error .ms-textarea__control {
+  border-width: 2px;
+  border-color: var(--ms-color-components-red-c5221f);
+}
+
+/* The placeholder's colour is the one each Figma variant has (FIGMA.md, "Neskladja v Figmi"). */
+.ms-textarea--valid .ms-textarea__control::placeholder {
+  color: var(--ms-color-components-blue-162033);
+}
+
+.ms-textarea--error .ms-textarea__control::placeholder,
+.ms-textarea--disabled .ms-textarea__control::placeholder {
+  color: var(--ms-color-components-blue-667085);
+}
+
+/* After the validation rules: a focused field shows the focus stroke in every state (Figma has no
+   variant for a focused field with a validation result; the message keeps its colour). */
+.ms-textarea__control:focus {
+  border-width: 2px;
+  border-color: var(--ms-color-action-primary);
+}
+
+.ms-textarea__message-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+  font: var(--ms-type-body-13-auto-regular);
+  color: var(--ms-color-brand-gray-700);
+}
+
+.ms-textarea__message,
+.ms-textarea__count {
+  margin: 0;
+}
+
+.ms-textarea__message {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.ms-textarea--error .ms-textarea__message {
+  color: var(--ms-color-components-red-c5221f);
+}
+
+/* Figma sizes a hug text box in whole px, rounded up ("0 / 500": 40.8 -> 41), and the message ends
+   8 px before that box. The 0.01 px: a browser measures in 1/64 px. Browsers without calc-size()
+   keep the exact width: the count then starts up to 1 px further right. */
+.ms-textarea__count {
+  flex: none;
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  margin-left: auto;
+  white-space: nowrap;
+}
