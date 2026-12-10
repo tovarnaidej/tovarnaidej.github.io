@@ -249,11 +249,13 @@ export function Header({
       <img className="ms-header__login-image" src={siPassLogo} alt={loginLabel} width="127" height="26" />
     </Action>
   );
-  const action = actionLabel ? (
-    <Button className="ms-header__action" href={actionHref} onClick={onActionClick}>
-      {actionLabel}
-    </Button>
-  ) : null;
+  // Gumb (Primary); on a blue bar its blue-theme look (Figma overrides the instance)
+  const actionOn = (onBlue) =>
+    actionLabel ? (
+      <Button className="ms-header__action" theme={onBlue ? 'blue' : undefined} href={actionHref} onClick={onActionClick}>
+        {actionLabel}
+      </Button>
+    ) : null;
 
   // "Iskanje" with the magnifier (Inline: the magnifier alone, the label is its name)
   const searchLink = (iconOnly) => (
@@ -394,7 +396,7 @@ export function Header({
         <div className="ms-header__brand">{brand(!barBlue)}</div>
         <div className="ms-header__main">
           {nav}
-          {action}
+          {actionOn(barBlue)}
           {login}
           {searchLink(true)}
           {languageSwitch(language, true)}
@@ -433,7 +435,7 @@ export function Header({
             {tools}
             <div className="ms-header__main">
               {layout === 'dropdown' && nav}
-              {action}
+              {actionOn(barBlue)}
               {login}
             </div>
           </div>
@@ -513,12 +515,13 @@ export function Header({
           </div>
           <div className="ms-header__mobile-group">
             <div className="ms-header__mobile-actions">
-              {action}
+              {actionOn(blue)}
               {login}
             </div>
             <Search
               className="ms-header__search"
               variant="compact"
+              theme={blue ? 'blue' : undefined}
               label={searchLabel}
               actionLabel={searchLabel}
               placeholder={searchPlaceholder}

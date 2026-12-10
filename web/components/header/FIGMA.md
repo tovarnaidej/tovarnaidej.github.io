@@ -141,15 +141,15 @@ kot Figma; v CSS je `top: 1px` z opombo `/* TOKEN: --ms-type-title-18-25-bold-tr
 
 - **Gumb** (`web/components/button/`): primerek `Button / Primary` je na Light enak Gumbu (Primary,
   Medium): 141 × 48, radij 8, padding 20, polnilo `#3c7b94`, oznaka Bold 16 / Auto `#ffffff`. Na Blue
-  ima primerek preglasitvi: polnilo `#ffffff`, oznaka `#162033`. Gumb take različice nima; glava jo
-  nastavi v svojem CSS (`.ms-header--blue … .ms-header__action`). Stanj (Hover, Pressed) Figma zanjo
+  ima primerek preglasitvi: polnilo `#ffffff`, oznaka `#162033`. To je Gumbova modra tema
+  (`theme="blue"`, `button.css`); glava jo izbere na modri vrstici. Stanj (Hover, Pressed) Figma zanjo
   ne riše: ostane privzeti videz.
 - **Iskalnik** (`web/components/search/`, `variant="compact"`): primerek `Search / Compact` v mobilnem
   meniju je na Light enak (vrstica 56, polje 263 × 48, radij 8, obroba 1 px `#d9dde5`, lupa 20 pri 17,
   14, namig Regular 16 `#57585a`, gumb 60 × 48), le puščica je v primerku besedilo »→« (Bold 15),
   v setu FINAL ikona; velja FINAL. Na Blue ima primerek preglasitve (polje brez polnila, bela
-  besedilo in lupa, bel gumb z modro puščico); Iskalnik take različice nima, glava jih nastavi v
-  svojem CSS (`.ms-header--blue .ms-header__search …`).
+  besedilo in lupa, bel gumb z modro puščico). To je Iskalnikova modra tema (`theme="blue"`,
+  `search.css`); glava jo izbere na modri temi.
 
 ## Grafike (`assets/`)
 

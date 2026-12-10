@@ -195,19 +195,7 @@
   border-color: var(--ms-color-surface-base);
 }
 
-/* Gumb (Primary) on the blue theme: Figma overrides the instance's fill (Color/Surface/Base) and
-   label (Color/Components/Blue/162033). Gumb has no such variant; its states stay the default
-   look here (Figma draws none). */
-.ms-header--blue:not(.ms-header--two-rows) .ms-header__action.ms-button--primary,
-.ms-header--blue.ms-header--two-rows .ms-header__mobile .ms-header__action.ms-button--primary {
-  --ms-button-fill: var(--ms-color-surface-base);
-  color: var(--ms-color-components-blue-162033);
-}
-
-.ms-header--blue:not(.ms-header--two-rows) .ms-header__action.ms-button--primary:focus-visible,
-.ms-header--blue.ms-header--two-rows .ms-header__mobile .ms-header__action.ms-button--primary:focus-visible {
-  outline-color: var(--ms-color-components-blue-162033);
-}
+/* Gumb (Primary) on a blue bar is Gumb's own blue-theme look (theme="blue", button.css). */
 
 /* Tools: "Iskanje" + magnifier 16, "Pomoč", "SI" + arrow. Regular 16 / 17, tracking 0.1;
    6 px between a text and its graphic. */
@@ -813,33 +801,7 @@ a.ms-header__heading:hover,
   gap: 16px;
 }
 
-/* Iskalnik on the blue theme: Figma overrides the instance (field without a fill, text and icon
-   Color/Text/On primary, the button Color/Surface/Base with a Color/Text/Action arrow). */
-.ms-header--blue .ms-header__search .ms-search__field {
-  background-color: var(--ms-color-surface-base-0);
-}
-
-.ms-header--blue .ms-header__search .ms-search__icon,
-.ms-header--blue .ms-header__search .ms-search__input,
-.ms-header--blue .ms-header__search .ms-search__input::placeholder {
-  color: var(--ms-color-text-on-primary);
-}
-
-.ms-header--blue .ms-header__search .ms-search__input {
-  caret-color: var(--ms-color-text-on-primary);
-}
-
-/* Figma draws no states of this instance: the button stays white under the pointer, the field's
-   focus stroke (2 px in Iskalnik) is white */
-.ms-header--blue .ms-header__search .ms-search__form .ms-search__action,
-.ms-header--blue .ms-header__search:not(.ms-search--disabled) .ms-search__form:hover .ms-search__action {
-  background-color: var(--ms-color-surface-base);
-  color: var(--ms-color-text-action);
-}
-
-.ms-header--blue .ms-header__search:not(.ms-search--disabled) .ms-search__form .ms-search__field:has(.ms-search__input:focus) {
-  border-color: var(--ms-color-text-on-primary);
-}
+/* Iskalnik on the blue theme is Iskalnik's own blue-theme look (theme="blue", search.css). */
 
 /* ---- Mobile submenu (Figma State=Submenu): only the open item's submenu shows */
 .ms-header__drawer--submenu .ms-header__mobile-item:not(.ms-header__mobile-item--open),
