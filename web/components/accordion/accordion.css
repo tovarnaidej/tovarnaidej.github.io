@@ -1,0 +1,281 @@
+/*
+ * Harmonika (FAQ accordion). Figma: "FINAL / Accordion / FAQ" (5054:3305); every value here is on
+ * the checklist in FIGMA.md. Needs web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <div class="ms-accordion">
+ *   <div class="ms-accordion__item [ms-accordion__item--open] [ms-accordion__item--disabled]">
+ *     <h3 class="ms-accordion__heading">
+ *       <button type="button" class="ms-accordion__trigger" id="…" aria-expanded="false" aria-controls="…">
+ *         <span class="ms-accordion__question"><span class="ms-accordion__question-text">…</span></span>
+ *         <span class="ms-accordion__icon" aria-hidden="true"><svg class="ms-accordion__chevron">…</svg></span>
+ *       </button>
+ *     </h3>
+ *     <div class="ms-accordion__panel" id="…" role="region" aria-labelledby="…" hidden>
+ *       <div class="ms-accordion__divider"></div>
+ *       <div class="ms-accordion__answer"><div class="ms-accordion__content">…</div></div>
+ *     </div>
+ *   </div>
+ * </div>
+ *
+ * Layout by the list's own width (a container query, not the window's): Desktop from 480 px,
+ * Mobile below. The list fills its column: it takes its width from the parent (inline-size
+ * containment), so in a shrink-to-fit parent give it a width.
+ */
+
+/* Not in Figma (one item per variant): 16 px between items (FIGMA.md, Predpostavke). */
+.ms-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  container: ms-accordion / inline-size;
+}
+
+/* An item = a Figma variant. The stroke is inside the size and takes part in the layout: with the
+   2 px stroke (Hover, Focused) the item is 72 high and the content moves 1 px (border-box). */
+.ms-accordion__item {
+  box-sizing: border-box;
+  border: 1px solid var(--ms-color-border-default);
+  border-radius: 8px;
+  background: var(--ms-color-surface-base);
+}
+
+.ms-accordion__item--disabled {
+  opacity: 0.65;
+}
+
+.ms-accordion__heading {
+  margin: 0;
+}
+
+/* The question row. Figma's trigger frame reaches 1 px over the right stroke (Mobile Focused 3 px);
+   the button ends at the stroke instead and its right padding is that much smaller, so that the
+   text and the icon are where Figma has them: Mobile 16 − 1 = 15 (FIGMA.md, Prilagoditve 1). */
+.ms-accordion__trigger {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  margin: 0;
+  padding: 18px 15px 18px 16px;
+  border: 0;
+  background: none;
+  font: var(--ms-type-label-17-26-bold);
+  color: var(--ms-color-text-primary);
+  text-align: left;
+  cursor: pointer;
+  outline: 0;
+}
+
+.ms-accordion__trigger:disabled {
+  color: var(--ms-color-components-neutral-979ea2);
+  cursor: default;
+}
+
+.ms-accordion__question {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ms-accordion__question-text {
+  display: block;
+}
+
+.ms-accordion__icon {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 16px;
+  background: var(--ms-color-components-neutral-f2f7f9);
+  color: var(--ms-color-action-primary);
+}
+
+.ms-accordion__trigger:disabled .ms-accordion__icon {
+  background: var(--ms-color-components-neutral-f0f0f0);
+}
+
+/* The chevron of the Figma icon (a 20 × 20 frame at 6, 6 of the 32 × 32 icon). */
+.ms-accordion__chevron {
+  display: block;
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+/* Focused (keyboard): a 2 px stroke on the whole item. Mobile: Color/Border/Primary and the
+   trigger 3 px over the inner edge: right padding 16 − 3 = 13. */
+.ms-accordion__item:has(.ms-accordion__trigger:focus-visible) {
+  border-width: 2px;
+  border-color: var(--ms-color-border-primary);
+}
+
+.ms-accordion__item:not(.ms-accordion__item--open) .ms-accordion__trigger:focus-visible {
+  padding-right: 13px;
+}
+
+/* Expanded: a 1 px divider, then the answer. */
+.ms-accordion__panel[hidden] {
+  display: none;
+}
+
+.ms-accordion__divider {
+  height: 1px;
+  background: var(--ms-color-brand-gray-200);
+}
+
+.ms-accordion__answer {
+  padding: 18px 16px 0;
+}
+
+/* Figma "Answer": a column, 14 apart, 20 below. Short lines (the link, the lead-in, the list) are
+   as wide as their text, as Figma's hug boxes. */
+.ms-accordion__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding-bottom: 20px;
+  font: var(--ms-type-body-16-24-regular);
+  color: var(--ms-color-text-primary);
+}
+
+.ms-accordion__content > p {
+  margin: 0;
+  font: var(--ms-type-body-16-24-regular);
+}
+
+/* A link in a paragraph (not in Figma): the paragraph's size, the link's colour and weight. */
+.ms-accordion__content p a {
+  font-weight: 700;
+  color: var(--ms-color-text-action);
+  text-decoration: underline;
+}
+
+/* A link on its own line (Figma: "Oglejte si seznam verificiranih programov"). */
+.ms-accordion__content > a {
+  font: var(--ms-type-link-15-23-bold-underline);
+  color: var(--ms-color-components-blue-225669);
+  text-decoration: underline;
+  text-decoration-thickness: 0.75px;
+  text-underline-offset: 4.5px;
+}
+
+/* A lead-in on its own line ("Za začetek uporabe:"). */
+.ms-accordion__content > strong {
+  font: var(--ms-type-label-15-23-bold);
+}
+
+/* The list fills the answer (Figma: Mobile 323, the last item; Desktop 674, see FIGMA.md). */
+.ms-accordion__content > :is(ul, ol) {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font: var(--ms-type-body-15-23-regular);
+}
+
+/* Figma "List item": the bullet (Bold 16 / 24, its box rounded up to a whole px as Figma's hug
+   box: 8), 10 px, the text (Regular 15 / 23). */
+.ms-accordion__content > :is(ul, ol) > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.ms-accordion__content > :is(ul, ol) > li::before {
+  content: '•';
+  flex: none;
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  font: var(--ms-type-label-16-24-bold);
+}
+
+/* Desktop. Right padding: 20 − 1 (the trigger's overhang) = 19; Collapsed 20 + 2 − 1 = 21 (Frame 1
+   is 2 px short of the trigger). The question of Collapsed / Hover / Focused is 24 high with a
+   27 px line (a one-line box 24, the line from its top; FIGMA.md, Prilagoditve 2). */
+@container ms-accordion (min-width: 480px) {
+  .ms-accordion__trigger {
+    padding: 18px 21px 18px 20px;
+    font: var(--ms-type-title-18-27-bold);
+    color: var(--ms-color-components-neutral-182125);
+  }
+
+  .ms-accordion__item--open .ms-accordion__trigger {
+    padding-right: 19px;
+    color: var(--ms-color-text-primary);
+  }
+
+  .ms-accordion__trigger:disabled {
+    padding-right: 19px;
+    color: var(--ms-color-components-neutral-979ea2);
+  }
+
+  /* Title 18 / 27: a browser draws the glyphs higher than Figma (it rounds ascent and descent and
+     snaps the baseline to a whole px): 1 px down, measured by the ink centroid (FIGMA.md). */
+  .ms-accordion__question-text {
+    position: relative;
+    top: var(--ms-type-title-18-27-bold-top);
+  }
+
+  .ms-accordion__item:not(.ms-accordion__item--open) .ms-accordion__trigger:enabled .ms-accordion__question-text {
+    margin-bottom: -3px;
+  }
+
+  /* Focused: Color/Border/Focus, Medium; the trigger 1 px over the inner edge: 20 − 1 = 19. */
+  .ms-accordion__item:has(.ms-accordion__trigger:focus-visible) {
+    border-color: var(--ms-color-border-focus);
+  }
+
+  .ms-accordion__item:not(.ms-accordion__item--open) .ms-accordion__trigger:focus-visible {
+    padding-right: 19px;
+    font: var(--ms-type-title-18-27-medium);
+  }
+
+  /* Medium 18 / 27 (pinned metrics, public/fonts/republika-web.css) is where Figma has it. */
+  .ms-accordion__item:not(.ms-accordion__item--open) .ms-accordion__trigger:focus-visible .ms-accordion__question-text {
+    top: 0;
+  }
+
+  .ms-accordion__answer {
+    padding: 18px 20px 0;
+  }
+
+  .ms-accordion__content > a {
+    color: var(--ms-color-text-action);
+  }
+
+  /* Hover: a closed, enabled item, with a mouse. Mobile has no Hover variant. The shadow is
+     measured from the pixels of the exported set (FIGMA.md): Figma's effect is not in the dump. */
+  @media (hover: hover) {
+    .ms-accordion__item:not(.ms-accordion__item--open):has(.ms-accordion__trigger:enabled:hover) {
+      border-width: 2px;
+      border-color: var(--ms-color-border-primary);
+      background: var(--ms-color-surface-input);
+      box-shadow: var(--ms-shadow-accordion-hover);
+    }
+
+    .ms-accordion__item:not(.ms-accordion__item--open) .ms-accordion__trigger:enabled:hover {
+      padding-right: 19px;
+      font: var(--ms-type-title-18-27-medium);
+    }
+
+    .ms-accordion__item:not(.ms-accordion__item--open) .ms-accordion__trigger:enabled:hover .ms-accordion__question-text {
+      top: 0;
+    }
+
+    .ms-accordion__item:not(.ms-accordion__item--open) .ms-accordion__trigger:enabled:hover .ms-accordion__icon {
+      background: var(--ms-color-surface-base);
+    }
+
+    /* Focused and hovered: the focus stroke stays. */
+    .ms-accordion__item:not(.ms-accordion__item--open):has(.ms-accordion__trigger:enabled:hover):has(.ms-accordion__trigger:focus-visible) {
+      border-color: var(--ms-color-border-focus);
+    }
+  }
+}

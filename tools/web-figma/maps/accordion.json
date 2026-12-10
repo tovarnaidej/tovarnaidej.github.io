@@ -1,0 +1,658 @@
+{
+  "ref": ".web-ref/harmonika/accordion/ref.json",
+  "story": "gradniki-harmonika--default",
+  "root": ".ms-accordion__item",
+  "css": [
+    "web/components/accordion/accordion.css"
+  ],
+  "nodes": {
+    "Accordion trigger": ".ms-accordion__trigger"
+  },
+  "ignore": [
+    "Answer container/Answer/List item/•"
+  ],
+  "accept": [
+    {
+      "node": "Accordion trigger",
+      "prop": "box w",
+      "max": 1,
+      "reason": "Figma: the trigger frame reaches 1 px over the right stroke (759 in 758, 757 in 756, 356 in 355); the button ends at the stroke, its right padding is 1 px smaller: text and icon at Figma x"
+    },
+    {
+      "node": "Answer container/Answer/Pred začetkom preverite, ali je program, ki ga uporabljate, verificiran pri ZZZS. Seznam verificiranih programov je na voljo na spletni strani.",
+      "prop": "box w",
+      "max": 38,
+      "reason": "Figma: the paragraph is fixed 680 wide in the 718 answer; the web paragraph fills the answer, same line breaks (ink edges within 0.5)"
+    },
+    {
+      "node": "Answer container/Answer/List item",
+      "prop": "box w",
+      "max": 44,
+      "reason": "Figma: the item hugs a fixed 656 text (674 in the 718 answer); the web list fills the answer (Mobile 323 = Figma)"
+    },
+    {
+      "node": "(png)",
+      "prop": "pixels outside text",
+      "max": 2,
+      "reason": "the chevron: 2 anti-aliased pixels at its arm ends, the web chevron (the path of the original SVG) has 10 % less ink, centroid within 0.03 px of Figma"
+    }
+  ],
+  "cases": [
+    {
+      "name": "desktop-collapsed",
+      "variant": "Viewport=Desktop, State=Collapsed",
+      "args": "state:collapsed;viewport:desktop",
+      "nodes": {
+        "Accordion trigger/Frame 1/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Frame 1/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Frame 1/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Frame 1/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Accordion trigger/Frame 1": {
+          "selector": ".ms-accordion__trigger",
+          "box": false
+        }
+      }
+    },
+    {
+      "name": "all-desktop-collapsed",
+      "variant": "Viewport=Desktop, State=Collapsed",
+      "story": "gradniki-harmonika--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Collapsed'] .ms-accordion__item",
+      "nodes": {
+        "Accordion trigger/Frame 1/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Frame 1/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Frame 1/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Frame 1/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Accordion trigger/Frame 1": {
+          "selector": ".ms-accordion__trigger",
+          "box": false
+        }
+      }
+    },
+    {
+      "name": "desktop-hover",
+      "variant": "Viewport=Desktop, State=Hover",
+      "args": "state:hover;viewport:desktop",
+      "nodes": {
+        "Accordion trigger/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "standalone": [
+        "hover:.ms-accordion__trigger"
+      ]
+    },
+    {
+      "name": "all-desktop-hover",
+      "variant": "Viewport=Desktop, State=Hover",
+      "story": "gradniki-harmonika--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Hover'] .ms-accordion__item",
+      "nodes": {
+        "Accordion trigger/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "standalone": [
+        "hover:.ms-accordion__trigger"
+      ]
+    },
+    {
+      "name": "desktop-focused",
+      "variant": "Viewport=Desktop, State=Focused",
+      "args": "state:focused;viewport:desktop",
+      "nodes": {
+        "Accordion trigger/Frame 1/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Frame 1/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Frame 1/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Frame 1/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Accordion trigger/Frame 1": {
+          "selector": ".ms-accordion__trigger",
+          "box": false
+        }
+      },
+      "standalone": [
+        "focus:.ms-accordion__trigger"
+      ]
+    },
+    {
+      "name": "all-desktop-focused",
+      "variant": "Viewport=Desktop, State=Focused",
+      "story": "gradniki-harmonika--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Focused'] .ms-accordion__item",
+      "nodes": {
+        "Accordion trigger/Frame 1/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Frame 1/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Frame 1/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Frame 1/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Accordion trigger/Frame 1": {
+          "selector": ".ms-accordion__trigger",
+          "box": false
+        }
+      },
+      "standalone": [
+        "focus:.ms-accordion__trigger"
+      ]
+    },
+    {
+      "name": "desktop-expanded",
+      "variant": "Viewport=Desktop, State=Expanded",
+      "args": "state:expanded;viewport:desktop",
+      "nodes": {
+        "Accordion trigger/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Icon / collapse": ".ms-accordion__icon",
+        "Accordion trigger/Icon / collapse/Chevron up": ".ms-accordion__chevron",
+        "Accordion trigger/Icon / collapse/Chevron up/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Rectangle": ".ms-accordion__divider",
+        "Answer container": ".ms-accordion__answer",
+        "Answer container/Answer": ".ms-accordion__content",
+        "Answer container/Answer/Pred začetkom preverite, ali je program, ki ga uporabljate, verificiran pri ZZZS. Seznam verificiranih programov je na voljo na spletni strani.": ".ms-accordion__content > p",
+        "Answer container/Answer/Oglejte si seznam verificiranih programov": ".ms-accordion__content > a",
+        "Answer container/Answer/Za začetek uporabe:": ".ms-accordion__content > strong",
+        "Answer container/Answer/List item": ".ms-accordion__content li:nth-child(3)",
+        "Answer container/Answer/List item/Prijavite se v portal SPOT.": {
+          "selector": ".ms-accordion__content li:nth-child(1)",
+          "box": false
+        },
+        "Answer container/Answer/List item/V meniju izberite »Vmesniki«.": {
+          "selector": ".ms-accordion__content li:nth-child(2)",
+          "box": false
+        },
+        "Answer container/Answer/List item/Prijavite digitalno potrdilo za izbrani modul.": {
+          "selector": ".ms-accordion__content li:nth-child(3)",
+          "box": false
+        }
+      }
+    },
+    {
+      "name": "all-desktop-expanded",
+      "variant": "Viewport=Desktop, State=Expanded",
+      "story": "gradniki-harmonika--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Expanded'] .ms-accordion__item",
+      "nodes": {
+        "Accordion trigger/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Icon / collapse": ".ms-accordion__icon",
+        "Accordion trigger/Icon / collapse/Chevron up": ".ms-accordion__chevron",
+        "Accordion trigger/Icon / collapse/Chevron up/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Rectangle": ".ms-accordion__divider",
+        "Answer container": ".ms-accordion__answer",
+        "Answer container/Answer": ".ms-accordion__content",
+        "Answer container/Answer/Pred začetkom preverite, ali je program, ki ga uporabljate, verificiran pri ZZZS. Seznam verificiranih programov je na voljo na spletni strani.": ".ms-accordion__content > p",
+        "Answer container/Answer/Oglejte si seznam verificiranih programov": ".ms-accordion__content > a",
+        "Answer container/Answer/Za začetek uporabe:": ".ms-accordion__content > strong",
+        "Answer container/Answer/List item": ".ms-accordion__content li:nth-child(3)",
+        "Answer container/Answer/List item/Prijavite se v portal SPOT.": {
+          "selector": ".ms-accordion__content li:nth-child(1)",
+          "box": false
+        },
+        "Answer container/Answer/List item/V meniju izberite »Vmesniki«.": {
+          "selector": ".ms-accordion__content li:nth-child(2)",
+          "box": false
+        },
+        "Answer container/Answer/List item/Prijavite digitalno potrdilo za izbrani modul.": {
+          "selector": ".ms-accordion__content li:nth-child(3)",
+          "box": false
+        }
+      }
+    },
+    {
+      "name": "desktop-disabled",
+      "variant": "Viewport=Desktop, State=Disabled",
+      "args": "state:disabled;viewport:desktop",
+      "nodes": {
+        "Accordion trigger/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        }
+      }
+    },
+    {
+      "name": "all-desktop-disabled",
+      "variant": "Viewport=Desktop, State=Disabled",
+      "story": "gradniki-harmonika--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Disabled'] .ms-accordion__item",
+      "nodes": {
+        "Accordion trigger/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        }
+      }
+    },
+    {
+      "name": "mobile-collapsed",
+      "variant": "Viewport=Mobile, State=Collapsed",
+      "args": "state:collapsed;viewport:mobile",
+      "nodes": {
+        "Accordion trigger/Frame 2/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Frame 2/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Frame 2/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Frame 2/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Accordion trigger/Frame 2": {
+          "selector": ".ms-accordion__trigger",
+          "box": false
+        }
+      }
+    },
+    {
+      "name": "all-mobile-collapsed",
+      "variant": "Viewport=Mobile, State=Collapsed",
+      "story": "gradniki-harmonika--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Collapsed'] .ms-accordion__item",
+      "nodes": {
+        "Accordion trigger/Frame 2/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Frame 2/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Frame 2/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Frame 2/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Accordion trigger/Frame 2": {
+          "selector": ".ms-accordion__trigger",
+          "box": false
+        }
+      }
+    },
+    {
+      "name": "mobile-focused",
+      "variant": "Viewport=Mobile, State=Focused",
+      "args": "state:focused;viewport:mobile",
+      "nodes": {
+        "Accordion trigger/Frame 2/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Frame 2/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Frame 2/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Frame 2/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Accordion trigger/Frame 2": {
+          "selector": ".ms-accordion__trigger",
+          "box": false
+        }
+      },
+      "accept": [
+        {
+          "node": "Accordion trigger",
+          "prop": "box w",
+          "max": 3,
+          "reason": "Figma: Mobile Focused keeps the 356 trigger at x 2, 3 px over the inner edge (1 px over the frame); the button ends at the stroke, right padding 13"
+        }
+      ],
+      "standalone": [
+        "focus:.ms-accordion__trigger"
+      ]
+    },
+    {
+      "name": "all-mobile-focused",
+      "variant": "Viewport=Mobile, State=Focused",
+      "story": "gradniki-harmonika--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Focused'] .ms-accordion__item",
+      "nodes": {
+        "Accordion trigger/Frame 2/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Frame 2/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Frame 2/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Frame 2/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Accordion trigger/Frame 2": {
+          "selector": ".ms-accordion__trigger",
+          "box": false
+        }
+      },
+      "accept": [
+        {
+          "node": "Accordion trigger",
+          "prop": "box w",
+          "max": 3,
+          "reason": "Figma: Mobile Focused keeps the 356 trigger at x 2, 3 px over the inner edge (1 px over the frame); the button ends at the stroke, right padding 13"
+        }
+      ],
+      "standalone": [
+        "focus:.ms-accordion__trigger"
+      ]
+    },
+    {
+      "name": "mobile-expanded",
+      "variant": "Viewport=Mobile, State=Expanded",
+      "args": "state:expanded;viewport:mobile",
+      "nodes": {
+        "Accordion trigger/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Icon / collapse": ".ms-accordion__icon",
+        "Accordion trigger/Icon / collapse/Chevron up": ".ms-accordion__chevron",
+        "Accordion trigger/Icon / collapse/Chevron up/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Rectangle": ".ms-accordion__divider",
+        "Answer container": ".ms-accordion__answer",
+        "Answer container/Answer": ".ms-accordion__content",
+        "Answer container/Answer/Pred začetkom preverite, ali je program, ki ga uporabljate, verificiran pri ZZZS. Seznam verificiranih programov je na voljo na spletni strani.": ".ms-accordion__content > p",
+        "Answer container/Answer/Oglejte si seznam verificiranih programov": ".ms-accordion__content > a",
+        "Answer container/Answer/Za začetek uporabe:": ".ms-accordion__content > strong",
+        "Answer container/Answer/List item": ".ms-accordion__content li:nth-child(3)",
+        "Answer container/Answer/List item/Prijavite se v portal SPOT.": {
+          "selector": ".ms-accordion__content li:nth-child(1)",
+          "box": false
+        },
+        "Answer container/Answer/List item/V meniju izberite »Vmesniki«.": {
+          "selector": ".ms-accordion__content li:nth-child(2)",
+          "box": false
+        },
+        "Answer container/Answer/List item/Prijavite digitalno potrdilo za izbrani modul.": {
+          "selector": ".ms-accordion__content li:nth-child(3)",
+          "box": false
+        }
+      }
+    },
+    {
+      "name": "all-mobile-expanded",
+      "variant": "Viewport=Mobile, State=Expanded",
+      "story": "gradniki-harmonika--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Expanded'] .ms-accordion__item",
+      "nodes": {
+        "Accordion trigger/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Icon / collapse": ".ms-accordion__icon",
+        "Accordion trigger/Icon / collapse/Chevron up": ".ms-accordion__chevron",
+        "Accordion trigger/Icon / collapse/Chevron up/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Rectangle": ".ms-accordion__divider",
+        "Answer container": ".ms-accordion__answer",
+        "Answer container/Answer": ".ms-accordion__content",
+        "Answer container/Answer/Pred začetkom preverite, ali je program, ki ga uporabljate, verificiran pri ZZZS. Seznam verificiranih programov je na voljo na spletni strani.": ".ms-accordion__content > p",
+        "Answer container/Answer/Oglejte si seznam verificiranih programov": ".ms-accordion__content > a",
+        "Answer container/Answer/Za začetek uporabe:": ".ms-accordion__content > strong",
+        "Answer container/Answer/List item": ".ms-accordion__content li:nth-child(3)",
+        "Answer container/Answer/List item/Prijavite se v portal SPOT.": {
+          "selector": ".ms-accordion__content li:nth-child(1)",
+          "box": false
+        },
+        "Answer container/Answer/List item/V meniju izberite »Vmesniki«.": {
+          "selector": ".ms-accordion__content li:nth-child(2)",
+          "box": false
+        },
+        "Answer container/Answer/List item/Prijavite digitalno potrdilo za izbrani modul.": {
+          "selector": ".ms-accordion__content li:nth-child(3)",
+          "box": false
+        }
+      }
+    },
+    {
+      "name": "mobile-disabled",
+      "variant": "Viewport=Mobile, State=Disabled",
+      "args": "state:disabled;viewport:mobile",
+      "nodes": {
+        "Accordion trigger/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        }
+      }
+    },
+    {
+      "name": "all-mobile-disabled",
+      "variant": "Viewport=Mobile, State=Disabled",
+      "story": "gradniki-harmonika--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Disabled'] .ms-accordion__item",
+      "nodes": {
+        "Accordion trigger/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        }
+      }
+    },
+    {
+      "name": "desktop-hover-real",
+      "variant": "Viewport=Desktop, State=Hover",
+      "args": "state:collapsed;viewport:desktop",
+      "nodes": {
+        "Accordion trigger/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "steps": [
+        "hover:.ms-accordion__trigger"
+      ],
+      "standalone": [
+        "hover:.ms-accordion__trigger"
+      ]
+    },
+    {
+      "name": "desktop-focused-real",
+      "variant": "Viewport=Desktop, State=Focused",
+      "args": "state:collapsed;viewport:desktop",
+      "nodes": {
+        "Accordion trigger/Frame 1/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Frame 1/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Frame 1/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Frame 1/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Accordion trigger/Frame 1": {
+          "selector": ".ms-accordion__trigger",
+          "box": false
+        }
+      },
+      "steps": [
+        "key:Tab"
+      ],
+      "standalone": [
+        "focus:.ms-accordion__trigger"
+      ]
+    },
+    {
+      "name": "mobile-focused-real",
+      "variant": "Viewport=Mobile, State=Focused",
+      "args": "state:collapsed;viewport:mobile",
+      "nodes": {
+        "Accordion trigger/Frame 2/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Frame 2/Icon / expand": ".ms-accordion__icon",
+        "Accordion trigger/Frame 2/Icon / expand/Chevron down": ".ms-accordion__chevron",
+        "Accordion trigger/Frame 2/Icon / expand/Chevron down/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "box": false,
+          "skip": [
+            "background"
+          ]
+        },
+        "Accordion trigger/Frame 2": {
+          "selector": ".ms-accordion__trigger",
+          "box": false
+        }
+      },
+      "accept": [
+        {
+          "node": "Accordion trigger",
+          "prop": "box w",
+          "max": 3,
+          "reason": "Figma: Mobile Focused keeps the 356 trigger at x 2, 3 px over the inner edge (1 px over the frame); the button ends at the stroke, right padding 13"
+        }
+      ],
+      "steps": [
+        "key:Tab"
+      ],
+      "standalone": [
+        "focus:.ms-accordion__trigger"
+      ]
+    },
+    {
+      "name": "desktop-expanded-click",
+      "variant": "Viewport=Desktop, State=Expanded",
+      "args": "state:collapsed;viewport:desktop",
+      "nodes": {
+        "Accordion trigger/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Icon / collapse": ".ms-accordion__icon",
+        "Accordion trigger/Icon / collapse/Chevron up": ".ms-accordion__chevron",
+        "Accordion trigger/Icon / collapse/Chevron up/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Rectangle": ".ms-accordion__divider",
+        "Answer container": ".ms-accordion__answer",
+        "Answer container/Answer": ".ms-accordion__content",
+        "Answer container/Answer/Pred začetkom preverite, ali je program, ki ga uporabljate, verificiran pri ZZZS. Seznam verificiranih programov je na voljo na spletni strani.": ".ms-accordion__content > p",
+        "Answer container/Answer/Oglejte si seznam verificiranih programov": ".ms-accordion__content > a",
+        "Answer container/Answer/Za začetek uporabe:": ".ms-accordion__content > strong",
+        "Answer container/Answer/List item": ".ms-accordion__content li:nth-child(3)",
+        "Answer container/Answer/List item/Prijavite se v portal SPOT.": {
+          "selector": ".ms-accordion__content li:nth-child(1)",
+          "box": false
+        },
+        "Answer container/Answer/List item/V meniju izberite »Vmesniki«.": {
+          "selector": ".ms-accordion__content li:nth-child(2)",
+          "box": false
+        },
+        "Answer container/Answer/List item/Prijavite digitalno potrdilo za izbrani modul.": {
+          "selector": ".ms-accordion__content li:nth-child(3)",
+          "box": false
+        }
+      },
+      "steps": [
+        "click:.ms-accordion__trigger",
+        "click:body"
+      ]
+    },
+    {
+      "name": "mobile-expanded-click",
+      "variant": "Viewport=Mobile, State=Expanded",
+      "args": "state:collapsed;viewport:mobile",
+      "nodes": {
+        "Accordion trigger/Kako pričnem z uporabo storitve?": ".ms-accordion__question",
+        "Accordion trigger/Icon / collapse": ".ms-accordion__icon",
+        "Accordion trigger/Icon / collapse/Chevron up": ".ms-accordion__chevron",
+        "Accordion trigger/Icon / collapse/Chevron up/Vector": {
+          "selector": ".ms-accordion__chevron path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Rectangle": ".ms-accordion__divider",
+        "Answer container": ".ms-accordion__answer",
+        "Answer container/Answer": ".ms-accordion__content",
+        "Answer container/Answer/Pred začetkom preverite, ali je program, ki ga uporabljate, verificiran pri ZZZS. Seznam verificiranih programov je na voljo na spletni strani.": ".ms-accordion__content > p",
+        "Answer container/Answer/Oglejte si seznam verificiranih programov": ".ms-accordion__content > a",
+        "Answer container/Answer/Za začetek uporabe:": ".ms-accordion__content > strong",
+        "Answer container/Answer/List item": ".ms-accordion__content li:nth-child(3)",
+        "Answer container/Answer/List item/Prijavite se v portal SPOT.": {
+          "selector": ".ms-accordion__content li:nth-child(1)",
+          "box": false
+        },
+        "Answer container/Answer/List item/V meniju izberite »Vmesniki«.": {
+          "selector": ".ms-accordion__content li:nth-child(2)",
+          "box": false
+        },
+        "Answer container/Answer/List item/Prijavite digitalno potrdilo za izbrani modul.": {
+          "selector": ".ms-accordion__content li:nth-child(3)",
+          "box": false
+        }
+      },
+      "steps": [
+        "click:.ms-accordion__trigger",
+        "click:body"
+      ]
+    }
+  ]
+}
