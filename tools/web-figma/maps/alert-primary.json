@@ -1,0 +1,189 @@
+{
+  "ref": ".web-ref/obvestila/alert-primary/ref.json",
+  "story": "gradniki-obvestilo--default",
+  "root": ".ms-alert",
+  "css": [
+    "web/components/alert/alert.css"
+  ],
+  "nodes": {
+    "Status icon": ".ms-alert__icon",
+    "Status icon/Icon / Check": ".ms-alert__check",
+    "Status icon/Icon / Check/✓": {
+      "selector": ".ms-alert__check path",
+      "skip": [
+        "background"
+      ]
+    },
+    "Status icon/!": ".ms-alert__glyph",
+    "Status icon/×": ".ms-alert__glyph",
+    "Status icon/i": ".ms-alert__glyph",
+    "Content": ".ms-alert__content",
+    "Close": ".ms-alert__close",
+    "Close/×": ".ms-alert__close-glyph",
+    "Content/Sprememba je bila uspešno shranjena": ".ms-alert__title",
+    "Content/Pred nadaljevanjem preverite podatke": ".ms-alert__title",
+    "Content/Dejanja ni bilo mogoče dokončati": ".ms-alert__title",
+    "Content/Pomembno obvestilo": ".ms-alert__title",
+    "Content/Kratko pojasnilo sporočila z jasnim naslednjim korakom za uporabnika.": ".ms-alert__message",
+    "Content/Spremljajte pomembne informacije in pravočasno preverite podrobnosti, ki vplivajo na izvedbo postopka.": ".ms-alert__message",
+    "Content/Poglej podrobnosti": ".ms-alert__link-label",
+    "Content/Poskusi znova": ".ms-alert__link-label"
+  },
+  "ignore": [
+    "Status accent"
+  ],
+  "accept": [
+    {
+      "node": "Content/Kratko pojasnilo sporočila z jasnim naslednjim korakom za uporabnika.",
+      "prop": "box w",
+      "max": 23.5,
+      "reason": "Figma: sporočilo je besedilo stalne širine 590, širše od stolpca Content (567 / 569 / 571); v spletu je omejeno na stolpec, prelomi so enaki"
+    },
+    {
+      "node": "Content/Spremljajte pomembne informacije in pravočasno preverite podrobnosti, ki vplivajo na izvedbo postopka.",
+      "prop": "box w",
+      "max": 23.5,
+      "reason": "Figma: sporočilo je besedilo stalne širine 590, širše od stolpca Content (567 / 569 / 571); v spletu je omejeno na stolpec, prelomi so enaki"
+    },
+    {
+      "node": "Content/Sprememba je bila uspešno shranjena",
+      "prop": "box w",
+      "max": 1.2,
+      "reason": "okvir naslova po vsebini: Figma 271 (besedilo širše od 270, zaokroženo navzgor), brskalnik izmeri 269,88; robovi črnila do 0,5 px"
+    }
+  ],
+  "cases": [
+    {
+      "name": "primary-success-desktop",
+      "variant": "Theme=Primary, Type=Success, Viewport=Desktop",
+      "args": "theme:primary;type:success;viewport:desktop",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 31,
+          "reason": "kljukica (Icon / Check): Chromium poti v SVG gladi v stopnjah po 1/4 pokritosti, Figma finejše; geometrija je ista (izmerjeno proti točni geometriji poti: Figma 1, splet 21 pik nad pragom)"
+        }
+      ]
+    },
+    {
+      "name": "all-primary-success-desktop",
+      "variant": "Theme=Primary, Type=Success, Viewport=Desktop",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='Theme=Primary, Type=Success, Viewport=Desktop'] .ms-alert",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 31,
+          "reason": "kljukica (Icon / Check): Chromium poti v SVG gladi v stopnjah po 1/4 pokritosti, Figma finejše; geometrija je ista (izmerjeno proti točni geometriji poti: Figma 1, splet 21 pik nad pragom)"
+        }
+      ]
+    },
+    {
+      "name": "primary-success-mobile",
+      "variant": "Theme=Primary, Type=Success, Viewport=Mobile",
+      "args": "theme:primary;type:success;viewport:mobile;dismissible:!false",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 31,
+          "reason": "kljukica (Icon / Check): Chromium poti v SVG gladi v stopnjah po 1/4 pokritosti, Figma finejše; geometrija je ista (izmerjeno proti točni geometriji poti: Figma 1, splet 21 pik nad pragom)"
+        },
+        {
+          "node": "Content/Poglej podrobnosti",
+          "prop": "box w",
+          "max": 20.5,
+          "reason": "Figma: v tej različici ima besedilo povezave stalno širino 137 (drugod objema besedilo, 117); črnilo je enako"
+        }
+      ]
+    },
+    {
+      "name": "all-primary-success-mobile",
+      "variant": "Theme=Primary, Type=Success, Viewport=Mobile",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='Theme=Primary, Type=Success, Viewport=Mobile'] .ms-alert",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 31,
+          "reason": "kljukica (Icon / Check): Chromium poti v SVG gladi v stopnjah po 1/4 pokritosti, Figma finejše; geometrija je ista (izmerjeno proti točni geometriji poti: Figma 1, splet 21 pik nad pragom)"
+        },
+        {
+          "node": "Content/Poglej podrobnosti",
+          "prop": "box w",
+          "max": 20.5,
+          "reason": "Figma: v tej različici ima besedilo povezave stalno širino 137 (drugod objema besedilo, 117); črnilo je enako"
+        }
+      ]
+    },
+    {
+      "name": "primary-warning-desktop",
+      "variant": "Theme=Primary, Type=Warning, Viewport=Desktop",
+      "args": "theme:primary;type:warning;viewport:desktop"
+    },
+    {
+      "name": "all-primary-warning-desktop",
+      "variant": "Theme=Primary, Type=Warning, Viewport=Desktop",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='Theme=Primary, Type=Warning, Viewport=Desktop'] .ms-alert"
+    },
+    {
+      "name": "primary-warning-mobile",
+      "variant": "Theme=Primary, Type=Warning, Viewport=Mobile",
+      "args": "theme:primary;type:warning;viewport:mobile;dismissible:!false"
+    },
+    {
+      "name": "all-primary-warning-mobile",
+      "variant": "Theme=Primary, Type=Warning, Viewport=Mobile",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='Theme=Primary, Type=Warning, Viewport=Mobile'] .ms-alert"
+    },
+    {
+      "name": "primary-error-desktop",
+      "variant": "Theme=Primary, Type=Error, Viewport=Desktop",
+      "args": "theme:primary;type:error;viewport:desktop"
+    },
+    {
+      "name": "all-primary-error-desktop",
+      "variant": "Theme=Primary, Type=Error, Viewport=Desktop",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='Theme=Primary, Type=Error, Viewport=Desktop'] .ms-alert"
+    },
+    {
+      "name": "primary-error-mobile",
+      "variant": "Theme=Primary, Type=Error, Viewport=Mobile",
+      "args": "theme:primary;type:error;viewport:mobile;dismissible:!false"
+    },
+    {
+      "name": "all-primary-error-mobile",
+      "variant": "Theme=Primary, Type=Error, Viewport=Mobile",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='Theme=Primary, Type=Error, Viewport=Mobile'] .ms-alert"
+    },
+    {
+      "name": "primary-information-desktop",
+      "variant": "Theme=Primary, Type=Information, Viewport=Desktop",
+      "args": "theme:primary;type:information;viewport:desktop"
+    },
+    {
+      "name": "all-primary-information-desktop",
+      "variant": "Theme=Primary, Type=Information, Viewport=Desktop",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='Theme=Primary, Type=Information, Viewport=Desktop'] .ms-alert"
+    },
+    {
+      "name": "primary-information-mobile",
+      "variant": "Theme=Primary, Type=Information, Viewport=Mobile",
+      "args": "theme:primary;type:information;viewport:mobile;dismissible:!false"
+    },
+    {
+      "name": "all-primary-information-mobile",
+      "variant": "Theme=Primary, Type=Information, Viewport=Mobile",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='Theme=Primary, Type=Information, Viewport=Mobile'] .ms-alert"
+    }
+  ]
+}

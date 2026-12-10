@@ -1,0 +1,276 @@
+/*
+ * Obvestilo (alert). Figma: "FINAL / Alert / Responsive" (5054:1955, Theme=Primary) and the Light
+ * components "FINAL / Alert / Responsive/Light/<Type>/<Viewport>" (5054:2028 … 5054:2090); every
+ * value here is on the checklist in FIGMA.md. Needs web/tokens.css and
+ * public/fonts/republika-web.css.
+ *
+ * <div class="ms-alert ms-alert--primary|light ms-alert--success|warning|error|information" role="status|alert">
+ *   <div class="ms-alert__body">
+ *     <span class="ms-alert__icon">
+ *       <svg class="ms-alert__check">…</svg>  (success; the others:
+ *       <span class="ms-alert__glyph" aria-hidden="true"><span class="ms-alert__glyph-text">!</span></span>)
+ *       <span class="ms-alert__type">Uspešno: </span>
+ *     </span>
+ *     <div class="ms-alert__content">
+ *       <p class="ms-alert__title">…</p>
+ *       <p class="ms-alert__message">…</p>
+ *       <a class="ms-alert__link" href="…"><span class="ms-alert__link-label">…</span>[<svg class="ms-alert__link-arrow">]</a>
+ *     </div>
+ *     <button class="ms-alert__close" type="button" aria-label="Zapri obvestilo">
+ *       <span class="ms-alert__close-glyph" aria-hidden="true"><span class="ms-alert__close-glyph-text">×</span></span>
+ *     </button>
+ *   </div>
+ * </div>
+ *
+ * Layout by the alert's own width (a container query, not the window's): Desktop from 480 px,
+ * Mobile below (FIGMA.md, Postavitev). The alert fills its column: it takes its width from the
+ * parent (inline-size containment), so in a shrink-to-fit parent give it a width.
+ */
+
+/* The colours of a theme and type (FIGMA.md, Barve). */
+.ms-alert--primary {
+  --alert-surface: var(--ms-color-action-primary);
+  --alert-stroke: var(--ms-color-surface-base);
+  --alert-stroke-width: 6px;
+  --alert-icon-surface: var(--ms-color-components-blue-225669);
+  --alert-icon: var(--ms-color-text-on-primary);
+  --alert-title: var(--ms-color-text-on-primary);
+  --alert-message: var(--ms-color-components-neutral-f0f7fa);
+  --alert-link: var(--ms-color-text-on-primary);
+  --alert-close: var(--ms-color-text-on-primary);
+  --alert-focus: var(--ms-color-text-on-primary);
+}
+
+/* the check icon of Primary is Color/Surface/Base (the same white as Text/On primary) */
+.ms-alert--primary.ms-alert--success {
+  --alert-icon: var(--ms-color-surface-base);
+}
+
+.ms-alert--light {
+  --alert-surface: var(--ms-color-surface-base);
+  --alert-stroke-width: 4px;
+  --alert-title: var(--ms-color-text-primary);
+  --alert-message: var(--ms-color-text-primary);
+  --alert-link: var(--ms-color-text-action);
+  --alert-focus: var(--ms-color-border-focus);
+}
+
+.ms-alert--light.ms-alert--success {
+  --alert-stroke: var(--ms-color-action-secondary);
+  --alert-icon-surface: var(--ms-color-components-neutral-ebf7f0);
+  --alert-icon: var(--ms-color-components-green-268650-variant-2);
+  --alert-close: var(--ms-color-components-green-268650-variant-2);
+}
+
+.ms-alert--light.ms-alert--warning {
+  --alert-stroke: var(--ms-color-components-amber-b57000);
+  --alert-icon-surface: var(--ms-color-components-amber-fff8e1);
+  --alert-icon: var(--ms-color-components-amber-b57000);
+  --alert-close: var(--ms-color-components-amber-b57000);
+}
+
+.ms-alert--light.ms-alert--error {
+  --alert-stroke: var(--ms-color-status-error);
+  --alert-icon-surface: var(--ms-color-components-neutral-fdefef);
+  --alert-icon: var(--ms-color-status-error);
+  --alert-link: var(--ms-color-status-error);
+  --alert-close: var(--ms-color-status-error);
+}
+
+.ms-alert--light.ms-alert--information {
+  --alert-stroke: var(--ms-color-border-primary);
+  --alert-icon-surface: var(--ms-color-components-neutral-ebf4f8);
+  --alert-icon: var(--ms-color-text-action);
+  --alert-close: var(--ms-color-text-action);
+}
+
+/* The outer element only measures the width for the layout (an element cannot query itself). */
+.ms-alert {
+  container: ms-alert / inline-size;
+}
+
+/* The Figma variant: Auto Layout horizontal, MIN / MIN, the stroke on the left only (INSIDE, it
+   takes part in the layout), radius 6. "Status accent" is a 5 px rectangle without a visible fill
+   (style "… / Hidden"): it is only space, in the left padding (5 + gap). Mobile first:
+   padding 16 / 14 / 16 / 0, gap 12; left padding 5 + 12 = 17. */
+.ms-alert__body {
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 14px 16px 17px;
+  border-left: var(--alert-stroke-width) solid var(--alert-stroke);
+  border-radius: 6px;
+  background: var(--alert-surface);
+}
+
+/* Status icon: 32 × 32, radius 16, its glyph centred (Auto Layout CENTER / CENTER). */
+.ms-alert__icon {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 16px;
+  background: var(--alert-icon-surface);
+  color: var(--alert-icon);
+}
+
+/* "!", "×", "i": Bold 18 / 27, the box hugs the text, a whole px rounded up as Figma's. */
+.ms-alert__glyph {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  font: var(--ms-type-title-18-27-bold);
+}
+
+/* Bold 18 / 27 is drawn 1 px higher by the browser than by Figma (web/tokens.css): the glyph
+   moves, its box stays where Figma has it. */
+.ms-alert__glyph-text {
+  position: relative;
+  top: var(--ms-type-title-18-27-bold-top);
+}
+
+/* Icon / Check: 16 × 27, the original path, at 8, 2.5 in the icon (centred). Chromium paints an
+   <svg> at a whole CSS px (2.5 → 3: the check 0.5 px too low, measured); laid out at 2 and moved
+   by a transform, which is not snapped, it is drawn at 2.5 as in Figma. */
+.ms-alert__check {
+  display: block;
+  flex: none;
+  align-self: flex-start;
+  margin-top: 2px;
+  transform: translateY(0.5px);
+}
+
+/* The type as a word, for screen readers only. */
+.ms-alert__type {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Content: vertical, gap 6, MIN; it fills the row (Figma FIXED 567 / 299 = what is left). */
+.ms-alert__content {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.ms-alert__title {
+  max-width: 100%;
+  margin: 0;
+  font: var(--ms-type-label-16-24-bold);
+  color: var(--alert-title);
+  overflow-wrap: anywhere;
+}
+
+/* Figma: the message is a text of fixed width, 235 in Mobile (narrower than Content) and 590 in
+   Desktop (wider than Content, 567: clamped to the column, where it wraps the same). */
+.ms-alert__message {
+  width: 235px;
+  max-width: 100%;
+  margin: 0;
+  font: var(--ms-type-body-14-21-regular);
+  color: var(--alert-message);
+  overflow-wrap: anywhere;
+}
+
+/* The link: Bold 14 / 21 underlined; with the arrow an Auto Layout row, gap 8, CENTER.
+   A <button> (no href) looks the same. */
+.ms-alert__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: var(--ms-type-link-14-21-bold-underline);
+  color: var(--alert-link);
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Where Figma draws the underline: the font's own position and thickness (Republika Bold, post
+   table: underlinePosition −562, underlineThickness 102 of 2048 units), as in LinkAction. */
+.ms-alert__link-label {
+  /* the box hugs the text, a whole px rounded up as Figma's (117): the arrow follows it */
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: 100%;
+  text-decoration: underline;
+  text-underline-offset: 0.2744em;
+  text-decoration-thickness: from-font;
+  overflow-wrap: anywhere;
+}
+
+/* Icon / Arrow right: 14 × 21, in the link's colour (Figma Action/Primary = Text/Action). */
+.ms-alert__link-arrow {
+  display: block;
+  flex: none;
+}
+
+/* Close: a 44 × 44 frame (Auto Layout MAX / MIN), the "×" (Regular 22 / 33) at its top right. */
+.ms-alert__close {
+  flex: none;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: var(--ms-type-title-22-33-regular);
+  color: var(--alert-close);
+  cursor: pointer;
+}
+
+/* the glyph's box hugs it, a whole px rounded up as Figma's (14), at the frame's right edge */
+.ms-alert__close-glyph {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+}
+
+/* Regular 22 / 33 is drawn 1 px higher by the browser than by Figma (measured by the ink of "×":
+   top and bottom edge 1 px higher): the glyph moves, its box stays. */
+.ms-alert__close-glyph-text {
+  position: relative;
+  top: var(--ms-type-title-22-33-regular-top);
+}
+
+/* Not in Figma (FIGMA.md, Predpostavke): a 2 px focus ring from the keyboard, white on Primary. */
+.ms-alert__link:focus-visible,
+.ms-alert__close:focus-visible {
+  outline: 2px solid var(--alert-focus);
+  outline-offset: 2px;
+}
+
+/* Figma: Light / Information / Mobile alone has gap 4 and right padding 11 (left 5 + 4 = 9); copied
+   as drawn (FIGMA.md, Neskladja v Figmi). */
+.ms-alert--light.ms-alert--information .ms-alert__body {
+  gap: 4px;
+  padding-right: 11px;
+  padding-left: 9px;
+}
+
+/* Desktop: padding 18 / 18 / 18 / 0, gap 16; left padding 5 + 16 = 21. The message is 590 wide in
+   Figma (see above). */
+@container ms-alert (min-width: 480px) {
+  .ms-alert__body,
+  .ms-alert--light.ms-alert--information .ms-alert__body {
+    gap: 16px;
+    padding: 18px 18px 18px 21px;
+  }
+
+  .ms-alert__message {
+    width: 590px;
+  }
+}

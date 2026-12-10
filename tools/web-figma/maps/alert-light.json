@@ -1,0 +1,294 @@
+{
+  "ref": ".web-ref/obvestila/alert-light/ref.json",
+  "story": "gradniki-obvestilo--default",
+  "root": ".ms-alert",
+  "css": [
+    "web/components/alert/alert.css"
+  ],
+  "nodes": {
+    "Status icon": ".ms-alert__icon",
+    "Status icon/Icon / ✓": ".ms-alert__check",
+    "Status icon/Icon / ✓/✓": {
+      "selector": ".ms-alert__check path",
+      "skip": [
+        "background"
+      ]
+    },
+    "Status icon/!": ".ms-alert__glyph",
+    "Status icon/×": ".ms-alert__glyph",
+    "Status icon/i": ".ms-alert__glyph",
+    "Content": ".ms-alert__content",
+    "Close": ".ms-alert__close",
+    "Close/×": ".ms-alert__close-glyph",
+    "Content/Sprememba je bila uspešno shranjena": ".ms-alert__title",
+    "Content/Pred nadaljevanjem preverite podatke": ".ms-alert__title",
+    "Content/Dejanja ni bilo mogoče dokončati": ".ms-alert__title",
+    "Content/Pomembno obvestilo": ".ms-alert__title",
+    "Content/Kratko pojasnilo sporočila z jasnim naslednjim korakom za uporabnika.": ".ms-alert__message",
+    "Content/Spremljajte pomembne informacije in pravočasno preverite podrobnosti, ki vplivajo na izvedbo postopka.": ".ms-alert__message",
+    "Content/Poglej podrobnosti": ".ms-alert__link-label",
+    "Content/Poskusi znova": ".ms-alert__link-label",
+    "Content/Link / Text and arrow": ".ms-alert__link",
+    "Content/Link / Text and arrow/Poglej podrobnosti": ".ms-alert__link-label",
+    "Content/Link / Text and arrow/Icon / Arrow": ".ms-alert__link-arrow",
+    "Content/Link / Text and arrow/Icon / Arrow/→": {
+      "selector": ".ms-alert__link-arrow path",
+      "skip": [
+        "background"
+      ]
+    }
+  },
+  "ignore": [
+    "Status accent"
+  ],
+  "accept": [
+    {
+      "node": "Content/Kratko pojasnilo sporočila z jasnim naslednjim korakom za uporabnika.",
+      "prop": "box w",
+      "max": 23.5,
+      "reason": "Figma: sporočilo je besedilo stalne širine 590, širše od stolpca Content (567 / 569 / 571); v spletu je omejeno na stolpec, prelomi so enaki"
+    },
+    {
+      "node": "Content/Spremljajte pomembne informacije in pravočasno preverite podrobnosti, ki vplivajo na izvedbo postopka.",
+      "prop": "box w",
+      "max": 23.5,
+      "reason": "Figma: sporočilo je besedilo stalne širine 590, širše od stolpca Content (567 / 569 / 571); v spletu je omejeno na stolpec, prelomi so enaki"
+    },
+    {
+      "node": "Content/Sprememba je bila uspešno shranjena",
+      "prop": "box w",
+      "max": 1.2,
+      "reason": "okvir naslova po vsebini: Figma 271 (besedilo širše od 270, zaokroženo navzgor), brskalnik izmeri 269,88; robovi črnila do 0,5 px"
+    }
+  ],
+  "cases": [
+    {
+      "name": "light-success-desktop",
+      "variant": "FINAL / Alert / Responsive/Light/Success/Desktop",
+      "args": "theme:light;type:success;viewport:desktop",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 3,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno; kljukica (Icon / Check): Chromium poti v SVG gladi v stopnjah po 1/4 pokritosti, Figma finejše; geometrija je ista (izmerjeno proti točni geometriji poti: Figma 1, splet 21 pik nad pragom)"
+        }
+      ]
+    },
+    {
+      "name": "all-light-success-desktop",
+      "variant": "FINAL / Alert / Responsive/Light/Success/Desktop",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='FINAL / Alert / Responsive/Light/Success/Desktop'] .ms-alert",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 3,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno; kljukica (Icon / Check): Chromium poti v SVG gladi v stopnjah po 1/4 pokritosti, Figma finejše; geometrija je ista (izmerjeno proti točni geometriji poti: Figma 1, splet 21 pik nad pragom)"
+        }
+      ]
+    },
+    {
+      "name": "light-success-mobile",
+      "variant": "FINAL / Alert / Responsive/Light/Success/Mobile",
+      "args": "theme:light;type:success;viewport:mobile;dismissible:!false",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 3,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno; kljukica (Icon / Check): Chromium poti v SVG gladi v stopnjah po 1/4 pokritosti, Figma finejše; geometrija je ista (izmerjeno proti točni geometriji poti: Figma 1, splet 21 pik nad pragom)"
+        }
+      ]
+    },
+    {
+      "name": "all-light-success-mobile",
+      "variant": "FINAL / Alert / Responsive/Light/Success/Mobile",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='FINAL / Alert / Responsive/Light/Success/Mobile'] .ms-alert",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 3,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno; kljukica (Icon / Check): Chromium poti v SVG gladi v stopnjah po 1/4 pokritosti, Figma finejše; geometrija je ista (izmerjeno proti točni geometriji poti: Figma 1, splet 21 pik nad pragom)"
+        }
+      ]
+    },
+    {
+      "name": "light-warning-desktop",
+      "variant": "FINAL / Alert / Responsive/Light/Warning/Desktop",
+      "args": "theme:light;type:warning;viewport:desktop",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno"
+        },
+        {
+          "node": "Content/Poglej podrobnosti",
+          "prop": "box w",
+          "max": 20.5,
+          "reason": "Figma: v tej različici ima besedilo povezave stalno širino 137 (drugod objema besedilo, 117); črnilo je enako"
+        }
+      ]
+    },
+    {
+      "name": "all-light-warning-desktop",
+      "variant": "FINAL / Alert / Responsive/Light/Warning/Desktop",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='FINAL / Alert / Responsive/Light/Warning/Desktop'] .ms-alert",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno"
+        },
+        {
+          "node": "Content/Poglej podrobnosti",
+          "prop": "box w",
+          "max": 20.5,
+          "reason": "Figma: v tej različici ima besedilo povezave stalno širino 137 (drugod objema besedilo, 117); črnilo je enako"
+        }
+      ]
+    },
+    {
+      "name": "light-warning-mobile",
+      "variant": "FINAL / Alert / Responsive/Light/Warning/Mobile",
+      "args": "theme:light;type:warning;viewport:mobile;dismissible:!false",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno"
+        }
+      ]
+    },
+    {
+      "name": "all-light-warning-mobile",
+      "variant": "FINAL / Alert / Responsive/Light/Warning/Mobile",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='FINAL / Alert / Responsive/Light/Warning/Mobile'] .ms-alert",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno"
+        }
+      ]
+    },
+    {
+      "name": "light-error-desktop",
+      "variant": "FINAL / Alert / Responsive/Light/Error/Desktop",
+      "args": "theme:light;type:error;viewport:desktop",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno"
+        }
+      ]
+    },
+    {
+      "name": "all-light-error-desktop",
+      "variant": "FINAL / Alert / Responsive/Light/Error/Desktop",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='FINAL / Alert / Responsive/Light/Error/Desktop'] .ms-alert",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno"
+        }
+      ]
+    },
+    {
+      "name": "light-error-mobile",
+      "variant": "FINAL / Alert / Responsive/Light/Error/Mobile",
+      "args": "theme:light;type:error;viewport:mobile;dismissible:!false",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno"
+        }
+      ]
+    },
+    {
+      "name": "all-light-error-mobile",
+      "variant": "FINAL / Alert / Responsive/Light/Error/Mobile",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='FINAL / Alert / Responsive/Light/Error/Mobile'] .ms-alert",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno"
+        }
+      ]
+    },
+    {
+      "name": "light-information-desktop",
+      "variant": "FINAL / Alert / Responsive/Light/Information/Desktop",
+      "args": "theme:light;type:information;viewport:desktop",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno"
+        }
+      ]
+    },
+    {
+      "name": "all-light-information-desktop",
+      "variant": "FINAL / Alert / Responsive/Light/Information/Desktop",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='FINAL / Alert / Responsive/Light/Information/Desktop'] .ms-alert",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno"
+        }
+      ]
+    },
+    {
+      "name": "light-information-mobile",
+      "variant": "FINAL / Alert / Responsive/Light/Information/Mobile",
+      "args": "theme:light;type:information;viewport:mobile;dismissible:!false;linkArrow:!true",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno"
+        }
+      ]
+    },
+    {
+      "name": "all-light-information-mobile",
+      "variant": "FINAL / Alert / Responsive/Light/Information/Mobile",
+      "story": "gradniki-obvestilo--variants",
+      "root": "[data-variant='FINAL / Alert / Responsive/Light/Information/Mobile'] .ms-alert",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2,
+          "reason": "notranji rob 4 px leve obrobe v zaobljenem vogalu (zgoraj in spodaj levo, 1 pika vsak): Figma in brskalnik loka zgladita različno"
+        }
+      ]
+    }
+  ]
+}
