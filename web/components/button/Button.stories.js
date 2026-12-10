@@ -27,6 +27,18 @@ const SIZES = {
 };
 const SIZE_KEYS = Object.keys(SIZES);
 
+// The surface the button stands on. The Gumbi sets are drawn on a light page; "blue" is the
+// primary button as Figma overrides its instance in the header (Theme=Blue), the only look Figma
+// has for a blue surface, drawn in Default only.
+const THEMES = {
+  light: { label: 'Svetla' },
+  blue: { label: 'Modra (primarni gumb na modri podlagi)' },
+};
+const THEME_KEYS = Object.keys(THEMES);
+const BLUE_SURFACE = 'var(--ms-color-action-primary)'; // the header's blue bar: Color/Action/Primary
+const BLUE_LABEL = 'Primer gumba'; // the label of the instance in the header
+const BLUE_VARIANT = 'Theme=Blue, State=Default';
+
 // The Figma property State, in Figma's order, and how the widget gets there: a forced
 // pseudo-state (StoryFrame force) or a prop.
 const STATES = {
@@ -64,6 +76,7 @@ export default {
           '',
           '- Štiri hierarhije: primarni gumb je na vsebinskem območju največ enkrat; sekundarni, obrobljeni in besedilni so za druga dejanja.',
           '- Tri velikosti (40, 48, 56 px visoko); širina se prilagodi besedilu, v mobilnih obrazcih lahko zapolni širino stolpca.',
+          '- Na modri podlagi (`theme="blue"`, glava) je primarni gumb bel s temno oznako. Figma ga riše samo v stanju Privzeto (primerek v glavi, Theme=Blue): pod kazalcem in ob pritisku ostane enak, obroč fokusa je v barvi oznake. Ostale hierarhije modre teme nimajo.',
           '- Fokus s tipkovnico je viden obroč okrog gumba.',
           '- Gumb je `<button>`; z `href` je povezava (`<a>`) z enakim videzom.',
         ].join('\n'),
@@ -90,6 +103,14 @@ export default {
       type: { name: 'enum', value: SIZE_KEYS },
       control: { type: 'select', labels: labelsOf(SIZES, SIZE_KEYS) },
       options: SIZE_KEYS,
+    },
+    theme: {
+      name: 'Tema',
+      description: 'Podlaga, na kateri stoji gumb. Modra: Figma, primerek primarnega gumba v glavi (Theme=Blue); samo primarni gumb.',
+      type: { name: 'enum', value: THEME_KEYS },
+      control: { type: 'select', labels: labelsOf(THEMES, THEME_KEYS) },
+      options: THEME_KEYS,
+      if: { arg: 'hierarchy', eq: 'primary' },
     },
     state: {
       name: 'Stanje',
@@ -138,6 +159,21 @@ export const Variants = {
           }),
         ),
       ),
+      // not a variant of the sets: the instance in the header, Theme=Blue
+      h(
+        ShowcaseItem,
+        {
+          key: BLUE_VARIANT,
+          label: 'Primarni, Srednji (48 px), Privzeto, modra tema',
+          note: 'Figma: primerek v glavi (Theme=Blue), samo stanje Privzeto',
+          variant: BLUE_VARIANT,
+        },
+        h(
+          StoryFrame,
+          { surface: BLUE_SURFACE, props: { theme: 'blue', children: BLUE_LABEL } },
+          h(Button, { theme: 'blue', children: BLUE_LABEL }),
+        ),
+      ),
     ),
 };
 
@@ -146,15 +182,18 @@ export const Default = {
   args: {
     hierarchy: 'primary',
     size: 'medium',
+    theme: 'light',
     state: 'default',
     children: LABEL,
     fullWidth: false,
   },
-  render: ({ state, ...args }) => {
-    const props = { ...args, ...STATES[state].props };
+  render: ({ state, theme, ...args }) => {
+    // "Tema" is hidden for the other hierarchies (Storybook then leaves the arg out)
+    const blue = theme === 'blue' && args.hierarchy === 'primary';
+    const props = { ...args, ...(blue ? { theme: 'blue' } : {}), ...STATES[state].props };
     return h(
       StoryFrame,
-      { force: STATES[state].force, width: args.fullWidth ? FULL_WIDTH_PX : undefined, props },
+      { force: STATES[state].force, width: args.fullWidth ? FULL_WIDTH_PX : undefined, surface: blue ? BLUE_SURFACE : undefined, props },
       h(Button, props),
     );
   },

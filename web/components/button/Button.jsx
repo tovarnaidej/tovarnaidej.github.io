@@ -7,6 +7,7 @@ import './button.css';
 export const buttonDefaults = {
   hierarchy: 'primary',
   size: 'medium',
+  theme: 'light',
   fullWidth: false,
   disabled: false,
   type: 'button',
@@ -16,16 +17,21 @@ export const buttonDefaults = {
 export const BUTTON_HIERARCHIES = ['primary', 'secondary', 'outline', 'text'];
 /** Figma Size: Small 40, Medium 48, Large 56. */
 export const BUTTON_SIZES = ['small', 'medium', 'large'];
+/** The surface the button stands on: light (the Gumbi sets), blue (the header's Theme=Blue). */
+export const BUTTON_THEMES = ['light', 'blue'];
 
 /**
  * Gumb: a <button>, or an <a> when it has `href` (it looks the same). Figma: "FINAL / Button /
  * Primary | Secondary | Outline | Text", one widget with the four sets as its hierarchy. The
  * states Hover, Focus and Pressed are the element's own (pointer, keyboard focus, press);
  * Disabled is `disabled`. Every other prop goes to the element (onClick, name, aria-*, ref …).
+ * `theme="blue"` is the primary button on a blue surface (Figma: the instance in the header,
+ * Theme=Blue); the other hierarchies have no such look in Figma and stay as they are.
  */
 export function Button({
   hierarchy = buttonDefaults.hierarchy,
   size = buttonDefaults.size,
+  theme = buttonDefaults.theme,
   fullWidth = buttonDefaults.fullWidth,
   disabled = buttonDefaults.disabled,
   type = buttonDefaults.type,
@@ -38,6 +44,7 @@ export function Button({
     'ms-button',
     `ms-button--${hierarchy}`,
     `ms-button--${size}`,
+    theme === 'blue' && 'ms-button--theme-blue',
     fullWidth && 'ms-button--full-width',
     className,
   ]
@@ -70,6 +77,8 @@ Button.propTypes = {
   hierarchy: PropTypes.oneOf(BUTTON_HIERARCHIES),
   /** Figma Size: small 40 px, medium 48 px, large 56 px visok. */
   size: PropTypes.oneOf(BUTTON_SIZES),
+  /** Podlaga: light (privzeto) ali blue, primarni gumb na modri podlagi (Figma: primerek v glavi, Theme=Blue). */
+  theme: PropTypes.oneOf(BUTTON_THEMES),
   /** Zapolni širino stolpca (mobilni obrazci); sicer se širina prilagodi besedilu. */
   fullWidth: PropTypes.bool,
   /** Figma State=Disabled. */

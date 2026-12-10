@@ -3,7 +3,7 @@
  * 3604:9341, 3604:9402, 3604:9463); every value here is on the checklist in FIGMA.md. Needs
  * web/tokens.css and public/fonts/republika-web.css.
  *
- * <button type="button" class="ms-button ms-button--primary ms-button--medium [ms-button--full-width]">
+ * <button type="button" class="ms-button ms-button--primary ms-button--medium [ms-button--theme-blue] [ms-button--full-width]">
  *   <span class="ms-button__label">Nadaljuj</span>
  * </button>
  * (or <a class="ms-button …" href="…">; a disabled link has no href and aria-disabled="true")
@@ -109,6 +109,22 @@
 
 .ms-button--primary:is(:enabled, :any-link):active {
   --ms-button-fill: var(--ms-color-components-layered-174859-100-000000-20);
+}
+
+/* ---- Primary on the blue theme (ms-button--theme-blue). Not a variant of the Gumbi sets: Figma
+   overrides the instance in the header (FINAL / Header / …, Theme=Blue): fill Color/Surface/Base,
+   label Color/Components/Blue/162033. Figma draws Default only: under the pointer and pressed
+   the button keeps that look, and the focus stroke (3 px, as Primary) has the label's colour.
+   The other hierarchies have no blue-theme look in Figma and stay as they are. */
+.ms-button--primary.ms-button--theme-blue,
+.ms-button--primary.ms-button--theme-blue:is(:enabled, :any-link):hover,
+.ms-button--primary.ms-button--theme-blue:is(:enabled, :any-link):active {
+  --ms-button-fill: var(--ms-color-surface-base);
+  color: var(--ms-color-components-blue-162033);
+}
+
+.ms-button--primary.ms-button--theme-blue:focus-visible {
+  outline-color: var(--ms-color-components-blue-162033);
 }
 
 /* ---- Secondary (3604:9341) */

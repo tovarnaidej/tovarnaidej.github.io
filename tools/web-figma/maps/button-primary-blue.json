@@ -1,0 +1,23 @@
+{
+  "ref": ".web-ref/gumbi/primary-blue/ref.json",
+  "story": "gradniki-gumb--default",
+  "root": ".ms-button",
+  "css": ["web/components/button/button.css"],
+  "surface": "#3c7b94",
+  "nodes": {
+    "Label": ".ms-button__label"
+  },
+  "cases": [
+    {
+      "name": "blue-default",
+      "variant": "Theme=Blue, State=Default",
+      "args": "hierarchy:primary;size:medium;theme:blue;state:default;children:Primer+gumba"
+    },
+    {
+      "name": "all-blue-default",
+      "variant": "Theme=Blue, State=Default",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='Theme=Blue, State=Default'] .ms-button"
+    }
+  ]
+}

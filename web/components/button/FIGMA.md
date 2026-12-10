@@ -113,6 +113,26 @@ Dekoracija NONE. Izjema: Primary / Medium / Disabled (glej Nedoslednosti 1).
 7. **Barve Layered** (polnilo z 20 % črne) so v tokenih sploščene (`#123a47`, `#36615b`, `#306276`).
 8. **Nadomestni pisavi** `Arial, sans-serif`, dokler se Republika ne naloži.
 
+## Modra tema (`theme="blue"`): primerek v glavi, ne varianta setov
+
+Seti Gumbi nimajo gumba za modro podlago. Figma ga ima samo kot primerek `Button / Primary` v glavi
+(stran Glava, `FINAL / Header / Desktop / Inline`, Theme=Blue, `5189:175`; enako v Dropdown in Mobile)
+s preglasitvama:
+
+| | Privzeti primarni gumb | Primerek v glavi, Theme=Blue |
+|---|---|---|
+| Polnilo | `#3c7b94` Color/Action/Primary | `#ffffff` Color/Surface/Base |
+| Oznaka | `#ffffff` Color/Text/On primary | `#162033` Color/Components/Blue/162033 |
+| Ostalo | 141 × 48, radij 8, padding 0 / 20, oznaka Bold 16 / Auto (»Primer gumba« 101 × 23) | enako |
+
+- Podlaga pod gumbom je `#3c7b94` (polnilo glave, Color/Action/Primary).
+- Figma riše samo Medium, State=Default. **Predpostavke:** pod kazalcem in ob pritisku gumb ostane
+  enak (bel); obroč fokusa je 3 px kot pri Primary, v barvi oznake `#162033`; Onemogočeno je
+  prosojnost 45 % kot drugod; velikosti Small in Large uporabita isti barvi.
+- Hierarhije Secondary, Outline in Text modre teme v Figmi nimajo: `theme="blue"` jih ne spremeni.
+- Referenca za primerjavo je izrez primerka iz izvoza glave (`tools/web-figma/instref.mjs`,
+  `.web-ref/gumbi/primary-blue/`), mapa `tools/web-figma/maps/button-primary-blue.json`.
+
 ## Predpostavke (Figma jih ne določa)
 
 - **Element:** `<button type="button">`; z `href` `<a>` z enakim videzom (onemogočena povezava nima
