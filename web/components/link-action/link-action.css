@@ -35,17 +35,26 @@
   max-width: 100%;
 }
 
-/* Order: visited, hover, focus, active (a visited link shows Hover and Pressed when they apply).
-   Figma Visited is also underlined; a browser lets :visited change colours only, and takes their
-   alpha from the unvisited colour (a transparent underline stays transparent), so a visited link
-   shows its colour without the underline (FIGMA.md, Prilagoditve). */
+/* Figma Visited is underlined, Default is not. A browser lets :visited change colours only, and
+   takes their alpha from the unvisited colour (a transparent underline stays transparent). So
+   the underline is there from the start, in the colour of the surface behind the link
+   (--ms-link-action-surface, by default Color/Surface/Base: it does not show), and :visited
+   gives it the text's colour. On another surface the page sets --ms-link-action-surface
+   (FIGMA.md, Prilagoditve). */
+.ms-link-action:any-link {
+  text-decoration: underline;
+  text-decoration-color: var(--ms-link-action-surface, var(--ms-color-surface-base));
+}
+
+/* Order: visited, hover, focus, active (a visited link shows Hover and Pressed when they apply). */
 .ms-link-action:visited {
   color: var(--ms-color-brand-teal-700);
+  text-decoration-color: var(--ms-color-brand-teal-700);
 }
 
 .ms-link-action:any-link:hover {
   color: var(--ms-color-brand-blue-700);
-  text-decoration: underline;
+  text-decoration-color: currentColor;
 }
 
 .ms-link-action:focus-visible {
@@ -55,7 +64,7 @@
 
 .ms-link-action:any-link:active {
   color: var(--ms-color-components-layered-174859-100-000000-20);
-  text-decoration: underline;
+  text-decoration-color: currentColor;
 }
 
 /* Disabled: grey text at opacity 45 % */

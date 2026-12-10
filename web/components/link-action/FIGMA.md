@@ -55,11 +55,15 @@ Components/Link/16–Auto/Bold · underline (ista pisava). Podčrtaj: položaj i
 2. **Podčrtaj:** Chromium pri `text-underline-offset: auto` za to pisavo podčrtaj nariše 3 px višje
    kot Figma (izmerjeno: vrstici 28–29 proti 31–32). `text-underline-offset: 0.2744em` (562 / 2048) in
    `text-decoration-thickness: from-font` ga postavita točno v Figmine vrstice.
-3. **Visited:** brskalnik na `:visited` dovoli le barve in alfo barve vzame iz neobiskanega stanja
-   (prozoren podčrtaj ostane prozoren); `text-decoration` tam ne velja. Obiskana povezava zato dobi
-   barvo `#1b4741` **brez podčrtaja** (Figma: podčrtana). Skripta barve `:visited` ne more prebrati
-   (`getComputedStyle` vrne neobiskano barvo), zato primerjava barve in robov črnila (manjka
-   podčrtaj) v mapi stoji pod `accept`; barvo potrjujejo piksli izvoza.
+3. **Visited:** Figma: barva `#1b4741` in podčrtaj. Brskalnik na `:visited` dovoli le barve in alfo
+   barve vzame iz neobiskanega stanja (prozoren podčrtaj ostane prozoren); `text-decoration` tam ne
+   velja. Zato je podčrtaj na povezavi ves čas, v barvi podlage (`--ms-link-action-surface`,
+   privzeto Color/Surface/Base `#ffffff`: ni viden), `:visited` pa mu da barvo besedila
+   (`text-decoration-color` je med dovoljenimi lastnostmi). Hover in Pressed ga obarvata s
+   `currentColor`. Na drugi podlagi kot beli stran nastavi `--ms-link-action-surface`, sicer je pod
+   neobiskano povezavo viden bel podčrtaj. Skripta barve `:visited` ne more prebrati
+   (`getComputedStyle` vrne neobiskano barvo), zato je barva v mapi pod `accept`; barvo in
+   podčrtaj potrjujejo piksli izvoza.
 4. **Barva Layered** (Pressed) je v tokenu sploščena (`#123a47`). `compare.mjs` od Figma polnila
    besedila bere le prvo plast (`#174859`), zato je barva v mapi pod `accept`.
 5. **Širina besedila:** okvir Label je cela pika, zaokrožena navzgor (`calc-size(max-content,
@@ -80,8 +84,8 @@ Components/Link/16–Auto/Bold · underline (ista pisava). Podčrtaj: položaj i
 
 ## Preverjanje
 
-`compare.mjs` (Edge, 2×), `tools/web-figma/maps/link-action.json`: ALL MATCH (15 primerov, 9 KNOWN:
-barva Layered v Pressed, barva in podčrtaj Visited; Prilagoditve 3, 4). Zunaj besedil 0 pik; robovi
+`compare.mjs` (Edge, 2×), `tools/web-figma/maps/link-action.json`: ALL MATCH (15 primerov, 5 KNOWN:
+barva Layered v Pressed, barva Visited, ki je skripta ne more prebrati; Prilagoditve 3, 4). Zunaj besedil 0 pik; robovi
 črnila do 0,5 px; podčrtaj v istih vrsticah kot v Figmi. `standalone.mjs`: ALL EQUAL (15).
 `webcontrols.mjs` (zgodbe in Dokumentacija): brez STALE in NO EFFECT. Koraki `down:<sel>` (pritisk miške, pravi `:active`) potrebujejo vrstico v `compare.mjs` in `standalone.mjs` (glej poročilo agenta, 10. 12.).
 

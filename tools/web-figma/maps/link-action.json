@@ -93,19 +93,7 @@
         {
           "node": "Label",
           "prop": "color",
-          "reason": "Brskalnik :visited dovoli le barve (alfa iz neobiskanega stanja): obiskana povezava je #1b4741 brez podčrtaja, Figma podčrtana. getComputedStyle vrne neobiskano barvo; v pikslih je barva #1b4741 (FIGMA.md, Prilagoditve 3)."
-        },
-        {
-          "node": "Label",
-          "prop": "ink left",
-          "max": 1.5,
-          "reason": "Brskalnik :visited dovoli le barve (alfa iz neobiskanega stanja): obiskana povezava je #1b4741 brez podčrtaja, Figma podčrtana. getComputedStyle vrne neobiskano barvo; v pikslih je barva #1b4741 (FIGMA.md, Prilagoditve 3). Podčrtaj se začne pri 4, črka pri 5,5."
-        },
-        {
-          "node": "Label",
-          "prop": "ink bottom",
-          "max": 5,
-          "reason": "Brskalnik :visited dovoli le barve (alfa iz neobiskanega stanja): obiskana povezava je #1b4741 brez podčrtaja, Figma podčrtana. getComputedStyle vrne neobiskano barvo; v pikslih je barva #1b4741 (FIGMA.md, Prilagoditve 3). Podčrtaj sega do 32, črke do 27."
+          "reason": "A browser does not let a script read the colours of :visited: getComputedStyle returns the unvisited colour (#3c7b94). The pixels are #1b4741 with the underline, as in Figma (FIGMA.md, Prilagoditve 3)."
         }
       ]
     },
@@ -163,19 +151,7 @@
         {
           "node": "Label",
           "prop": "color",
-          "reason": "Brskalnik :visited dovoli le barve (alfa iz neobiskanega stanja): obiskana povezava je #1b4741 brez podčrtaja, Figma podčrtana. getComputedStyle vrne neobiskano barvo; v pikslih je barva #1b4741 (FIGMA.md, Prilagoditve 3)."
-        },
-        {
-          "node": "Label",
-          "prop": "ink left",
-          "max": 1.5,
-          "reason": "Brskalnik :visited dovoli le barve (alfa iz neobiskanega stanja): obiskana povezava je #1b4741 brez podčrtaja, Figma podčrtana. getComputedStyle vrne neobiskano barvo; v pikslih je barva #1b4741 (FIGMA.md, Prilagoditve 3). Podčrtaj se začne pri 4, črka pri 5,5."
-        },
-        {
-          "node": "Label",
-          "prop": "ink bottom",
-          "max": 5,
-          "reason": "Brskalnik :visited dovoli le barve (alfa iz neobiskanega stanja): obiskana povezava je #1b4741 brez podčrtaja, Figma podčrtana. getComputedStyle vrne neobiskano barvo; v pikslih je barva #1b4741 (FIGMA.md, Prilagoditve 3). Podčrtaj sega do 32, črke do 27."
+          "reason": "A browser does not let a script read the colours of :visited: getComputedStyle returns the unvisited colour (#3c7b94). The pixels are #1b4741 with the underline, as in Figma (FIGMA.md, Prilagoditve 3)."
         }
       ]
     },
