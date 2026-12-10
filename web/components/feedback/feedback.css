@@ -1,0 +1,324 @@
+/*
+ * Odziv uporabnika (page feedback: "Je bila ta vsebina uporabna?"). Figma: "FINAL / Feedback / Page"
+ * (5272:3423) and its local parts "FINAL / Button / Feedback" (5272:1860), "FINAL / Form / Feedback
+ * field" (5272:3179), "… / Feedback textarea" (5272:1857), "… / Optional reply" (5272:3181),
+ * "… / Checkbox / Feedback" (5272:1858); every value here is on the checklist in FIGMA.md. Needs
+ * web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <section class="ms-feedback ms-feedback--prompt|form|sent" aria-labelledby="…">
+ *   Prompt:
+ *   <div class="ms-feedback__prompt">
+ *     <div class="ms-feedback__question">
+ *       <h2 class="ms-feedback__title" id="…" tabindex="-1"><span class="ms-feedback__title-text">…</span></h2>
+ *       <p class="ms-feedback__hint">…</p>
+ *     </div>
+ *     <div class="ms-feedback__answers">two light buttons</div>
+ *   </div>
+ *   Form:
+ *   <form class="ms-feedback__form" aria-labelledby="…">
+ *     <h2 class="ms-feedback__form-title" id="…" tabindex="-1">…</h2>
+ *     <p class="ms-feedback__description" id="…">…</p>
+ *     <div class="ms-feedback__field">
+ *       <label class="ms-feedback__label" for="…">Vaš odziv</label>
+ *       <textarea class="ms-feedback__textarea" id="…" maxlength="1000" aria-describedby="…"></textarea>
+ *     </div>
+ *     <p class="ms-feedback__count" id="…">0 / 1000 znakov</p>
+ *     <label class="ms-feedback__reply">
+ *       <span class="ms-feedback__checkbox"><input class="ms-feedback__checkbox-input" type="checkbox"><svg class="ms-feedback__check">…</svg></span>
+ *       <span class="ms-feedback__reply-text">Želim odgovor po e-pošti</span>
+ *     </label>
+ *     <div class="ms-feedback__actions">a light button (type="button") and a filled one (type="submit")</div>
+ *   </form>
+ *   Always (empty except after sending):
+ *   <div class="ms-feedback__status" role="status">
+ *     <div class="ms-feedback__sent"><h2 class="ms-feedback__title" …>…</h2><p class="ms-feedback__hint">…</p></div>
+ *   </div>
+ * </section>
+ * a button: <button class="ms-feedback__button ms-feedback__button--light|filled …"><span class="ms-feedback__button-label">…</span></button>
+ *
+ * Layout by the widget's own width (a container query, not the window's): Prompt in one row from
+ * 616 px (24 + 309, the hint's width in Figma, + 24 + 235, the answers, + 24), stacked below. The
+ * widget takes its width from its parent (inline-size containment): in a shrink-to-fit parent give
+ * it a width.
+ */
+
+/* The variant frame: fill #ffffff, radius 8, no stroke, children one below the other. */
+.ms-feedback {
+  box-sizing: border-box;
+  border-radius: 8px;
+  background-color: var(--ms-color-surface-base);
+  container: ms-feedback / inline-size;
+}
+
+/* ---- Prompt ("Feedback prompt"): padding 18 / 24; stacked below 616 px (FIGMA.md, Predpostavke). */
+.ms-feedback__prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 18px 24px;
+}
+
+/* Question (Prompt) and the thanks after sending: vertical, gap 3, each text hugs it. */
+.ms-feedback__question,
+.ms-feedback__sent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  min-width: 0;
+}
+
+.ms-feedback__sent {
+  padding: 18px 24px;
+}
+
+/* Bold 18 / 27 in #182125. The browser draws the glyphs 1 px higher than Figma: the inner span moves
+   them (the text style's -top token), the box stays where Figma has it. */
+.ms-feedback__title {
+  max-width: 100%;
+  margin: 0;
+  font: var(--ms-type-title-18-27-bold);
+  color: var(--ms-color-components-neutral-182125);
+  overflow-wrap: anywhere;
+}
+
+.ms-feedback__title-text {
+  position: relative;
+  top: var(--ms-type-title-18-27-bold-top);
+}
+
+.ms-feedback__hint {
+  max-width: 100%;
+  margin: 0;
+  font: var(--ms-type-body-14-21-regular);
+  color: var(--ms-color-components-neutral-535e63);
+  overflow-wrap: anywhere;
+}
+
+/* Answers: the two buttons side by side, gap 10; they wrap when the row is too narrow. */
+.ms-feedback__answers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 100%;
+}
+
+@container ms-feedback (min-width: 616px) {
+  /* Figma: Auto Layout horizontal, gap 24, centred vertically. Question is FIXED 1110 (it does not
+     fill the row: the answers end 23 px before the right padding at 1440): its basis is 1110 and it
+     gives up room to the answers in a narrower row. */
+  .ms-feedback__prompt {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .ms-feedback__question {
+    flex: 0 1 1110px;
+  }
+
+  .ms-feedback__answers {
+    flex: none;
+    flex-wrap: nowrap;
+  }
+}
+
+/* ---- Buttons ("FINAL / Button / Feedback", a private part, not Gumb: FIGMA.md): Auto Layout
+   horizontal, CENTER / CENTER, padding 12 / 18, radius 4, label Bold 16 / 24, 50 high (Filled FIXED
+   50; Light 1 + 12 + 24 + 12 + 1 with its stroke INSIDE and in the layout). */
+.ms-feedback__button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 50px;
+  margin: 0;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 4px;
+  font: var(--ms-type-label-16-24-bold);
+  text-align: center;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.ms-feedback__button--light {
+  border: 1px solid var(--ms-color-border-primary);
+  background-color: var(--ms-color-surface-base);
+  color: var(--ms-color-components-blue-225669);
+}
+
+.ms-feedback__button--filled {
+  background-color: var(--ms-color-action-primary);
+  color: var(--ms-color-text-on-primary);
+}
+
+/* The label hugs its text, a whole px rounded up as Figma's box (70 for "Da, bila je"); a label
+   longer than the room wraps. */
+.ms-feedback__button-label {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+/* ---- Form ("Feedback form"): vertical, gap 16, padding 24 / 28; children at the left. */
+.ms-feedback__form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  margin: 0;
+  padding: 24px 28px;
+}
+
+.ms-feedback__form-title {
+  max-width: 100%;
+  margin: 0;
+  font: var(--ms-type-title-22-33-bold);
+  color: var(--ms-color-text-primary);
+  overflow-wrap: anywhere;
+}
+
+/* Figma: 720 fixed (its line breaks), less where the form is narrower */
+.ms-feedback__description {
+  width: 720px;
+  max-width: 100%;
+  margin: 0;
+  font: var(--ms-type-body-15-22-regular);
+  color: var(--ms-color-text-primary);
+  overflow-wrap: anywhere;
+}
+
+/* "FINAL / Form / Feedback field": the label above the field, gap 6; fills the form's width. */
+.ms-feedback__field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  align-self: stretch;
+}
+
+.ms-feedback__label {
+  max-width: 100%;
+  font: var(--ms-type-label-15-22-bold);
+  color: var(--ms-color-text-primary);
+  overflow-wrap: anywhere;
+}
+
+/* "FINAL / Form / Feedback textarea": 132 high, padding 12, radius 4, a 1 px stroke inside the size
+   and in the layout (the text at 13, 13). Longer text scrolls inside; no resize handle (Figma shows
+   none). Focus: a 2 px stroke, the padding stays 12 (FIGMA.md, Predpostavke). */
+.ms-feedback__textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 132px;
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--ms-color-border-default);
+  border-radius: 4px;
+  background-color: var(--ms-color-surface-base);
+  font: var(--ms-type-body-15-22-regular);
+  color: var(--ms-color-text-primary);
+  caret-color: var(--ms-color-action-primary);
+  outline: 0;
+  appearance: none;
+  resize: none;
+}
+
+.ms-feedback__textarea::placeholder {
+  color: var(--ms-color-brand-gray-500);
+  opacity: 1;
+}
+
+.ms-feedback__textarea:focus {
+  border-width: 2px;
+  border-color: var(--ms-color-action-primary);
+}
+
+.ms-feedback__count {
+  margin: 0;
+  font: var(--ms-type-body-13-19-regular);
+  color: var(--ms-color-components-neutral-535e63);
+}
+
+/* "FINAL / Form / Optional reply": the checkbox and its text side by side, gap 10, centred. */
+.ms-feedback__reply {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+  cursor: pointer;
+}
+
+/* the text hugs, a whole px rounded up as Figma's box (161): the reply is 22 + 10 + 161 = 193 */
+.ms-feedback__reply-text {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  min-width: 0;
+  font: var(--ms-type-body-15-22-regular);
+  color: var(--ms-color-components-neutral-182125);
+  overflow-wrap: anywhere;
+}
+
+/* "FINAL / Form / Checkbox / Feedback": 22 x 22, fill #ffffff, a 2 px stroke inside the size,
+   radius 3. Checked (not in Figma): fill #3c7b94 and the white check of "Checkbox / Filters". */
+.ms-feedback__checkbox {
+  position: relative;
+  display: block;
+  flex: none;
+  width: 22px;
+  height: 22px;
+}
+
+.ms-feedback__checkbox-input {
+  display: block;
+  box-sizing: border-box;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  border: 2px solid var(--ms-color-border-primary);
+  border-radius: 3px;
+  background-color: var(--ms-color-surface-base);
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.ms-feedback__checkbox-input:checked {
+  background-color: var(--ms-color-action-primary);
+}
+
+/* the check (13 x 20) in the middle of the box: (22 - 13) / 2, (22 - 20) / 2 */
+.ms-feedback__check {
+  position: absolute;
+  top: 1px;
+  left: 4.5px;
+  display: none;
+  width: 13px;
+  height: 20px;
+  color: var(--ms-color-surface-base);
+  pointer-events: none;
+}
+
+.ms-feedback__checkbox-input:checked + .ms-feedback__check {
+  display: block;
+}
+
+/* Actions: the buttons side by side at the left, gap 10; they wrap when the form is too narrow. */
+.ms-feedback__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 100%;
+}
+
+/* Not in Figma (FIGMA.md, Predpostavke): a 2 px focus ring from the keyboard. The titles get the
+   focus from the widget (tabindex -1) and keep the browser's ring. */
+.ms-feedback__button:focus-visible,
+.ms-feedback__checkbox-input:focus-visible {
+  outline: 2px solid var(--ms-color-border-focus);
+  outline-offset: 2px;
+}

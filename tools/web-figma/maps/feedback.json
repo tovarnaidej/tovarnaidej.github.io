@@ -1,0 +1,106 @@
+{
+  "ref": ".web-ref/odziv-uporabnika/feedback/ref.json",
+  "story": "gradniki-odziv-uporabnika--default",
+  "root": ".ms-feedback",
+  "css": [
+    "web/components/feedback/feedback.css"
+  ],
+  "nodes": {
+    "Feedback prompt": ".ms-feedback__prompt",
+    "Feedback prompt/Question": ".ms-feedback__question",
+    "Feedback prompt/Question/Je bila ta vsebina uporabna?": ".ms-feedback__title",
+    "Feedback prompt/Question/Vaš odziv nam pomaga izboljševati spletne vsebine.": ".ms-feedback__hint",
+    "Feedback prompt/Answers": ".ms-feedback__answers",
+    "Feedback prompt/Answers/Button / Da, bila je": ".ms-feedback__button--yes",
+    "Feedback prompt/Answers/Button / Da, bila je/Da, bila je": ".ms-feedback__button--yes .ms-feedback__button-label",
+    "Feedback prompt/Answers/Button / Ne povsem": ".ms-feedback__button--no",
+    "Feedback prompt/Answers/Button / Ne povsem/Da, bila je": ".ms-feedback__button--no .ms-feedback__button-label",
+    "Feedback form": ".ms-feedback__form",
+    "Feedback form/Kaj bi lahko izboljšali?": ".ms-feedback__form-title",
+    "Feedback form/Opišite, kaj ste iskali ali kaj ni bilo jasno. Ne vključujte imen, številk dokumentov ali drugih osebnih podatkov.": ".ms-feedback__description",
+    "Feedback form/Field / Vaš odziv": ".ms-feedback__field",
+    "Feedback form/Field / Vaš odziv/Vaš odziv": ".ms-feedback__label",
+    "Feedback form/Field / Vaš odziv/Textarea": ".ms-feedback__textarea",
+    "Feedback form/Field / Vaš odziv/Textarea/Vnesite komentar …": {
+      "selector": ".ms-feedback__textarea",
+      "box": false
+    },
+    "Feedback form/0 / 1000 znakov": ".ms-feedback__count",
+    "Feedback form/Optional reply": ".ms-feedback__reply",
+    "Feedback form/Optional reply/Checkbox": ".ms-feedback__checkbox-input",
+    "Feedback form/Optional reply/Želim odgovor po e-pošti": ".ms-feedback__reply-text",
+    "Feedback form/Actions": ".ms-feedback__actions",
+    "Feedback form/Actions/Button / Prekliči": ".ms-feedback__button--cancel",
+    "Feedback form/Actions/Button / Prekliči/Da, bila je": ".ms-feedback__button--cancel .ms-feedback__button-label",
+    "Feedback form/Actions/Button / Pošlji odziv": ".ms-feedback__button--submit",
+    "Feedback form/Actions/Button / Pošlji odziv/Da, bila je": ".ms-feedback__button--submit .ms-feedback__button-label"
+  },
+  "cases": [
+    {
+      "name": "prompt",
+      "variant": "State=Prompt",
+      "args": "state:prompt",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1892,
+          "reason": "Answers are centred at y 18.5 ((87 - 50) / 2, as Figma; laid out at 18.5, measured by getBoundingClientRect), but Chromium with an emulated device scale paints a box at a whole CSS px: the button strokes are drawn at 19 to 20 instead of 18.5 to 19.5 (2x rows 38-39 / 136-137 against 37-38 / 135-136). The 1892 px are the top and bottom strokes of the two buttons only. A fixed layout offset plus a 0.5 px transform would need the question's height, which follows the texts (props)."
+        }
+      ]
+    },
+    {
+      "name": "all-prompt",
+      "variant": "State=Prompt",
+      "story": "gradniki-odziv-uporabnika--variants",
+      "root": "[data-variant='State=Prompt'] .ms-feedback",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1892,
+          "reason": "Answers are centred at y 18.5 ((87 - 50) / 2, as Figma; laid out at 18.5, measured by getBoundingClientRect), but Chromium with an emulated device scale paints a box at a whole CSS px: the button strokes are drawn at 19 to 20 instead of 18.5 to 19.5 (2x rows 38-39 / 136-137 against 37-38 / 135-136). The 1892 px are the top and bottom strokes of the two buttons only. A fixed layout offset plus a 0.5 px transform would need the question's height, which follows the texts (props)."
+        }
+      ]
+    },
+    {
+      "name": "form",
+      "variant": "State=Form",
+      "args": "state:form"
+    },
+    {
+      "name": "all-form",
+      "variant": "State=Form",
+      "story": "gradniki-odziv-uporabnika--variants",
+      "root": "[data-variant='State=Form'] .ms-feedback"
+    },
+    {
+      "name": "click-no",
+      "variant": "State=Form",
+      "args": "state:prompt",
+      "steps": [
+        "click:.ms-feedback__button--no",
+        "wait:300"
+      ],
+      "standalone": []
+    },
+    {
+      "name": "click-cancel",
+      "variant": "State=Prompt",
+      "args": "state:form",
+      "steps": [
+        "click:.ms-feedback__button--cancel",
+        "wait:300"
+      ],
+      "standalone": [],
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1892,
+          "reason": "Answers are centred at y 18.5 ((87 - 50) / 2, as Figma; laid out at 18.5, measured by getBoundingClientRect), but Chromium with an emulated device scale paints a box at a whole CSS px: the button strokes are drawn at 19 to 20 instead of 18.5 to 19.5 (2x rows 38-39 / 136-137 against 37-38 / 135-136). The 1892 px are the top and bottom strokes of the two buttons only. A fixed layout offset plus a 0.5 px transform would need the question's height, which follows the texts (props)."
+        }
+      ]
+    }
+  ]
+}
