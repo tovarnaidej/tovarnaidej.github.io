@@ -41,8 +41,9 @@ jobs:
             exit 1
           fi
 
+      # The mobile Storybook at the site root and the web one under /web/ (one Pages artifact).
       - name: Build Storybook
-        run: npm run build-storybook
+        run: npm run build-storybook:all
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
