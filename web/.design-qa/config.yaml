@@ -1,0 +1,54 @@
+# Design QA setup for the web widgets (design-qa skill). Separate from the mobile one in
+# .design-qa/ at the repo root (Flutter reference, :6006): run the scripts with the project `web`
+# (qa.py run web). Reference: Figma, as exported through figma-bridge (see NOTES.md).
+
+app:
+  name: "mSlovenija Gradniki (splet)"
+  platform: web
+  url: "http://localhost:6007"
+  # from PowerShell, D:\ with a capital letter: from d:\ (or Git Bash) no story loads
+  start: 'cmd /c "cd /d D:\projekti_tovarna\mslovenija_web && npm run storybook:web"'
+  browsers: [chrome]
+
+web:
+  scale: 2                 # the Figma exports are 2x
+  settleMs: 400
+  baseUrl: "http://localhost:6007"
+
+figma:
+  via: none                # design images are the figma-bridge exports in .web-ref (state/figma_designs.py)
+  fileUrl: "https://www.figma.com/design/JHOKN1rfU3ABUXTEPYbAj0/mSlovenija---WEB-Design-System--DEV-view---Copy-"
+  fileKey: "JHOKN1rfU3ABUXTEPYbAj0"
+  pages: ["Vnosna polja"]
+
+state:
+  environment: local
+  writes: no               # no data: every state comes from story args and steps
+  reset: ""
+  levers:
+    - "story args in the iframe URL (&args=state:error;width:mobile): Stanje shows the content of that Figma variant"
+    - "steps in flows.yaml (hover:, click:, keys:, wait:) run by web/.design-qa/capture_steps.py"
+    - "designs: .web-ref/<widget>/*.png (figma-bridge save_screenshots, 2x, clip), padded by web/.design-qa/state/figma_designs.py"
+  accounts: {}
+  device:
+    appearance: light
+
+compare:
+  frameWidth: 512          # per screen: widget + 2 x 16 pad (flows.yaml)
+  tileWidth: 600
+  thresholds: {match: 0.01, minor: 0.05}
+  masks: []
+  diff: {}
+
+report:
+  title: "Gradniki (splet): gradniki proti Figmi"
+  eyebrow: "Storybook mSlovenija · referenca: Figma (izvozi prek figma-bridge)"
+  accent: "#3c7b94"
+  publish: auto
+  sourceLabels: {figma: "Figma"}
+  artifactUrl: "https://claude.ai/artifact/77cx3eH9FLh1cSDj9BpuZc"
+
+notIssues:
+  - "Kazalec v polju je brskalnikov (1 px, barva Color/Action/Primary); Figma ga pri State=Focus nariše kot črto 2 × 20. Zajemi so brez kazalca."
+  - "State=Hover je v Figmi enak State=Default (izvoza sta enaka do bajta), zato lebdenje videza ne spremeni."
+  - "Besedilo riše Figma brez hintinga, Chromium na Windows z njim: robovi črk se razlikujejo za delček pike, položaj besedila je enak (tools/web-figma/compare.mjs: robovi črnila do 0,5 px)."

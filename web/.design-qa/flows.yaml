@@ -1,0 +1,267 @@
+# Screens to compare: every web widget in every variant of its Figma component set, against the
+# Figma export of that variant (.web-ref, made through figma-bridge). `ref`: the export under
+# .web-ref; `story` / `selector` / `args` / `steps`: the widget in the web Storybook (:6007), as
+# web/.design-qa/capture_steps.py reads them. Frame = widget + 2 x 16 pad on `bg`.
+# Design images: `python web/.design-qa/state/figma_designs.py RUN`.
+flows:
+- id: vnosno-polje-privzeto
+  title: "1. Vnosno polje: Privzeto (kontrola Stanje)"
+  screens:
+  - n: 1
+    title: "Vnosno polje · Privzeto"
+    node: "3604:8979"
+    source: figma
+    ref: vnosno-polje/state-default.png
+    story: gradniki-vnosno-polje--default
+    selector: ".ms-text-field"
+    args: "state:default"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 106
+    state: "State=Default. Prazno polje z namigom, brez sporočila."
+    reach: "Zgodba Privzeto z args state:default; stanje pokaže vsebino te Figma variante."
+  - n: 2
+    title: "Vnosno polje · Lebdenje"
+    node: "3604:8987"
+    source: figma
+    ref: vnosno-polje/state-hover.png
+    story: gradniki-vnosno-polje--default
+    selector: ".ms-text-field"
+    args: "state:hover"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 106
+    state: "State=Hover. Kot Privzeto (v Figmi je Hover enak Default)."
+    reach: "Zgodba Privzeto z args state:hover; stanje pokaže vsebino te Figma variante."
+  - n: 3
+    title: "Vnosno polje · Fokus"
+    node: "3604:8995"
+    source: figma
+    ref: vnosno-polje/state-focus.png
+    story: gradniki-vnosno-polje--default
+    selector: ".ms-text-field"
+    args: "state:focus"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 106
+    state: "State=Focus. Obroba fokusa 2 px, vrednost »V«; Figma nariše še kazalec."
+    reach: "Zgodba Privzeto z args state:focus; stanje pokaže vsebino te Figma variante."
+  - n: 4
+    title: "Vnosno polje · Izpolnjeno"
+    node: "3604:9005"
+    source: figma
+    ref: vnosno-polje/state-filled.png
+    story: gradniki-vnosno-polje--default
+    selector: ".ms-text-field"
+    args: "state:filled"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 106
+    state: "State=Filled. Vrednost »Vnešen podatek«."
+    reach: "Zgodba Privzeto z args state:filled; stanje pokaže vsebino te Figma variante."
+  - n: 5
+    title: "Vnosno polje · Veljavno"
+    node: "3604:9013"
+    source: figma
+    ref: vnosno-polje/state-valid.png
+    story: gradniki-vnosno-polje--default
+    selector: ".ms-text-field"
+    args: "state:valid"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 130
+    state: "State=Valid. Zelena obroba 1 px, zeleno sporočilo, polje z namigom."
+    reach: "Zgodba Privzeto z args state:valid; stanje pokaže vsebino te Figma variante."
+  - n: 6
+    title: "Vnosno polje · Napaka"
+    node: "3604:9021"
+    source: figma
+    ref: vnosno-polje/state-error.png
+    story: gradniki-vnosno-polje--default
+    selector: ".ms-text-field"
+    args: "state:error"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 130
+    state: "State=Error. Rdeča obroba 2 px, rdeče sporočilo, polje z namigom."
+    reach: "Zgodba Privzeto z args state:error; stanje pokaže vsebino te Figma variante."
+  - n: 7
+    title: "Vnosno polje · Onemogočeno"
+    node: "3604:9029"
+    source: figma
+    ref: vnosno-polje/state-disabled.png
+    story: gradniki-vnosno-polje--default
+    selector: ".ms-text-field"
+    args: "state:disabled"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 130
+    state: "State=Disabled. Cel gradnik s prosojnostjo 0,45, sivo sporočilo."
+    reach: "Zgodba Privzeto z args state:disabled; stanje pokaže vsebino te Figma variante."
+- id: vnosno-polje-vse-razlicice
+  title: "2. Vnosno polje: Vse različice"
+  screens:
+  - n: 8
+    title: "Vnosno polje · Vse različice · Privzeto"
+    node: "3604:8979"
+    source: figma
+    ref: vnosno-polje/state-default.png
+    story: gradniki-vnosno-polje--variants
+    selector: "[data-variant='State=Default'] .ms-text-field"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 106
+    state: "State=Default. Prazno polje z namigom, brez sporočila."
+    reach: "Zgodba Vse različice, gradnik variante State=Default; napisi prikaza so skriti."
+  - n: 9
+    title: "Vnosno polje · Vse različice · Lebdenje"
+    node: "3604:8987"
+    source: figma
+    ref: vnosno-polje/state-hover.png
+    story: gradniki-vnosno-polje--variants
+    selector: "[data-variant='State=Hover'] .ms-text-field"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 106
+    state: "State=Hover. Kot Privzeto (v Figmi je Hover enak Default)."
+    reach: "Zgodba Vse različice, gradnik variante State=Hover; napisi prikaza so skriti."
+  - n: 10
+    title: "Vnosno polje · Vse različice · Fokus"
+    node: "3604:8995"
+    source: figma
+    ref: vnosno-polje/state-focus.png
+    story: gradniki-vnosno-polje--variants
+    selector: "[data-variant='State=Focus'] .ms-text-field"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 106
+    state: "State=Focus. Obroba fokusa 2 px, vrednost »V«; Figma nariše še kazalec."
+    reach: "Zgodba Vse različice, gradnik variante State=Focus; napisi prikaza so skriti."
+  - n: 11
+    title: "Vnosno polje · Vse različice · Izpolnjeno"
+    node: "3604:9005"
+    source: figma
+    ref: vnosno-polje/state-filled.png
+    story: gradniki-vnosno-polje--variants
+    selector: "[data-variant='State=Filled'] .ms-text-field"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 106
+    state: "State=Filled. Vrednost »Vnešen podatek«."
+    reach: "Zgodba Vse različice, gradnik variante State=Filled; napisi prikaza so skriti."
+  - n: 12
+    title: "Vnosno polje · Vse različice · Veljavno"
+    node: "3604:9013"
+    source: figma
+    ref: vnosno-polje/state-valid.png
+    story: gradniki-vnosno-polje--variants
+    selector: "[data-variant='State=Valid'] .ms-text-field"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 130
+    state: "State=Valid. Zelena obroba 1 px, zeleno sporočilo, polje z namigom."
+    reach: "Zgodba Vse različice, gradnik variante State=Valid; napisi prikaza so skriti."
+  - n: 13
+    title: "Vnosno polje · Vse različice · Napaka"
+    node: "3604:9021"
+    source: figma
+    ref: vnosno-polje/state-error.png
+    story: gradniki-vnosno-polje--variants
+    selector: "[data-variant='State=Error'] .ms-text-field"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 130
+    state: "State=Error. Rdeča obroba 2 px, rdeče sporočilo, polje z namigom."
+    reach: "Zgodba Vse različice, gradnik variante State=Error; napisi prikaza so skriti."
+  - n: 14
+    title: "Vnosno polje · Vse različice · Onemogočeno"
+    node: "3604:9029"
+    source: figma
+    ref: vnosno-polje/state-disabled.png
+    story: gradniki-vnosno-polje--variants
+    selector: "[data-variant='State=Disabled'] .ms-text-field"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 130
+    state: "State=Disabled. Cel gradnik s prosojnostjo 0,45, sivo sporočilo."
+    reach: "Zgodba Vse različice, gradnik variante State=Disabled; napisi prikaza so skriti."
+- id: vnosno-polje-interakcija
+  title: "3. Vnosno polje: prava interakcija in širine iz Figme"
+  screens:
+  - n: 15
+    title: "Vnosno polje · pravo lebdenje"
+    node: "3604:8987"
+    source: figma
+    ref: vnosno-polje/state-hover.png
+    story: gradniki-vnosno-polje--default
+    selector: ".ms-text-field"
+    args: "state:default"
+    steps: "hover:.ms-text-field__control"
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 106
+    state: "State=Hover, dosežen s kazalcem miške nad poljem."
+    reach: "Privzeto, kazalec miške nad poljem."
+  - n: 16
+    title: "Vnosno polje · pravi fokus z vnosom"
+    node: "3604:8995"
+    source: figma
+    ref: vnosno-polje/state-focus.png
+    story: gradniki-vnosno-polje--default
+    selector: ".ms-text-field"
+    args: "state:default"
+    steps: "click:.ms-text-field__control ;; keys:V"
+    bg: '#ffffff'
+    frameWidth: 512
+    frameHeight: 106
+    state: "State=Focus, dosežen s klikom v polje in vnosom »V«; kazalec je skrit."
+    reach: "Privzeto, klik v polje, vnos V."
+  - n: 17
+    title: "Vnosno polje · Napaka, obrazec 720 (polje 672)"
+    node: "3604:8968"
+    source: figma
+    ref: vnosno-polje/example-desktop-672.png
+    story: gradniki-vnosno-polje--default
+    selector: ".ms-text-field"
+    args: "state:error;width:desktop"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 704
+    frameHeight: 130
+    state: "Primerek v okviru »Desktop · 720 px«: Napaka, polje zapolni 672 px."
+    reach: "Privzeto z args state:error;width:desktop."
+  - n: 18
+    title: "Vnosno polje · Napaka, obrazec 390 (polje 342)"
+    node: "3604:8974"
+    source: figma
+    ref: vnosno-polje/example-mobile-342.png
+    story: gradniki-vnosno-polje--default
+    selector: ".ms-text-field"
+    args: "state:error;width:mobile"
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 374
+    frameHeight: 130
+    state: "Primerek v okviru »Mobile · 390 px«: Napaka, polje zapolni 342 px."
+    reach: "Privzeto z args state:error;width:mobile."

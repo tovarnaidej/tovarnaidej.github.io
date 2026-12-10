@@ -1,0 +1,106 @@
+/*
+ * Vnosno polje (text field). Figma: "FINAL / Form / Text field" (3604:8978); every value here is
+ * on the checklist in FIGMA.md. Needs web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <div class="ms-text-field [ms-text-field--valid | --error] [ms-text-field--disabled]">
+ *   <label class="ms-text-field__label" for="…">
+ *     <span class="ms-text-field__label-text">…</span>
+ *     <span class="ms-text-field__required" aria-hidden="true">*</span>
+ *   </label>
+ *   <input class="ms-text-field__control" id="…">
+ *   <p class="ms-text-field__message" id="…">…</p>
+ * </div>
+ */
+
+/* The field fills its column (Figma: 480 in the component set, 672 / 342 in the form examples). */
+.ms-text-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.ms-text-field--disabled {
+  opacity: 0.45;
+}
+
+.ms-text-field__label {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  font: var(--ms-type-label-14-auto-bold);
+  color: var(--ms-color-text-primary);
+}
+
+/* Figma sizes a hug text box in whole px, rounded up ("Naziv polja": 69.0015 -> 70, "*": 6.3 -> 7),
+   and the asterisk starts 4 px after the label's box. The 0.01 px: a browser measures in 1/64 px
+   and has 69.0015 as 69. Browsers without calc-size() keep the exact widths: the asterisk is then
+   up to 1 px closer to the label. */
+.ms-text-field__label-text,
+.ms-text-field__required {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+}
+
+.ms-text-field__required {
+  color: var(--ms-color-components-red-c5221f);
+}
+
+/* Control: the stroke is inside the 48 px and takes part in the layout (Figma: text at x 17 with
+   the 1 px stroke, at 18 with the 2 px one), which is what border-box with a real border does. */
+.ms-text-field__control {
+  box-sizing: border-box;
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  padding: 0 12px 0 16px;
+  border: 1px solid var(--ms-color-components-neutral-d9dde5);
+  border-radius: 8px;
+  background: var(--ms-color-surface-base);
+  font: var(--ms-type-label-16-auto-medium);
+  color: var(--ms-color-text-primary);
+  caret-color: var(--ms-color-action-primary);
+  outline: 0;
+  appearance: none;
+}
+
+/* Figma centres the placeholder's box (Regular, 19 high, ascent 15) and the value's box (Medium,
+   16 high, ascent 12) each on its own: baselines at (48 − 19) / 2 + 15 = 29.5 and
+   (48 − 16) / 2 + 12 = 28. A browser puts the placeholder on the value's baseline, so it goes
+   1.5 px down. With a transform, not `top`: Chromium rounds a placeholder's `top` to a whole px
+   (1.5 -> 2); the transform keeps the half px where the screen has it (2x) and is 2 px at 1x. */
+.ms-text-field__control::placeholder {
+  transform: translateY(1.5px);
+  font: var(--ms-type-body-16-auto-regular);
+  color: var(--ms-color-brand-gray-700);
+  opacity: 1;
+}
+
+.ms-text-field--valid .ms-text-field__control {
+  border-color: var(--ms-color-status-success);
+}
+
+.ms-text-field--error .ms-text-field__control {
+  border-width: 2px;
+  border-color: var(--ms-color-components-red-c5221f);
+}
+
+/* After the validation rules: a focused field shows the focus stroke in every state (Figma has no
+   variant for a focused field with an error; the message keeps its colour). */
+.ms-text-field__control:focus {
+  border-width: 2px;
+  border-color: var(--ms-color-action-primary);
+}
+
+.ms-text-field__message {
+  margin: 0;
+  font: var(--ms-type-body-13-18-regular);
+  color: var(--ms-color-brand-gray-700);
+}
+
+.ms-text-field--valid .ms-text-field__message {
+  color: var(--ms-color-status-success);
+}
+
+.ms-text-field--error .ms-text-field__message {
+  color: var(--ms-color-components-red-c5221f);
+}

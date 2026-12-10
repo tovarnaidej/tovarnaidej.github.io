@@ -1,0 +1,70 @@
+"""How to reach each screen's state in the web Storybook, for the design-qa skill's scripts/capture.py.
+
+Every screen is one web widget in one Figma variant (flows.yaml). All screens use one recipe:
+load the story's iframe with the screen's args, run its steps (hover:, click:, keys:, wait:),
+then show only that widget, at (pad, pad) of a viewport of the frame's size (widget + 2 x pad) on
+the screen's background, which is what the design image is (state/figma_designs.py).
+"""
+
+PAD = 16
+
+
+async def _steps(page, steps):
+    for step in [s for s in (steps or '').split(' ;; ') if s]:
+        kind, _, rest = step.partition(':')
+        if kind == 'hover':
+            await page.locator(rest).first.hover()
+        elif kind == 'click':
+            await page.locator(rest).first.click()
+        elif kind == 'keys':
+            await page.keyboard.type(rest, delay=20)
+        elif kind == 'wait':
+            await page.wait_for_timeout(int(rest))
+            continue
+        else:
+            raise ValueError(f'step not supported here: {step}')
+        await page.wait_for_timeout(300)
+
+
+async def _shot(page, ctx):
+    s = ctx.screen
+    url = f"/iframe.html?id={s['story']}&viewMode=story" + (f"&args={s['args']}" if s.get('args') else '')
+    # a wide viewport while the story lays out, the frame's size only for the shot
+    await page.set_viewport_size({'width': 1280, 'height': 1400})
+    await page.goto(ctx.url(url), wait_until='networkidle')
+    # the page's background, no caret (it blinks), and none of the showcase's own texts
+    await page.add_style_tag(content=(
+        f"html,body{{background:{s['bg']} !important}} input,textarea{{caret-color:transparent !important}}"
+        " .sb-showcase__caption{visibility:hidden !important}"))
+    await page.evaluate('document.fonts.ready')
+    el = page.locator(s['selector']).first
+    await el.wait_for(timeout=10000)
+    await page.wait_for_timeout(300)
+    await _steps(page, s.get('steps'))
+    # the frame's size, then the widget to (pad, pad); a hovered widget stays under the pointer
+    r = await el.bounding_box()
+    await page.evaluate(
+        """([x, y, pad]) => {
+          const root = document.getElementById('storybook-root');
+          root.style.translate = `${pad - x}px ${pad - y}px`;
+          document.documentElement.style.overflow = 'hidden';
+          window.scrollTo(0, 0);
+        }""",
+        [r['x'], r['y'], PAD],
+    )
+    await page.set_viewport_size({'width': int(s['frameWidth']), 'height': int(s['frameHeight'])})
+    if 'hover:' in (s.get('steps') or ''):
+        await page.mouse.move(PAD + r['width'] / 2, PAD + r['height'] - 24)
+    await page.wait_for_timeout(200)
+
+
+def _make(n):
+    async def step(page, ctx):
+        await _shot(page, ctx)
+    step.__name__ = f's{n:03d}'
+    return step
+
+
+# one sNNN per screen in flows.yaml (all the same recipe); numbers are never reused
+for _n in range(1, 200):
+    globals()[f's{_n:03d}'] = _make(_n)

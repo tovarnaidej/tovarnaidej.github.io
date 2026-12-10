@@ -1,0 +1,136 @@
+{
+  "ref": ".web-ref/vnosno-polje/ref.json",
+  "story": "gradniki-vnosno-polje--default",
+  "root": ".ms-text-field",
+  "css": [
+    "web/components/text-field/text-field.css"
+  ],
+  "nodes": {
+    "Label row": ".ms-text-field__label",
+    "Label row/Label": ".ms-text-field__label-text",
+    "Label row/Required": ".ms-text-field__required",
+    "Control": ".ms-text-field__control",
+    "Control/Value": {
+      "selector": ".ms-text-field__control",
+      "box": false
+    },
+    "Message": ".ms-text-field__message"
+  },
+  "ignore": [
+    "Control/Typo",
+    "Control/Typo/Line 1"
+  ],
+  "cases": [
+    {
+      "name": "default",
+      "variant": "State=Default",
+      "args": "state:default"
+    },
+    {
+      "name": "hover",
+      "variant": "State=Hover",
+      "args": "state:hover",
+      "standalone": [
+        "hover:.ms-text-field__control"
+      ]
+    },
+    {
+      "name": "hover-real",
+      "variant": "State=Hover",
+      "args": "state:default",
+      "steps": [
+        "hover:.ms-text-field__control"
+      ],
+      "standalone": [
+        "hover:.ms-text-field__control"
+      ]
+    },
+    {
+      "name": "focus",
+      "variant": "State=Focus",
+      "args": "state:focus",
+      "standalone": [
+        "focus:.ms-text-field__control"
+      ]
+    },
+    {
+      "name": "focus-real",
+      "variant": "State=Focus",
+      "args": "state:default",
+      "steps": [
+        "type:.ms-text-field__control=V"
+      ],
+      "standalone": [
+        "focus:.ms-text-field__control"
+      ]
+    },
+    {
+      "name": "filled",
+      "variant": "State=Filled",
+      "args": "state:filled"
+    },
+    {
+      "name": "valid",
+      "variant": "State=Valid",
+      "args": "state:valid"
+    },
+    {
+      "name": "error",
+      "variant": "State=Error",
+      "args": "state:error"
+    },
+    {
+      "name": "disabled",
+      "variant": "State=Disabled",
+      "args": "state:disabled"
+    },
+    {
+      "name": "all-default",
+      "variant": "State=Default",
+      "story": "gradniki-vnosno-polje--variants",
+      "root": "[data-variant='State=Default'] .ms-text-field"
+    },
+    {
+      "name": "all-hover",
+      "variant": "State=Hover",
+      "story": "gradniki-vnosno-polje--variants",
+      "root": "[data-variant='State=Hover'] .ms-text-field",
+      "standalone": [
+        "hover:.ms-text-field__control"
+      ]
+    },
+    {
+      "name": "all-focus",
+      "variant": "State=Focus",
+      "story": "gradniki-vnosno-polje--variants",
+      "root": "[data-variant='State=Focus'] .ms-text-field",
+      "standalone": [
+        "focus:.ms-text-field__control"
+      ]
+    },
+    {
+      "name": "all-filled",
+      "variant": "State=Filled",
+      "story": "gradniki-vnosno-polje--variants",
+      "root": "[data-variant='State=Filled'] .ms-text-field"
+    },
+    {
+      "name": "all-valid",
+      "variant": "State=Valid",
+      "story": "gradniki-vnosno-polje--variants",
+      "root": "[data-variant='State=Valid'] .ms-text-field"
+    },
+    {
+      "name": "all-error",
+      "variant": "State=Error",
+      "story": "gradniki-vnosno-polje--variants",
+      "root": "[data-variant='State=Error'] .ms-text-field"
+    },
+    {
+      "name": "all-disabled",
+      "variant": "State=Disabled",
+      "story": "gradniki-vnosno-polje--variants",
+      "root": "[data-variant='State=Disabled'] .ms-text-field"
+    }
+  ]
+}
