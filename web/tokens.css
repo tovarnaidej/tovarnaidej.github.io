@@ -90,6 +90,11 @@
   --ms-color-surface-subtle: #e6e7e9; /* Color/Surface/Subtle */
   --ms-color-text-on-primary: #ffffff; /* Color/Text/On primary */
   --ms-color-text-secondary: #57585a; /* Color/Text/Secondary */
+  /* Effects: Figma has no effect styles for these, so they are named by their use */
+  --ms-shadow-card-hover: 0 8px 24px 0 rgb(15 23 41 / 0.14); /* Kartica storitve / novice, Hover: #0F1729 14 %, 0 / 8, blur 24 */
+  --ms-shadow-cookie-bar: 0 -3px 12px 0 rgb(0 0 0 / 0.12); /* Pas za piškotke: Figma DROP_SHADOW #000 12 %, 0 / -3, blur 12 */
+  --ms-shadow-accordion-hover: 0 4px 10px 0 rgb(0 0 0 / 0.125); /* Harmonika, Hover: fitted to the Figma export (the bridge gives no effects), alpha within 2 / 255 */
+
   /*
    * Typography (Figma text styles) as `font` shorthands: weight size/line-height family.
    * Figma has only Republika; Arial and sans-serif are the fallback while the font loads.
@@ -126,6 +131,7 @@
   --ms-type-body-13-20-regular: 400 13px/20px var(--ms-font-family); /* Republika/Components/Body/13–20/Regular */
   --ms-type-body-13-22-regular: 400 13px/22px var(--ms-font-family); /* Republika/Components/Body/13–22/Regular */
   --ms-type-body-14-20-regular: 400 14px/20px var(--ms-font-family); /* Republika/Components/Body/14–20/Regular */
+  --ms-type-body-14-20-regular-top: 1.25px;
   --ms-type-body-14-21-regular: 400 14px/21px var(--ms-font-family); /* Republika/Components/Body/14–21/Regular */
   --ms-type-body-14-25-regular-tracking-0_1px: 400 14px/25px var(--ms-font-family); /* Republika/Components/Body/14–25/Regular · tracking 0.1px */
   --ms-type-body-14-25-regular-tracking-0_1px-letter-spacing: 0.1px;
@@ -151,6 +157,7 @@
   --ms-type-label-13_94-21_32-bold: 700 13.94px/21.32px var(--ms-font-family); /* Republika/Components/Label/13.94–21.32/Bold */
   --ms-type-label-14-20-bold: 700 14px/20px var(--ms-font-family); /* Republika/Components/Label/14–20/Bold */
   --ms-type-label-14-20-medium: 500 14px/20px var(--ms-font-family); /* Republika/Components/Label/14–20/Medium */
+  --ms-type-label-14-20-medium-top: 1px;
   --ms-type-label-14-21-bold: 700 14px/21px var(--ms-font-family); /* Republika/Components/Label/14–21/Bold */
   --ms-type-label-14-21-medium: 500 14px/21px var(--ms-font-family); /* Republika/Components/Label/14–21/Medium */
   --ms-type-label-15-20-bold: 700 15px/20px var(--ms-font-family); /* Republika/Components/Label/15–20/Bold */
@@ -158,6 +165,7 @@
   --ms-type-label-15-20-bold-tracking-0_24px-letter-spacing: -0.24px;
   --ms-type-label-15-22-bold: 700 15px/22px var(--ms-font-family); /* Republika/Components/Label/15–22/Bold */
   --ms-type-label-15-22-medium: 500 15px/22px var(--ms-font-family); /* Republika/Components/Label/15–22/Medium */
+  --ms-type-label-15-22-medium-top: 1px;
   --ms-type-label-15-23-bold: 700 15px/23px var(--ms-font-family); /* Republika/Components/Label/15–23/Bold */
   --ms-type-label-15-auto-bold: 700 15px/21px var(--ms-font-family); /* Republika/Components/Label/15–Auto/Bold */
   --ms-type-label-16-23-bold: 700 16px/23px var(--ms-font-family); /* Republika/Components/Label/16–23/Bold */
@@ -181,6 +189,7 @@
   --ms-type-title-18-25-bold-tracking-0_1px-letter-spacing: 0.1px;
   --ms-type-title-18-26-bold: 700 18px/26px var(--ms-font-family); /* Republika/Components/Title/18–26/Bold */
   --ms-type-title-18-27-bold: 700 18px/27px var(--ms-font-family); /* Republika/Components/Title/18–27/Bold */
+  --ms-type-title-18-27-bold-top: 1px;
   --ms-type-title-18-27-medium: 500 18px/27px var(--ms-font-family); /* Republika/Components/Title/18–27/Medium */
   --ms-type-title-18-auto-bold: 700 18px/26px var(--ms-font-family); /* Republika/Components/Title/18–Auto/Bold */
   --ms-type-title-20-28-bold: 700 20px/28px var(--ms-font-family); /* Republika/Components/Title/20–28/Bold */
@@ -189,6 +198,7 @@
   --ms-type-title-22-32-bold: 700 22px/32px var(--ms-font-family); /* Republika/Components/Title/22–32/Bold */
   --ms-type-title-22-33-bold: 700 22px/33px var(--ms-font-family); /* Republika/Components/Title/22–33/Bold */
   --ms-type-title-22-33-regular: 400 22px/33px var(--ms-font-family); /* Republika/Components/Title/22–33/Regular */
+  --ms-type-title-22-33-regular-top: 1px;
   --ms-type-title-medium-regular: 400 17px/25px var(--ms-font-family); /* Republika/Title/Medium/Regular */
   --ms-type-title-medium-regular-letter-spacing: 0.1px;
 }

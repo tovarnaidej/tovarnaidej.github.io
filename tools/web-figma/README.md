@@ -36,14 +36,16 @@ Playwright (`channel: 'msedge'`, `--disable-lcd-text`, `deviceScaleFactor = ref.
                "steps": [], "standalone": ["focus:.text-field__input"] } ]
 }
 ```
-A case may override `story`, `url`, `root`, `nodes` (merged over the top-level ones), `ignore` and
-`accept`. Node selectors are looked up inside the root, so a case can point at one variant of a
+A case may override `story`, `url`, `root`, `nodes` (merged over the top-level ones), `ignore`,
+`accept` and `frame`. `"frame": true` (map or case): the Figma variant is a frame of fixed size with
+the widget at its top left and nothing below it (Drobtinice: 48 / 80 high for 22 px of content); the
+screenshot is the frame's area from the root's origin and the root's size is only printed. Node selectors are looked up inside the root, so a case can point at one variant of a
 page that shows several (`"root": "[data-variant='State=Error'] .ms-text-field"` in "Vse
 različice"). A mapped layer that the case's variant does not have is skipped. `accept`: a failing
 check of that layer whose name starts with `prop` (and, with `max`, is no further off than that)
 is printed as `KNOWN` with its reason and not counted; keep the list short and say each entry in
-the widget's FIGMA.md. Steps: `click:<sel>`, `hover:<sel>`, `focus:<sel>`,
-`type:<sel>=<text>`, `key:<Key>`, `wait:<ms>`. The page is opened at 1280x900, then the tool waits
+the widget's FIGMA.md. Steps: `click:<sel>`, `hover:<sel>`, `down:<sel>` (hover and
+hold the mouse button: `:active`), `focus:<sel>`, `type:<sel>=<text>`, `key:<Key>`, `wait:<ms>`. The page is opened at 1280x900, then the tool waits
 for network idle, `document.fonts.ready` and the root, runs the steps, and measures.
 
 ## Checks

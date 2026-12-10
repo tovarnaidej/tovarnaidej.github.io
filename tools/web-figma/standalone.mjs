@@ -37,6 +37,7 @@ async function runSteps(p, steps) {
   for (const raw of steps ?? []) {
     const i = raw.indexOf(':'), kind = raw.slice(0, i), arg = raw.slice(i + 1);
     if (kind === 'click') await p.click(arg);
+    else if (kind === 'down') { await p.hover(arg); await p.mouse.down(); }
     else if (kind === 'hover') await p.hover(arg);
     else if (kind === 'focus') await p.focus(arg);
     else if (kind === 'type') { const j = arg.indexOf('='); await p.click(arg.slice(0, j)); await p.keyboard.type(arg.slice(j + 1)); }

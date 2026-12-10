@@ -101,6 +101,7 @@ async function runSteps(p, steps) {
   for (const raw of steps ?? []) {
     const i = raw.indexOf(':'), kind = raw.slice(0, i), arg = raw.slice(i + 1);
     if (kind === 'click') await p.click(arg);
+    else if (kind === 'down') { await p.hover(arg); await p.mouse.down(); }
     else if (kind === 'hover') await p.hover(arg);
     else if (kind === 'focus') await p.focus(arg);
     else if (kind === 'type') { const j = arg.indexOf('='); await p.click(arg.slice(0, j)); await p.keyboard.type(arg.slice(j + 1)); }
@@ -159,8 +160,18 @@ try {
     await runSteps(p, cs.steps);
     await p.waitForTimeout(50);
 
-    // pixels first (animations fast-forwarded), then the styles in the same final state
-    const webPng = PNG.sync.read(await p.locator(rootSel).first().screenshot({ animations: 'disabled', caret: 'hide' }));
+    // pixels first (animations fast-forwarded), then the styles in the same final state.
+    // "frame": the Figma variant is a frame of fixed size with the widget at its top left (empty
+    // below or beside it): the screenshot is that frame's area from the root's origin, and the
+    // root's own size is information, not a check.
+    const frame = cs.frame ?? map.frame ?? false;
+    const shotOpts = { animations: 'disabled', caret: 'hide' };
+    let webPng;
+    if (frame) {
+      // page coordinates (the root may be below the window: "Vse različice")
+      const b = await p.locator(rootSel).first().evaluate((el) => { const r = el.getBoundingClientRect(); return { x: r.left + scrollX, y: r.top + scrollY }; });
+      webPng = PNG.sync.read(await p.screenshot({ ...shotOpts, fullPage: true, clip: { x: b.x, y: b.y, width: v.width, height: v.height } }));
+    } else webPng = PNG.sync.read(await p.locator(rootSel).first().screenshot(shotOpts));
     const fig = PNG.sync.read(fs.readFileSync(path.join(path.dirname(refFile), v.png)));
     const web = flat(webPng), figF = flat(fig);
     const list = Object.entries(nodesMap).map(([np, m]) => ({ path: np, selector: typeof m === 'string' ? m : m.selector }));
@@ -169,8 +180,11 @@ try {
     if (got.error) { console.log(`DIFF ${cs.name} ${got.error}`); diffs++; continue; }
 
     const byPath = Object.fromEntries(v.nodes.map((n) => [n.path, n]));
-    check(cs.name, '(root)', 'width', v.width, got.root.w, near(v.width, got.root.w));
-    check(cs.name, '(root)', 'height', v.height, got.root.h, near(v.height, got.root.h));
+    if (frame) console.log(`info ${cs.name} (root) ${r2(got.root.w)}x${r2(got.root.h)} in the Figma frame ${v.width}x${v.height}`);
+    else {
+      check(cs.name, '(root)', 'width', v.width, got.root.w, near(v.width, got.root.w));
+      check(cs.name, '(root)', 'height', v.height, got.root.h, near(v.height, got.root.h));
+    }
     for (const n of v.nodes) if (!(n.path in nodesMap) && !ignore.has(n.path)) { console.log(`UNMAPPED ${cs.name} ${n.path}`); unmapped++; }
     const inks = [];
     for (const [np, m] of Object.entries(nodesMap)) {

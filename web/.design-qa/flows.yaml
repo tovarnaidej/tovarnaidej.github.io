@@ -880,3 +880,2677 @@ flows:
     frameHeight: 202
     state: "Primerek v okviru »Mobile · 390 px« (starejša komponenta Form / File upload, visoka 156): Prazno, cona zapolni 342 px, naslov v dveh vrsticah."
     reach: "Privzeto z args state:empty;width:mobile."
+- id: primary-vse-razlicice
+  title: "12. Gumb, primarni: Vse različice"
+  screens:
+  - n: 61
+    title: "Gumb, primarni · Vse različice · Size=Small, State=Default"
+    node: "3604:9242"
+    source: figma
+    ref: gumbi/primary/size-small-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Small, State=Default'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 62
+    title: "Gumb, primarni · Vse različice · Size=Small, State=Hover"
+    node: "3604:9246"
+    source: figma
+    ref: gumbi/primary/size-small-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Small, State=Hover'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 63
+    title: "Gumb, primarni · Vse različice · Size=Small, State=Focus"
+    node: "3604:9250"
+    source: figma
+    ref: gumbi/primary/size-small-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Small, State=Focus'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 64
+    title: "Gumb, primarni · Vse različice · Size=Small, State=Pressed"
+    node: "3604:9254"
+    source: figma
+    ref: gumbi/primary/size-small-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Small, State=Pressed'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 65
+    title: "Gumb, primarni · Vse različice · Size=Small, State=Disabled"
+    node: "3604:9258"
+    source: figma
+    ref: gumbi/primary/size-small-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Small, State=Disabled'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 66
+    title: "Gumb, primarni · Vse različice · Size=Medium, State=Default"
+    node: "3604:9262"
+    source: figma
+    ref: gumbi/primary/size-medium-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Medium, State=Default'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 67
+    title: "Gumb, primarni · Vse različice · Size=Medium, State=Hover"
+    node: "3604:9266"
+    source: figma
+    ref: gumbi/primary/size-medium-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Medium, State=Hover'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 68
+    title: "Gumb, primarni · Vse različice · Size=Medium, State=Focus"
+    node: "3604:9270"
+    source: figma
+    ref: gumbi/primary/size-medium-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Medium, State=Focus'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 69
+    title: "Gumb, primarni · Vse različice · Size=Medium, State=Pressed"
+    node: "3604:9274"
+    source: figma
+    ref: gumbi/primary/size-medium-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Medium, State=Pressed'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 70
+    title: "Gumb, primarni · Vse različice · Size=Medium, State=Disabled"
+    node: "3604:9278"
+    source: figma
+    ref: gumbi/primary/size-medium-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Medium, State=Disabled'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 131
+    frameHeight: 80
+    state: "Size=Medium, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 71
+    title: "Gumb, primarni · Vse različice · Size=Large, State=Default"
+    node: "3604:9282"
+    source: figma
+    ref: gumbi/primary/size-large-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Large, State=Default'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 72
+    title: "Gumb, primarni · Vse različice · Size=Large, State=Hover"
+    node: "3604:9286"
+    source: figma
+    ref: gumbi/primary/size-large-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Large, State=Hover'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 73
+    title: "Gumb, primarni · Vse različice · Size=Large, State=Focus"
+    node: "3604:9290"
+    source: figma
+    ref: gumbi/primary/size-large-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Large, State=Focus'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 74
+    title: "Gumb, primarni · Vse različice · Size=Large, State=Pressed"
+    node: "3604:9294"
+    source: figma
+    ref: gumbi/primary/size-large-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Large, State=Pressed'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 75
+    title: "Gumb, primarni · Vse različice · Size=Large, State=Disabled"
+    node: "3604:9298"
+    source: figma
+    ref: gumbi/primary/size-large-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Primary: Size=Large, State=Disabled'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: primary-interakcija
+  title: "13. Gumb, primarni: prava interakcija in širine iz Figme"
+  screens:
+  - n: 76
+    title: "Gumb, primarni · prava interakcija · Size=Small, State=Hover"
+    node: "3604:9246"
+    source: figma
+    ref: gumbi/primary/size-small-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:primary;size:small;state:default"
+    steps: "hover:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Hover, dosežen s koraki: hover:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:primary;size:small;state:default; koraki hover:.ms-button."
+  - n: 77
+    title: "Gumb, primarni · prava interakcija · Size=Small, State=Focus"
+    node: "3604:9250"
+    source: figma
+    ref: gumbi/primary/size-small-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:primary;size:small;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args hierarchy:primary;size:small;state:default; koraki key:Tab."
+  - n: 78
+    title: "Gumb, primarni · prava interakcija · Size=Small, State=Pressed"
+    node: "3604:9254"
+    source: figma
+    ref: gumbi/primary/size-small-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:primary;size:small;state:default"
+    steps: "down:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Pressed, dosežen s koraki: down:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:primary;size:small;state:default; koraki down:.ms-button."
+  - n: 79
+    title: "Gumb, primarni · prava interakcija · Size=Medium, State=Hover"
+    node: "3604:9266"
+    source: figma
+    ref: gumbi/primary/size-medium-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:primary;size:medium;state:default"
+    steps: "hover:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Hover, dosežen s koraki: hover:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:primary;size:medium;state:default; koraki hover:.ms-button."
+  - n: 80
+    title: "Gumb, primarni · prava interakcija · Size=Medium, State=Focus"
+    node: "3604:9270"
+    source: figma
+    ref: gumbi/primary/size-medium-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:primary;size:medium;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args hierarchy:primary;size:medium;state:default; koraki key:Tab."
+  - n: 81
+    title: "Gumb, primarni · prava interakcija · Size=Medium, State=Pressed"
+    node: "3604:9274"
+    source: figma
+    ref: gumbi/primary/size-medium-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:primary;size:medium;state:default"
+    steps: "down:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Pressed, dosežen s koraki: down:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:primary;size:medium;state:default; koraki down:.ms-button."
+  - n: 82
+    title: "Gumb, primarni · prava interakcija · Size=Large, State=Hover"
+    node: "3604:9286"
+    source: figma
+    ref: gumbi/primary/size-large-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:primary;size:large;state:default"
+    steps: "hover:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Hover, dosežen s koraki: hover:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:primary;size:large;state:default; koraki hover:.ms-button."
+  - n: 83
+    title: "Gumb, primarni · prava interakcija · Size=Large, State=Focus"
+    node: "3604:9290"
+    source: figma
+    ref: gumbi/primary/size-large-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:primary;size:large;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args hierarchy:primary;size:large;state:default; koraki key:Tab."
+  - n: 84
+    title: "Gumb, primarni · prava interakcija · Size=Large, State=Pressed"
+    node: "3604:9294"
+    source: figma
+    ref: gumbi/primary/size-large-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:primary;size:large;state:default"
+    steps: "down:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Pressed, dosežen s koraki: down:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:primary;size:large;state:default; koraki down:.ms-button."
+- id: secondary-vse-razlicice
+  title: "14. Gumb, sekundarni: Vse različice"
+  screens:
+  - n: 85
+    title: "Gumb, sekundarni · Vse različice · Size=Small, State=Default"
+    node: "3604:9342"
+    source: figma
+    ref: gumbi/secondary/size-small-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Small, State=Default'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 86
+    title: "Gumb, sekundarni · Vse različice · Size=Small, State=Hover"
+    node: "3604:9346"
+    source: figma
+    ref: gumbi/secondary/size-small-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Small, State=Hover'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 87
+    title: "Gumb, sekundarni · Vse različice · Size=Small, State=Focus"
+    node: "3604:9350"
+    source: figma
+    ref: gumbi/secondary/size-small-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Small, State=Focus'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 88
+    title: "Gumb, sekundarni · Vse različice · Size=Small, State=Pressed"
+    node: "3604:9354"
+    source: figma
+    ref: gumbi/secondary/size-small-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Small, State=Pressed'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 89
+    title: "Gumb, sekundarni · Vse različice · Size=Small, State=Disabled"
+    node: "3604:9358"
+    source: figma
+    ref: gumbi/secondary/size-small-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Small, State=Disabled'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 90
+    title: "Gumb, sekundarni · Vse različice · Size=Medium, State=Default"
+    node: "3604:9362"
+    source: figma
+    ref: gumbi/secondary/size-medium-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Medium, State=Default'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 91
+    title: "Gumb, sekundarni · Vse različice · Size=Medium, State=Hover"
+    node: "3604:9366"
+    source: figma
+    ref: gumbi/secondary/size-medium-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Medium, State=Hover'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 92
+    title: "Gumb, sekundarni · Vse različice · Size=Medium, State=Focus"
+    node: "3604:9370"
+    source: figma
+    ref: gumbi/secondary/size-medium-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Medium, State=Focus'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 93
+    title: "Gumb, sekundarni · Vse različice · Size=Medium, State=Pressed"
+    node: "3604:9374"
+    source: figma
+    ref: gumbi/secondary/size-medium-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Medium, State=Pressed'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 94
+    title: "Gumb, sekundarni · Vse različice · Size=Medium, State=Disabled"
+    node: "3604:9378"
+    source: figma
+    ref: gumbi/secondary/size-medium-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Medium, State=Disabled'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 95
+    title: "Gumb, sekundarni · Vse različice · Size=Large, State=Default"
+    node: "3604:9382"
+    source: figma
+    ref: gumbi/secondary/size-large-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Large, State=Default'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 96
+    title: "Gumb, sekundarni · Vse različice · Size=Large, State=Hover"
+    node: "3604:9386"
+    source: figma
+    ref: gumbi/secondary/size-large-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Large, State=Hover'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 97
+    title: "Gumb, sekundarni · Vse različice · Size=Large, State=Focus"
+    node: "3604:9390"
+    source: figma
+    ref: gumbi/secondary/size-large-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Large, State=Focus'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 98
+    title: "Gumb, sekundarni · Vse različice · Size=Large, State=Pressed"
+    node: "3604:9394"
+    source: figma
+    ref: gumbi/secondary/size-large-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Large, State=Pressed'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 99
+    title: "Gumb, sekundarni · Vse različice · Size=Large, State=Disabled"
+    node: "3604:9398"
+    source: figma
+    ref: gumbi/secondary/size-large-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Secondary: Size=Large, State=Disabled'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: secondary-interakcija
+  title: "15. Gumb, sekundarni: prava interakcija in širine iz Figme"
+  screens:
+  - n: 100
+    title: "Gumb, sekundarni · prava interakcija · Size=Small, State=Hover"
+    node: "3604:9346"
+    source: figma
+    ref: gumbi/secondary/size-small-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:secondary;size:small;state:default"
+    steps: "hover:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Hover, dosežen s koraki: hover:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:secondary;size:small;state:default; koraki hover:.ms-button."
+  - n: 101
+    title: "Gumb, sekundarni · prava interakcija · Size=Small, State=Focus"
+    node: "3604:9350"
+    source: figma
+    ref: gumbi/secondary/size-small-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:secondary;size:small;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args hierarchy:secondary;size:small;state:default; koraki key:Tab."
+  - n: 102
+    title: "Gumb, sekundarni · prava interakcija · Size=Small, State=Pressed"
+    node: "3604:9354"
+    source: figma
+    ref: gumbi/secondary/size-small-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:secondary;size:small;state:default"
+    steps: "down:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Pressed, dosežen s koraki: down:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:secondary;size:small;state:default; koraki down:.ms-button."
+  - n: 103
+    title: "Gumb, sekundarni · prava interakcija · Size=Medium, State=Hover"
+    node: "3604:9366"
+    source: figma
+    ref: gumbi/secondary/size-medium-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:secondary;size:medium;state:default"
+    steps: "hover:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Hover, dosežen s koraki: hover:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:secondary;size:medium;state:default; koraki hover:.ms-button."
+  - n: 104
+    title: "Gumb, sekundarni · prava interakcija · Size=Medium, State=Focus"
+    node: "3604:9370"
+    source: figma
+    ref: gumbi/secondary/size-medium-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:secondary;size:medium;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args hierarchy:secondary;size:medium;state:default; koraki key:Tab."
+  - n: 105
+    title: "Gumb, sekundarni · prava interakcija · Size=Medium, State=Pressed"
+    node: "3604:9374"
+    source: figma
+    ref: gumbi/secondary/size-medium-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:secondary;size:medium;state:default"
+    steps: "down:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Pressed, dosežen s koraki: down:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:secondary;size:medium;state:default; koraki down:.ms-button."
+  - n: 106
+    title: "Gumb, sekundarni · prava interakcija · Size=Large, State=Hover"
+    node: "3604:9386"
+    source: figma
+    ref: gumbi/secondary/size-large-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:secondary;size:large;state:default"
+    steps: "hover:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Hover, dosežen s koraki: hover:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:secondary;size:large;state:default; koraki hover:.ms-button."
+  - n: 107
+    title: "Gumb, sekundarni · prava interakcija · Size=Large, State=Focus"
+    node: "3604:9390"
+    source: figma
+    ref: gumbi/secondary/size-large-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:secondary;size:large;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args hierarchy:secondary;size:large;state:default; koraki key:Tab."
+  - n: 108
+    title: "Gumb, sekundarni · prava interakcija · Size=Large, State=Pressed"
+    node: "3604:9394"
+    source: figma
+    ref: gumbi/secondary/size-large-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:secondary;size:large;state:default"
+    steps: "down:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Pressed, dosežen s koraki: down:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:secondary;size:large;state:default; koraki down:.ms-button."
+- id: outline-vse-razlicice
+  title: "16. Gumb, obroba: Vse različice"
+  screens:
+  - n: 109
+    title: "Gumb, obroba · Vse različice · Size=Small, State=Default"
+    node: "3604:9403"
+    source: figma
+    ref: gumbi/outline/size-small-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Small, State=Default'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 110
+    title: "Gumb, obroba · Vse različice · Size=Small, State=Hover"
+    node: "3604:9407"
+    source: figma
+    ref: gumbi/outline/size-small-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Small, State=Hover'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 111
+    title: "Gumb, obroba · Vse različice · Size=Small, State=Focus"
+    node: "3604:9411"
+    source: figma
+    ref: gumbi/outline/size-small-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Small, State=Focus'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 112
+    title: "Gumb, obroba · Vse različice · Size=Small, State=Pressed"
+    node: "3604:9415"
+    source: figma
+    ref: gumbi/outline/size-small-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Small, State=Pressed'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 113
+    title: "Gumb, obroba · Vse različice · Size=Small, State=Disabled"
+    node: "3604:9419"
+    source: figma
+    ref: gumbi/outline/size-small-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Small, State=Disabled'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 114
+    title: "Gumb, obroba · Vse različice · Size=Medium, State=Default"
+    node: "3604:9423"
+    source: figma
+    ref: gumbi/outline/size-medium-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Medium, State=Default'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 115
+    title: "Gumb, obroba · Vse različice · Size=Medium, State=Hover"
+    node: "3604:9427"
+    source: figma
+    ref: gumbi/outline/size-medium-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Medium, State=Hover'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 116
+    title: "Gumb, obroba · Vse različice · Size=Medium, State=Focus"
+    node: "3604:9431"
+    source: figma
+    ref: gumbi/outline/size-medium-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Medium, State=Focus'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 117
+    title: "Gumb, obroba · Vse različice · Size=Medium, State=Pressed"
+    node: "3604:9435"
+    source: figma
+    ref: gumbi/outline/size-medium-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Medium, State=Pressed'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 118
+    title: "Gumb, obroba · Vse različice · Size=Medium, State=Disabled"
+    node: "3604:9439"
+    source: figma
+    ref: gumbi/outline/size-medium-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Medium, State=Disabled'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 119
+    title: "Gumb, obroba · Vse različice · Size=Large, State=Default"
+    node: "3604:9443"
+    source: figma
+    ref: gumbi/outline/size-large-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Large, State=Default'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 120
+    title: "Gumb, obroba · Vse različice · Size=Large, State=Hover"
+    node: "3604:9447"
+    source: figma
+    ref: gumbi/outline/size-large-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Large, State=Hover'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 121
+    title: "Gumb, obroba · Vse različice · Size=Large, State=Focus"
+    node: "3604:9451"
+    source: figma
+    ref: gumbi/outline/size-large-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Large, State=Focus'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 122
+    title: "Gumb, obroba · Vse različice · Size=Large, State=Pressed"
+    node: "3604:9455"
+    source: figma
+    ref: gumbi/outline/size-large-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Large, State=Pressed'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 123
+    title: "Gumb, obroba · Vse različice · Size=Large, State=Disabled"
+    node: "3604:9459"
+    source: figma
+    ref: gumbi/outline/size-large-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Outline: Size=Large, State=Disabled'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: outline-interakcija
+  title: "17. Gumb, obroba: prava interakcija in širine iz Figme"
+  screens:
+  - n: 124
+    title: "Gumb, obroba · prava interakcija · Size=Small, State=Hover"
+    node: "3604:9407"
+    source: figma
+    ref: gumbi/outline/size-small-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:outline;size:small;state:default"
+    steps: "hover:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Hover, dosežen s koraki: hover:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:outline;size:small;state:default; koraki hover:.ms-button."
+  - n: 125
+    title: "Gumb, obroba · prava interakcija · Size=Small, State=Focus"
+    node: "3604:9411"
+    source: figma
+    ref: gumbi/outline/size-small-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:outline;size:small;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args hierarchy:outline;size:small;state:default; koraki key:Tab."
+  - n: 126
+    title: "Gumb, obroba · prava interakcija · Size=Small, State=Pressed"
+    node: "3604:9415"
+    source: figma
+    ref: gumbi/outline/size-small-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:outline;size:small;state:default"
+    steps: "down:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Pressed, dosežen s koraki: down:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:outline;size:small;state:default; koraki down:.ms-button."
+  - n: 127
+    title: "Gumb, obroba · prava interakcija · Size=Medium, State=Hover"
+    node: "3604:9427"
+    source: figma
+    ref: gumbi/outline/size-medium-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:outline;size:medium;state:default"
+    steps: "hover:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Hover, dosežen s koraki: hover:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:outline;size:medium;state:default; koraki hover:.ms-button."
+  - n: 128
+    title: "Gumb, obroba · prava interakcija · Size=Medium, State=Focus"
+    node: "3604:9431"
+    source: figma
+    ref: gumbi/outline/size-medium-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:outline;size:medium;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args hierarchy:outline;size:medium;state:default; koraki key:Tab."
+  - n: 129
+    title: "Gumb, obroba · prava interakcija · Size=Medium, State=Pressed"
+    node: "3604:9435"
+    source: figma
+    ref: gumbi/outline/size-medium-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:outline;size:medium;state:default"
+    steps: "down:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Pressed, dosežen s koraki: down:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:outline;size:medium;state:default; koraki down:.ms-button."
+  - n: 130
+    title: "Gumb, obroba · prava interakcija · Size=Large, State=Hover"
+    node: "3604:9447"
+    source: figma
+    ref: gumbi/outline/size-large-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:outline;size:large;state:default"
+    steps: "hover:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Hover, dosežen s koraki: hover:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:outline;size:large;state:default; koraki hover:.ms-button."
+  - n: 131
+    title: "Gumb, obroba · prava interakcija · Size=Large, State=Focus"
+    node: "3604:9451"
+    source: figma
+    ref: gumbi/outline/size-large-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:outline;size:large;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args hierarchy:outline;size:large;state:default; koraki key:Tab."
+  - n: 132
+    title: "Gumb, obroba · prava interakcija · Size=Large, State=Pressed"
+    node: "3604:9455"
+    source: figma
+    ref: gumbi/outline/size-large-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:outline;size:large;state:default"
+    steps: "down:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Pressed, dosežen s koraki: down:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:outline;size:large;state:default; koraki down:.ms-button."
+- id: text-vse-razlicice
+  title: "18. Gumb, besedilni: Vse različice"
+  screens:
+  - n: 133
+    title: "Gumb, besedilni · Vse različice · Size=Small, State=Default"
+    node: "3604:9464"
+    source: figma
+    ref: gumbi/text/size-small-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Small, State=Default'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 134
+    title: "Gumb, besedilni · Vse različice · Size=Small, State=Hover"
+    node: "3604:9468"
+    source: figma
+    ref: gumbi/text/size-small-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Small, State=Hover'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 135
+    title: "Gumb, besedilni · Vse različice · Size=Small, State=Focus"
+    node: "3604:9472"
+    source: figma
+    ref: gumbi/text/size-small-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Small, State=Focus'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 136
+    title: "Gumb, besedilni · Vse različice · Size=Small, State=Pressed"
+    node: "3604:9476"
+    source: figma
+    ref: gumbi/text/size-small-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Small, State=Pressed'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 137
+    title: "Gumb, besedilni · Vse različice · Size=Small, State=Disabled"
+    node: "3604:9480"
+    source: figma
+    ref: gumbi/text/size-small-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Small, State=Disabled'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 138
+    title: "Gumb, besedilni · Vse različice · Size=Medium, State=Default"
+    node: "3604:9484"
+    source: figma
+    ref: gumbi/text/size-medium-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Medium, State=Default'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 139
+    title: "Gumb, besedilni · Vse različice · Size=Medium, State=Hover"
+    node: "3604:9488"
+    source: figma
+    ref: gumbi/text/size-medium-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Medium, State=Hover'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 140
+    title: "Gumb, besedilni · Vse različice · Size=Medium, State=Focus"
+    node: "3604:9492"
+    source: figma
+    ref: gumbi/text/size-medium-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Medium, State=Focus'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 141
+    title: "Gumb, besedilni · Vse različice · Size=Medium, State=Pressed"
+    node: "3604:9496"
+    source: figma
+    ref: gumbi/text/size-medium-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Medium, State=Pressed'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 142
+    title: "Gumb, besedilni · Vse različice · Size=Medium, State=Disabled"
+    node: "3604:9500"
+    source: figma
+    ref: gumbi/text/size-medium-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Medium, State=Disabled'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 143
+    title: "Gumb, besedilni · Vse različice · Size=Large, State=Default"
+    node: "3604:9504"
+    source: figma
+    ref: gumbi/text/size-large-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Large, State=Default'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 144
+    title: "Gumb, besedilni · Vse različice · Size=Large, State=Hover"
+    node: "3604:9508"
+    source: figma
+    ref: gumbi/text/size-large-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Large, State=Hover'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 145
+    title: "Gumb, besedilni · Vse različice · Size=Large, State=Focus"
+    node: "3604:9512"
+    source: figma
+    ref: gumbi/text/size-large-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Large, State=Focus'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 146
+    title: "Gumb, besedilni · Vse različice · Size=Large, State=Pressed"
+    node: "3604:9516"
+    source: figma
+    ref: gumbi/text/size-large-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Large, State=Pressed'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 147
+    title: "Gumb, besedilni · Vse različice · Size=Large, State=Disabled"
+    node: "3604:9520"
+    source: figma
+    ref: gumbi/text/size-large-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--variants
+    selector: "[data-variant='FINAL / Button / Text: Size=Large, State=Disabled'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: text-interakcija
+  title: "19. Gumb, besedilni: prava interakcija in širine iz Figme"
+  screens:
+  - n: 148
+    title: "Gumb, besedilni · prava interakcija · Size=Small, State=Hover"
+    node: "3604:9468"
+    source: figma
+    ref: gumbi/text/size-small-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:text;size:small;state:default"
+    steps: "hover:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Hover, dosežen s koraki: hover:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:text;size:small;state:default; koraki hover:.ms-button."
+  - n: 149
+    title: "Gumb, besedilni · prava interakcija · Size=Small, State=Focus"
+    node: "3604:9472"
+    source: figma
+    ref: gumbi/text/size-small-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:text;size:small;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args hierarchy:text;size:small;state:default; koraki key:Tab."
+  - n: 150
+    title: "Gumb, besedilni · prava interakcija · Size=Small, State=Pressed"
+    node: "3604:9476"
+    source: figma
+    ref: gumbi/text/size-small-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:text;size:small;state:default"
+    steps: "down:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 117
+    frameHeight: 72
+    state: "Size=Small, State=Pressed, dosežen s koraki: down:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:text;size:small;state:default; koraki down:.ms-button."
+  - n: 151
+    title: "Gumb, besedilni · prava interakcija · Size=Medium, State=Hover"
+    node: "3604:9488"
+    source: figma
+    ref: gumbi/text/size-medium-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:text;size:medium;state:default"
+    steps: "hover:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Hover, dosežen s koraki: hover:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:text;size:medium;state:default; koraki hover:.ms-button."
+  - n: 152
+    title: "Gumb, besedilni · prava interakcija · Size=Medium, State=Focus"
+    node: "3604:9492"
+    source: figma
+    ref: gumbi/text/size-medium-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:text;size:medium;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args hierarchy:text;size:medium;state:default; koraki key:Tab."
+  - n: 153
+    title: "Gumb, besedilni · prava interakcija · Size=Medium, State=Pressed"
+    node: "3604:9496"
+    source: figma
+    ref: gumbi/text/size-medium-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:text;size:medium;state:default"
+    steps: "down:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 133
+    frameHeight: 80
+    state: "Size=Medium, State=Pressed, dosežen s koraki: down:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:text;size:medium;state:default; koraki down:.ms-button."
+  - n: 154
+    title: "Gumb, besedilni · prava interakcija · Size=Large, State=Hover"
+    node: "3604:9508"
+    source: figma
+    ref: gumbi/text/size-large-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:text;size:large;state:default"
+    steps: "hover:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Hover, dosežen s koraki: hover:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:text;size:large;state:default; koraki hover:.ms-button."
+  - n: 155
+    title: "Gumb, besedilni · prava interakcija · Size=Large, State=Focus"
+    node: "3604:9512"
+    source: figma
+    ref: gumbi/text/size-large-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:text;size:large;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args hierarchy:text;size:large;state:default; koraki key:Tab."
+  - n: 156
+    title: "Gumb, besedilni · prava interakcija · Size=Large, State=Pressed"
+    node: "3604:9516"
+    source: figma
+    ref: gumbi/text/size-large-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:text;size:large;state:default"
+    steps: "down:.ms-button"
+    bg: '#ffffff'
+    frameWidth: 148
+    frameHeight: 88
+    state: "Size=Large, State=Pressed, dosežen s koraki: down:.ms-button."
+    reach: "Zgodba Privzeto z args hierarchy:text;size:large;state:default; koraki down:.ms-button."
+- id: download-vse-razlicice
+  title: "20. Gumb za prenos: Vse različice"
+  screens:
+  - n: 157
+    title: "Gumb za prenos · Vse različice · Size=Small, State=Default"
+    node: "3604:9544"
+    source: figma
+    ref: gumbi/download/size-small-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Small, State=Default'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 139
+    frameHeight: 72
+    state: "Size=Small, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 158
+    title: "Gumb za prenos · Vse različice · Size=Small, State=Hover"
+    node: "3604:9547"
+    source: figma
+    ref: gumbi/download/size-small-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Small, State=Hover'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 139
+    frameHeight: 72
+    state: "Size=Small, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 159
+    title: "Gumb za prenos · Vse različice · Size=Small, State=Focus"
+    node: "3604:9550"
+    source: figma
+    ref: gumbi/download/size-small-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Small, State=Focus'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 139
+    frameHeight: 72
+    state: "Size=Small, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 160
+    title: "Gumb za prenos · Vse različice · Size=Small, State=Pressed"
+    node: "3604:9553"
+    source: figma
+    ref: gumbi/download/size-small-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Small, State=Pressed'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 139
+    frameHeight: 72
+    state: "Size=Small, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 161
+    title: "Gumb za prenos · Vse različice · Size=Small, State=Disabled"
+    node: "3604:9556"
+    source: figma
+    ref: gumbi/download/size-small-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Small, State=Disabled'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 139
+    frameHeight: 72
+    state: "Size=Small, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 162
+    title: "Gumb za prenos · Vse različice · Size=Medium, State=Default"
+    node: "3604:9559"
+    source: figma
+    ref: gumbi/download/size-medium-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Medium, State=Default'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 150
+    frameHeight: 80
+    state: "Size=Medium, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 163
+    title: "Gumb za prenos · Vse različice · Size=Medium, State=Hover"
+    node: "3604:9562"
+    source: figma
+    ref: gumbi/download/size-medium-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Medium, State=Hover'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 150
+    frameHeight: 80
+    state: "Size=Medium, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 164
+    title: "Gumb za prenos · Vse različice · Size=Medium, State=Focus"
+    node: "3604:9565"
+    source: figma
+    ref: gumbi/download/size-medium-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Medium, State=Focus'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 150
+    frameHeight: 80
+    state: "Size=Medium, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 165
+    title: "Gumb za prenos · Vse različice · Size=Medium, State=Pressed"
+    node: "3604:9568"
+    source: figma
+    ref: gumbi/download/size-medium-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Medium, State=Pressed'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 150
+    frameHeight: 80
+    state: "Size=Medium, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 166
+    title: "Gumb za prenos · Vse različice · Size=Medium, State=Disabled"
+    node: "3604:9571"
+    source: figma
+    ref: gumbi/download/size-medium-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Medium, State=Disabled'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 150
+    frameHeight: 80
+    state: "Size=Medium, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 167
+    title: "Gumb za prenos · Vse različice · Size=Large, State=Default"
+    node: "3604:9574"
+    source: figma
+    ref: gumbi/download/size-large-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Large, State=Default'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 162
+    frameHeight: 88
+    state: "Size=Large, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 168
+    title: "Gumb za prenos · Vse različice · Size=Large, State=Hover"
+    node: "3604:9577"
+    source: figma
+    ref: gumbi/download/size-large-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Large, State=Hover'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 162
+    frameHeight: 88
+    state: "Size=Large, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 169
+    title: "Gumb za prenos · Vse različice · Size=Large, State=Focus"
+    node: "3604:9580"
+    source: figma
+    ref: gumbi/download/size-large-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Large, State=Focus'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 162
+    frameHeight: 88
+    state: "Size=Large, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 170
+    title: "Gumb za prenos · Vse različice · Size=Large, State=Pressed"
+    node: "3604:9583"
+    source: figma
+    ref: gumbi/download/size-large-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Large, State=Pressed'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 162
+    frameHeight: 88
+    state: "Size=Large, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 171
+    title: "Gumb za prenos · Vse različice · Size=Large, State=Disabled"
+    node: "3604:9586"
+    source: figma
+    ref: gumbi/download/size-large-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--variants
+    selector: "[data-variant='Size=Large, State=Disabled'] .ms-download-button"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 162
+    frameHeight: 88
+    state: "Size=Large, State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: download-interakcija
+  title: "21. Gumb za prenos: prava interakcija in širine iz Figme"
+  screens:
+  - n: 172
+    title: "Gumb za prenos · prava interakcija · Size=Small, State=Hover"
+    node: "3604:9547"
+    source: figma
+    ref: gumbi/download/size-small-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--default
+    selector: ".ms-download-button"
+    args: "size:small;state:default"
+    steps: "hover:.ms-download-button"
+    bg: '#ffffff'
+    frameWidth: 139
+    frameHeight: 72
+    state: "Size=Small, State=Hover, dosežen s koraki: hover:.ms-download-button."
+    reach: "Zgodba Privzeto z args size:small;state:default; koraki hover:.ms-download-button."
+  - n: 173
+    title: "Gumb za prenos · prava interakcija · Size=Small, State=Focus"
+    node: "3604:9550"
+    source: figma
+    ref: gumbi/download/size-small-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--default
+    selector: ".ms-download-button"
+    args: "size:small;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 139
+    frameHeight: 72
+    state: "Size=Small, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args size:small;state:default; koraki key:Tab."
+  - n: 174
+    title: "Gumb za prenos · prava interakcija · Size=Small, State=Pressed"
+    node: "3604:9553"
+    source: figma
+    ref: gumbi/download/size-small-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--default
+    selector: ".ms-download-button"
+    args: "size:small;state:default"
+    steps: "down:.ms-download-button"
+    bg: '#ffffff'
+    frameWidth: 139
+    frameHeight: 72
+    state: "Size=Small, State=Pressed, dosežen s koraki: down:.ms-download-button."
+    reach: "Zgodba Privzeto z args size:small;state:default; koraki down:.ms-download-button."
+  - n: 175
+    title: "Gumb za prenos · prava interakcija · Size=Medium, State=Hover"
+    node: "3604:9562"
+    source: figma
+    ref: gumbi/download/size-medium-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--default
+    selector: ".ms-download-button"
+    args: "size:medium;state:default"
+    steps: "hover:.ms-download-button"
+    bg: '#ffffff'
+    frameWidth: 150
+    frameHeight: 80
+    state: "Size=Medium, State=Hover, dosežen s koraki: hover:.ms-download-button."
+    reach: "Zgodba Privzeto z args size:medium;state:default; koraki hover:.ms-download-button."
+  - n: 176
+    title: "Gumb za prenos · prava interakcija · Size=Medium, State=Focus"
+    node: "3604:9565"
+    source: figma
+    ref: gumbi/download/size-medium-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--default
+    selector: ".ms-download-button"
+    args: "size:medium;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 150
+    frameHeight: 80
+    state: "Size=Medium, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args size:medium;state:default; koraki key:Tab."
+  - n: 177
+    title: "Gumb za prenos · prava interakcija · Size=Medium, State=Pressed"
+    node: "3604:9568"
+    source: figma
+    ref: gumbi/download/size-medium-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--default
+    selector: ".ms-download-button"
+    args: "size:medium;state:default"
+    steps: "down:.ms-download-button"
+    bg: '#ffffff'
+    frameWidth: 150
+    frameHeight: 80
+    state: "Size=Medium, State=Pressed, dosežen s koraki: down:.ms-download-button."
+    reach: "Zgodba Privzeto z args size:medium;state:default; koraki down:.ms-download-button."
+  - n: 178
+    title: "Gumb za prenos · prava interakcija · Size=Large, State=Hover"
+    node: "3604:9577"
+    source: figma
+    ref: gumbi/download/size-large-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--default
+    selector: ".ms-download-button"
+    args: "size:large;state:default"
+    steps: "hover:.ms-download-button"
+    bg: '#ffffff'
+    frameWidth: 162
+    frameHeight: 88
+    state: "Size=Large, State=Hover, dosežen s koraki: hover:.ms-download-button."
+    reach: "Zgodba Privzeto z args size:large;state:default; koraki hover:.ms-download-button."
+  - n: 179
+    title: "Gumb za prenos · prava interakcija · Size=Large, State=Focus"
+    node: "3604:9580"
+    source: figma
+    ref: gumbi/download/size-large-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--default
+    selector: ".ms-download-button"
+    args: "size:large;state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 162
+    frameHeight: 88
+    state: "Size=Large, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args size:large;state:default; koraki key:Tab."
+  - n: 180
+    title: "Gumb za prenos · prava interakcija · Size=Large, State=Pressed"
+    node: "3604:9583"
+    source: figma
+    ref: gumbi/download/size-large-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-gumb-za-prenos--default
+    selector: ".ms-download-button"
+    args: "size:large;state:default"
+    steps: "down:.ms-download-button"
+    bg: '#ffffff'
+    frameWidth: 162
+    frameHeight: 88
+    state: "Size=Large, State=Pressed, dosežen s koraki: down:.ms-download-button."
+    reach: "Zgodba Privzeto z args size:large;state:default; koraki down:.ms-download-button."
+- id: link-action-vse-razlicice
+  title: "22. Povezava z dejanjem: Vse različice"
+  screens:
+  - n: 181
+    title: "Povezava z dejanjem · Vse različice · Type=Link, State=Default"
+    node: "3604:9525"
+    source: figma
+    ref: gumbi/link-action/type-link-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-povezava-z-dejanjem--variants
+    selector: "[data-variant='Type=Link, State=Default'] .ms-link-action"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 119
+    frameHeight: 72
+    state: "Type=Link, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 182
+    title: "Povezava z dejanjem · Vse različice · Type=Link, State=Hover"
+    node: "3604:9528"
+    source: figma
+    ref: gumbi/link-action/type-link-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-povezava-z-dejanjem--variants
+    selector: "[data-variant='Type=Link, State=Hover'] .ms-link-action"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 119
+    frameHeight: 72
+    state: "Type=Link, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 183
+    title: "Povezava z dejanjem · Vse različice · Type=Link, State=Focus"
+    node: "3604:9531"
+    source: figma
+    ref: gumbi/link-action/type-link-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-povezava-z-dejanjem--variants
+    selector: "[data-variant='Type=Link, State=Focus'] .ms-link-action"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 119
+    frameHeight: 72
+    state: "Type=Link, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 184
+    title: "Povezava z dejanjem · Vse različice · Type=Link, State=Pressed"
+    node: "3604:9534"
+    source: figma
+    ref: gumbi/link-action/type-link-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-povezava-z-dejanjem--variants
+    selector: "[data-variant='Type=Link, State=Pressed'] .ms-link-action"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 119
+    frameHeight: 72
+    state: "Type=Link, State=Pressed."
+    reach: "Zgodba Vse različice."
+  - n: 185
+    title: "Povezava z dejanjem · Vse različice · Type=Link, State=Visited"
+    node: "3604:9537"
+    source: figma
+    ref: gumbi/link-action/type-link-state-visited.outer6.png
+    refOutset: 6
+    story: gradniki-povezava-z-dejanjem--variants
+    selector: "[data-variant='Type=Link, State=Visited'] .ms-link-action"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 119
+    frameHeight: 72
+    state: "Type=Link, State=Visited."
+    reach: "Zgodba Vse različice."
+  - n: 186
+    title: "Povezava z dejanjem · Vse različice · Type=Link, State=Disabled"
+    node: "3604:9540"
+    source: figma
+    ref: gumbi/link-action/type-link-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-povezava-z-dejanjem--variants
+    selector: "[data-variant='Type=Link, State=Disabled'] .ms-link-action"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 119
+    frameHeight: 72
+    state: "Type=Link, State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: link-action-interakcija
+  title: "23. Povezava z dejanjem: prava interakcija in širine iz Figme"
+  screens:
+  - n: 187
+    title: "Povezava z dejanjem · prava interakcija · Type=Link, State=Hover"
+    node: "3604:9528"
+    source: figma
+    ref: gumbi/link-action/type-link-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-povezava-z-dejanjem--default
+    selector: ".ms-link-action"
+    args: "state:default"
+    steps: "hover:.ms-link-action"
+    bg: '#ffffff'
+    frameWidth: 119
+    frameHeight: 72
+    state: "Type=Link, State=Hover, dosežen s koraki: hover:.ms-link-action."
+    reach: "Zgodba Privzeto z args state:default; koraki hover:.ms-link-action."
+  - n: 188
+    title: "Povezava z dejanjem · prava interakcija · Type=Link, State=Focus"
+    node: "3604:9531"
+    source: figma
+    ref: gumbi/link-action/type-link-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-povezava-z-dejanjem--default
+    selector: ".ms-link-action"
+    args: "state:default"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 119
+    frameHeight: 72
+    state: "Type=Link, State=Focus, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args state:default; koraki key:Tab."
+  - n: 189
+    title: "Povezava z dejanjem · prava interakcija · Type=Link, State=Pressed"
+    node: "3604:9534"
+    source: figma
+    ref: gumbi/link-action/type-link-state-pressed.outer6.png
+    refOutset: 6
+    story: gradniki-povezava-z-dejanjem--default
+    selector: ".ms-link-action"
+    args: "state:default"
+    steps: "down:.ms-link-action"
+    bg: '#ffffff'
+    frameWidth: 119
+    frameHeight: 72
+    state: "Type=Link, State=Pressed, dosežen s koraki: down:.ms-link-action."
+    reach: "Zgodba Privzeto z args state:default; koraki down:.ms-link-action."
+- id: breadcrumbs-vse-razlicice
+  title: "24. Drobtinice: Vse različice"
+  screens:
+  - n: 190
+    title: "Drobtinice · Vse različice · Viewport=Desktop, State=Default"
+    node: "5054:2665"
+    source: figma
+    ref: drobtinice/breadcrumbs/viewport-desktop-state-default.png
+    story: gradniki-drobtinice--variants
+    selector: "[data-variant='Viewport=Desktop, State=Default'] .ms-breadcrumbs__list"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 312
+    frameHeight: 80
+    state: "Viewport=Desktop, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 191
+    title: "Drobtinice · Vse različice · Viewport=Desktop, State=Hover"
+    node: "5054:2671"
+    source: figma
+    ref: drobtinice/breadcrumbs/viewport-desktop-state-hover.png
+    story: gradniki-drobtinice--variants
+    selector: "[data-variant='Viewport=Desktop, State=Hover'] .ms-breadcrumbs__list"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 312
+    frameHeight: 112
+    state: "Viewport=Desktop, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 192
+    title: "Drobtinice · Vse različice · Viewport=Desktop, State=Focused"
+    node: "5054:2677"
+    source: figma
+    ref: drobtinice/breadcrumbs/viewport-desktop-state-focused.png
+    story: gradniki-drobtinice--variants
+    selector: "[data-variant='Viewport=Desktop, State=Focused'] .ms-breadcrumbs__list"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 324
+    frameHeight: 112
+    state: "Viewport=Desktop, State=Focused."
+    reach: "Zgodba Vse različice."
+  - n: 193
+    title: "Drobtinice · Vse različice · Viewport=Desktop, State=Disabled"
+    node: "5054:2685"
+    source: figma
+    ref: drobtinice/breadcrumbs/viewport-desktop-state-disabled.png
+    story: gradniki-drobtinice--variants
+    selector: "[data-variant='Viewport=Desktop, State=Disabled'] .ms-breadcrumbs__list"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 312
+    frameHeight: 112
+    state: "Viewport=Desktop, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 194
+    title: "Drobtinice · Vse različice · Viewport=Mobile, State=Default"
+    node: "5054:2691"
+    source: figma
+    ref: drobtinice/breadcrumbs/viewport-mobile-state-default.png
+    story: gradniki-drobtinice--variants
+    selector: "[data-variant='Viewport=Mobile, State=Default'] .ms-breadcrumbs__list"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 245
+    frameHeight: 112
+    state: "Viewport=Mobile, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 195
+    title: "Drobtinice · Vse različice · Viewport=Mobile, State=Hover"
+    node: "5054:2695"
+    source: figma
+    ref: drobtinice/breadcrumbs/viewport-mobile-state-hover.png
+    story: gradniki-drobtinice--variants
+    selector: "[data-variant='Viewport=Mobile, State=Hover'] .ms-breadcrumbs__list"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 245
+    frameHeight: 112
+    state: "Viewport=Mobile, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 196
+    title: "Drobtinice · Vse različice · Viewport=Mobile, State=Focused"
+    node: "5054:2699"
+    source: figma
+    ref: drobtinice/breadcrumbs/viewport-mobile-state-focused.png
+    story: gradniki-drobtinice--variants
+    selector: "[data-variant='Viewport=Mobile, State=Focused'] .ms-breadcrumbs__list"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 267
+    frameHeight: 112
+    state: "Viewport=Mobile, State=Focused."
+    reach: "Zgodba Vse različice."
+  - n: 197
+    title: "Drobtinice · Vse različice · Viewport=Mobile, State=Disabled"
+    node: "5054:2705"
+    source: figma
+    ref: drobtinice/breadcrumbs/viewport-mobile-state-disabled.png
+    story: gradniki-drobtinice--variants
+    selector: "[data-variant='Viewport=Mobile, State=Disabled'] .ms-breadcrumbs__list"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 245
+    frameHeight: 112
+    state: "Viewport=Mobile, State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: breadcrumbs-interakcija
+  title: "25. Drobtinice: prava interakcija in širine iz Figme"
+  screens:
+  - n: 198
+    title: "Drobtinice · prava interakcija · Viewport=Desktop, State=Hover"
+    node: "5054:2671"
+    source: figma
+    ref: drobtinice/breadcrumbs/viewport-desktop-state-hover.png
+    story: gradniki-drobtinice--default
+    selector: ".ms-breadcrumbs__list"
+    args: "state:default;viewport:desktop"
+    steps: "hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+    bg: '#ffffff'
+    frameWidth: 312
+    frameHeight: 112
+    state: "Viewport=Desktop, State=Hover, dosežen s koraki: hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link."
+    reach: "Zgodba Privzeto z args state:default;viewport:desktop; koraki hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link."
+  - n: 199
+    title: "Drobtinice · prava interakcija · Viewport=Desktop, State=Focused"
+    node: "5054:2677"
+    source: figma
+    ref: drobtinice/breadcrumbs/viewport-desktop-state-focused.png
+    story: gradniki-drobtinice--default
+    selector: ".ms-breadcrumbs__list"
+    args: "state:default;viewport:desktop"
+    steps: "focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+    bg: '#ffffff'
+    frameWidth: 324
+    frameHeight: 112
+    state: "Viewport=Desktop, State=Focused, dosežen s koraki: focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link."
+    reach: "Zgodba Privzeto z args state:default;viewport:desktop; koraki focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link."
+  - n: 200
+    title: "Drobtinice · prava interakcija · Viewport=Mobile, State=Hover"
+    node: "5054:2695"
+    source: figma
+    ref: drobtinice/breadcrumbs/viewport-mobile-state-hover.png
+    story: gradniki-drobtinice--default
+    selector: ".ms-breadcrumbs__list"
+    args: "state:default;viewport:mobile"
+    steps: "hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+    bg: '#ffffff'
+    frameWidth: 245
+    frameHeight: 112
+    state: "Viewport=Mobile, State=Hover, dosežen s koraki: hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link."
+    reach: "Zgodba Privzeto z args state:default;viewport:mobile; koraki hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link."
+  - n: 201
+    title: "Drobtinice · prava interakcija · Viewport=Mobile, State=Focused"
+    node: "5054:2699"
+    source: figma
+    ref: drobtinice/breadcrumbs/viewport-mobile-state-focused.png
+    story: gradniki-drobtinice--default
+    selector: ".ms-breadcrumbs__list"
+    args: "state:default;viewport:mobile"
+    steps: "focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+    bg: '#ffffff'
+    frameWidth: 267
+    frameHeight: 112
+    state: "Viewport=Mobile, State=Focused, dosežen s koraki: focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link."
+    reach: "Zgodba Privzeto z args state:default;viewport:mobile; koraki focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link."
+- id: accordion-vse-razlicice
+  title: "26. Harmonika: Vse različice"
+  screens:
+  - n: 202
+    title: "Harmonika · Vse različice · Viewport=Desktop, State=Collapsed"
+    node: "5054:3306"
+    source: figma
+    ref: harmonika/accordion/viewport-desktop-state-collapsed.png
+    story: gradniki-harmonika--variants
+    selector: "[data-variant='Viewport=Desktop, State=Collapsed'] .ms-accordion__item"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 102
+    state: "Viewport=Desktop, State=Collapsed."
+    reach: "Zgodba Vse različice."
+  - n: 203
+    title: "Harmonika · Vse različice · Viewport=Desktop, State=Hover"
+    node: "5054:3313"
+    source: figma
+    ref: harmonika/accordion/viewport-desktop-state-hover.png
+    story: gradniki-harmonika--variants
+    selector: "[data-variant='Viewport=Desktop, State=Hover'] .ms-accordion__item"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 104
+    state: "Viewport=Desktop, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 204
+    title: "Harmonika · Vse različice · Viewport=Desktop, State=Focused"
+    node: "5054:3319"
+    source: figma
+    ref: harmonika/accordion/viewport-desktop-state-focused.png
+    story: gradniki-harmonika--variants
+    selector: "[data-variant='Viewport=Desktop, State=Focused'] .ms-accordion__item"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 104
+    state: "Viewport=Desktop, State=Focused."
+    reach: "Zgodba Vse različice."
+  - n: 205
+    title: "Harmonika · Vse različice · Viewport=Desktop, State=Expanded"
+    node: "5054:3326"
+    source: figma
+    ref: harmonika/accordion/viewport-desktop-state-expanded.png
+    story: gradniki-harmonika--variants
+    selector: "[data-variant='Viewport=Desktop, State=Expanded'] .ms-accordion__item"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 377
+    state: "Viewport=Desktop, State=Expanded."
+    reach: "Zgodba Vse različice."
+  - n: 206
+    title: "Harmonika · Vse različice · Viewport=Desktop, State=Disabled"
+    node: "5054:3347"
+    source: figma
+    ref: harmonika/accordion/viewport-desktop-state-disabled.png
+    story: gradniki-harmonika--variants
+    selector: "[data-variant='Viewport=Desktop, State=Disabled'] .ms-accordion__item"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 102
+    state: "Viewport=Desktop, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 207
+    title: "Harmonika · Vse različice · Viewport=Mobile, State=Collapsed"
+    node: "5054:3353"
+    source: figma
+    ref: harmonika/accordion/viewport-mobile-state-collapsed.png
+    story: gradniki-harmonika--variants
+    selector: "[data-variant='Viewport=Mobile, State=Collapsed'] .ms-accordion__item"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 389
+    frameHeight: 102
+    state: "Viewport=Mobile, State=Collapsed."
+    reach: "Zgodba Vse različice."
+  - n: 208
+    title: "Harmonika · Vse različice · Viewport=Mobile, State=Focused"
+    node: "5054:3360"
+    source: figma
+    ref: harmonika/accordion/viewport-mobile-state-focused.png
+    story: gradniki-harmonika--variants
+    selector: "[data-variant='Viewport=Mobile, State=Focused'] .ms-accordion__item"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 389
+    frameHeight: 104
+    state: "Viewport=Mobile, State=Focused."
+    reach: "Zgodba Vse različice."
+  - n: 209
+    title: "Harmonika · Vse različice · Viewport=Mobile, State=Expanded"
+    node: "5054:3367"
+    source: figma
+    ref: harmonika/accordion/viewport-mobile-state-expanded.png
+    story: gradniki-harmonika--variants
+    selector: "[data-variant='Viewport=Mobile, State=Expanded'] .ms-accordion__item"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 389
+    frameHeight: 425
+    state: "Viewport=Mobile, State=Expanded."
+    reach: "Zgodba Vse različice."
+  - n: 210
+    title: "Harmonika · Vse različice · Viewport=Mobile, State=Disabled"
+    node: "5054:3388"
+    source: figma
+    ref: harmonika/accordion/viewport-mobile-state-disabled.png
+    story: gradniki-harmonika--variants
+    selector: "[data-variant='Viewport=Mobile, State=Disabled'] .ms-accordion__item"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 389
+    frameHeight: 102
+    state: "Viewport=Mobile, State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: accordion-interakcija
+  title: "27. Harmonika: prava interakcija in širine iz Figme"
+  screens:
+  - n: 211
+    title: "Harmonika · prava interakcija · Viewport=Desktop, State=Hover"
+    node: "5054:3313"
+    source: figma
+    ref: harmonika/accordion/viewport-desktop-state-hover.png
+    story: gradniki-harmonika--default
+    selector: ".ms-accordion__item"
+    args: "state:collapsed;viewport:desktop"
+    steps: "hover:.ms-accordion__trigger"
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 104
+    state: "Viewport=Desktop, State=Hover, dosežen s koraki: hover:.ms-accordion__trigger."
+    reach: "Zgodba Privzeto z args state:collapsed;viewport:desktop; koraki hover:.ms-accordion__trigger."
+  - n: 212
+    title: "Harmonika · prava interakcija · Viewport=Desktop, State=Focused"
+    node: "5054:3319"
+    source: figma
+    ref: harmonika/accordion/viewport-desktop-state-focused.png
+    story: gradniki-harmonika--default
+    selector: ".ms-accordion__item"
+    args: "state:collapsed;viewport:desktop"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 104
+    state: "Viewport=Desktop, State=Focused, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args state:collapsed;viewport:desktop; koraki key:Tab."
+  - n: 213
+    title: "Harmonika · prava interakcija · Viewport=Mobile, State=Focused"
+    node: "5054:3360"
+    source: figma
+    ref: harmonika/accordion/viewport-mobile-state-focused.png
+    story: gradniki-harmonika--default
+    selector: ".ms-accordion__item"
+    args: "state:collapsed;viewport:mobile"
+    steps: "key:Tab"
+    bg: '#ffffff'
+    frameWidth: 389
+    frameHeight: 104
+    state: "Viewport=Mobile, State=Focused, dosežen s koraki: key:Tab."
+    reach: "Zgodba Privzeto z args state:collapsed;viewport:mobile; koraki key:Tab."
+  - n: 214
+    title: "Harmonika · prava interakcija · Viewport=Desktop, State=Expanded"
+    node: "5054:3326"
+    source: figma
+    ref: harmonika/accordion/viewport-desktop-state-expanded.png
+    story: gradniki-harmonika--default
+    selector: ".ms-accordion__item"
+    args: "state:collapsed;viewport:desktop"
+    steps: "click:.ms-accordion__trigger ;; click:body"
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 377
+    state: "Viewport=Desktop, State=Expanded, dosežen s koraki: click:.ms-accordion__trigger ;; click:body."
+    reach: "Zgodba Privzeto z args state:collapsed;viewport:desktop; koraki click:.ms-accordion__trigger ;; click:body."
+  - n: 215
+    title: "Harmonika · prava interakcija · Viewport=Mobile, State=Expanded"
+    node: "5054:3367"
+    source: figma
+    ref: harmonika/accordion/viewport-mobile-state-expanded.png
+    story: gradniki-harmonika--default
+    selector: ".ms-accordion__item"
+    args: "state:collapsed;viewport:mobile"
+    steps: "click:.ms-accordion__trigger ;; click:body"
+    bg: '#ffffff'
+    frameWidth: 389
+    frameHeight: 425
+    state: "Viewport=Mobile, State=Expanded, dosežen s koraki: click:.ms-accordion__trigger ;; click:body."
+    reach: "Zgodba Privzeto z args state:collapsed;viewport:mobile; koraki click:.ms-accordion__trigger ;; click:body."
+- id: service-vse-razlicice
+  title: "28. Kartica storitve: Vse različice"
+  screens:
+  - n: 216
+    title: "Kartica storitve · Vse različice · State=Default"
+    node: "5054:2447"
+    source: figma
+    ref: kartica/service/state-default.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-storitve--variants
+    selector: "[data-variant='State=Default'] .ms-service-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 328
+    state: "State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 217
+    title: "Kartica storitve · Vse različice · State=Hover"
+    node: "5054:2455"
+    source: figma
+    ref: kartica/service/state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-storitve--variants
+    selector: "[data-variant='State=Hover'] .ms-service-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 328
+    state: "State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 218
+    title: "Kartica storitve · Vse različice · State=Focused"
+    node: "5054:2463"
+    source: figma
+    ref: kartica/service/state-focused.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-storitve--variants
+    selector: "[data-variant='State=Focused'] .ms-service-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 328
+    state: "State=Focused."
+    reach: "Zgodba Vse različice."
+  - n: 219
+    title: "Kartica storitve · Vse različice · State=Active"
+    node: "5054:2471"
+    source: figma
+    ref: kartica/service/state-active.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-storitve--variants
+    selector: "[data-variant='State=Active'] .ms-service-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 328
+    state: "State=Active."
+    reach: "Zgodba Vse različice."
+  - n: 220
+    title: "Kartica storitve · Vse različice · State=Disabled"
+    node: "5054:2479"
+    source: figma
+    ref: kartica/service/state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-storitve--variants
+    selector: "[data-variant='State=Disabled'] .ms-service-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 328
+    state: "State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: service-interakcija
+  title: "29. Kartica storitve: prava interakcija in širine iz Figme"
+  screens:
+  - n: 221
+    title: "Kartica storitve · prava interakcija · State=Hover"
+    node: "5054:2455"
+    source: figma
+    ref: kartica/service/state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-storitve--default
+    selector: ".ms-service-card"
+    args: "state:default"
+    steps: "hover:.ms-service-card"
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 328
+    state: "State=Hover, dosežen s koraki: hover:.ms-service-card."
+    reach: "Zgodba Privzeto z args state:default; koraki hover:.ms-service-card."
+  - n: 222
+    title: "Kartica storitve · prava interakcija · State=Focused"
+    node: "5054:2463"
+    source: figma
+    ref: kartica/service/state-focused.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-storitve--default
+    selector: ".ms-service-card"
+    args: "state:default"
+    steps: "focus:.ms-service-card__link"
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 328
+    state: "State=Focused, dosežen s koraki: focus:.ms-service-card__link."
+    reach: "Zgodba Privzeto z args state:default; koraki focus:.ms-service-card__link."
+- id: news-vse-razlicice
+  title: "30. Kartica novice: Vse različice"
+  screens:
+  - n: 223
+    title: "Kartica novice · Vse različice · Media=Image, State=Default"
+    node: "5054:2488"
+    source: figma
+    ref: kartica/news/media-image-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--variants
+    selector: "[data-variant='Media=Image, State=Default'] .ms-news-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 484
+    state: "Media=Image, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 224
+    title: "Kartica novice · Vse različice · Media=Image, State=Hover"
+    node: "5054:2499"
+    source: figma
+    ref: kartica/news/media-image-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--variants
+    selector: "[data-variant='Media=Image, State=Hover'] .ms-news-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 482
+    state: "Media=Image, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 225
+    title: "Kartica novice · Vse različice · Media=Image, State=Focused"
+    node: "5054:2510"
+    source: figma
+    ref: kartica/news/media-image-state-focused.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--variants
+    selector: "[data-variant='Media=Image, State=Focused'] .ms-news-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 482
+    state: "Media=Image, State=Focused."
+    reach: "Zgodba Vse različice."
+  - n: 226
+    title: "Kartica novice · Vse različice · Media=Image, State=Active"
+    node: "5054:2551"
+    source: figma
+    ref: kartica/news/media-image-state-active.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--variants
+    selector: "[data-variant='Media=Image, State=Active'] .ms-news-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 486
+    state: "Media=Image, State=Active."
+    reach: "Zgodba Vse različice."
+  - n: 227
+    title: "Kartica novice · Vse različice · Media=Image, State=Disabled"
+    node: "5054:2562"
+    source: figma
+    ref: kartica/news/media-image-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--variants
+    selector: "[data-variant='Media=Image, State=Disabled'] .ms-news-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 484
+    state: "Media=Image, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 228
+    title: "Kartica novice · Vse različice · Media=None, State=Default"
+    node: "5054:2521"
+    source: figma
+    ref: kartica/news/media-none-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--variants
+    selector: "[data-variant='Media=None, State=Default'] .ms-news-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 306
+    state: "Media=None, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 229
+    title: "Kartica novice · Vse različice · Media=None, State=Hover"
+    node: "5054:2531"
+    source: figma
+    ref: kartica/news/media-none-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--variants
+    selector: "[data-variant='Media=None, State=Hover'] .ms-news-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 306
+    state: "Media=None, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 230
+    title: "Kartica novice · Vse različice · Media=None, State=Focused"
+    node: "5054:2541"
+    source: figma
+    ref: kartica/news/media-none-state-focused.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--variants
+    selector: "[data-variant='Media=None, State=Focused'] .ms-news-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 306
+    state: "Media=None, State=Focused."
+    reach: "Zgodba Vse različice."
+  - n: 231
+    title: "Kartica novice · Vse različice · Media=None, State=Active"
+    node: "5054:2573"
+    source: figma
+    ref: kartica/news/media-none-state-active.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--variants
+    selector: "[data-variant='Media=None, State=Active'] .ms-news-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 306
+    state: "Media=None, State=Active."
+    reach: "Zgodba Vse različice."
+  - n: 232
+    title: "Kartica novice · Vse različice · Media=None, State=Disabled"
+    node: "5054:2583"
+    source: figma
+    ref: kartica/news/media-none-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--variants
+    selector: "[data-variant='Media=None, State=Disabled'] .ms-news-card"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 306
+    state: "Media=None, State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: news-interakcija
+  title: "31. Kartica novice: prava interakcija in širine iz Figme"
+  screens:
+  - n: 233
+    title: "Kartica novice · prava interakcija · Media=Image, State=Hover"
+    node: "5054:2499"
+    source: figma
+    ref: kartica/news/media-image-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--default
+    selector: ".ms-news-card"
+    args: "state:default;media:image"
+    steps: "hover:.ms-news-card"
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 482
+    state: "Media=Image, State=Hover, dosežen s koraki: hover:.ms-news-card."
+    reach: "Zgodba Privzeto z args state:default;media:image; koraki hover:.ms-news-card."
+  - n: 234
+    title: "Kartica novice · prava interakcija · Media=Image, State=Focused"
+    node: "5054:2510"
+    source: figma
+    ref: kartica/news/media-image-state-focused.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--default
+    selector: ".ms-news-card"
+    args: "state:default;media:image"
+    steps: "focus:.ms-news-card__link"
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 482
+    state: "Media=Image, State=Focused, dosežen s koraki: focus:.ms-news-card__link."
+    reach: "Zgodba Privzeto z args state:default;media:image; koraki focus:.ms-news-card__link."
+  - n: 235
+    title: "Kartica novice · prava interakcija · Media=None, State=Hover"
+    node: "5054:2531"
+    source: figma
+    ref: kartica/news/media-none-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--default
+    selector: ".ms-news-card"
+    args: "state:default;media:none"
+    steps: "hover:.ms-news-card"
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 306
+    state: "Media=None, State=Hover, dosežen s koraki: hover:.ms-news-card."
+    reach: "Zgodba Privzeto z args state:default;media:none; koraki hover:.ms-news-card."
+  - n: 236
+    title: "Kartica novice · prava interakcija · Media=None, State=Focused"
+    node: "5054:2541"
+    source: figma
+    ref: kartica/news/media-none-state-focused.outer6.png
+    refOutset: 6
+    story: gradniki-kartica-novice--default
+    selector: ".ms-news-card"
+    args: "state:default;media:none"
+    steps: "focus:.ms-news-card__link"
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 306
+    state: "Media=None, State=Focused, dosežen s koraki: focus:.ms-news-card__link."
+    reach: "Zgodba Privzeto z args state:default;media:none; koraki focus:.ms-news-card__link."

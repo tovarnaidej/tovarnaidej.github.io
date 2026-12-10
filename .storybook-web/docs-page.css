@@ -4,3 +4,15 @@
  * that changes its height while a control of the table is dragged) go here, scoped to .sb-story,
  * as in .storybook/docs-page.css. Storybook only, never in widget CSS.
  */
+
+/* Pas za piškotke: drawn at its Figma width (1440) and scaled to the 938 px story column of the web
+   docs page (938 / 1440 ≈ 0.65); the container query still sees 1440, so the layout stays desktop. */
+.sb-story > [id$='-inner'] .sb-frame__view:has(> .sb-frame__code > .ms-cookie-bar)[style*='width: 1440px'] {
+  zoom: 0.65;
+}
+
+/* Koračnik, horizontal: drawn at its Figma width (1280) and scaled to the 938 px story column
+   (938 / 1280 ≈ 0.73); the container query still sees 1280, so the layout stays horizontal. */
+.sb-story > [id$='-inner'] .sb-frame__view:has(> .sb-frame__code > .ms-stepper)[style*='width: 1280px'] {
+  zoom: 0.73;
+}

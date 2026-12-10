@@ -16,6 +16,15 @@ async def _steps(page, steps):
             await page.locator(rest).first.hover()
         elif kind == 'click':
             await page.locator(rest).first.click()
+        elif kind == 'focus':
+            # keyboard-like focus (focus-visible), not a click
+            await page.locator(rest).first.focus()
+        elif kind == 'key':
+            await page.keyboard.press(rest)
+        elif kind == 'down':
+            # hover and hold the mouse button: :active
+            await page.locator(rest).first.hover()
+            await page.mouse.down()
         elif kind == 'keys':
             await page.keyboard.type(rest, delay=20)
         elif kind == 'wait':
@@ -64,7 +73,7 @@ async def _shot(page, ctx):
         }""",
         [PAD - r2['x'], PAD - r2['y']],
     )
-    if 'hover:' in (s.get('steps') or ''):
+    if 'hover:' in (s.get('steps') or '') or 'down:' in (s.get('steps') or ''):
         await page.mouse.move(PAD + r['width'] / 2, PAD + r['height'] - 24)
     await page.wait_for_timeout(200)
 
@@ -77,5 +86,5 @@ def _make(n):
 
 
 # one sNNN per screen in flows.yaml (all the same recipe); numbers are never reused
-for _n in range(1, 200):
+for _n in range(1, 2000):
     globals()[f's{_n:03d}'] = _make(_n)

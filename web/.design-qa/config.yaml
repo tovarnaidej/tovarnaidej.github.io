@@ -54,4 +54,5 @@ notIssues:
   - "Večvrstično vnosno polje: števec znakov sledi vnosu (»1 / 500«, »14 / 500«); Figma ima v vseh stanjih »0 / 500«."
   - "Nalaganje datoteke: ikona je originalni SVG iz Figme; Chromium robove poti zgladi drugače kot Figma (do 11 pik na robovih)."
   - "Nalaganje datoteke, Lebdenje: obroba je v Figmi zunaj okvirja (cona je 145 namesto 147), zato zaslon zajame 2 px okrog gradnika."
+  - "Obroba in obroč fokusa zunaj okvirja (gumbi, kartice): izvoz variante iz Figme ju odreže, zato je dizajn izrez iz celega seta s 6 px okrog variante (tools/web-figma/outer-crops.mjs)."
   - "Besedilo riše Figma brez hintinga, Chromium na Windows z njim: robovi črk se razlikujejo za delček pike, položaj besedila je enak (tools/web-figma/compare.mjs: robovi črnila do 0,5 px)."

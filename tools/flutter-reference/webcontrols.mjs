@@ -59,6 +59,12 @@ const BY_DESIGN = [
   ['gradniki-vnosno-polje', 'Stanje', 'Lebdenje', 'Figma: State=Hover je enak State=Default'],
   ['gradniki-pregled-pred-oddajo', 'Raven naslova', null, 'element naslova (h2 / h3 / h4), videz ostane enak'],
   ['gradniki-večvrstično-vnosno-polje', 'Stanje', 'Lebdenje', 'Figma: State=Hover je enak State=Default'],
+  ['gradniki-drobtinice', 'Dostopno ime', null, 'aria-label navigacije, videz ostane enak'],
+  ['gradniki-kartica-storitve', 'Raven naslova', null, 'element naslova (h2 / h3 / h4), videz ostane enak'],
+  ['gradniki-kartica-novice', 'Raven naslova', null, 'element naslova (h2 / h3 / h4), videz ostane enak'],
+  ['gradniki-kartica-novice', 'Opis slike', null, 'alternativni opis slike (alt), videz ostane enak'],
+  ['gradniki-koračnik', 'Postavitev', 'Vodoravna', 'pri širini 1280 je samodejna postavitev že vodoravna'],
+  ['gradniki-harmonika', 'Raven naslova', null, 'element naslova vprašanja (h2 / h3 / h4), videz ostane enak'],
   // as in all three catalog apps
   ['gradniki-mobile-iskalno-polje', 'Avatarji rezultatov', null, 'kot v katalogih: vpliva, ko so rezultati prikazani'],
   ['gradniki-mobile-iskalno-polje', 'Zapri', null, 'kot v katalogih: gumb x in vzorčno besedilo, ko so rezultati prikazani'],
@@ -78,6 +84,8 @@ const TAPS = [
   ['gradniki-mobile-drsnik', '.si-range-bar', 0.98, 'Vrednost', '100'],
   ['gradniki-mobile-izbira-potrditveno-polje', '.si-checkbox', 0.02, 'Označeno', 'true'],
   ['gradniki-mobile-izbira-preklopnik', '.si-switch__track', 0.5, 'Vklopljeno', 'true'],
+  ['gradniki-harmonika', '.ms-accordion__trigger', 0.5, 'Stanje', 'Odprto'],
+  ['gradniki-pas-za-piškotke', '.ms-cookie-bar__button--settings', 0.5, 'Stanje', 'Nastavitve'],
 ];
 
 function diffPixels(a, b, threshold) {
