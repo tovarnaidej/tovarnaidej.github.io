@@ -63,6 +63,7 @@ const BY_DESIGN = [
   ['gradniki-kartica-storitve', 'Raven naslova', null, 'element naslova (h2 / h3 / h4), videz ostane enak'],
   ['gradniki-kartica-novice', 'Raven naslova', null, 'element naslova (h2 / h3 / h4), videz ostane enak'],
   ['gradniki-kartica-novice', 'Opis slike', null, 'alternativni opis slike (alt), videz ostane enak'],
+  ['gradniki-iskalnik', 'Oznaka', null, 'vizualno skrita oznaka polja'],
   ['gradniki-koračnik', 'Postavitev', 'Vodoravna', 'pri širini 1280 je samodejna postavitev že vodoravna'],
   ['gradniki-harmonika', 'Raven naslova', null, 'element naslova vprašanja (h2 / h3 / h4), videz ostane enak'],
   // as in all three catalog apps

@@ -93,6 +93,9 @@
   /* Effects: Figma has no effect styles for these, so they are named by their use */
   --ms-shadow-card-hover: 0 8px 24px 0 rgb(15 23 41 / 0.14); /* Kartica storitve / novice, Hover: #0F1729 14 %, 0 / 8, blur 24 */
   --ms-shadow-cookie-bar: 0 -3px 12px 0 rgb(0 0 0 / 0.12); /* Pas za piškotke: Figma DROP_SHADOW #000 12 %, 0 / -3, blur 12 */
+  --ms-shadow-search-suggestions: 0 8px 20px 0 rgb(15 23 41 / 0.14); /* Iskalnik, predlogi: fitted to the Figma export, error 0.5 / 255 */
+  --ms-shadow-modal: 0 8px 28px 0 rgb(0 0 0 / 0.18); /* Modalno okno: Figma DROP_SHADOW #000 18 %, 0 / 8, blur 28 */
+  --ms-color-modal-backdrop: rgb(24 33 37 / 0.6); /* Modalno okno: not in Figma (an assumption: Color/Components/Neutral/182125 at 60 %) */
   --ms-shadow-accordion-hover: 0 4px 10px 0 rgb(0 0 0 / 0.125); /* Harmonika, Hover: fitted to the Figma export (the bridge gives no effects), alpha within 2 / 255 */
 
   /*
@@ -157,7 +160,7 @@
   --ms-type-label-13_94-21_32-bold: 700 13.94px/21.32px var(--ms-font-family); /* Republika/Components/Label/13.94–21.32/Bold */
   --ms-type-label-14-20-bold: 700 14px/20px var(--ms-font-family); /* Republika/Components/Label/14–20/Bold */
   --ms-type-label-14-20-medium: 500 14px/20px var(--ms-font-family); /* Republika/Components/Label/14–20/Medium */
-  --ms-type-label-14-20-medium-top: 1px;
+  --ms-type-label-14-20-medium-top: 1.25px;
   --ms-type-label-14-21-bold: 700 14px/21px var(--ms-font-family); /* Republika/Components/Label/14–21/Bold */
   --ms-type-label-14-21-medium: 500 14px/21px var(--ms-font-family); /* Republika/Components/Label/14–21/Medium */
   --ms-type-label-15-20-bold: 700 15px/20px var(--ms-font-family); /* Republika/Components/Label/15–20/Bold */
@@ -196,6 +199,7 @@
   --ms-type-title-20-29-bold: 700 20px/29px var(--ms-font-family); /* Republika/Components/Title/20–29/Bold */
   --ms-type-title-20-29-regular: 400 20px/29px var(--ms-font-family); /* Republika/Components/Title/20–29/Regular */
   --ms-type-title-22-32-bold: 700 22px/32px var(--ms-font-family); /* Republika/Components/Title/22–32/Bold */
+  --ms-type-title-22-32-bold-top: 1px;
   --ms-type-title-22-33-bold: 700 22px/33px var(--ms-font-family); /* Republika/Components/Title/22–33/Bold */
   --ms-type-title-22-33-regular: 400 22px/33px var(--ms-font-family); /* Republika/Components/Title/22–33/Regular */
   --ms-type-title-22-33-regular-top: 1px;

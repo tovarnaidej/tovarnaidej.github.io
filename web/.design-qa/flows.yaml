@@ -3554,3 +3554,1442 @@ flows:
     frameHeight: 306
     state: "Media=None, State=Focused, dosežen s koraki: focus:.ms-news-card__link."
     reach: "Zgodba Privzeto z args state:default;media:none; koraki focus:.ms-news-card__link."
+- id: alert-primary-vse-razlicice
+  title: "32. Obvestilo, primarno: Vse različice"
+  screens:
+  - n: 237
+    title: "Obvestilo, primarno · Vse različice · Theme=Primary, Type=Success, Viewport=Desktop"
+    node: "5054:1956"
+    source: figma
+    ref: obvestila/alert-primary/theme-primary-type-success-viewport-desktop.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='Theme=Primary, Type=Success, Viewport=Desktop'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 752
+    frameHeight: 146
+    state: "Theme=Primary, Type=Success, Viewport=Desktop."
+    reach: "Zgodba Vse različice."
+  - n: 238
+    title: "Obvestilo, primarno · Vse različice · Theme=Primary, Type=Success, Viewport=Mobile"
+    node: "5054:1966"
+    source: figma
+    ref: obvestila/alert-primary/theme-primary-type-success-viewport-mobile.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='Theme=Primary, Type=Success, Viewport=Mobile'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 412
+    frameHeight: 163
+    state: "Theme=Primary, Type=Success, Viewport=Mobile."
+    reach: "Zgodba Vse različice."
+  - n: 239
+    title: "Obvestilo, primarno · Vse različice · Theme=Primary, Type=Warning, Viewport=Desktop"
+    node: "5054:1974"
+    source: figma
+    ref: obvestila/alert-primary/theme-primary-type-warning-viewport-desktop.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='Theme=Primary, Type=Warning, Viewport=Desktop'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 756
+    frameHeight: 146
+    state: "Theme=Primary, Type=Warning, Viewport=Desktop."
+    reach: "Zgodba Vse različice."
+  - n: 240
+    title: "Obvestilo, primarno · Vse različice · Theme=Primary, Type=Warning, Viewport=Mobile"
+    node: "5054:1984"
+    source: figma
+    ref: obvestila/alert-primary/theme-primary-type-warning-viewport-mobile.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='Theme=Primary, Type=Warning, Viewport=Mobile'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 412
+    frameHeight: 163
+    state: "Theme=Primary, Type=Warning, Viewport=Mobile."
+    reach: "Zgodba Vse različice."
+  - n: 241
+    title: "Obvestilo, primarno · Vse različice · Theme=Primary, Type=Error, Viewport=Desktop"
+    node: "5054:1992"
+    source: figma
+    ref: obvestila/alert-primary/theme-primary-type-error-viewport-desktop.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='Theme=Primary, Type=Error, Viewport=Desktop'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 752
+    frameHeight: 146
+    state: "Theme=Primary, Type=Error, Viewport=Desktop."
+    reach: "Zgodba Vse različice."
+  - n: 242
+    title: "Obvestilo, primarno · Vse različice · Theme=Primary, Type=Error, Viewport=Mobile"
+    node: "5054:2002"
+    source: figma
+    ref: obvestila/alert-primary/theme-primary-type-error-viewport-mobile.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='Theme=Primary, Type=Error, Viewport=Mobile'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 412
+    frameHeight: 163
+    state: "Theme=Primary, Type=Error, Viewport=Mobile."
+    reach: "Zgodba Vse različice."
+  - n: 243
+    title: "Obvestilo, primarno · Vse različice · Theme=Primary, Type=Information, Viewport=Desktop"
+    node: "5054:2010"
+    source: figma
+    ref: obvestila/alert-primary/theme-primary-type-information-viewport-desktop.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='Theme=Primary, Type=Information, Viewport=Desktop'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 752
+    frameHeight: 167
+    state: "Theme=Primary, Type=Information, Viewport=Desktop."
+    reach: "Zgodba Vse različice."
+  - n: 244
+    title: "Obvestilo, primarno · Vse različice · Theme=Primary, Type=Information, Viewport=Mobile"
+    node: "5054:2020"
+    source: figma
+    ref: obvestila/alert-primary/theme-primary-type-information-viewport-mobile.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='Theme=Primary, Type=Information, Viewport=Mobile'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 412
+    frameHeight: 184
+    state: "Theme=Primary, Type=Information, Viewport=Mobile."
+    reach: "Zgodba Vse različice."
+- id: alert-light-vse-razlicice
+  title: "33. Obvestilo, svetlo: Vse različice"
+  screens:
+  - n: 245
+    title: "Obvestilo, svetlo · Vse različice · FINAL / Alert / Responsive/Light/Success/Desktop"
+    node: "5054:2090"
+    source: figma
+    ref: obvestila/alert-light/final-alert-responsive-light-success-desktop.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='FINAL / Alert / Responsive/Light/Success/Desktop'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 752
+    frameHeight: 146
+    state: "FINAL / Alert / Responsive/Light/Success/Desktop."
+    reach: "Zgodba Vse različice."
+  - n: 246
+    title: "Obvestilo, svetlo · Vse različice · FINAL / Alert / Responsive/Light/Success/Mobile"
+    node: "5054:2028"
+    source: figma
+    ref: obvestila/alert-light/final-alert-responsive-light-success-mobile.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='FINAL / Alert / Responsive/Light/Success/Mobile'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 412
+    frameHeight: 163
+    state: "FINAL / Alert / Responsive/Light/Success/Mobile."
+    reach: "Zgodba Vse različice."
+  - n: 247
+    title: "Obvestilo, svetlo · Vse različice · FINAL / Alert / Responsive/Light/Warning/Desktop"
+    node: "5054:2080"
+    source: figma
+    ref: obvestila/alert-light/final-alert-responsive-light-warning-desktop.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='FINAL / Alert / Responsive/Light/Warning/Desktop'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 752
+    frameHeight: 146
+    state: "FINAL / Alert / Responsive/Light/Warning/Desktop."
+    reach: "Zgodba Vse različice."
+  - n: 248
+    title: "Obvestilo, svetlo · Vse različice · FINAL / Alert / Responsive/Light/Warning/Mobile"
+    node: "5054:2036"
+    source: figma
+    ref: obvestila/alert-light/final-alert-responsive-light-warning-mobile.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='FINAL / Alert / Responsive/Light/Warning/Mobile'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 412
+    frameHeight: 163
+    state: "FINAL / Alert / Responsive/Light/Warning/Mobile."
+    reach: "Zgodba Vse različice."
+  - n: 249
+    title: "Obvestilo, svetlo · Vse različice · FINAL / Alert / Responsive/Light/Error/Desktop"
+    node: "5054:2060"
+    source: figma
+    ref: obvestila/alert-light/final-alert-responsive-light-error-desktop.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='FINAL / Alert / Responsive/Light/Error/Desktop'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 752
+    frameHeight: 146
+    state: "FINAL / Alert / Responsive/Light/Error/Desktop."
+    reach: "Zgodba Vse različice."
+  - n: 250
+    title: "Obvestilo, svetlo · Vse različice · FINAL / Alert / Responsive/Light/Error/Mobile"
+    node: "5054:2044"
+    source: figma
+    ref: obvestila/alert-light/final-alert-responsive-light-error-mobile.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='FINAL / Alert / Responsive/Light/Error/Mobile'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 412
+    frameHeight: 163
+    state: "FINAL / Alert / Responsive/Light/Error/Mobile."
+    reach: "Zgodba Vse različice."
+  - n: 251
+    title: "Obvestilo, svetlo · Vse različice · FINAL / Alert / Responsive/Light/Information/Desktop"
+    node: "5054:2070"
+    source: figma
+    ref: obvestila/alert-light/final-alert-responsive-light-information-desktop.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='FINAL / Alert / Responsive/Light/Information/Desktop'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 752
+    frameHeight: 167
+    state: "FINAL / Alert / Responsive/Light/Information/Desktop."
+    reach: "Zgodba Vse različice."
+  - n: 252
+    title: "Obvestilo, svetlo · Vse različice · FINAL / Alert / Responsive/Light/Information/Mobile"
+    node: "5054:2052"
+    source: figma
+    ref: obvestila/alert-light/final-alert-responsive-light-information-mobile.png
+    story: gradniki-obvestilo--variants
+    selector: "[data-variant='FINAL / Alert / Responsive/Light/Information/Mobile'] .ms-alert"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 412
+    frameHeight: 184
+    state: "FINAL / Alert / Responsive/Light/Information/Mobile."
+    reach: "Zgodba Vse različice."
+- id: cookie-bar-vse-razlicice
+  title: "34. Pas za piškotke: Vse različice"
+  screens:
+  - n: 253
+    title: "Pas za piškotke · Vse različice · Theme=Primary, Viewport=Desktop, State=Default"
+    node: "5055:3537"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-primary-viewport-desktop-state-default.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Primary, Viewport=Desktop, State=Default'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 146
+    state: "Theme=Primary, Viewport=Desktop, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 254
+    title: "Pas za piškotke · Vse različice · Theme=Primary, Viewport=Desktop, State=Settings"
+    node: "5055:3549"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-primary-viewport-desktop-state-settings.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Primary, Viewport=Desktop, State=Settings'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 121
+    state: "Theme=Primary, Viewport=Desktop, State=Settings."
+    reach: "Zgodba Vse različice."
+  - n: 255
+    title: "Pas za piškotke · Vse različice · Theme=Primary, Viewport=Desktop, State=Saved"
+    node: "5055:3558"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-primary-viewport-desktop-state-saved.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Primary, Viewport=Desktop, State=Saved'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 121
+    state: "Theme=Primary, Viewport=Desktop, State=Saved."
+    reach: "Zgodba Vse različice."
+  - n: 256
+    title: "Pas za piškotke · Vse različice · Theme=Primary, Viewport=Desktop, State=Error"
+    node: "5055:3565"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-primary-viewport-desktop-state-error.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Primary, Viewport=Desktop, State=Error'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 121
+    state: "Theme=Primary, Viewport=Desktop, State=Error."
+    reach: "Zgodba Vse različice."
+  - n: 257
+    title: "Pas za piškotke · Vse različice · Theme=Primary, Viewport=Mobile, State=Default"
+    node: "5055:3572"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-primary-viewport-mobile-state-default.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Primary, Viewport=Mobile, State=Default'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 294
+    state: "Theme=Primary, Viewport=Mobile, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 258
+    title: "Pas za piškotke · Vse različice · Theme=Primary, Viewport=Mobile, State=Settings"
+    node: "5055:3586"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-primary-viewport-mobile-state-settings.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Primary, Viewport=Mobile, State=Settings'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 215
+    state: "Theme=Primary, Viewport=Mobile, State=Settings."
+    reach: "Zgodba Vse različice."
+  - n: 259
+    title: "Pas za piškotke · Vse različice · Theme=Primary, Viewport=Mobile, State=Saved"
+    node: "5055:3595"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-primary-viewport-mobile-state-saved.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Primary, Viewport=Mobile, State=Saved'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 191
+    state: "Theme=Primary, Viewport=Mobile, State=Saved."
+    reach: "Zgodba Vse različice."
+  - n: 260
+    title: "Pas za piškotke · Vse različice · Theme=Primary, Viewport=Mobile, State=Error"
+    node: "5055:3602"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-primary-viewport-mobile-state-error.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Primary, Viewport=Mobile, State=Error'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 191
+    state: "Theme=Primary, Viewport=Mobile, State=Error."
+    reach: "Zgodba Vse različice."
+  - n: 261
+    title: "Pas za piškotke · Vse različice · Theme=Light, Viewport=Desktop, State=Default"
+    node: "5055:3609"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-light-viewport-desktop-state-default.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Light, Viewport=Desktop, State=Default'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 145
+    state: "Theme=Light, Viewport=Desktop, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 262
+    title: "Pas za piškotke · Vse različice · Theme=Light, Viewport=Desktop, State=Settings"
+    node: "5055:3621"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-light-viewport-desktop-state-settings.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Light, Viewport=Desktop, State=Settings'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 120
+    state: "Theme=Light, Viewport=Desktop, State=Settings."
+    reach: "Zgodba Vse različice."
+  - n: 263
+    title: "Pas za piškotke · Vse različice · Theme=Light, Viewport=Desktop, State=Saved"
+    node: "5055:3630"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-light-viewport-desktop-state-saved.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Light, Viewport=Desktop, State=Saved'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 120
+    state: "Theme=Light, Viewport=Desktop, State=Saved."
+    reach: "Zgodba Vse različice."
+  - n: 264
+    title: "Pas za piškotke · Vse različice · Theme=Light, Viewport=Desktop, State=Error"
+    node: "5055:3637"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-light-viewport-desktop-state-error.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Light, Viewport=Desktop, State=Error'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 120
+    state: "Theme=Light, Viewport=Desktop, State=Error."
+    reach: "Zgodba Vse različice."
+  - n: 265
+    title: "Pas za piškotke · Vse različice · Theme=Light, Viewport=Mobile, State=Default"
+    node: "5055:3644"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-light-viewport-mobile-state-default.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Light, Viewport=Mobile, State=Default'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 293
+    state: "Theme=Light, Viewport=Mobile, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 266
+    title: "Pas za piškotke · Vse različice · Theme=Light, Viewport=Mobile, State=Settings"
+    node: "5055:3657"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-light-viewport-mobile-state-settings.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Light, Viewport=Mobile, State=Settings'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 214
+    state: "Theme=Light, Viewport=Mobile, State=Settings."
+    reach: "Zgodba Vse različice."
+  - n: 267
+    title: "Pas za piškotke · Vse različice · Theme=Light, Viewport=Mobile, State=Saved"
+    node: "5055:3666"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-light-viewport-mobile-state-saved.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Light, Viewport=Mobile, State=Saved'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 190
+    state: "Theme=Light, Viewport=Mobile, State=Saved."
+    reach: "Zgodba Vse različice."
+  - n: 268
+    title: "Pas za piškotke · Vse različice · Theme=Light, Viewport=Mobile, State=Error"
+    node: "5055:3673"
+    source: figma
+    ref: pas-za-piskotke/cookie-bar/theme-light-viewport-mobile-state-error.png
+    story: gradniki-pas-za-piškotke--variants
+    selector: "[data-variant='Theme=Light, Viewport=Mobile, State=Error'] .ms-cookie-bar"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 191
+    state: "Theme=Light, Viewport=Mobile, State=Error."
+    reach: "Zgodba Vse različice."
+- id: stepper-vse-razlicice
+  title: "35. Koračnik: Vse različice"
+  screens:
+  - n: 269
+    title: "Koračnik · Vse različice · Orientation=Horizontal, State=Completed, Active step=1"
+    node: "5218:355"
+    source: figma
+    ref: koracnik/stepper/orientation-horizontal-state-completed-active-step-1.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Horizontal, State=Completed, Active step=1'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1312
+    frameHeight: 164
+    state: "Orientation=Horizontal, State=Completed, Active step=1."
+    reach: "Zgodba Vse različice."
+  - n: 270
+    title: "Koračnik · Vse različice · Orientation=Horizontal, State=Completed, Active step=2"
+    node: "5218:376"
+    source: figma
+    ref: koracnik/stepper/orientation-horizontal-state-completed-active-step-2.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Horizontal, State=Completed, Active step=2'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1312
+    frameHeight: 164
+    state: "Orientation=Horizontal, State=Completed, Active step=2."
+    reach: "Zgodba Vse različice."
+  - n: 271
+    title: "Koračnik · Vse različice · Orientation=Horizontal, State=Completed, Active step=3"
+    node: "5218:397"
+    source: figma
+    ref: koracnik/stepper/orientation-horizontal-state-completed-active-step-3.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Horizontal, State=Completed, Active step=3'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1312
+    frameHeight: 164
+    state: "Orientation=Horizontal, State=Completed, Active step=3."
+    reach: "Zgodba Vse različice."
+  - n: 272
+    title: "Koračnik · Vse različice · Orientation=Horizontal, State=Completed, Active step=4"
+    node: "5210:256"
+    source: figma
+    ref: koracnik/stepper/orientation-horizontal-state-completed-active-step-4.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Horizontal, State=Completed, Active step=4'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1312
+    frameHeight: 164
+    state: "Orientation=Horizontal, State=Completed, Active step=4."
+    reach: "Zgodba Vse različice."
+  - n: 273
+    title: "Koračnik · Vse različice · Orientation=Horizontal, State=Error, Active step=1"
+    node: "5218:502"
+    source: figma
+    ref: koracnik/stepper/orientation-horizontal-state-error-active-step-1.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Horizontal, State=Error, Active step=1'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1312
+    frameHeight: 164
+    state: "Orientation=Horizontal, State=Error, Active step=1."
+    reach: "Zgodba Vse različice."
+  - n: 274
+    title: "Koračnik · Vse različice · Orientation=Horizontal, State=Error, Active step=2"
+    node: "5210:279"
+    source: figma
+    ref: koracnik/stepper/orientation-horizontal-state-error-active-step-2.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Horizontal, State=Error, Active step=2'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1312
+    frameHeight: 164
+    state: "Orientation=Horizontal, State=Error, Active step=2."
+    reach: "Zgodba Vse različice."
+  - n: 275
+    title: "Koračnik · Vse različice · Orientation=Horizontal, State=Error, Active step=3"
+    node: "5218:523"
+    source: figma
+    ref: koracnik/stepper/orientation-horizontal-state-error-active-step-3.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Horizontal, State=Error, Active step=3'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1312
+    frameHeight: 164
+    state: "Orientation=Horizontal, State=Error, Active step=3."
+    reach: "Zgodba Vse različice."
+  - n: 276
+    title: "Koračnik · Vse različice · Orientation=Horizontal, State=Error, Active step=4"
+    node: "5218:544"
+    source: figma
+    ref: koracnik/stepper/orientation-horizontal-state-error-active-step-4.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Horizontal, State=Error, Active step=4'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1312
+    frameHeight: 164
+    state: "Orientation=Horizontal, State=Error, Active step=4."
+    reach: "Zgodba Vse različice."
+  - n: 277
+    title: "Koračnik · Vse različice · Orientation=Horizontal, State=In progress, Active step=1"
+    node: "5218:205"
+    source: figma
+    ref: koracnik/stepper/orientation-horizontal-state-in-progress-active-step-1.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Horizontal, State=In progress, Active step=1'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1312
+    frameHeight: 164
+    state: "Orientation=Horizontal, State=In progress, Active step=1."
+    reach: "Zgodba Vse različice."
+  - n: 278
+    title: "Koračnik · Vse različice · Orientation=Horizontal, State=In progress, Active step=2"
+    node: "5210:233"
+    source: figma
+    ref: koracnik/stepper/orientation-horizontal-state-in-progress-active-step-2.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Horizontal, State=In progress, Active step=2'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1312
+    frameHeight: 164
+    state: "Orientation=Horizontal, State=In progress, Active step=2."
+    reach: "Zgodba Vse različice."
+  - n: 279
+    title: "Koračnik · Vse različice · Orientation=Horizontal, State=In progress, Active step=3"
+    node: "5218:226"
+    source: figma
+    ref: koracnik/stepper/orientation-horizontal-state-in-progress-active-step-3.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Horizontal, State=In progress, Active step=3'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1312
+    frameHeight: 164
+    state: "Orientation=Horizontal, State=In progress, Active step=3."
+    reach: "Zgodba Vse različice."
+  - n: 280
+    title: "Koračnik · Vse različice · Orientation=Horizontal, State=In progress, Active step=4"
+    node: "5218:247"
+    source: figma
+    ref: koracnik/stepper/orientation-horizontal-state-in-progress-active-step-4.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Horizontal, State=In progress, Active step=4'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1312
+    frameHeight: 164
+    state: "Orientation=Horizontal, State=In progress, Active step=4."
+    reach: "Zgodba Vse različice."
+  - n: 281
+    title: "Koračnik · Vse različice · Orientation=Vertical, State=Completed, Active step=1"
+    node: "5218:418"
+    source: figma
+    ref: koracnik/stepper/orientation-vertical-state-completed-active-step-1.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Vertical, State=Completed, Active step=1'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 380
+    state: "Orientation=Vertical, State=Completed, Active step=1."
+    reach: "Zgodba Vse različice."
+  - n: 282
+    title: "Koračnik · Vse različice · Orientation=Vertical, State=Completed, Active step=2"
+    node: "5218:446"
+    source: figma
+    ref: koracnik/stepper/orientation-vertical-state-completed-active-step-2.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Vertical, State=Completed, Active step=2'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 380
+    state: "Orientation=Vertical, State=Completed, Active step=2."
+    reach: "Zgodba Vse različice."
+  - n: 283
+    title: "Koračnik · Vse različice · Orientation=Vertical, State=Completed, Active step=3"
+    node: "5218:474"
+    source: figma
+    ref: koracnik/stepper/orientation-vertical-state-completed-active-step-3.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Vertical, State=Completed, Active step=3'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 380
+    state: "Orientation=Vertical, State=Completed, Active step=3."
+    reach: "Zgodba Vse različice."
+  - n: 284
+    title: "Koračnik · Vse različice · Orientation=Vertical, State=Completed, Active step=4"
+    node: "5210:257"
+    source: figma
+    ref: koracnik/stepper/orientation-vertical-state-completed-active-step-4.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Vertical, State=Completed, Active step=4'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 380
+    state: "Orientation=Vertical, State=Completed, Active step=4."
+    reach: "Zgodba Vse različice."
+  - n: 285
+    title: "Koračnik · Vse različice · Orientation=Vertical, State=Error, Active step=1"
+    node: "5218:565"
+    source: figma
+    ref: koracnik/stepper/orientation-vertical-state-error-active-step-1.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Vertical, State=Error, Active step=1'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 380
+    state: "Orientation=Vertical, State=Error, Active step=1."
+    reach: "Zgodba Vse različice."
+  - n: 286
+    title: "Koračnik · Vse različice · Orientation=Vertical, State=Error, Active step=2"
+    node: "5210:280"
+    source: figma
+    ref: koracnik/stepper/orientation-vertical-state-error-active-step-2.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Vertical, State=Error, Active step=2'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 380
+    state: "Orientation=Vertical, State=Error, Active step=2."
+    reach: "Zgodba Vse različice."
+  - n: 287
+    title: "Koračnik · Vse različice · Orientation=Vertical, State=Error, Active step=3"
+    node: "5218:594"
+    source: figma
+    ref: koracnik/stepper/orientation-vertical-state-error-active-step-3.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Vertical, State=Error, Active step=3'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 380
+    state: "Orientation=Vertical, State=Error, Active step=3."
+    reach: "Zgodba Vse različice."
+  - n: 288
+    title: "Koračnik · Vse različice · Orientation=Vertical, State=Error, Active step=4"
+    node: "5218:623"
+    source: figma
+    ref: koracnik/stepper/orientation-vertical-state-error-active-step-4.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Vertical, State=Error, Active step=4'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 380
+    state: "Orientation=Vertical, State=Error, Active step=4."
+    reach: "Zgodba Vse različice."
+  - n: 289
+    title: "Koračnik · Vse različice · Orientation=Vertical, State=In progress, Active step=1"
+    node: "5218:268"
+    source: figma
+    ref: koracnik/stepper/orientation-vertical-state-in-progress-active-step-1.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Vertical, State=In progress, Active step=1'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 380
+    state: "Orientation=Vertical, State=In progress, Active step=1."
+    reach: "Zgodba Vse različice."
+  - n: 290
+    title: "Koračnik · Vse različice · Orientation=Vertical, State=In progress, Active step=2"
+    node: "5210:234"
+    source: figma
+    ref: koracnik/stepper/orientation-vertical-state-in-progress-active-step-2.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Vertical, State=In progress, Active step=2'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 380
+    state: "Orientation=Vertical, State=In progress, Active step=2."
+    reach: "Zgodba Vse različice."
+  - n: 291
+    title: "Koračnik · Vse različice · Orientation=Vertical, State=In progress, Active step=3"
+    node: "5218:297"
+    source: figma
+    ref: koracnik/stepper/orientation-vertical-state-in-progress-active-step-3.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Vertical, State=In progress, Active step=3'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 380
+    state: "Orientation=Vertical, State=In progress, Active step=3."
+    reach: "Zgodba Vse različice."
+  - n: 292
+    title: "Koračnik · Vse različice · Orientation=Vertical, State=In progress, Active step=4"
+    node: "5218:326"
+    source: figma
+    ref: koracnik/stepper/orientation-vertical-state-in-progress-active-step-4.png
+    story: gradniki-koračnik--variants
+    selector: "[data-variant='Orientation=Vertical, State=In progress, Active step=4'] .ms-stepper"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 407
+    frameHeight: 380
+    state: "Orientation=Vertical, State=In progress, Active step=4."
+    reach: "Zgodba Vse različice."
+- id: universal-vse-razlicice
+  title: "36. Iskalnik, universal: Vse različice"
+  screens:
+  - n: 293
+    title: "Iskalnik, universal · Vse različice · State=Default"
+    node: "3604:8279"
+    source: figma
+    ref: iskalnik/universal/state-default.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='universal'] [data-variant='State=Default'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 294
+    title: "Iskalnik, universal · Vse različice · State=Hover"
+    node: "3604:8287"
+    source: figma
+    ref: iskalnik/universal/state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='universal'] [data-variant='State=Hover'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 295
+    title: "Iskalnik, universal · Vse različice · State=Focus"
+    node: "3604:8295"
+    source: figma
+    ref: iskalnik/universal/state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='universal'] [data-variant='State=Focus'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 296
+    title: "Iskalnik, universal · Vse različice · State=Filled"
+    node: "3604:8306"
+    source: figma
+    ref: iskalnik/universal/state-filled.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='universal'] [data-variant='State=Filled'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "State=Filled."
+    reach: "Zgodba Vse različice."
+  - n: 297
+    title: "Iskalnik, universal · Vse različice · State=Error"
+    node: "3604:8314"
+    source: figma
+    ref: iskalnik/universal/state-error.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='universal'] [data-variant='State=Error'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "State=Error."
+    reach: "Zgodba Vse različice."
+  - n: 298
+    title: "Iskalnik, universal · Vse različice · State=Disabled"
+    node: "3604:8322"
+    source: figma
+    ref: iskalnik/universal/state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='universal'] [data-variant='State=Disabled'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 299
+    title: "Iskalnik, universal · Vse različice · State=Results"
+    node: "3604:8330"
+    source: figma
+    ref: iskalnik/universal/state-results.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='universal'] [data-variant='State=Results'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "State=Results."
+    reach: "Zgodba Vse različice."
+- id: universal-interakcija
+  title: "37. Iskalnik, universal: prava interakcija in širine iz Figme"
+  screens:
+  - n: 300
+    title: "Iskalnik, universal · prava interakcija · State=Hover"
+    node: "3604:8287"
+    source: figma
+    ref: iskalnik/universal/state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--default
+    selector: ".ms-search__form"
+    args: "variant:universal;state:default"
+    steps: "hover:.ms-search__form"
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "State=Hover, dosežen s koraki: hover:.ms-search__form."
+    reach: "Zgodba Privzeto z args variant:universal;state:default; koraki hover:.ms-search__form."
+  - n: 301
+    title: "Iskalnik, universal · prava interakcija · State=Focus"
+    node: "3604:8295"
+    source: figma
+    ref: iskalnik/universal/state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--default
+    selector: ".ms-search__form"
+    args: "variant:universal;state:default"
+    steps: "focus:.ms-search__input"
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "State=Focus, dosežen s koraki: focus:.ms-search__input."
+    reach: "Zgodba Privzeto z args variant:universal;state:default; koraki focus:.ms-search__input."
+- id: compact-vse-razlicice
+  title: "38. Iskalnik, compact: Vse različice"
+  screens:
+  - n: 302
+    title: "Iskalnik, compact · Vse različice · State=Default"
+    node: "3604:8339"
+    source: figma
+    ref: iskalnik/compact/state-default.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='compact'] [data-variant='State=Default'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 452
+    frameHeight: 88
+    state: "State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 303
+    title: "Iskalnik, compact · Vse različice · State=Hover"
+    node: "3604:8347"
+    source: figma
+    ref: iskalnik/compact/state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='compact'] [data-variant='State=Hover'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 452
+    frameHeight: 88
+    state: "State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 304
+    title: "Iskalnik, compact · Vse različice · State=Focus"
+    node: "3604:8355"
+    source: figma
+    ref: iskalnik/compact/state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='compact'] [data-variant='State=Focus'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 452
+    frameHeight: 88
+    state: "State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 305
+    title: "Iskalnik, compact · Vse različice · State=Filled"
+    node: "3604:8363"
+    source: figma
+    ref: iskalnik/compact/state-filled.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='compact'] [data-variant='State=Filled'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 452
+    frameHeight: 88
+    state: "State=Filled."
+    reach: "Zgodba Vse različice."
+  - n: 306
+    title: "Iskalnik, compact · Vse različice · State=Error"
+    node: "3604:8371"
+    source: figma
+    ref: iskalnik/compact/state-error.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='compact'] [data-variant='State=Error'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 452
+    frameHeight: 88
+    state: "State=Error."
+    reach: "Zgodba Vse različice."
+  - n: 307
+    title: "Iskalnik, compact · Vse različice · State=Disabled"
+    node: "3604:8379"
+    source: figma
+    ref: iskalnik/compact/state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='compact'] [data-variant='State=Disabled'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 452
+    frameHeight: 88
+    state: "State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 308
+    title: "Iskalnik, compact · Vse različice · State=Results"
+    node: "3604:8387"
+    source: figma
+    ref: iskalnik/compact/state-results.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='compact'] [data-variant='State=Results'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 452
+    frameHeight: 88
+    state: "State=Results."
+    reach: "Zgodba Vse različice."
+- id: compact-interakcija
+  title: "39. Iskalnik, compact: prava interakcija in širine iz Figme"
+  screens:
+  - n: 309
+    title: "Iskalnik, compact · prava interakcija · State=Hover"
+    node: "3604:8347"
+    source: figma
+    ref: iskalnik/compact/state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--default
+    selector: ".ms-search__form"
+    args: "variant:compact;state:default"
+    steps: "hover:.ms-search__form"
+    bg: '#ffffff'
+    frameWidth: 452
+    frameHeight: 88
+    state: "State=Hover, dosežen s koraki: hover:.ms-search__form."
+    reach: "Zgodba Privzeto z args variant:compact;state:default; koraki hover:.ms-search__form."
+  - n: 310
+    title: "Iskalnik, compact · prava interakcija · State=Focus"
+    node: "3604:8355"
+    source: figma
+    ref: iskalnik/compact/state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--default
+    selector: ".ms-search__form"
+    args: "variant:compact;state:default"
+    steps: "focus:.ms-search__input"
+    bg: '#ffffff'
+    frameWidth: 452
+    frameHeight: 88
+    state: "State=Focus, dosežen s koraki: focus:.ms-search__input."
+    reach: "Zgodba Privzeto z args variant:compact;state:default; koraki focus:.ms-search__input."
+- id: embedded-action-vse-razlicice
+  title: "40. Iskalnik, embedded-action: Vse različice"
+  screens:
+  - n: 311
+    title: "Iskalnik, embedded-action · Vse različice · Size=Large, State=Default"
+    node: "3604:8440"
+    source: figma
+    ref: iskalnik/embedded-action/size-large-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='embedded'] [data-variant='Size=Large, State=Default'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "Size=Large, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 312
+    title: "Iskalnik, embedded-action · Vse različice · Size=Large, State=Hover"
+    node: "3604:8445"
+    source: figma
+    ref: iskalnik/embedded-action/size-large-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='embedded'] [data-variant='Size=Large, State=Hover'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "Size=Large, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 313
+    title: "Iskalnik, embedded-action · Vse različice · Size=Large, State=Focus"
+    node: "3604:8450"
+    source: figma
+    ref: iskalnik/embedded-action/size-large-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='embedded'] [data-variant='Size=Large, State=Focus'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "Size=Large, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 314
+    title: "Iskalnik, embedded-action · Vse različice · Size=Large, State=Filled"
+    node: "3604:8455"
+    source: figma
+    ref: iskalnik/embedded-action/size-large-state-filled.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='embedded'] [data-variant='Size=Large, State=Filled'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "Size=Large, State=Filled."
+    reach: "Zgodba Vse različice."
+  - n: 315
+    title: "Iskalnik, embedded-action · Vse različice · Size=Large, State=Error"
+    node: "3604:8460"
+    source: figma
+    ref: iskalnik/embedded-action/size-large-state-error.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='embedded'] [data-variant='Size=Large, State=Error'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "Size=Large, State=Error."
+    reach: "Zgodba Vse različice."
+  - n: 316
+    title: "Iskalnik, embedded-action · Vse različice · Size=Large, State=Disabled"
+    node: "3604:8465"
+    source: figma
+    ref: iskalnik/embedded-action/size-large-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='embedded'] [data-variant='Size=Large, State=Disabled'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "Size=Large, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 317
+    title: "Iskalnik, embedded-action · Vse različice · Size=Compact, State=Default"
+    node: "3604:8470"
+    source: figma
+    ref: iskalnik/embedded-action/size-compact-state-default.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='embedded'] [data-variant='Size=Compact, State=Default'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 80
+    state: "Size=Compact, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 318
+    title: "Iskalnik, embedded-action · Vse različice · Size=Compact, State=Hover"
+    node: "3604:8477"
+    source: figma
+    ref: iskalnik/embedded-action/size-compact-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='embedded'] [data-variant='Size=Compact, State=Hover'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 80
+    state: "Size=Compact, State=Hover."
+    reach: "Zgodba Vse različice."
+  - n: 319
+    title: "Iskalnik, embedded-action · Vse različice · Size=Compact, State=Focus"
+    node: "3604:8484"
+    source: figma
+    ref: iskalnik/embedded-action/size-compact-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='embedded'] [data-variant='Size=Compact, State=Focus'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 80
+    state: "Size=Compact, State=Focus."
+    reach: "Zgodba Vse različice."
+  - n: 320
+    title: "Iskalnik, embedded-action · Vse različice · Size=Compact, State=Filled"
+    node: "3604:8491"
+    source: figma
+    ref: iskalnik/embedded-action/size-compact-state-filled.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='embedded'] [data-variant='Size=Compact, State=Filled'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 80
+    state: "Size=Compact, State=Filled."
+    reach: "Zgodba Vse različice."
+  - n: 321
+    title: "Iskalnik, embedded-action · Vse različice · Size=Compact, State=Error"
+    node: "3604:8498"
+    source: figma
+    ref: iskalnik/embedded-action/size-compact-state-error.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='embedded'] [data-variant='Size=Compact, State=Error'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 80
+    state: "Size=Compact, State=Error."
+    reach: "Zgodba Vse različice."
+  - n: 322
+    title: "Iskalnik, embedded-action · Vse različice · Size=Compact, State=Disabled"
+    node: "3604:8505"
+    source: figma
+    ref: iskalnik/embedded-action/size-compact-state-disabled.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='embedded'] [data-variant='Size=Compact, State=Disabled'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 80
+    state: "Size=Compact, State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: embedded-action-interakcija
+  title: "41. Iskalnik, embedded-action: prava interakcija in širine iz Figme"
+  screens:
+  - n: 323
+    title: "Iskalnik, embedded-action · prava interakcija · Size=Large, State=Hover"
+    node: "3604:8445"
+    source: figma
+    ref: iskalnik/embedded-action/size-large-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--default
+    selector: ".ms-search__form"
+    args: "variant:embedded;size:large;state:default"
+    steps: "hover:.ms-search__form"
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "Size=Large, State=Hover, dosežen s koraki: hover:.ms-search__form."
+    reach: "Zgodba Privzeto z args variant:embedded;size:large;state:default; koraki hover:.ms-search__form."
+  - n: 324
+    title: "Iskalnik, embedded-action · prava interakcija · Size=Large, State=Focus"
+    node: "3604:8450"
+    source: figma
+    ref: iskalnik/embedded-action/size-large-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--default
+    selector: ".ms-search__form"
+    args: "variant:embedded;size:large;state:default"
+    steps: "focus:.ms-search__input"
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 88
+    state: "Size=Large, State=Focus, dosežen s koraki: focus:.ms-search__input."
+    reach: "Zgodba Privzeto z args variant:embedded;size:large;state:default; koraki focus:.ms-search__input."
+  - n: 325
+    title: "Iskalnik, embedded-action · prava interakcija · Size=Compact, State=Hover"
+    node: "3604:8477"
+    source: figma
+    ref: iskalnik/embedded-action/size-compact-state-hover.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--default
+    selector: ".ms-search__form"
+    args: "variant:embedded;size:compact;state:default"
+    steps: "hover:.ms-search__form"
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 80
+    state: "Size=Compact, State=Hover, dosežen s koraki: hover:.ms-search__form."
+    reach: "Zgodba Privzeto z args variant:embedded;size:compact;state:default; koraki hover:.ms-search__form."
+  - n: 326
+    title: "Iskalnik, embedded-action · prava interakcija · Size=Compact, State=Focus"
+    node: "3604:8484"
+    source: figma
+    ref: iskalnik/embedded-action/size-compact-state-focus.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--default
+    selector: ".ms-search__form"
+    args: "variant:embedded;size:compact;state:default"
+    steps: "focus:.ms-search__input"
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 80
+    state: "Size=Compact, State=Focus, dosežen s koraki: focus:.ms-search__input."
+    reach: "Zgodba Privzeto z args variant:embedded;size:compact;state:default; koraki focus:.ms-search__input."
+- id: results-vse-razlicice
+  title: "42. Iskalnik, results: Vse različice"
+  screens:
+  - n: 327
+    title: "Iskalnik, results · Vse različice · State=Loading"
+    node: "3604:8513"
+    source: figma
+    ref: iskalnik/results/state-loading.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='results'] [data-variant='State=Loading'] .ms-search"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 275
+    state: "State=Loading."
+    reach: "Zgodba Vse različice."
+  - n: 328
+    title: "Iskalnik, results · Vse različice · State=Results"
+    node: "3604:8527"
+    source: figma
+    ref: iskalnik/results/state-results.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='results'] [data-variant='State=Results'] .ms-search"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 487
+    state: "State=Results."
+    reach: "Zgodba Vse različice."
+  - n: 329
+    title: "Iskalnik, results · Vse različice · State=Empty"
+    node: "3604:8548"
+    source: figma
+    ref: iskalnik/results/state-empty.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='results'] [data-variant='State=Empty'] .ms-search"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 223
+    state: "State=Empty."
+    reach: "Zgodba Vse različice."
+  - n: 330
+    title: "Iskalnik, results · Vse različice · State=Error"
+    node: "3604:8560"
+    source: figma
+    ref: iskalnik/results/state-error.outer6.png
+    refOutset: 6
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='results'] [data-variant='State=Error'] .ms-search"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 223
+    state: "State=Error."
+    reach: "Zgodba Vse različice."
+- id: action-interakcija
+  title: "43. Iskalnik, action: prava interakcija in širine iz Figme"
+  screens:
+  - n: 331
+    title: "Iskalnik, action · prava interakcija · State=Hover, Size=48px, Text=17px Medium, Variant=2"
+    node: "5267:117"
+    source: figma
+    ref: iskalnik/action/state-hover-size-48px-text-17px-medium-variant-2.png
+    story: gradniki-iskalnik--default
+    selector: ".ms-search__action"
+    args: "variant:universal;state:default"
+    steps: "hover:.ms-search__action"
+    bg: '#ffffff'
+    frameWidth: 140
+    frameHeight: 80
+    state: "State=Hover, Size=48px, Text=17px Medium, Variant=2, dosežen s koraki: hover:.ms-search__action."
+    reach: "Zgodba Privzeto z args variant:universal;state:default; koraki hover:.ms-search__action."
+- id: suggestions-vse-razlicice
+  title: "44. Iskalnik, suggestions: Vse različice"
+  screens:
+  - n: 332
+    title: "Iskalnik, suggestions · Vse različice · FINAL / Search / Suggestions"
+    node: "5272:3208"
+    source: figma
+    ref: iskalnik/suggestions/final-search-suggestions.png
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='suggestions'] .ms-search"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 246
+    state: "FINAL / Search / Suggestions."
+    reach: "Zgodba Vse različice."
+- id: suggestions-interakcija
+  title: "45. Iskalnik, suggestions: prava interakcija in širine iz Figme"
+  screens:
+  - n: 333
+    title: "Iskalnik, suggestions · prava interakcija · FINAL / Search / Suggestions"
+    node: "5272:3208"
+    source: figma
+    ref: iskalnik/suggestions/final-search-suggestions.png
+    story: gradniki-iskalnik--suggestions
+    selector: ".ms-search"
+    args: "value:;active:none"
+    steps: "focus:.ms-search__input ;; key:D ;; key:i ;; key:g ;; key:ArrowDown"
+    bg: '#ffffff'
+    frameWidth: 792
+    frameHeight: 246
+    state: "FINAL / Search / Suggestions, dosežen s koraki: focus:.ms-search__input ;; key:D ;; key:i ;; key:g ;; key:ArrowDown."
+    reach: "Zgodba Privzeto z args value:;active:none; koraki focus:.ms-search__input ;; key:D ;; key:i ;; key:g ;; key:ArrowDown."
+
