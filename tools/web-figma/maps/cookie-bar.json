@@ -1,0 +1,514 @@
+{
+  "ref": ".web-ref/pas-za-piskotke/cookie-bar/ref.json",
+  "story": "gradniki-pas-za-piškotke--default",
+  "root": ".ms-cookie-bar",
+  "css": [
+    "web/components/cookie-bar/cookie-bar.css"
+  ],
+  "nodes": {
+    "Cookie content": ".ms-cookie-bar__content",
+    "Cookie content/Piškotki na mSlovenija": ".ms-cookie-bar__title",
+    "Cookie content/Nujni piškotki omogočajo delovanje strani. Za druge piškotke potrebujemo vaše soglasje.": ".ms-cookie-bar__description",
+    "Cookie content/Več o piškotkih": ".ms-cookie-bar__more",
+    "Actions": ".ms-cookie-bar__actions",
+    "Actions/Button / Nastavitve": ".ms-cookie-bar__button--settings",
+    "Actions/Button / Nastavitve/Nastavitve": ".ms-cookie-bar__button--settings .ms-cookie-bar__button-label",
+    "Actions/Button / Zavrni neobvezne": ".ms-cookie-bar__button--reject-optional",
+    "Actions/Button / Zavrni neobvezne/Nastavitve": ".ms-cookie-bar__button--reject-optional .ms-cookie-bar__button-label",
+    "Actions/Button / Sprejmi vse": ".ms-cookie-bar__button--accept-all",
+    "Actions/Button / Sprejmi vse/Nastavitve": ".ms-cookie-bar__button--accept-all .ms-cookie-bar__button-label",
+    "Cookie content/Nastavitve piškotkov": ".ms-cookie-bar__title",
+    "Cookie content/Izberite, katere neobvezne piškotke dovoljujete. Izbiro lahko kadar koli spremenite.": ".ms-cookie-bar__description",
+    "Actions/Button / Prekliči": ".ms-cookie-bar__button--cancel",
+    "Actions/Button / Prekliči/Nastavitve": ".ms-cookie-bar__button--cancel .ms-cookie-bar__button-label",
+    "Actions/Button / Shrani izbiro": ".ms-cookie-bar__button--save",
+    "Actions/Button / Shrani izbiro/Nastavitve": ".ms-cookie-bar__button--save .ms-cookie-bar__button-label",
+    "Cookie content/Nastavitve so shranjene": ".ms-cookie-bar__title",
+    "Cookie content/Vašo izbiro smo uspešno shranili.": ".ms-cookie-bar__description",
+    "Actions/Button / Zapri": ".ms-cookie-bar__button--close",
+    "Actions/Button / Zapri/Nastavitve": ".ms-cookie-bar__button--close .ms-cookie-bar__button-label",
+    "Cookie content/Nastavitev ni bilo mogoče shraniti": ".ms-cookie-bar__title",
+    "Cookie content/Preverite povezavo in poskusite znova.": ".ms-cookie-bar__description",
+    "Actions/Button / Poskusi znova": ".ms-cookie-bar__button--retry",
+    "Actions/Button / Poskusi znova/Nastavitve": ".ms-cookie-bar__button--retry .ms-cookie-bar__button-label",
+    "Actions/Frame 2": ".ms-cookie-bar__actions",
+    "Actions/Frame 2/Frame 1": ".ms-cookie-bar__row",
+    "Actions/Frame 2/Frame 1/Button / Nastavitve": ".ms-cookie-bar__button--settings",
+    "Actions/Frame 2/Frame 1/Button / Nastavitve/Nastavitve": ".ms-cookie-bar__button--settings .ms-cookie-bar__button-label",
+    "Actions/Frame 2/Frame 1/Button / Zavrni neobvezne": ".ms-cookie-bar__button--reject-optional",
+    "Actions/Frame 2/Frame 1/Button / Zavrni neobvezne/Nastavitve": ".ms-cookie-bar__button--reject-optional .ms-cookie-bar__button-label",
+    "Actions/Frame 2/Button / Sprejmi vse": ".ms-cookie-bar__button--accept-all",
+    "Actions/Frame 2/Button / Sprejmi vse/Nastavitve": ".ms-cookie-bar__button--accept-all .ms-cookie-bar__button-label",
+    "Actions/Frame 3": ".ms-cookie-bar__row",
+    "Actions/Frame 3/Button / Nastavitve": ".ms-cookie-bar__button--settings",
+    "Actions/Frame 3/Button / Nastavitve/Nastavitve": ".ms-cookie-bar__button--settings .ms-cookie-bar__button-label",
+    "Actions/Frame 3/Button / Zavrni neobvezne": ".ms-cookie-bar__button--reject-optional",
+    "Actions/Frame 3/Button / Zavrni neobvezne/Nastavitve": ".ms-cookie-bar__button--reject-optional .ms-cookie-bar__button-label"
+  },
+  "accept": [
+    {
+      "node": "Cookie content/Nastavitev ni bilo mogoče shraniti",
+      "prop": "box w",
+      "max": 1.05,
+      "reason": "hug width: the browser's advance of the title is 254.95, Figma's box 256 (Figma measures it above 255 and rounds up); ink edges within 0.5"
+    }
+  ],
+  "cases": [
+    {
+      "name": "primary-desktop-default",
+      "variant": "Theme=Primary, Viewport=Desktop, State=Default",
+      "args": "theme:primary;state:default;viewport:desktop",
+      "accept": [
+        {
+          "node": "Actions/Button / Sprejmi vse/Nastavitve",
+          "prop": "box w",
+          "max": 6,
+          "reason": "Figma draws the component's default text 'Nastavitve' (71) though the layer's text is 'Sprejmi vse' (77, the button's 109 = 16 + 77 + 16); the widget draws 'Sprejmi vse'"
+        },
+        {
+          "node": "Actions/Button / Sprejmi vse/Nastavitve",
+          "prop": "ink",
+          "max": 3,
+          "reason": "'Sprejmi vse' against Figma's stale 'Nastavitve' (see box w)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 81,
+          "reason": "the glyphs of 'Sprejmi vse' outside the region of Figma's 71 px stale label"
+        }
+      ]
+    },
+    {
+      "name": "all-primary-desktop-default",
+      "variant": "Theme=Primary, Viewport=Desktop, State=Default",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Primary, Viewport=Desktop, State=Default'] .ms-cookie-bar",
+      "accept": [
+        {
+          "node": "Actions/Button / Sprejmi vse/Nastavitve",
+          "prop": "box w",
+          "max": 6,
+          "reason": "Figma draws the component's default text 'Nastavitve' (71) though the layer's text is 'Sprejmi vse' (77, the button's 109 = 16 + 77 + 16); the widget draws 'Sprejmi vse'"
+        },
+        {
+          "node": "Actions/Button / Sprejmi vse/Nastavitve",
+          "prop": "ink",
+          "max": 3,
+          "reason": "'Sprejmi vse' against Figma's stale 'Nastavitve' (see box w)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 81,
+          "reason": "the glyphs of 'Sprejmi vse' outside the region of Figma's 71 px stale label"
+        }
+      ]
+    },
+    {
+      "name": "primary-desktop-settings",
+      "variant": "Theme=Primary, Viewport=Desktop, State=Settings",
+      "args": "theme:primary;state:settings;viewport:desktop"
+    },
+    {
+      "name": "all-primary-desktop-settings",
+      "variant": "Theme=Primary, Viewport=Desktop, State=Settings",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Primary, Viewport=Desktop, State=Settings'] .ms-cookie-bar"
+    },
+    {
+      "name": "primary-desktop-saved",
+      "variant": "Theme=Primary, Viewport=Desktop, State=Saved",
+      "args": "theme:primary;state:saved;viewport:desktop"
+    },
+    {
+      "name": "all-primary-desktop-saved",
+      "variant": "Theme=Primary, Viewport=Desktop, State=Saved",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Primary, Viewport=Desktop, State=Saved'] .ms-cookie-bar"
+    },
+    {
+      "name": "primary-desktop-error",
+      "variant": "Theme=Primary, Viewport=Desktop, State=Error",
+      "args": "theme:primary;state:error;viewport:desktop"
+    },
+    {
+      "name": "all-primary-desktop-error",
+      "variant": "Theme=Primary, Viewport=Desktop, State=Error",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Primary, Viewport=Desktop, State=Error'] .ms-cookie-bar"
+    },
+    {
+      "name": "primary-mobile-default",
+      "variant": "Theme=Primary, Viewport=Mobile, State=Default",
+      "args": "theme:primary;state:default;viewport:mobile",
+      "accept": [
+        {
+          "node": "Actions/Frame 2/Button / Sprejmi vse/Nastavitve",
+          "prop": "box",
+          "max": 6,
+          "reason": "Figma draws the stale default text 'Nastavitve' (71, at 137) instead of the layer's 'Sprejmi vse' (77, centred at 134)"
+        },
+        {
+          "node": "Actions/Frame 2/Button / Sprejmi vse/Nastavitve",
+          "prop": "ink",
+          "max": 3,
+          "reason": "'Sprejmi vse' against Figma's stale 'Nastavitve'"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 425,
+          "reason": "the glyphs of 'Sprejmi vse' outside Figma's stale label region, and the inner borders of the two 147.5 px buttons: layout is exact (147.5, measured), the comparison browser (DPR 2 emulated) snaps a border at x .5 to the whole CSS px (0.5 px)"
+        }
+      ]
+    },
+    {
+      "name": "all-primary-mobile-default",
+      "variant": "Theme=Primary, Viewport=Mobile, State=Default",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Primary, Viewport=Mobile, State=Default'] .ms-cookie-bar",
+      "accept": [
+        {
+          "node": "Actions/Frame 2/Button / Sprejmi vse/Nastavitve",
+          "prop": "box",
+          "max": 6,
+          "reason": "Figma draws the stale default text 'Nastavitve' (71, at 137) instead of the layer's 'Sprejmi vse' (77, centred at 134)"
+        },
+        {
+          "node": "Actions/Frame 2/Button / Sprejmi vse/Nastavitve",
+          "prop": "ink",
+          "max": 3,
+          "reason": "'Sprejmi vse' against Figma's stale 'Nastavitve'"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 425,
+          "reason": "the glyphs of 'Sprejmi vse' outside Figma's stale label region, and the inner borders of the two 147.5 px buttons: layout is exact (147.5, measured), the comparison browser (DPR 2 emulated) snaps a border at x .5 to the whole CSS px (0.5 px)"
+        }
+      ]
+    },
+    {
+      "name": "primary-mobile-settings",
+      "variant": "Theme=Primary, Viewport=Mobile, State=Settings",
+      "args": "theme:primary;state:settings;viewport:mobile",
+      "accept": [
+        {
+          "node": "Actions/Button / Shrani izbiro/Nastavitve",
+          "prop": "box",
+          "max": 13,
+          "reason": "Figma draws the stale default text 'Nastavitve' (71, at 214.75) instead of the layer's 'Shrani izbiro' (84, centred at 208.25)"
+        },
+        {
+          "node": "Actions/Button / Shrani izbiro/Nastavitve",
+          "prop": "ink",
+          "max": 3.5,
+          "reason": "'Shrani izbiro' against Figma's stale 'Nastavitve'"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 500,
+          "reason": "the glyphs of 'Shrani izbiro' outside Figma's stale label region, and the borders of the 147.5 / 145.5 px buttons snapped to whole CSS px by the comparison browser (layout exact)"
+        }
+      ]
+    },
+    {
+      "name": "all-primary-mobile-settings",
+      "variant": "Theme=Primary, Viewport=Mobile, State=Settings",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Primary, Viewport=Mobile, State=Settings'] .ms-cookie-bar",
+      "accept": [
+        {
+          "node": "Actions/Button / Shrani izbiro/Nastavitve",
+          "prop": "box",
+          "max": 13,
+          "reason": "Figma draws the stale default text 'Nastavitve' (71, at 214.75) instead of the layer's 'Shrani izbiro' (84, centred at 208.25)"
+        },
+        {
+          "node": "Actions/Button / Shrani izbiro/Nastavitve",
+          "prop": "ink",
+          "max": 3.5,
+          "reason": "'Shrani izbiro' against Figma's stale 'Nastavitve'"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 500,
+          "reason": "the glyphs of 'Shrani izbiro' outside Figma's stale label region, and the borders of the 147.5 / 145.5 px buttons snapped to whole CSS px by the comparison browser (layout exact)"
+        }
+      ]
+    },
+    {
+      "name": "primary-mobile-saved",
+      "variant": "Theme=Primary, Viewport=Mobile, State=Saved",
+      "args": "theme:primary;state:saved;viewport:mobile"
+    },
+    {
+      "name": "all-primary-mobile-saved",
+      "variant": "Theme=Primary, Viewport=Mobile, State=Saved",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Primary, Viewport=Mobile, State=Saved'] .ms-cookie-bar"
+    },
+    {
+      "name": "primary-mobile-error",
+      "variant": "Theme=Primary, Viewport=Mobile, State=Error",
+      "args": "theme:primary;state:error;viewport:mobile"
+    },
+    {
+      "name": "all-primary-mobile-error",
+      "variant": "Theme=Primary, Viewport=Mobile, State=Error",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Primary, Viewport=Mobile, State=Error'] .ms-cookie-bar"
+    },
+    {
+      "name": "light-desktop-default",
+      "variant": "Theme=Light, Viewport=Desktop, State=Default",
+      "args": "theme:light;state:default;viewport:desktop"
+    },
+    {
+      "name": "all-light-desktop-default",
+      "variant": "Theme=Light, Viewport=Desktop, State=Default",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Light, Viewport=Desktop, State=Default'] .ms-cookie-bar"
+    },
+    {
+      "name": "light-desktop-settings",
+      "variant": "Theme=Light, Viewport=Desktop, State=Settings",
+      "args": "theme:light;state:settings;viewport:desktop",
+      "accept": [
+        {
+          "node": "Actions/Button / Prekliči/Nastavitve",
+          "prop": "box w",
+          "max": 21,
+          "reason": "Figma draws the stale default text 'Nastavitve' (71) instead of the layer's 'Prekliči' (50; the button's 84 = 17 + 50 + 17)"
+        },
+        {
+          "node": "Actions/Button / Prekliči/Nastavitve",
+          "prop": "ink",
+          "max": 3,
+          "reason": "'Prekliči' against Figma's stale 'Nastavitve'"
+        },
+        {
+          "node": "Actions/Button / Shrani izbiro/Nastavitve",
+          "prop": "box w",
+          "max": 13,
+          "reason": "Figma draws the stale default text 'Nastavitve' (71) instead of the layer's 'Shrani izbiro' (84; the button's 116 = 16 + 84 + 16)"
+        },
+        {
+          "node": "Actions/Button / Shrani izbiro/Nastavitve",
+          "prop": "ink",
+          "max": 3,
+          "reason": "'Shrani izbiro' against Figma's stale 'Nastavitve'"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 225,
+          "reason": "the glyphs of 'Shrani izbiro' outside Figma's stale label region (Figma's 'Nastavitve' also runs over the 'Prekliči' button's stroke)"
+        }
+      ]
+    },
+    {
+      "name": "all-light-desktop-settings",
+      "variant": "Theme=Light, Viewport=Desktop, State=Settings",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Light, Viewport=Desktop, State=Settings'] .ms-cookie-bar",
+      "accept": [
+        {
+          "node": "Actions/Button / Prekliči/Nastavitve",
+          "prop": "box w",
+          "max": 21,
+          "reason": "Figma draws the stale default text 'Nastavitve' (71) instead of the layer's 'Prekliči' (50; the button's 84 = 17 + 50 + 17)"
+        },
+        {
+          "node": "Actions/Button / Prekliči/Nastavitve",
+          "prop": "ink",
+          "max": 3,
+          "reason": "'Prekliči' against Figma's stale 'Nastavitve'"
+        },
+        {
+          "node": "Actions/Button / Shrani izbiro/Nastavitve",
+          "prop": "box w",
+          "max": 13,
+          "reason": "Figma draws the stale default text 'Nastavitve' (71) instead of the layer's 'Shrani izbiro' (84; the button's 116 = 16 + 84 + 16)"
+        },
+        {
+          "node": "Actions/Button / Shrani izbiro/Nastavitve",
+          "prop": "ink",
+          "max": 3,
+          "reason": "'Shrani izbiro' against Figma's stale 'Nastavitve'"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 225,
+          "reason": "the glyphs of 'Shrani izbiro' outside Figma's stale label region (Figma's 'Nastavitve' also runs over the 'Prekliči' button's stroke)"
+        }
+      ]
+    },
+    {
+      "name": "light-desktop-saved",
+      "variant": "Theme=Light, Viewport=Desktop, State=Saved",
+      "args": "theme:light;state:saved;viewport:desktop",
+      "accept": [
+        {
+          "node": "Cookie content/Vašo izbiro smo uspešno shranili.",
+          "prop": "box w",
+          "max": 546,
+          "reason": "Figma: only this variant's description hugs its text (214); everywhere else it is 760 fixed. Same line, ink edges within 0.5"
+        }
+      ]
+    },
+    {
+      "name": "all-light-desktop-saved",
+      "variant": "Theme=Light, Viewport=Desktop, State=Saved",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Light, Viewport=Desktop, State=Saved'] .ms-cookie-bar",
+      "accept": [
+        {
+          "node": "Cookie content/Vašo izbiro smo uspešno shranili.",
+          "prop": "box w",
+          "max": 546,
+          "reason": "Figma: only this variant's description hugs its text (214); everywhere else it is 760 fixed. Same line, ink edges within 0.5"
+        }
+      ]
+    },
+    {
+      "name": "light-desktop-error",
+      "variant": "Theme=Light, Viewport=Desktop, State=Error",
+      "args": "theme:light;state:error;viewport:desktop"
+    },
+    {
+      "name": "all-light-desktop-error",
+      "variant": "Theme=Light, Viewport=Desktop, State=Error",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Light, Viewport=Desktop, State=Error'] .ms-cookie-bar"
+    },
+    {
+      "name": "light-mobile-default",
+      "variant": "Theme=Light, Viewport=Mobile, State=Default",
+      "args": "theme:light;state:default;viewport:mobile",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 414,
+          "reason": "the inner borders of the two 146.5 px buttons: layout is exact (146.5, measured), the comparison browser (DPR 2 emulated) snaps a border at x .5 to the whole CSS px (0.5 px)"
+        }
+      ]
+    },
+    {
+      "name": "all-light-mobile-default",
+      "variant": "Theme=Light, Viewport=Mobile, State=Default",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Light, Viewport=Mobile, State=Default'] .ms-cookie-bar",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 414,
+          "reason": "the inner borders of the two 146.5 px buttons: layout is exact (146.5, measured), the comparison browser (DPR 2 emulated) snaps a border at x .5 to the whole CSS px (0.5 px)"
+        }
+      ]
+    },
+    {
+      "name": "light-mobile-settings",
+      "variant": "Theme=Light, Viewport=Mobile, State=Settings",
+      "args": "theme:light;state:settings;viewport:mobile",
+      "accept": [
+        {
+          "node": "Actions/Button / Prekliči/Nastavitve",
+          "prop": "box",
+          "max": 21,
+          "reason": "Figma draws the stale default text 'Nastavitve' (71, at 58.25) instead of the layer's 'Prekliči' (50, centred at 68.75)"
+        },
+        {
+          "node": "Actions/Button / Prekliči/Nastavitve",
+          "prop": "ink",
+          "max": 11,
+          "reason": "'Prekliči' against Figma's stale 'Nastavitve'"
+        },
+        {
+          "node": "Actions/Button / Shrani izbiro/Nastavitve",
+          "prop": "box",
+          "max": 13,
+          "reason": "Figma draws the stale default text 'Nastavitve' (71, at 214.75) instead of the layer's 'Shrani izbiro' (84, centred at 208.25)"
+        },
+        {
+          "node": "Actions/Button / Shrani izbiro/Nastavitve",
+          "prop": "ink",
+          "max": 3.5,
+          "reason": "'Shrani izbiro' against Figma's stale 'Nastavitve'"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 517,
+          "reason": "the glyphs of both labels outside Figma's stale label regions, and the borders of the 147.5 / 145.5 px buttons snapped to whole CSS px by the comparison browser (layout exact)"
+        }
+      ]
+    },
+    {
+      "name": "all-light-mobile-settings",
+      "variant": "Theme=Light, Viewport=Mobile, State=Settings",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Light, Viewport=Mobile, State=Settings'] .ms-cookie-bar",
+      "accept": [
+        {
+          "node": "Actions/Button / Prekliči/Nastavitve",
+          "prop": "box",
+          "max": 21,
+          "reason": "Figma draws the stale default text 'Nastavitve' (71, at 58.25) instead of the layer's 'Prekliči' (50, centred at 68.75)"
+        },
+        {
+          "node": "Actions/Button / Prekliči/Nastavitve",
+          "prop": "ink",
+          "max": 11,
+          "reason": "'Prekliči' against Figma's stale 'Nastavitve'"
+        },
+        {
+          "node": "Actions/Button / Shrani izbiro/Nastavitve",
+          "prop": "box",
+          "max": 13,
+          "reason": "Figma draws the stale default text 'Nastavitve' (71, at 214.75) instead of the layer's 'Shrani izbiro' (84, centred at 208.25)"
+        },
+        {
+          "node": "Actions/Button / Shrani izbiro/Nastavitve",
+          "prop": "ink",
+          "max": 3.5,
+          "reason": "'Shrani izbiro' against Figma's stale 'Nastavitve'"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 517,
+          "reason": "the glyphs of both labels outside Figma's stale label regions, and the borders of the 147.5 / 145.5 px buttons snapped to whole CSS px by the comparison browser (layout exact)"
+        }
+      ]
+    },
+    {
+      "name": "light-mobile-saved",
+      "variant": "Theme=Light, Viewport=Mobile, State=Saved",
+      "args": "theme:light;state:saved;viewport:mobile"
+    },
+    {
+      "name": "all-light-mobile-saved",
+      "variant": "Theme=Light, Viewport=Mobile, State=Saved",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Light, Viewport=Mobile, State=Saved'] .ms-cookie-bar"
+    },
+    {
+      "name": "light-mobile-error",
+      "variant": "Theme=Light, Viewport=Mobile, State=Error",
+      "args": "theme:light;state:error;viewport:mobile"
+    },
+    {
+      "name": "all-light-mobile-error",
+      "variant": "Theme=Light, Viewport=Mobile, State=Error",
+      "story": "gradniki-pas-za-piškotke--variants",
+      "root": "[data-variant='Theme=Light, Viewport=Mobile, State=Error'] .ms-cookie-bar"
+    }
+  ]
+}

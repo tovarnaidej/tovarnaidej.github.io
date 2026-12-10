@@ -1,0 +1,280 @@
+/*
+ * Pas za piškotke (cookie consent bar). Figma: "FINAL / Cookie consent bar / Responsive" (5055:3536)
+ * and its buttons "FINAL / Button / Cookies" (5272:1225); every value here is on the checklist in
+ * FIGMA.md. Needs web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <section class="ms-cookie-bar ms-cookie-bar--primary|light ms-cookie-bar--default|settings|saved|error"
+ *          aria-labelledby="…">
+ *   <div class="ms-cookie-bar__bar">
+ *     <div class="ms-cookie-bar__content" [role="status|alert" aria-live aria-atomic="true"]>
+ *       <h2 class="ms-cookie-bar__title" id="…" tabindex="-1">…</h2>
+ *       <p class="ms-cookie-bar__description">…</p>
+ *       <a class="ms-cookie-bar__more" href="…">Več o piškotkih</a>            (Default)
+ *     </div>
+ *     <div class="ms-cookie-bar__actions">
+ *       <div class="ms-cookie-bar__row">two secondary buttons</div> primary  (Default)
+ *       secondary primary                                                   (Settings)
+ *       primary                                                             (Saved, Error)
+ *     </div>
+ *   </div>
+ * </section>
+ * a button: <button type="button" class="ms-cookie-bar__button ms-cookie-bar__button--primary|secondary …">
+ *             <span class="ms-cookie-bar__button-label"><span class="ms-cookie-bar__button-text">…</span></span>
+ *           </button>
+ *
+ * Layout by the bar's own width (a container query, not the window's): Desktop from 781 px (the
+ * desktop row needs 64 + 28 + 386 for its padding, gap and widest actions; from 781 the text
+ * column is at least 303 px, the width of Figma's mobile variant), Mobile below. The bar takes
+ * its width from its parent (inline-size containment): in a shrink-to-fit parent give it a width.
+ */
+
+.ms-cookie-bar {
+  container: ms-cookie-bar / inline-size;
+}
+
+/* ---- The bar: Mobile (343 in Figma). Auto Layout vertical, gap 18, padding 22 / 20; children
+   at the left, each with its own width. */
+.ms-cookie-bar__bar {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px 20px;
+}
+
+/* Theme Primary: fill #3c7b94; a 1 px top stroke of the same colour (INSIDE, part of the layout:
+   the bar is 1 px higher than Light) and the shadow above the bar. */
+.ms-cookie-bar--primary .ms-cookie-bar__bar {
+  border-top: 1px solid var(--ms-color-border-primary);
+  background-color: var(--ms-color-action-primary);
+  box-shadow: var(--ms-shadow-cookie-bar);
+}
+
+/* Theme Light: fill #ffffff, no stroke, no shadow. */
+.ms-cookie-bar--light .ms-cookie-bar__bar {
+  background-color: var(--ms-color-surface-base);
+}
+
+/* Light Mobile Error only (Figma, see FIGMA.md): a grey top stroke and the shadow. */
+.ms-cookie-bar--light.ms-cookie-bar--error .ms-cookie-bar__bar {
+  border-top: 1px solid var(--ms-color-border-default);
+  box-shadow: var(--ms-shadow-cookie-bar);
+}
+
+/* ---- Text: title, description and link one below the other, gap 5; each hugs its text, the
+   description fills the column (Mobile) or is 760 wide (Desktop). */
+.ms-cookie-bar__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  align-self: stretch;
+  min-width: 0;
+}
+
+.ms-cookie-bar__title {
+  margin: 0;
+  font: var(--ms-type-label-17-25-bold);
+  color: var(--ms-color-text-on-primary);
+  overflow-wrap: anywhere;
+}
+
+.ms-cookie-bar__description {
+  align-self: stretch;
+  margin: 0;
+  font: var(--ms-type-body-15-22-regular);
+  color: var(--ms-color-components-neutral-edf7fa);
+  overflow-wrap: anywhere;
+}
+
+/* Figma draws the 1 px underline at the bottom of the 20 px box (19 to 20); Chromium's own
+   position is 16 to 17. An offset of 4 px from the baseline (15) puts it at 19 to 20 (measured). */
+.ms-cookie-bar__more {
+  font: var(--ms-type-link-14-20-bold-underline);
+  color: var(--ms-color-text-on-primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.ms-cookie-bar--light .ms-cookie-bar__title,
+.ms-cookie-bar--light .ms-cookie-bar__description {
+  color: var(--ms-color-text-primary);
+}
+
+.ms-cookie-bar--light.ms-cookie-bar--error .ms-cookie-bar__title {
+  color: var(--ms-color-status-error);
+}
+
+/* Light Mobile Error only (Figma): the description in #535e63. */
+.ms-cookie-bar--light.ms-cookie-bar--error .ms-cookie-bar__description {
+  color: var(--ms-color-components-neutral-535e63);
+}
+
+.ms-cookie-bar--light .ms-cookie-bar__more {
+  color: var(--ms-color-components-blue-225669);
+}
+
+/* ---- Actions, Mobile. Default: the two secondary buttons side by side (half each, gap 10) and
+   "Sprejmi vse" below them across the width (gap 10). Settings: two buttons in a row. Saved,
+   Error: one button that hugs its label, at the left. */
+.ms-cookie-bar__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ms-cookie-bar--default .ms-cookie-bar__actions,
+.ms-cookie-bar--settings .ms-cookie-bar__actions {
+  align-self: stretch;
+}
+
+.ms-cookie-bar__row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+/* Primary Mobile Default (Figma): the actions are 305 wide in the 303 of content, 2 px into the
+   right padding. */
+.ms-cookie-bar--primary.ms-cookie-bar--default .ms-cookie-bar__actions {
+  margin-right: -2px;
+}
+
+/* Settings (Figma): "Prekliči" 147.5 and "Shrani izbiro" 145.5 of 303, both 46 high: the first
+   column is (width - 10) / 2 + 1. */
+.ms-cookie-bar--settings .ms-cookie-bar__actions {
+  display: grid;
+  grid-template-columns: minmax(0, calc((100% - 10px) / 2 + 1px)) minmax(0, 1fr);
+  gap: 10px;
+}
+
+/* ---- Buttons ("FINAL / Button / Cookies"): padding 11 / 16, radius 4, label Bold 15/22 centred.
+   Secondary: a 1 px stroke INSIDE and part of the size (46 high); primary: no stroke (44). */
+.ms-cookie-bar__button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 11px 16px;
+  border: 0;
+  border-radius: 4px;
+  font: var(--ms-type-label-15-22-bold);
+  text-align: center;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.ms-cookie-bar__button--secondary {
+  border: 1px solid;
+}
+
+/* The label hugs its text; Figma's hug box is a whole px, rounded up, and the button hugs the
+   label. In a button of fixed width (Mobile) Figma lets the label run into the padding, centred
+   ("Zavrni neobvezne" 118 in 147.5 - 2 x 17: at 14.75); a label longer than the padding box wraps,
+   its lines centred (on one line the rounding moves the glyphs at most 0.5 px). */
+.ms-cookie-bar__button-label {
+  flex: none;
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: calc(100% + 32px);
+  text-align: center;
+}
+
+/* Theme Primary: secondary = blue with a white stroke, primary = white with blue text. */
+.ms-cookie-bar--primary .ms-cookie-bar__button--secondary {
+  border-color: var(--ms-color-surface-base);
+  background-color: var(--ms-color-action-primary);
+  color: var(--ms-color-text-on-primary);
+}
+
+.ms-cookie-bar--primary .ms-cookie-bar__button--primary {
+  background-color: var(--ms-color-surface-base);
+  color: var(--ms-color-components-blue-225669);
+}
+
+/* Theme Light: secondary = white with a blue stroke, primary = blue with white text. */
+.ms-cookie-bar--light .ms-cookie-bar__button--secondary {
+  border-color: var(--ms-color-border-primary);
+  background-color: var(--ms-color-surface-base);
+  color: var(--ms-color-components-blue-225669);
+}
+
+.ms-cookie-bar--light .ms-cookie-bar__button--primary {
+  background-color: var(--ms-color-action-primary);
+  color: var(--ms-color-text-on-primary);
+}
+
+/* Not in Figma (FIGMA.md, Predpostavke): a 2 px focus ring from the keyboard, white on the blue
+   bar. The title gets the focus from the widget (tabindex -1) and keeps the browser's ring. */
+.ms-cookie-bar__button:focus-visible,
+.ms-cookie-bar__more:focus-visible {
+  outline: 2px solid var(--ms-color-border-focus);
+  outline-offset: 2px;
+}
+
+.ms-cookie-bar--primary .ms-cookie-bar__button:focus-visible,
+.ms-cookie-bar--primary .ms-cookie-bar__more:focus-visible {
+  outline-color: var(--ms-color-text-on-primary);
+}
+
+/* ---- Desktop (1440 in Figma): Auto Layout horizontal, gap 28, padding 18 / 32, top aligned; the
+   text column takes what the actions leave. */
+@container ms-cookie-bar (min-width: 781px) {
+  .ms-cookie-bar__bar {
+    flex-direction: row;
+    gap: 28px;
+    padding: 18px 32px;
+  }
+
+  .ms-cookie-bar__content {
+    flex: 1 1 0;
+  }
+
+  /* Figma: 760 fixed, the line breaks of the variants; less where the column is narrower */
+  .ms-cookie-bar__description {
+    align-self: flex-start;
+    width: 760px;
+    max-width: 100%;
+  }
+
+  /* the buttons in one row, gap 10, centred on each other (44 next to 46) */
+  .ms-cookie-bar__bar > .ms-cookie-bar__actions {
+    display: flex;
+    flex-direction: row;
+    flex: none;
+    align-items: center;
+    align-self: flex-start;
+    gap: 10px;
+  }
+
+  .ms-cookie-bar--primary.ms-cookie-bar--default .ms-cookie-bar__actions {
+    margin-right: 0;
+  }
+
+  .ms-cookie-bar__row {
+    display: contents;
+  }
+
+  /* Light Mobile Error only: Desktop has neither the stroke and shadow nor the grey description. */
+  .ms-cookie-bar--light.ms-cookie-bar--error .ms-cookie-bar__bar {
+    border-top: 0;
+    box-shadow: none;
+  }
+
+  .ms-cookie-bar--light.ms-cookie-bar--error .ms-cookie-bar__description {
+    color: var(--ms-color-text-primary);
+  }
+
+  /* Light Desktop Default (Figma): the button labels are Medium 15/22. Medium is drawn 1 px higher
+     than Figma (web/tokens.css): the glyphs move, the box stays. */
+  .ms-cookie-bar--light.ms-cookie-bar--default .ms-cookie-bar__button {
+    font: var(--ms-type-label-15-22-medium);
+  }
+
+  .ms-cookie-bar--light.ms-cookie-bar--default .ms-cookie-bar__button-text {
+    position: relative;
+    top: var(--ms-type-label-15-22-medium-top);
+  }
+}
