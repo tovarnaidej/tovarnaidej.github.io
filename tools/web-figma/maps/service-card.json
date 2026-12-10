@@ -1,0 +1,129 @@
+{
+  "ref": ".web-ref/kartica/service/ref.json",
+  "story": "gradniki-kartica-storitve--default",
+  "root": ".ms-service-card",
+  "css": [
+    "web/components/card-action/card-action.css",
+    "web/components/service-card/service-card.css"
+  ],
+  "nodes": {
+    "Type": ".ms-service-card__type",
+    "Type/Eyebrow": ".ms-service-card__eyebrow",
+    "Title": ".ms-service-card__title",
+    "Description": ".ms-service-card__description",
+    "Action": ".ms-card-action",
+    "Action/CTA": ".ms-card-action__label",
+    "Action/Icon / →": ".ms-card-action__icon",
+    "Action/Icon / →/Arrow": {
+      "selector": ".ms-card-action__icon path",
+      "skip": [
+        "background"
+      ]
+    }
+  },
+  "accept": [
+    {
+      "node": "(png)",
+      "prop": "pixels outside text",
+      "max": 2,
+      "reason": "the arrow (Icon / →) is the original SVG path; Chromium anti-aliases its two tips differently from Figma: 2 device px (2x) at the tip of the head and at the lower barb, channel sum 80-90 above the threshold 60"
+    }
+  ],
+  "cases": [
+    {
+      "name": "default",
+      "variant": "State=Default",
+      "args": "state:default"
+    },
+    {
+      "name": "hover",
+      "variant": "State=Hover",
+      "args": "state:hover",
+      "standalone": [
+        "hover:.ms-service-card"
+      ]
+    },
+    {
+      "name": "hover-real",
+      "variant": "State=Hover",
+      "args": "state:default",
+      "steps": [
+        "hover:.ms-service-card"
+      ],
+      "standalone": [
+        "hover:.ms-service-card"
+      ]
+    },
+    {
+      "name": "focused",
+      "variant": "State=Focused",
+      "args": "state:focused",
+      "standalone": [
+        "focus:.ms-service-card__link"
+      ]
+    },
+    {
+      "name": "focused-real",
+      "variant": "State=Focused",
+      "args": "state:default",
+      "steps": [
+        "focus:.ms-service-card__link"
+      ],
+      "standalone": [
+        "focus:.ms-service-card__link"
+      ]
+    },
+    {
+      "name": "active",
+      "variant": "State=Active",
+      "args": "state:active",
+      "standalone": [
+        "down:.ms-service-card"
+      ]
+    },
+    {
+      "name": "disabled",
+      "variant": "State=Disabled",
+      "args": "state:disabled"
+    },
+    {
+      "name": "all-default",
+      "variant": "State=Default",
+      "story": "gradniki-kartica-storitve--variants",
+      "root": "[data-variant='State=Default'] .ms-service-card"
+    },
+    {
+      "name": "all-hover",
+      "variant": "State=Hover",
+      "story": "gradniki-kartica-storitve--variants",
+      "root": "[data-variant='State=Hover'] .ms-service-card",
+      "standalone": [
+        "hover:.ms-service-card"
+      ]
+    },
+    {
+      "name": "all-focused",
+      "variant": "State=Focused",
+      "story": "gradniki-kartica-storitve--variants",
+      "root": "[data-variant='State=Focused'] .ms-service-card",
+      "standalone": [
+        "focus:.ms-service-card__link"
+      ]
+    },
+    {
+      "name": "all-active",
+      "variant": "State=Active",
+      "story": "gradniki-kartica-storitve--variants",
+      "root": "[data-variant='State=Active'] .ms-service-card",
+      "standalone": [
+        "down:.ms-service-card"
+      ]
+    },
+    {
+      "name": "all-disabled",
+      "variant": "State=Disabled",
+      "story": "gradniki-kartica-storitve--variants",
+      "root": "[data-variant='State=Disabled'] .ms-service-card"
+    }
+  ]
+}

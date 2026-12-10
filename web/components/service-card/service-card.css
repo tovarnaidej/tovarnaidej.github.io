@@ -1,0 +1,141 @@
+/*
+ * Kartica storitve (service card). Figma: "FINAL / Card / Service" (5054:2446); every value here is
+ * on the checklist in FIGMA.md. Needs web/tokens.css, public/fonts/republika-web.css and the card
+ * action (web/components/card-action/card-action.css).
+ *
+ * <div class="ms-service-card [ms-service-card--disabled]">
+ *   <p class="ms-service-card__type"><span class="ms-service-card__eyebrow">E-storitev</span></p>
+ *   <h3 class="ms-service-card__title"><a class="ms-service-card__link" href="…">…</a></h3>
+ *   <p class="ms-service-card__description">…</p>
+ *   <span class="ms-card-action" aria-hidden="true">…</span>
+ * </div>
+ *
+ * The card fills its column. The title's link covers the whole card (::after), so the card is one
+ * link with the title as its name; hover, focus and press are the link's, shown on the card.
+ */
+
+/* Figma: 360 × 296, the height fixed (here the least height: longer texts make the card taller);
+   stroke 1 INSIDE that takes part in the layout (content at 25, 25). The texts keep the width of
+   the card without stroke (360 − 2 × 24 = 312), so they reach into the right padding:
+   24 − 2 × 1 = 22. */
+.ms-service-card {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 296px;
+  padding: 24px 22px 24px 24px;
+  border: 1px solid var(--ms-color-components-neutral-d9dde5);
+  border-radius: 12px;
+  background: var(--ms-color-surface-base);
+}
+
+/* "Type": a pill that hugs the eyebrow (10 + 57 + 10 = 77 × 26). */
+.ms-service-card__type {
+  align-self: flex-start;
+  display: flex;
+  margin: 0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--ms-color-surface-input);
+  overflow: hidden;
+}
+
+/* Figma sizes a hug text box in whole px, rounded up ("E-storitev" → 57); the pill around it
+   follows. The 0.01 px: a browser measures in 1/64 px. */
+.ms-service-card__eyebrow {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  font: var(--ms-type-label-13-18-bold);
+  color: var(--ms-color-text-action);
+}
+
+/* Title: two lines high in Figma (312 × 56) also when the text has one, so the texts below stay
+   in place from card to card. A longer title wraps and makes the card taller. */
+.ms-service-card__title {
+  min-height: 56px;
+  margin: 0;
+  font: var(--ms-type-title-20-28-bold);
+  color: var(--ms-color-text-primary);
+  overflow-wrap: anywhere;
+}
+
+.ms-service-card__link {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* The link covers the card: a click anywhere on it follows the link. Above the texts (z-index),
+   so that the pointer over any of them is over the link. */
+.ms-service-card__link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* Description: three lines high in Figma (312 × 66); a longer text ends with an ellipsis on the
+   third line. */
+.ms-service-card__description {
+  display: -webkit-box;
+  min-height: 66px;
+  margin: 0;
+  overflow: hidden;
+  font: var(--ms-type-body-15-22-regular);
+  color: var(--ms-color-text-primary);
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+
+/* State=Hover: stroke Color/Border/Default, the title in Color/Text/Action, drop shadow
+   0 8 24 0 #0f1729 at 14 % (no effect style in Figma). */
+.ms-service-card:has(.ms-service-card__link:hover) {
+  border-color: var(--ms-color-border-default);
+  box-shadow: var(--ms-shadow-card-hover);
+}
+
+.ms-service-card:has(.ms-service-card__link:hover) .ms-service-card__title {
+  color: var(--ms-color-text-action);
+}
+
+/* State=Focused (from the keyboard): no inner stroke (content at 24, 24), a 3 px OUTSIDE stroke in
+   Color/Border/Focus: a shadow ring (outside the size, it follows the radius: 12 + 3). The
+   transparent outline shows in forced colours (Windows contrast themes), where shadows are not
+   drawn. The link's own ring gives way to it. */
+.ms-service-card:has(.ms-service-card__link:focus-visible) {
+  padding: 24px;
+  border-width: 0;
+  outline: 3px solid transparent;
+  background: var(--ms-color-surface-base);
+  box-shadow: 0 0 0 3px var(--ms-color-border-focus);
+}
+
+.ms-service-card:has(.ms-service-card__link:focus-visible) .ms-service-card__title {
+  color: var(--ms-color-text-primary);
+}
+
+.ms-service-card:has(.ms-service-card__link:focus-visible) .ms-service-card__link {
+  outline: 0;
+}
+
+/* State=Active (pressed): stroke 2 INSIDE in Color/Border/Primary (content at 26, 26; right padding
+   24 − 2 × 2 = 20), fill Color/Components/Neutral/F7F8FA / Variant 2. */
+.ms-service-card:has(.ms-service-card__link:active) {
+  padding: 24px 20px 24px 24px;
+  border: 2px solid var(--ms-color-border-primary);
+  outline: 0;
+  background: var(--ms-color-components-neutral-f7f8fa-variant-2);
+  box-shadow: none;
+}
+
+.ms-service-card:has(.ms-service-card__link:active) .ms-service-card__title {
+  color: var(--ms-color-text-primary);
+}
+
+/* State=Disabled: no link, fill Color/Components/Neutral/F7F8FA / Variant 2, opacity 48 %. */
+.ms-service-card--disabled {
+  background: var(--ms-color-components-neutral-f7f8fa-variant-2);
+  opacity: 0.48;
+}

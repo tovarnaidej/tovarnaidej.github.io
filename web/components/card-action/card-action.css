@@ -1,0 +1,31 @@
+/*
+ * Akcija kartice (card action). Figma: "FINAL / Link / Card action" (5272:655); every value here is
+ * on the checklist in FIGMA.md. Needs web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <span class="ms-card-action" aria-hidden="true">
+ *   <span class="ms-card-action__label">Odpri storitev</span>
+ *   <svg class="ms-card-action__icon" width="18" height="20" viewBox="0 0 18 20">…</svg>
+ * </span>
+ */
+
+/* 312 × 44 in Figma (fills the card's content width), label left and arrow right
+   (SPACE_BETWEEN), both centred vertically: (44 − 20) / 2 = 12. */
+.ms-card-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  height: 44px;
+}
+
+.ms-card-action__label {
+  font: var(--ms-type-label-15-20-bold);
+  color: var(--ms-color-text-action);
+}
+
+/* The original "Icon / →" (18 × 20), the arrow in Color/Action/Primary. */
+.ms-card-action__icon {
+  display: block;
+  flex: none;
+  color: var(--ms-color-action-primary);
+}
