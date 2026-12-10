@@ -1,0 +1,1429 @@
+{
+  "ref": ".web-ref/glava/desktop-compact/ref.header.json",
+  "story": "gradniki-glava--default",
+  "root": ".ms-header",
+  "css": [
+    "web/components/button/button.css",
+    "web/components/search/search.css",
+    "web/components/header/header.css"
+  ],
+  "nodes": {},
+  "cases": [
+    {
+      "name": "light-closed",
+      "variant": "Theme=Light, State=Closed",
+      "args": "view:compact;theme:light;compactState:closed",
+      "nodes": {
+        "Frame 9": ".ms-header__desktop .ms-header__brand",
+        "Frame 9/RS_gov_si-logo--white 1": ".ms-header__desktop .ms-header__logo--gov",
+        "Frame 9/SPOT_logo 1": ".ms-header__desktop .ms-header__logo--site",
+        "Group 27": ".ms-header__desktop .ms-header__tool--language",
+        "Group 27/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Group 27/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Group 27/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 28": ".ms-header__desktop .ms-header__tool--search",
+        "Group 28/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Group 28/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Group 28/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 28/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 28/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 28/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "menu 1": ".ms-header__desktop .ms-header__toggle",
+        "Group 34": {
+          "selector": ".ms-header__desktop .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 34/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Group 34/Layer 1": ".ms-header__desktop .ms-header__login-image"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1880,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1874 px are inside them (corners 8, site logo 416, SI-PASS 663, coat of arms 632, icons 123, arrows 32), 0 px elsewhere (measured 1874 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-light-closed",
+      "variant": "Theme=Light, State=Closed",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Desktop / Compact / Theme=Light, State=Closed'] .ms-header",
+      "nodes": {
+        "Frame 9": ".ms-header__desktop .ms-header__brand",
+        "Frame 9/RS_gov_si-logo--white 1": ".ms-header__desktop .ms-header__logo--gov",
+        "Frame 9/SPOT_logo 1": ".ms-header__desktop .ms-header__logo--site",
+        "Group 27": ".ms-header__desktop .ms-header__tool--language",
+        "Group 27/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Group 27/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Group 27/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 28": ".ms-header__desktop .ms-header__tool--search",
+        "Group 28/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Group 28/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Group 28/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 28/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 28/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 28/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "menu 1": ".ms-header__desktop .ms-header__toggle",
+        "Group 34": {
+          "selector": ".ms-header__desktop .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 34/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Group 34/Layer 1": ".ms-header__desktop .ms-header__login-image"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1880,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1874 px are inside them (corners 8, site logo 416, SI-PASS 663, coat of arms 632, icons 123, arrows 32), 0 px elsewhere (measured 1874 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "blue-closed",
+      "variant": "Theme=Blue, State=Closed",
+      "args": "view:compact;theme:blue;compactState:closed",
+      "nodes": {
+        "Frame 9": ".ms-header__desktop .ms-header__brand",
+        "Frame 9/RS_gov_si-logo--white 2": ".ms-header__desktop .ms-header__logo--gov",
+        "Frame 9/SPOT_logo 2": ".ms-header__desktop .ms-header__logo--site",
+        "Group 27": ".ms-header__desktop .ms-header__tool--language",
+        "Group 27/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Group 27/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Group 27/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 28": ".ms-header__desktop .ms-header__tool--search",
+        "Group 28/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Group 28/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Group 28/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 28/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 28/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 28/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "menu 1": ".ms-header__desktop .ms-header__toggle",
+        "Group 34": {
+          "selector": ".ms-header__desktop .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 34/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Group 34/Layer 1": ".ms-header__desktop .ms-header__login-image"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1309,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1303 px are inside them (site logo 413, SI-PASS 665, coat of arms 176, icons 44, arrows 5), 0 px elsewhere (measured 1303 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-blue-closed",
+      "variant": "Theme=Blue, State=Closed",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Desktop / Compact / Theme=Blue, State=Closed'] .ms-header",
+      "nodes": {
+        "Frame 9": ".ms-header__desktop .ms-header__brand",
+        "Frame 9/RS_gov_si-logo--white 2": ".ms-header__desktop .ms-header__logo--gov",
+        "Frame 9/SPOT_logo 2": ".ms-header__desktop .ms-header__logo--site",
+        "Group 27": ".ms-header__desktop .ms-header__tool--language",
+        "Group 27/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Group 27/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Group 27/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 28": ".ms-header__desktop .ms-header__tool--search",
+        "Group 28/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Group 28/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Group 28/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 28/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 28/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 28/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "menu 1": ".ms-header__desktop .ms-header__toggle",
+        "Group 34": {
+          "selector": ".ms-header__desktop .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 34/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Group 34/Layer 1": ".ms-header__desktop .ms-header__login-image"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1309,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1303 px are inside them (site logo 413, SI-PASS 665, coat of arms 176, icons 44, arrows 5), 0 px elsewhere (measured 1303 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "light-open",
+      "variant": "Theme=Light, State=Open",
+      "args": "view:compact;theme:light;compactState:open",
+      "nodes": {
+        "Rectangle 17": {
+          "selector": ".ms-header__desktop .ms-header__mega",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__heading",
+        "Podstran 1": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Naslov 2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__heading",
+        "Naslov 3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__heading",
+        "Naslov 4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__heading",
+        "Naslov 5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__heading",
+        "Naslov 6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__heading",
+        "Frame 9": ".ms-header__desktop .ms-header__brand",
+        "Frame 9/Frame 1": ".ms-header__desktop .ms-header__logo--gov",
+        "Frame 9/SPOT_logo 1": ".ms-header__desktop .ms-header__logo--site",
+        "Group 37": ".ms-header__desktop .ms-header__tool--language",
+        "Group 37/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Group 37/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Group 37/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 38": ".ms-header__desktop .ms-header__tool--search",
+        "Group 38/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Group 38/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Group 38/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 39": {
+          "selector": ".ms-header__desktop .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 39/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Group 39/Layer 1": ".ms-header__desktop .ms-header__login-image",
+        "Vector": {
+          "selector": ".ms-header__desktop .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "ignore": [
+        "Frame 9/Frame 1",
+        "Frame 9/SPOT_logo 1"
+      ],
+      "accept": [
+        {
+          "node": "Podstran 1",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #2",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #2",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #3",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #3",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #4",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #4",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #5",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #5",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #6",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #6",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Frame 9",
+          "prop": "box w",
+          "max": 4.5,
+          "reason": "this variant alone has an older logo row (the coat of arms as an image, 80.5 x 24.3, the site logo 4.5 px to the left); the widget keeps the logos of State=Closed, so nothing moves when the menu opens"
+        },
+        {
+          "node": "Frame 9/Frame 1",
+          "prop": "box y",
+          "max": 4.5,
+          "reason": "see Frame 9: an older image of the coat of arms and name, 80.5 x 24.3 at y 23.86 (Closed: 85 x 25 at 23.5)"
+        },
+        {
+          "node": "Frame 9/Frame 1",
+          "prop": "box w",
+          "max": 4.5,
+          "reason": "see Frame 9: an older image of the coat of arms and name, 80.5 x 24.3 at y 23.86 (Closed: 85 x 25 at 23.5)"
+        },
+        {
+          "node": "Frame 9/Frame 1",
+          "prop": "box h",
+          "max": 4.5,
+          "reason": "see Frame 9: an older image of the coat of arms and name, 80.5 x 24.3 at y 23.86 (Closed: 85 x 25 at 23.5)"
+        },
+        {
+          "node": "Frame 9/SPOT_logo 1",
+          "prop": "box x",
+          "max": 4.5,
+          "reason": "see Frame 9: the site logo at x 260.5 (Closed: 265)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 910,
+          "reason": "the right end of the site logo outside the area of Figma's older logo row (see Frame 9) and edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16 (measured 904 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-light-open",
+      "variant": "Theme=Light, State=Open",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Desktop / Compact / Theme=Light, State=Open'] .ms-header",
+      "nodes": {
+        "Rectangle 17": {
+          "selector": ".ms-header__desktop .ms-header__mega",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__heading",
+        "Podstran 1": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Naslov 2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__heading",
+        "Naslov 3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__heading",
+        "Naslov 4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__heading",
+        "Naslov 5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__heading",
+        "Naslov 6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__heading",
+        "Frame 9": ".ms-header__desktop .ms-header__brand",
+        "Frame 9/Frame 1": ".ms-header__desktop .ms-header__logo--gov",
+        "Frame 9/SPOT_logo 1": ".ms-header__desktop .ms-header__logo--site",
+        "Group 37": ".ms-header__desktop .ms-header__tool--language",
+        "Group 37/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Group 37/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Group 37/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 38": ".ms-header__desktop .ms-header__tool--search",
+        "Group 38/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Group 38/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Group 38/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 39": {
+          "selector": ".ms-header__desktop .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 39/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Group 39/Layer 1": ".ms-header__desktop .ms-header__login-image",
+        "Vector": {
+          "selector": ".ms-header__desktop .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "ignore": [
+        "Frame 9/Frame 1",
+        "Frame 9/SPOT_logo 1"
+      ],
+      "accept": [
+        {
+          "node": "Podstran 1",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #2",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #2",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #3",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #3",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #4",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #4",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #5",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #5",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #6",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #6",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Frame 9",
+          "prop": "box w",
+          "max": 4.5,
+          "reason": "this variant alone has an older logo row (the coat of arms as an image, 80.5 x 24.3, the site logo 4.5 px to the left); the widget keeps the logos of State=Closed, so nothing moves when the menu opens"
+        },
+        {
+          "node": "Frame 9/Frame 1",
+          "prop": "box y",
+          "max": 4.5,
+          "reason": "see Frame 9: an older image of the coat of arms and name, 80.5 x 24.3 at y 23.86 (Closed: 85 x 25 at 23.5)"
+        },
+        {
+          "node": "Frame 9/Frame 1",
+          "prop": "box w",
+          "max": 4.5,
+          "reason": "see Frame 9: an older image of the coat of arms and name, 80.5 x 24.3 at y 23.86 (Closed: 85 x 25 at 23.5)"
+        },
+        {
+          "node": "Frame 9/Frame 1",
+          "prop": "box h",
+          "max": 4.5,
+          "reason": "see Frame 9: an older image of the coat of arms and name, 80.5 x 24.3 at y 23.86 (Closed: 85 x 25 at 23.5)"
+        },
+        {
+          "node": "Frame 9/SPOT_logo 1",
+          "prop": "box x",
+          "max": 4.5,
+          "reason": "see Frame 9: the site logo at x 260.5 (Closed: 265)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 910,
+          "reason": "the right end of the site logo outside the area of Figma's older logo row (see Frame 9) and edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16 (measured 904 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "click-light-open",
+      "variant": "Theme=Light, State=Open",
+      "args": "view:compact;theme:light;compactState:closed",
+      "nodes": {
+        "Rectangle 17": {
+          "selector": ".ms-header__desktop .ms-header__mega",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__heading",
+        "Podstran 1": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Naslov 2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__heading",
+        "Naslov 3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__heading",
+        "Naslov 4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__heading",
+        "Naslov 5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__heading",
+        "Naslov 6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__heading",
+        "Frame 9": ".ms-header__desktop .ms-header__brand",
+        "Frame 9/Frame 1": ".ms-header__desktop .ms-header__logo--gov",
+        "Frame 9/SPOT_logo 1": ".ms-header__desktop .ms-header__logo--site",
+        "Group 37": ".ms-header__desktop .ms-header__tool--language",
+        "Group 37/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Group 37/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Group 37/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 38": ".ms-header__desktop .ms-header__tool--search",
+        "Group 38/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Group 38/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Group 38/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 39": {
+          "selector": ".ms-header__desktop .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 39/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Group 39/Layer 1": ".ms-header__desktop .ms-header__login-image",
+        "Vector": {
+          "selector": ".ms-header__desktop .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "ignore": [
+        "Frame 9/Frame 1",
+        "Frame 9/SPOT_logo 1"
+      ],
+      "steps": [
+        "click:.ms-header__desktop .ms-header__toggle"
+      ],
+      "standalone": [],
+      "accept": [
+        {
+          "node": "Podstran 1",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #2",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #2",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #3",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #3",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #4",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #4",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #5",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #5",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #6",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #6",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Frame 9",
+          "prop": "box w",
+          "max": 4.5,
+          "reason": "this variant alone has an older logo row (the coat of arms as an image, 80.5 x 24.3, the site logo 4.5 px to the left); the widget keeps the logos of State=Closed, so nothing moves when the menu opens"
+        },
+        {
+          "node": "Frame 9/Frame 1",
+          "prop": "box y",
+          "max": 4.5,
+          "reason": "see Frame 9: an older image of the coat of arms and name, 80.5 x 24.3 at y 23.86 (Closed: 85 x 25 at 23.5)"
+        },
+        {
+          "node": "Frame 9/Frame 1",
+          "prop": "box w",
+          "max": 4.5,
+          "reason": "see Frame 9: an older image of the coat of arms and name, 80.5 x 24.3 at y 23.86 (Closed: 85 x 25 at 23.5)"
+        },
+        {
+          "node": "Frame 9/Frame 1",
+          "prop": "box h",
+          "max": 4.5,
+          "reason": "see Frame 9: an older image of the coat of arms and name, 80.5 x 24.3 at y 23.86 (Closed: 85 x 25 at 23.5)"
+        },
+        {
+          "node": "Frame 9/SPOT_logo 1",
+          "prop": "box x",
+          "max": 4.5,
+          "reason": "see Frame 9: the site logo at x 260.5 (Closed: 265)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 910,
+          "reason": "the right end of the site logo outside the area of Figma's older logo row (see Frame 9) and edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16 (measured 904 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "blue-open",
+      "variant": "Theme=Blue, State=Open",
+      "args": "view:compact;theme:blue;compactState:open",
+      "nodes": {
+        "Rectangle 17": {
+          "selector": ".ms-header__desktop .ms-header__mega",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__heading",
+        "Podstran 1": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Naslov 2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__heading",
+        "Naslov 3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__heading",
+        "Naslov 4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__heading",
+        "Naslov 5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__heading",
+        "Naslov 6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__heading",
+        "Frame 10": ".ms-header__desktop .ms-header__brand",
+        "Frame 10/RS_gov_si-logo--white 2": ".ms-header__desktop .ms-header__logo--gov",
+        "Frame 10/SPOT_logo 2": ".ms-header__desktop .ms-header__logo--site",
+        "Group 37": ".ms-header__desktop .ms-header__tool--language",
+        "Group 37/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Group 37/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Group 37/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 38": ".ms-header__desktop .ms-header__tool--search",
+        "Group 38/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Group 38/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Group 38/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 39": {
+          "selector": ".ms-header__desktop .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 39/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Group 39/Layer 1": ".ms-header__desktop .ms-header__login-image",
+        "Vector": {
+          "selector": ".ms-header__desktop .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "Podstran 1",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #2",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #2",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #3",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #3",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #4",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #4",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #5",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #5",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #6",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #6",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1319,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1313 px are inside them (site logo 413, SI-PASS 665, coat of arms 176, icons 54, arrows 5), 0 px elsewhere (measured 1313 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-blue-open",
+      "variant": "Theme=Blue, State=Open",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Desktop / Compact / Theme=Blue, State=Open'] .ms-header",
+      "nodes": {
+        "Rectangle 17": {
+          "selector": ".ms-header__desktop .ms-header__mega",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__heading",
+        "Podstran 1": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Naslov 2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__heading",
+        "Naslov 3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__heading",
+        "Naslov 4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__heading",
+        "Naslov 5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__heading",
+        "Naslov 6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__heading",
+        "Frame 10": ".ms-header__desktop .ms-header__brand",
+        "Frame 10/RS_gov_si-logo--white 2": ".ms-header__desktop .ms-header__logo--gov",
+        "Frame 10/SPOT_logo 2": ".ms-header__desktop .ms-header__logo--site",
+        "Group 37": ".ms-header__desktop .ms-header__tool--language",
+        "Group 37/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Group 37/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Group 37/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 38": ".ms-header__desktop .ms-header__tool--search",
+        "Group 38/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Group 38/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Group 38/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 39": {
+          "selector": ".ms-header__desktop .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 39/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Group 39/Layer 1": ".ms-header__desktop .ms-header__login-image",
+        "Vector": {
+          "selector": ".ms-header__desktop .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "Podstran 1",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #2",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #2",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #3",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #3",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #4",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #4",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #5",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #5",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #6",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #6",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1319,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1313 px are inside them (site logo 413, SI-PASS 665, coat of arms 176, icons 54, arrows 5), 0 px elsewhere (measured 1313 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "click-blue-open",
+      "variant": "Theme=Blue, State=Open",
+      "args": "view:compact;theme:blue;compactState:closed",
+      "nodes": {
+        "Rectangle 17": {
+          "selector": ".ms-header__desktop .ms-header__mega",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__heading",
+        "Podstran 1": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6": ".ms-header__desktop .ms-header__column:nth-child(1) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Podstran 1 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(1) .ms-header__column-link",
+        "Podstran 2 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(2) .ms-header__column-link",
+        "Podstran 3 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(3) .ms-header__column-link",
+        "Podstran 4 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(4) .ms-header__column-link",
+        "Podstran 5 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(5) .ms-header__column-link",
+        "Podstran 6 #6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__column-item:nth-child(6) .ms-header__column-link",
+        "Naslov 2": ".ms-header__desktop .ms-header__column:nth-child(2) .ms-header__heading",
+        "Naslov 3": ".ms-header__desktop .ms-header__column:nth-child(3) .ms-header__heading",
+        "Naslov 4": ".ms-header__desktop .ms-header__column:nth-child(4) .ms-header__heading",
+        "Naslov 5": ".ms-header__desktop .ms-header__column:nth-child(5) .ms-header__heading",
+        "Naslov 6": ".ms-header__desktop .ms-header__column:nth-child(6) .ms-header__heading",
+        "Frame 10": ".ms-header__desktop .ms-header__brand",
+        "Frame 10/RS_gov_si-logo--white 2": ".ms-header__desktop .ms-header__logo--gov",
+        "Frame 10/SPOT_logo 2": ".ms-header__desktop .ms-header__logo--site",
+        "Group 37": ".ms-header__desktop .ms-header__tool--language",
+        "Group 37/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Group 37/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Group 37/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 38": ".ms-header__desktop .ms-header__tool--search",
+        "Group 38/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Group 38/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Group 38/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Group 38/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 39": {
+          "selector": ".ms-header__desktop .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 39/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Group 39/Layer 1": ".ms-header__desktop .ms-header__login-image",
+        "Vector": {
+          "selector": ".ms-header__desktop .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "steps": [
+        "click:.ms-header__desktop .ms-header__toggle"
+      ],
+      "standalone": [],
+      "accept": [
+        {
+          "node": "Podstran 1",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #2",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #2",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #3",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #3",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #4",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #4",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #5",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #5",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "Podstran 1 #6",
+          "prop": "box x",
+          "max": 1,
+          "reason": "Figma has the first link of every column 1 px to the right of the others (x 101, 311, ...; the column was copied with the slip); the widget keeps the left edge of the column"
+        },
+        {
+          "node": "Podstran 1 #6",
+          "prop": "ink",
+          "max": 1,
+          "reason": "see box x: the first link of a column is 1 px to the right in Figma"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1319,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1313 px are inside them (site logo 413, SI-PASS 665, coat of arms 176, icons 54, arrows 5), 0 px elsewhere (measured 1313 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    }
+  ]
+}

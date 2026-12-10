@@ -1,0 +1,1288 @@
+{
+  "ref": ".web-ref/glava/mobile/ref.header.json",
+  "story": "gradniki-glava--default",
+  "root": ".ms-header",
+  "css": [
+    "web/components/button/button.css",
+    "web/components/search/search.css",
+    "web/components/header/header.css"
+  ],
+  "nodes": {},
+  "cases": [
+    {
+      "name": "light-closed",
+      "variant": "Theme=Light, State=Closed",
+      "args": "view:mobile;theme:light;mobileState:closed",
+      "nodes": {
+        "Frame 3": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 3/RS_gov_si-logo--white 1": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 3/SPOT_logo 1": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 3/Group 20786": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--menu g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "Frame 3/RS_gov_si-logo--white 1",
+          "prop": "box x",
+          "max": 2.92,
+          "reason": "Figma has this variant's logo row at x 17.09 (every other variant: 20); the widget keeps 20, so nothing moves when the menu opens"
+        },
+        {
+          "node": "Frame 3/SPOT_logo 1",
+          "prop": "box x",
+          "max": 2.92,
+          "reason": "Figma has this variant's logo row at x 17.09 (every other variant: 20); the widget keeps 20, so nothing moves when the menu opens"
+        },
+        {
+          "node": "Frame 3/Group 20786",
+          "prop": "box x",
+          "max": 2.92,
+          "reason": "Figma has this variant's logo row at x 17.09 (every other variant: 20); the widget keeps 20, so nothing moves when the menu opens"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 7250,
+          "reason": "the logo row 2.91 px to the right of Figma's (see box x) and edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16 (measured 7244 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-light-closed",
+      "variant": "Theme=Light, State=Closed",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Mobile / Theme=Light, State=Closed'] .ms-header",
+      "nodes": {
+        "Frame 3": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 3/RS_gov_si-logo--white 1": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 3/SPOT_logo 1": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 3/Group 20786": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--menu g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "Frame 3/RS_gov_si-logo--white 1",
+          "prop": "box x",
+          "max": 2.92,
+          "reason": "Figma has this variant's logo row at x 17.09 (every other variant: 20); the widget keeps 20, so nothing moves when the menu opens"
+        },
+        {
+          "node": "Frame 3/SPOT_logo 1",
+          "prop": "box x",
+          "max": 2.92,
+          "reason": "Figma has this variant's logo row at x 17.09 (every other variant: 20); the widget keeps 20, so nothing moves when the menu opens"
+        },
+        {
+          "node": "Frame 3/Group 20786",
+          "prop": "box x",
+          "max": 2.92,
+          "reason": "Figma has this variant's logo row at x 17.09 (every other variant: 20); the widget keeps 20, so nothing moves when the menu opens"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 7250,
+          "reason": "the logo row 2.91 px to the right of Figma's (see box x) and edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16 (measured 7244 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "blue-closed",
+      "variant": "Theme=Blue, State=Closed",
+      "args": "view:mobile;theme:blue;mobileState:closed",
+      "nodes": {
+        "Frame 3": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 3/RS_gov_si-logo--white 2": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 3/SPOT_logo 1": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 3/Group 20786": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--menu g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 464,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 458 px are inside them (site logo 269, coat of arms 176, icons 13), 0 px elsewhere (measured 458 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-blue-closed",
+      "variant": "Theme=Blue, State=Closed",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Mobile / Theme=Blue, State=Closed'] .ms-header",
+      "nodes": {
+        "Frame 3": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 3/RS_gov_si-logo--white 2": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 3/SPOT_logo 1": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 3/Group 20786": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--menu g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 464,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 458 px are inside them (site logo 269, coat of arms 176, icons 13), 0 px elsewhere (measured 458 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "light-open",
+      "variant": "Theme=Light, State=Open",
+      "args": "view:mobile;theme:light;mobileState:open",
+      "nodes": {
+        "Rectangle 18": {
+          "selector": ".ms-header__mobile .ms-header__drawer",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-label",
+        "Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 2": ".ms-header__mobile .ms-header__mobile-item:nth-child(2) .ms-header__mobile-label",
+        "Down_Arrow_3_ #2": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(2) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 3": ".ms-header__mobile .ms-header__mobile-item:nth-child(3) .ms-header__mobile-label",
+        "Down_Arrow_3_ #3": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(3) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 4": ".ms-header__mobile .ms-header__mobile-item:nth-child(4) .ms-header__mobile-label",
+        "Down_Arrow_3_ #4": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(4) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 5": ".ms-header__mobile .ms-header__mobile-item:nth-child(5) .ms-header__mobile-label",
+        "Down_Arrow_3_ #5": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(5) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Divider - Full width": ".ms-header__mobile .ms-header__divider",
+        "Divider - Full width/Line 16": {
+          "selector": ".ms-header__mobile .ms-header__divider-line",
+          "box": false
+        },
+        "Pomoč": ".ms-header__mobile .ms-header__tool--help .ms-header__tool-label",
+        "Group 34": {
+          "selector": ".ms-header__mobile .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 34/Rectangle 20": ".ms-header__mobile .ms-header__login",
+        "Group 34/Layer 1": ".ms-header__mobile .ms-header__login-image",
+        "Button / Primary": ".ms-header__mobile .ms-header__action",
+        "Button / Primary/Label": ".ms-header__mobile .ms-header__action .ms-button__label",
+        "Group 27": ".ms-header__mobile .ms-header__tool--language",
+        "Group 27/Group 30": ".ms-header__mobile .ms-header__tool--language",
+        "Group 27/Group 30/Slovenščina": ".ms-header__mobile .ms-header__tool--language .ms-header__tool-label",
+        "Group 27/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Search / Compact": ".ms-header__mobile .ms-search__form",
+        "Search / Compact/Field": ".ms-header__mobile .ms-search__field",
+        "Search / Compact/Field/Search icon": ".ms-header__mobile .ms-search__icon",
+        "Search / Compact/Field/Query": {
+          "selector": ".ms-header__mobile .ms-search__input",
+          "box": false
+        },
+        "Search / Compact/Action": ".ms-header__mobile .ms-search__action",
+        "Frame 4": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 4/RS_gov_si-logo--white 1": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 4/SPOT_logo 1": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 4/Vector": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "frame": true,
+      "ignore": [
+        "Search / Compact/Action/→"
+      ],
+      "accept": [
+        {
+          "node": "Rectangle 18",
+          "prop": "box h",
+          "reason": "the menu fills the window below the bar (844 px in the check's 900 px window); Figma draws it to the end of the 700 px phone frame (602; Light Submenu 567)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1748,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1742 px are inside them (site logo 273, coat of arms 632, icons 17, arrows 147, corners 8, SI-PASS 665), 0 px elsewhere (measured 1742 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-light-open",
+      "variant": "Theme=Light, State=Open",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Mobile / Theme=Light, State=Open'] .ms-header",
+      "nodes": {
+        "Rectangle 18": {
+          "selector": ".ms-header__mobile .ms-header__drawer",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-label",
+        "Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 2": ".ms-header__mobile .ms-header__mobile-item:nth-child(2) .ms-header__mobile-label",
+        "Down_Arrow_3_ #2": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(2) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 3": ".ms-header__mobile .ms-header__mobile-item:nth-child(3) .ms-header__mobile-label",
+        "Down_Arrow_3_ #3": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(3) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 4": ".ms-header__mobile .ms-header__mobile-item:nth-child(4) .ms-header__mobile-label",
+        "Down_Arrow_3_ #4": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(4) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 5": ".ms-header__mobile .ms-header__mobile-item:nth-child(5) .ms-header__mobile-label",
+        "Down_Arrow_3_ #5": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(5) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Divider - Full width": ".ms-header__mobile .ms-header__divider",
+        "Divider - Full width/Line 16": {
+          "selector": ".ms-header__mobile .ms-header__divider-line",
+          "box": false
+        },
+        "Pomoč": ".ms-header__mobile .ms-header__tool--help .ms-header__tool-label",
+        "Group 34": {
+          "selector": ".ms-header__mobile .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 34/Rectangle 20": ".ms-header__mobile .ms-header__login",
+        "Group 34/Layer 1": ".ms-header__mobile .ms-header__login-image",
+        "Button / Primary": ".ms-header__mobile .ms-header__action",
+        "Button / Primary/Label": ".ms-header__mobile .ms-header__action .ms-button__label",
+        "Group 27": ".ms-header__mobile .ms-header__tool--language",
+        "Group 27/Group 30": ".ms-header__mobile .ms-header__tool--language",
+        "Group 27/Group 30/Slovenščina": ".ms-header__mobile .ms-header__tool--language .ms-header__tool-label",
+        "Group 27/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Search / Compact": ".ms-header__mobile .ms-search__form",
+        "Search / Compact/Field": ".ms-header__mobile .ms-search__field",
+        "Search / Compact/Field/Search icon": ".ms-header__mobile .ms-search__icon",
+        "Search / Compact/Field/Query": {
+          "selector": ".ms-header__mobile .ms-search__input",
+          "box": false
+        },
+        "Search / Compact/Action": ".ms-header__mobile .ms-search__action",
+        "Frame 4": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 4/RS_gov_si-logo--white 1": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 4/SPOT_logo 1": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 4/Vector": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "frame": true,
+      "ignore": [
+        "Search / Compact/Action/→"
+      ],
+      "accept": [
+        {
+          "node": "Rectangle 18",
+          "prop": "box h",
+          "reason": "the menu fills the window below the bar (844 px in the check's 900 px window); Figma draws it to the end of the 700 px phone frame (602; Light Submenu 567)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1748,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1742 px are inside them (site logo 273, coat of arms 632, icons 17, arrows 147, corners 8, SI-PASS 665), 0 px elsewhere (measured 1742 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "click-light-open",
+      "variant": "Theme=Light, State=Open",
+      "args": "view:mobile;theme:light;mobileState:closed",
+      "nodes": {
+        "Rectangle 18": {
+          "selector": ".ms-header__mobile .ms-header__drawer",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-label",
+        "Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 2": ".ms-header__mobile .ms-header__mobile-item:nth-child(2) .ms-header__mobile-label",
+        "Down_Arrow_3_ #2": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(2) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 3": ".ms-header__mobile .ms-header__mobile-item:nth-child(3) .ms-header__mobile-label",
+        "Down_Arrow_3_ #3": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(3) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 4": ".ms-header__mobile .ms-header__mobile-item:nth-child(4) .ms-header__mobile-label",
+        "Down_Arrow_3_ #4": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(4) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 5": ".ms-header__mobile .ms-header__mobile-item:nth-child(5) .ms-header__mobile-label",
+        "Down_Arrow_3_ #5": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(5) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Divider - Full width": ".ms-header__mobile .ms-header__divider",
+        "Divider - Full width/Line 16": {
+          "selector": ".ms-header__mobile .ms-header__divider-line",
+          "box": false
+        },
+        "Pomoč": ".ms-header__mobile .ms-header__tool--help .ms-header__tool-label",
+        "Group 34": {
+          "selector": ".ms-header__mobile .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 34/Rectangle 20": ".ms-header__mobile .ms-header__login",
+        "Group 34/Layer 1": ".ms-header__mobile .ms-header__login-image",
+        "Button / Primary": ".ms-header__mobile .ms-header__action",
+        "Button / Primary/Label": ".ms-header__mobile .ms-header__action .ms-button__label",
+        "Group 27": ".ms-header__mobile .ms-header__tool--language",
+        "Group 27/Group 30": ".ms-header__mobile .ms-header__tool--language",
+        "Group 27/Group 30/Slovenščina": ".ms-header__mobile .ms-header__tool--language .ms-header__tool-label",
+        "Group 27/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Search / Compact": ".ms-header__mobile .ms-search__form",
+        "Search / Compact/Field": ".ms-header__mobile .ms-search__field",
+        "Search / Compact/Field/Search icon": ".ms-header__mobile .ms-search__icon",
+        "Search / Compact/Field/Query": {
+          "selector": ".ms-header__mobile .ms-search__input",
+          "box": false
+        },
+        "Search / Compact/Action": ".ms-header__mobile .ms-search__action",
+        "Frame 4": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 4/RS_gov_si-logo--white 1": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 4/SPOT_logo 1": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 4/Vector": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "frame": true,
+      "ignore": [
+        "Search / Compact/Action/→"
+      ],
+      "steps": [
+        "click:.ms-header__mobile .ms-header__toggle"
+      ],
+      "standalone": [],
+      "accept": [
+        {
+          "node": "Rectangle 18",
+          "prop": "box h",
+          "reason": "the menu fills the window below the bar (844 px in the check's 900 px window); Figma draws it to the end of the 700 px phone frame (602; Light Submenu 567)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1748,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1742 px are inside them (site logo 273, coat of arms 632, icons 17, arrows 147, corners 8, SI-PASS 665), 0 px elsewhere (measured 1742 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "blue-open",
+      "variant": "Theme=Blue, State=Open",
+      "args": "view:mobile;theme:blue;mobileState:open",
+      "nodes": {
+        "Frame 2": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 2/RS_gov_si-logo--white 2": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 2/SPOT_logo 2": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 2/Vector": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Rectangle 19 #2": {
+          "selector": ".ms-header__mobile .ms-header__drawer",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-label",
+        "Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 2": ".ms-header__mobile .ms-header__mobile-item:nth-child(2) .ms-header__mobile-label",
+        "Down_Arrow_3_ #2": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(2) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 3": ".ms-header__mobile .ms-header__mobile-item:nth-child(3) .ms-header__mobile-label",
+        "Down_Arrow_3_ #3": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(3) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 4": ".ms-header__mobile .ms-header__mobile-item:nth-child(4) .ms-header__mobile-label",
+        "Down_Arrow_3_ #4": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(4) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 5": ".ms-header__mobile .ms-header__mobile-item:nth-child(5) .ms-header__mobile-label",
+        "Down_Arrow_3_ #5": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(5) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Divider - Full width": ".ms-header__mobile .ms-header__divider",
+        "Divider - Full width/Line 16": {
+          "selector": ".ms-header__mobile .ms-header__divider-line",
+          "box": false
+        },
+        "Pomoč": ".ms-header__mobile .ms-header__tool--help .ms-header__tool-label",
+        "Group 20795": ".ms-header__mobile .ms-header__mobile-actions",
+        "Group 20795/Group 34": {
+          "selector": ".ms-header__mobile .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 20795/Group 34/Rectangle 20": ".ms-header__mobile .ms-header__login",
+        "Group 20795/Group 34/Layer 1": ".ms-header__mobile .ms-header__login-image",
+        "Group 20795/Button / Primary": ".ms-header__mobile .ms-header__action",
+        "Group 20795/Button / Primary/Label": ".ms-header__mobile .ms-header__action .ms-button__label",
+        "Group 20791": ".ms-header__mobile .ms-header__tool--language",
+        "Group 20791/Group 30": ".ms-header__mobile .ms-header__tool--language",
+        "Group 20791/Group 30/Slovenščina": ".ms-header__mobile .ms-header__tool--language .ms-header__tool-label",
+        "Group 20791/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Search / Compact": ".ms-header__mobile .ms-search__form",
+        "Search / Compact/Field": ".ms-header__mobile .ms-search__field",
+        "Search / Compact/Field/Search icon": ".ms-header__mobile .ms-search__icon",
+        "Search / Compact/Field/Query": {
+          "selector": ".ms-header__mobile .ms-search__input",
+          "box": false
+        },
+        "Search / Compact/Action": ".ms-header__mobile .ms-search__action"
+      },
+      "frame": true,
+      "ignore": [
+        "Search / Compact/Action/→"
+      ],
+      "accept": [
+        {
+          "node": "Rectangle 19 #2",
+          "prop": "box h",
+          "reason": "the menu fills the window below the bar (844 px in the check's 900 px window); Figma draws it to the end of the 700 px phone frame (602; Light Submenu 567)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2046,
+          "reason": "Figma Blue Open / Submenu: the site logo is 127.27 wide and the close icon at x 344.27 (Light: 127, 344), so their edges fall on other pixels; and edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16 (measured 2040 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-blue-open",
+      "variant": "Theme=Blue, State=Open",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Mobile / Theme=Blue, State=Open'] .ms-header",
+      "nodes": {
+        "Frame 2": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 2/RS_gov_si-logo--white 2": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 2/SPOT_logo 2": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 2/Vector": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Rectangle 19 #2": {
+          "selector": ".ms-header__mobile .ms-header__drawer",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-label",
+        "Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 2": ".ms-header__mobile .ms-header__mobile-item:nth-child(2) .ms-header__mobile-label",
+        "Down_Arrow_3_ #2": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(2) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 3": ".ms-header__mobile .ms-header__mobile-item:nth-child(3) .ms-header__mobile-label",
+        "Down_Arrow_3_ #3": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(3) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 4": ".ms-header__mobile .ms-header__mobile-item:nth-child(4) .ms-header__mobile-label",
+        "Down_Arrow_3_ #4": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(4) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 5": ".ms-header__mobile .ms-header__mobile-item:nth-child(5) .ms-header__mobile-label",
+        "Down_Arrow_3_ #5": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(5) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Divider - Full width": ".ms-header__mobile .ms-header__divider",
+        "Divider - Full width/Line 16": {
+          "selector": ".ms-header__mobile .ms-header__divider-line",
+          "box": false
+        },
+        "Pomoč": ".ms-header__mobile .ms-header__tool--help .ms-header__tool-label",
+        "Group 20795": ".ms-header__mobile .ms-header__mobile-actions",
+        "Group 20795/Group 34": {
+          "selector": ".ms-header__mobile .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 20795/Group 34/Rectangle 20": ".ms-header__mobile .ms-header__login",
+        "Group 20795/Group 34/Layer 1": ".ms-header__mobile .ms-header__login-image",
+        "Group 20795/Button / Primary": ".ms-header__mobile .ms-header__action",
+        "Group 20795/Button / Primary/Label": ".ms-header__mobile .ms-header__action .ms-button__label",
+        "Group 20791": ".ms-header__mobile .ms-header__tool--language",
+        "Group 20791/Group 30": ".ms-header__mobile .ms-header__tool--language",
+        "Group 20791/Group 30/Slovenščina": ".ms-header__mobile .ms-header__tool--language .ms-header__tool-label",
+        "Group 20791/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Search / Compact": ".ms-header__mobile .ms-search__form",
+        "Search / Compact/Field": ".ms-header__mobile .ms-search__field",
+        "Search / Compact/Field/Search icon": ".ms-header__mobile .ms-search__icon",
+        "Search / Compact/Field/Query": {
+          "selector": ".ms-header__mobile .ms-search__input",
+          "box": false
+        },
+        "Search / Compact/Action": ".ms-header__mobile .ms-search__action"
+      },
+      "frame": true,
+      "ignore": [
+        "Search / Compact/Action/→"
+      ],
+      "accept": [
+        {
+          "node": "Rectangle 19 #2",
+          "prop": "box h",
+          "reason": "the menu fills the window below the bar (844 px in the check's 900 px window); Figma draws it to the end of the 700 px phone frame (602; Light Submenu 567)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2046,
+          "reason": "Figma Blue Open / Submenu: the site logo is 127.27 wide and the close icon at x 344.27 (Light: 127, 344), so their edges fall on other pixels; and edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16 (measured 2040 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "click-blue-open",
+      "variant": "Theme=Blue, State=Open",
+      "args": "view:mobile;theme:blue;mobileState:closed",
+      "nodes": {
+        "Frame 2": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 2/RS_gov_si-logo--white 2": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 2/SPOT_logo 2": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 2/Vector": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Rectangle 19 #2": {
+          "selector": ".ms-header__mobile .ms-header__drawer",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-label",
+        "Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 2": ".ms-header__mobile .ms-header__mobile-item:nth-child(2) .ms-header__mobile-label",
+        "Down_Arrow_3_ #2": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(2) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 3": ".ms-header__mobile .ms-header__mobile-item:nth-child(3) .ms-header__mobile-label",
+        "Down_Arrow_3_ #3": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(3) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 4": ".ms-header__mobile .ms-header__mobile-item:nth-child(4) .ms-header__mobile-label",
+        "Down_Arrow_3_ #4": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(4) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Naslov 5": ".ms-header__mobile .ms-header__mobile-item:nth-child(5) .ms-header__mobile-label",
+        "Down_Arrow_3_ #5": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item:nth-child(5) .ms-header__mobile-link .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Divider - Full width": ".ms-header__mobile .ms-header__divider",
+        "Divider - Full width/Line 16": {
+          "selector": ".ms-header__mobile .ms-header__divider-line",
+          "box": false
+        },
+        "Pomoč": ".ms-header__mobile .ms-header__tool--help .ms-header__tool-label",
+        "Group 20795": ".ms-header__mobile .ms-header__mobile-actions",
+        "Group 20795/Group 34": {
+          "selector": ".ms-header__mobile .ms-header__login",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Group 20795/Group 34/Rectangle 20": ".ms-header__mobile .ms-header__login",
+        "Group 20795/Group 34/Layer 1": ".ms-header__mobile .ms-header__login-image",
+        "Group 20795/Button / Primary": ".ms-header__mobile .ms-header__action",
+        "Group 20795/Button / Primary/Label": ".ms-header__mobile .ms-header__action .ms-button__label",
+        "Group 20791": ".ms-header__mobile .ms-header__tool--language",
+        "Group 20791/Group 30": ".ms-header__mobile .ms-header__tool--language",
+        "Group 20791/Group 30/Slovenščina": ".ms-header__mobile .ms-header__tool--language .ms-header__tool-label",
+        "Group 20791/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Search / Compact": ".ms-header__mobile .ms-search__form",
+        "Search / Compact/Field": ".ms-header__mobile .ms-search__field",
+        "Search / Compact/Field/Search icon": ".ms-header__mobile .ms-search__icon",
+        "Search / Compact/Field/Query": {
+          "selector": ".ms-header__mobile .ms-search__input",
+          "box": false
+        },
+        "Search / Compact/Action": ".ms-header__mobile .ms-search__action"
+      },
+      "frame": true,
+      "ignore": [
+        "Search / Compact/Action/→"
+      ],
+      "steps": [
+        "click:.ms-header__mobile .ms-header__toggle"
+      ],
+      "standalone": [],
+      "accept": [
+        {
+          "node": "Rectangle 19 #2",
+          "prop": "box h",
+          "reason": "the menu fills the window below the bar (844 px in the check's 900 px window); Figma draws it to the end of the 700 px phone frame (602; Light Submenu 567)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2046,
+          "reason": "Figma Blue Open / Submenu: the site logo is 127.27 wide and the close icon at x 344.27 (Light: 127, 344), so their edges fall on other pixels; and edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16 (measured 2040 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "light-submenu",
+      "variant": "Theme=Light, State=Submenu",
+      "args": "view:mobile;theme:light;mobileState:submenu",
+      "nodes": {
+        "Rectangle 18": {
+          "selector": ".ms-header__mobile .ms-header__drawer",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__back-label",
+        "Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__back .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Podstran 1": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(1) .ms-header__submenu-link",
+        "Podstran 2": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(2) .ms-header__submenu-link",
+        "Podstran 3": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(3) .ms-header__submenu-link",
+        "Podstran 4": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(4) .ms-header__submenu-link",
+        "Podstran 5": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(5) .ms-header__submenu-link",
+        "Podstran 6": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(6) .ms-header__submenu-link",
+        "Frame 4": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 4/RS_gov_si-logo--white 1": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 4/SPOT_logo 1": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 4/Vector": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "frame": true,
+      "accept": [
+        {
+          "node": "Rectangle 18",
+          "prop": "box h",
+          "reason": "the menu fills the window below the bar (844 px in the check's 900 px window); Figma draws it to the end of the 700 px phone frame (602; Light Submenu 567)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 947,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 941 px are inside them (site logo 273, coat of arms 633, icons 12, arrows 23), 0 px elsewhere (measured 941 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-light-submenu",
+      "variant": "Theme=Light, State=Submenu",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Mobile / Theme=Light, State=Submenu'] .ms-header",
+      "nodes": {
+        "Rectangle 18": {
+          "selector": ".ms-header__mobile .ms-header__drawer",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__back-label",
+        "Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__back .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Podstran 1": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(1) .ms-header__submenu-link",
+        "Podstran 2": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(2) .ms-header__submenu-link",
+        "Podstran 3": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(3) .ms-header__submenu-link",
+        "Podstran 4": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(4) .ms-header__submenu-link",
+        "Podstran 5": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(5) .ms-header__submenu-link",
+        "Podstran 6": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(6) .ms-header__submenu-link",
+        "Frame 4": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 4/RS_gov_si-logo--white 1": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 4/SPOT_logo 1": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 4/Vector": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "frame": true,
+      "accept": [
+        {
+          "node": "Rectangle 18",
+          "prop": "box h",
+          "reason": "the menu fills the window below the bar (844 px in the check's 900 px window); Figma draws it to the end of the 700 px phone frame (602; Light Submenu 567)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 947,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 941 px are inside them (site logo 273, coat of arms 633, icons 12, arrows 23), 0 px elsewhere (measured 941 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "click-light-submenu",
+      "variant": "Theme=Light, State=Submenu",
+      "args": "view:mobile;theme:light;mobileState:closed",
+      "nodes": {
+        "Rectangle 18": {
+          "selector": ".ms-header__mobile .ms-header__drawer",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__back-label",
+        "Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__back .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Podstran 1": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(1) .ms-header__submenu-link",
+        "Podstran 2": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(2) .ms-header__submenu-link",
+        "Podstran 3": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(3) .ms-header__submenu-link",
+        "Podstran 4": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(4) .ms-header__submenu-link",
+        "Podstran 5": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(5) .ms-header__submenu-link",
+        "Podstran 6": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(6) .ms-header__submenu-link",
+        "Frame 4": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 4/RS_gov_si-logo--white 1": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 4/SPOT_logo 1": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 4/Vector": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "frame": true,
+      "steps": [
+        "click:.ms-header__mobile .ms-header__toggle",
+        "wait:300",
+        "click:.ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link",
+        "wait:300"
+      ],
+      "standalone": [],
+      "accept": [
+        {
+          "node": "Rectangle 18",
+          "prop": "box h",
+          "reason": "the menu fills the window below the bar (844 px in the check's 900 px window); Figma draws it to the end of the 700 px phone frame (602; Light Submenu 567)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 947,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 941 px are inside them (site logo 273, coat of arms 633, icons 12, arrows 23), 0 px elsewhere (measured 941 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "blue-submenu",
+      "variant": "Theme=Blue, State=Submenu",
+      "args": "view:mobile;theme:blue;mobileState:submenu",
+      "nodes": {
+        "Frame 2": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 2/RS_gov_si-logo--white 2": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 2/SPOT_logo 2": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 2/Vector": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Rectangle 20": {
+          "selector": ".ms-header__mobile .ms-header__drawer",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__back-label",
+        "Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__back .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Podstran 1": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(1) .ms-header__submenu-link",
+        "Podstran 2": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(2) .ms-header__submenu-link",
+        "Podstran 3": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(3) .ms-header__submenu-link",
+        "Podstran 4": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(4) .ms-header__submenu-link",
+        "Podstran 5": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(5) .ms-header__submenu-link",
+        "Podstran 6": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(6) .ms-header__submenu-link"
+      },
+      "frame": true,
+      "accept": [
+        {
+          "node": "Rectangle 20",
+          "prop": "box h",
+          "reason": "the menu fills the window below the bar (844 px in the check's 900 px window); Figma draws it to the end of the 700 px phone frame (602; Light Submenu 567)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1362,
+          "reason": "Figma Blue Open / Submenu: the site logo is 127.27 wide and the close icon at x 344.27 (Light: 127, 344), so their edges fall on other pixels; and edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16 (measured 1356 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-blue-submenu",
+      "variant": "Theme=Blue, State=Submenu",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Mobile / Theme=Blue, State=Submenu'] .ms-header",
+      "nodes": {
+        "Frame 2": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 2/RS_gov_si-logo--white 2": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 2/SPOT_logo 2": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 2/Vector": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Rectangle 20": {
+          "selector": ".ms-header__mobile .ms-header__drawer",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__back-label",
+        "Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__back .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Podstran 1": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(1) .ms-header__submenu-link",
+        "Podstran 2": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(2) .ms-header__submenu-link",
+        "Podstran 3": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(3) .ms-header__submenu-link",
+        "Podstran 4": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(4) .ms-header__submenu-link",
+        "Podstran 5": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(5) .ms-header__submenu-link",
+        "Podstran 6": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(6) .ms-header__submenu-link"
+      },
+      "frame": true,
+      "accept": [
+        {
+          "node": "Rectangle 20",
+          "prop": "box h",
+          "reason": "the menu fills the window below the bar (844 px in the check's 900 px window); Figma draws it to the end of the 700 px phone frame (602; Light Submenu 567)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1362,
+          "reason": "Figma Blue Open / Submenu: the site logo is 127.27 wide and the close icon at x 344.27 (Light: 127, 344), so their edges fall on other pixels; and edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16 (measured 1356 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "click-blue-submenu",
+      "variant": "Theme=Blue, State=Submenu",
+      "args": "view:mobile;theme:blue;mobileState:closed",
+      "nodes": {
+        "Frame 2": {
+          "selector": ".ms-header__mobile .ms-header__mobile-bar",
+          "box": false
+        },
+        "Frame 2/RS_gov_si-logo--white 2": ".ms-header__mobile .ms-header__logo--gov",
+        "Frame 2/SPOT_logo 2": ".ms-header__mobile .ms-header__logo--site",
+        "Frame 2/Vector": {
+          "selector": ".ms-header__mobile .ms-header__toggle-icon--close g",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Rectangle 20": {
+          "selector": ".ms-header__mobile .ms-header__drawer",
+          "skip": [
+            "border"
+          ]
+        },
+        "Naslov 1": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__back-label",
+        "Down_Arrow_3_": {
+          "selector": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__back .ms-header__chevron path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Podstran 1": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(1) .ms-header__submenu-link",
+        "Podstran 2": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(2) .ms-header__submenu-link",
+        "Podstran 3": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(3) .ms-header__submenu-link",
+        "Podstran 4": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(4) .ms-header__submenu-link",
+        "Podstran 5": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(5) .ms-header__submenu-link",
+        "Podstran 6": ".ms-header__mobile .ms-header__mobile-item--open .ms-header__submenu-item:nth-child(6) .ms-header__submenu-link"
+      },
+      "frame": true,
+      "steps": [
+        "click:.ms-header__mobile .ms-header__toggle",
+        "wait:300",
+        "click:.ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link",
+        "wait:300"
+      ],
+      "standalone": [],
+      "accept": [
+        {
+          "node": "Rectangle 20",
+          "prop": "box h",
+          "reason": "the menu fills the window below the bar (844 px in the check's 900 px window); Figma draws it to the end of the 700 px phone frame (602; Light Submenu 567)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1362,
+          "reason": "Figma Blue Open / Submenu: the site logo is 127.27 wide and the close icon at x 344.27 (Light: 127, 344), so their edges fall on other pixels; and edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16 (measured 1356 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    }
+  ]
+}

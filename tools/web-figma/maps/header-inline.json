@@ -1,0 +1,189 @@
+{
+  "ref": ".web-ref/glava/desktop-inline/ref.header.json",
+  "story": "gradniki-glava--default",
+  "root": ".ms-header",
+  "css": [
+    "web/components/button/button.css",
+    "web/components/search/search.css",
+    "web/components/header/header.css"
+  ],
+  "nodes": {},
+  "cases": [
+    {
+      "name": "light",
+      "variant": "Theme=Light",
+      "args": "view:inline;theme:light",
+      "nodes": {
+        "RS_gov_si-logo--white 1": ".ms-header__desktop .ms-header__logo--gov",
+        "SPOT_logo 1": ".ms-header__desktop .ms-header__logo--site",
+        "Frame 5": ".ms-header__desktop .ms-header__main",
+        "Frame 5/Group 21": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link",
+        "Frame 5/Group 21/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__label",
+        "Frame 5/Group 20": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__link",
+        "Frame 5/Group 20/Naslov 2": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__label",
+        "Frame 5/Group 17": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__link",
+        "Frame 5/Group 17/Naslov 3": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__label",
+        "Frame 5/Group 18": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__link",
+        "Frame 5/Group 18/Naslov 4": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__label",
+        "Frame 5/Group 19": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__link",
+        "Frame 5/Group 19/Naslov 5": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__label",
+        "Frame 5/Button / Primary": ".ms-header__desktop .ms-header__action",
+        "Frame 5/Button / Primary/Label": ".ms-header__desktop .ms-header__action .ms-button__label",
+        "Frame 5/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Frame 5/Group 8": ".ms-header__desktop .ms-header__tool--search",
+        "Frame 5/Group 7": ".ms-header__desktop .ms-header__tool--language",
+        "Frame 5/Group 7/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Frame 5/Group 7/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Layer 1": ".ms-header__desktop .ms-header__login-image"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1881,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1875 px are inside them (coat of arms 632, corners 8, site logo 416, SI-PASS 684, icons 103, arrows 32), 0 px elsewhere (measured 1875 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-light",
+      "variant": "Theme=Light",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Desktop / Inline / Theme=Light'] .ms-header",
+      "nodes": {
+        "RS_gov_si-logo--white 1": ".ms-header__desktop .ms-header__logo--gov",
+        "SPOT_logo 1": ".ms-header__desktop .ms-header__logo--site",
+        "Frame 5": ".ms-header__desktop .ms-header__main",
+        "Frame 5/Group 21": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link",
+        "Frame 5/Group 21/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__label",
+        "Frame 5/Group 20": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__link",
+        "Frame 5/Group 20/Naslov 2": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__label",
+        "Frame 5/Group 17": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__link",
+        "Frame 5/Group 17/Naslov 3": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__label",
+        "Frame 5/Group 18": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__link",
+        "Frame 5/Group 18/Naslov 4": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__label",
+        "Frame 5/Group 19": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__link",
+        "Frame 5/Group 19/Naslov 5": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__label",
+        "Frame 5/Button / Primary": ".ms-header__desktop .ms-header__action",
+        "Frame 5/Button / Primary/Label": ".ms-header__desktop .ms-header__action .ms-button__label",
+        "Frame 5/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Frame 5/Group 8": ".ms-header__desktop .ms-header__tool--search",
+        "Frame 5/Group 7": ".ms-header__desktop .ms-header__tool--language",
+        "Frame 5/Group 7/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Frame 5/Group 7/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Layer 1": ".ms-header__desktop .ms-header__login-image"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1881,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1875 px are inside them (coat of arms 632, corners 8, site logo 416, SI-PASS 684, icons 103, arrows 32), 0 px elsewhere (measured 1875 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "blue",
+      "variant": "Theme=Blue",
+      "args": "view:inline;theme:blue",
+      "nodes": {
+        "Frame 10": ".ms-header__desktop .ms-header__brand",
+        "Frame 10/RS_gov_si-logo--white 2": ".ms-header__desktop .ms-header__logo--gov",
+        "Frame 10/SPOT_logo 1": ".ms-header__desktop .ms-header__logo--site",
+        "Frame 5": ".ms-header__desktop .ms-header__main",
+        "Frame 5/Group 21": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link",
+        "Frame 5/Group 21/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__label",
+        "Frame 5/Group 20": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__link",
+        "Frame 5/Group 20/Naslov 2": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__label",
+        "Frame 5/Group 17": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__link",
+        "Frame 5/Group 17/Naslov 3": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__label",
+        "Frame 5/Group 18": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__link",
+        "Frame 5/Group 18/Naslov 4": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__label",
+        "Frame 5/Group 19": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__link",
+        "Frame 5/Group 19/Naslov 5": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__label",
+        "Frame 5/Button / Primary": ".ms-header__desktop .ms-header__action",
+        "Frame 5/Button / Primary/Label": ".ms-header__desktop .ms-header__action .ms-button__label",
+        "Frame 5/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Frame 5/Group 8": ".ms-header__desktop .ms-header__tool--search",
+        "Frame 5/Group 7": ".ms-header__desktop .ms-header__tool--language",
+        "Frame 5/Group 7/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Frame 5/Group 7/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Layer 1": ".ms-header__desktop .ms-header__login-image"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1311,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1305 px are inside them (coat of arms 176, site logo 415, SI-PASS 684, icons 25, arrows 5), 0 px elsewhere (measured 1305 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-blue",
+      "variant": "Theme=Blue",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Desktop / Inline / Theme=Blue'] .ms-header",
+      "nodes": {
+        "Frame 10": ".ms-header__desktop .ms-header__brand",
+        "Frame 10/RS_gov_si-logo--white 2": ".ms-header__desktop .ms-header__logo--gov",
+        "Frame 10/SPOT_logo 1": ".ms-header__desktop .ms-header__logo--site",
+        "Frame 5": ".ms-header__desktop .ms-header__main",
+        "Frame 5/Group 21": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link",
+        "Frame 5/Group 21/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__label",
+        "Frame 5/Group 20": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__link",
+        "Frame 5/Group 20/Naslov 2": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__label",
+        "Frame 5/Group 17": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__link",
+        "Frame 5/Group 17/Naslov 3": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__label",
+        "Frame 5/Group 18": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__link",
+        "Frame 5/Group 18/Naslov 4": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__label",
+        "Frame 5/Group 19": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__link",
+        "Frame 5/Group 19/Naslov 5": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__label",
+        "Frame 5/Button / Primary": ".ms-header__desktop .ms-header__action",
+        "Frame 5/Button / Primary/Label": ".ms-header__desktop .ms-header__action .ms-button__label",
+        "Frame 5/Rectangle 20": ".ms-header__desktop .ms-header__login",
+        "Frame 5/Group 8": ".ms-header__desktop .ms-header__tool--search",
+        "Frame 5/Group 7": ".ms-header__desktop .ms-header__tool--language",
+        "Frame 5/Group 7/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Frame 5/Group 7/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Layer 1": ".ms-header__desktop .ms-header__login-image"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1311,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1305 px are inside them (coat of arms 176, site logo 415, SI-PASS 684, icons 25, arrows 5), 0 px elsewhere (measured 1305 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    }
+  ]
+}

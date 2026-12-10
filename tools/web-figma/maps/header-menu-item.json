@@ -1,0 +1,87 @@
+{
+  "ref": ".web-ref/glava/menu-item/ref.header.json",
+  "story": "gradniki-glava--default",
+  "root": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link",
+  "css": [
+    "web/components/button/button.css",
+    "web/components/search/search.css",
+    "web/components/header/header.css"
+  ],
+  "nodes": {
+    "Naslov 1": ".ms-header__label",
+    "Down_Arrow_3_": {
+      "selector": ".ms-header__arrow path",
+      "skip": [
+        "background",
+        "border",
+        "radius"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "name": "a-white",
+      "variant": "FINAL / Header / Menu item / A bela",
+      "args": "view:twoRows;theme:light",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 37,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 31 px are inside them (arrows 31), 0 px elsewhere (measured 31 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-a-white",
+      "variant": "FINAL / Header / Menu item / A bela",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Desktop / Two rows / Navigation=White'] .ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 37,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 31 px are inside them (arrows 31), 0 px elsewhere (measured 31 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "b-blue",
+      "variant": "FINAL / Header / Menu item / B modri pas",
+      "args": "view:twoRows;theme:blue",
+      "accept": [
+        {
+          "node": "Naslov 1",
+          "prop": "ink",
+          "reason": "the component has no fill of its own: Figma's export is white text on a transparent ground (no ink on white); the widget draws the item on its blue strip (compared in header-two-rows, Navigation=Blue)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 8420,
+          "reason": "the component has no fill of its own: Figma's export is white text on a transparent ground, the widget draws the item on its blue strip (compared in header-two-rows, Navigation=Blue) (measured 8414 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-b-blue",
+      "variant": "FINAL / Header / Menu item / B modri pas",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Desktop / Two rows / Navigation=Blue'] .ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link",
+      "accept": [
+        {
+          "node": "Naslov 1",
+          "prop": "ink",
+          "reason": "the component has no fill of its own: Figma's export is white text on a transparent ground (no ink on white); the widget draws the item on its blue strip (compared in header-two-rows, Navigation=Blue)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 8420,
+          "reason": "the component has no fill of its own: Figma's export is white text on a transparent ground, the widget draws the item on its blue strip (compared in header-two-rows, Navigation=Blue) (measured 8414 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    }
+  ]
+}

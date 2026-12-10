@@ -1,0 +1,627 @@
+{
+  "ref": ".web-ref/glava/desktop-two-rows/ref.header.json",
+  "story": "gradniki-glava--default",
+  "root": ".ms-header",
+  "css": [
+    "web/components/button/button.css",
+    "web/components/search/search.css",
+    "web/components/header/header.css"
+  ],
+  "nodes": {},
+  "cases": [
+    {
+      "name": "white",
+      "variant": "Navigation=White",
+      "args": "view:twoRows;theme:light",
+      "nodes": {
+        "Zgornja vrstica / identiteta in orodja": ".ms-header__desktop .ms-header__bar",
+        "Zgornja vrstica / identiteta in orodja/Izvorna logotipa RS in SPOT": ".ms-header__desktop .ms-header__brand",
+        "Zgornja vrstica / identiteta in orodja/Izvorna logotipa RS in SPOT/RS_gov_si-logo--white 1": ".ms-header__desktop .ms-header__logo--gov",
+        "Zgornja vrstica / identiteta in orodja/Izvorna logotipa RS in SPOT/SPOT_logo 1": ".ms-header__desktop .ms-header__logo--site",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava": ".ms-header__desktop .ms-header__side",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31": ".ms-header__desktop .ms-header__tools",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Pomoč": ".ms-header__desktop .ms-header__tool--help .ms-header__tool-label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27": ".ms-header__desktop .ms-header__tool--language",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28": ".ms-header__desktop .ms-header__tool--search",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba": ".ms-header__desktop .ms-header__main",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Button / Primary": ".ms-header__desktop .ms-header__action",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Button / Primary/Label": ".ms-header__desktop .ms-header__action .ms-button__label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Frame 6": ".ms-header__desktop .ms-header__login",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Frame 6/Layer 1": ".ms-header__desktop .ms-header__login-image",
+        "Spodnja navigacija / wrap / 10 postavk": ".ms-header__desktop .ms-header__strip",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #2": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #2/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #2/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #3": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #3/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #3/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #4": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #4/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #4/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #5": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #5/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #5/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #6": ".ms-header__desktop .ms-header__item:nth-child(6) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #6/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(6) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #6/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(6) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #7": ".ms-header__desktop .ms-header__item:nth-child(7) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #7/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(7) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #7/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(7) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #8": ".ms-header__desktop .ms-header__item:nth-child(8) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #8/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(8) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #8/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(8) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #9": ".ms-header__desktop .ms-header__item:nth-child(9) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #9/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(9) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #9/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(9) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #10": ".ms-header__desktop .ms-header__item:nth-child(10) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #10/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(10) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #10/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(10) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2211,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 2205 px are inside them (coat of arms 632, icons 115, arrows 351, corners 8, site logo 416, SI-PASS 683), 0 px elsewhere (measured 2205 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-white",
+      "variant": "Navigation=White",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Desktop / Two rows / Navigation=White'] .ms-header",
+      "nodes": {
+        "Zgornja vrstica / identiteta in orodja": ".ms-header__desktop .ms-header__bar",
+        "Zgornja vrstica / identiteta in orodja/Izvorna logotipa RS in SPOT": ".ms-header__desktop .ms-header__brand",
+        "Zgornja vrstica / identiteta in orodja/Izvorna logotipa RS in SPOT/RS_gov_si-logo--white 1": ".ms-header__desktop .ms-header__logo--gov",
+        "Zgornja vrstica / identiteta in orodja/Izvorna logotipa RS in SPOT/SPOT_logo 1": ".ms-header__desktop .ms-header__logo--site",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava": ".ms-header__desktop .ms-header__side",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31": ".ms-header__desktop .ms-header__tools",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Pomoč": ".ms-header__desktop .ms-header__tool--help .ms-header__tool-label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27": ".ms-header__desktop .ms-header__tool--language",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28": ".ms-header__desktop .ms-header__tool--search",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba": ".ms-header__desktop .ms-header__main",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Button / Primary": ".ms-header__desktop .ms-header__action",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Button / Primary/Label": ".ms-header__desktop .ms-header__action .ms-button__label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Frame 6": ".ms-header__desktop .ms-header__login",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Frame 6/Layer 1": ".ms-header__desktop .ms-header__login-image",
+        "Spodnja navigacija / wrap / 10 postavk": ".ms-header__desktop .ms-header__strip",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #2": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #2/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #2/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #3": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #3/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #3/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #4": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #4/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #4/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #5": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #5/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #5/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #6": ".ms-header__desktop .ms-header__item:nth-child(6) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #6/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(6) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #6/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(6) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #7": ".ms-header__desktop .ms-header__item:nth-child(7) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #7/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(7) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #7/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(7) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #8": ".ms-header__desktop .ms-header__item:nth-child(8) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #8/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(8) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #8/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(8) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #9": ".ms-header__desktop .ms-header__item:nth-child(9) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #9/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(9) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #9/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(9) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #10": ".ms-header__desktop .ms-header__item:nth-child(10) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #10/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(10) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / A bela #10/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(10) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 2212,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 2206 px are inside them (coat of arms 632, icons 115, arrows 351, corners 8, site logo 416, SI-PASS 684), 0 px elsewhere (measured 2206 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "blue",
+      "variant": "Navigation=Blue",
+      "args": "view:twoRows;theme:blue",
+      "nodes": {
+        "Zgornja vrstica / identiteta in orodja": ".ms-header__desktop .ms-header__bar",
+        "Zgornja vrstica / identiteta in orodja/Izvorna logotipa RS in SPOT": ".ms-header__desktop .ms-header__brand",
+        "Zgornja vrstica / identiteta in orodja/Izvorna logotipa RS in SPOT/RS_gov_si-logo--white 1": ".ms-header__desktop .ms-header__logo--gov",
+        "Zgornja vrstica / identiteta in orodja/Izvorna logotipa RS in SPOT/SPOT_logo 1": ".ms-header__desktop .ms-header__logo--site",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava": ".ms-header__desktop .ms-header__side",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31": ".ms-header__desktop .ms-header__tools",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Pomoč": ".ms-header__desktop .ms-header__tool--help .ms-header__tool-label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27": ".ms-header__desktop .ms-header__tool--language",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28": ".ms-header__desktop .ms-header__tool--search",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba": ".ms-header__desktop .ms-header__main",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Button / Primary": ".ms-header__desktop .ms-header__action",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Button / Primary/Label": ".ms-header__desktop .ms-header__action .ms-button__label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Frame 6": ".ms-header__desktop .ms-header__login",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Frame 6/Layer 1": ".ms-header__desktop .ms-header__login-image",
+        "Spodnja navigacija / wrap / 10 postavk": ".ms-header__desktop .ms-header__strip",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #2": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #2/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #2/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #3": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #3/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #3/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #4": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #4/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #4/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #5": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #5/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #5/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #6": ".ms-header__desktop .ms-header__item:nth-child(6) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #6/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(6) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #6/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(6) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #7": ".ms-header__desktop .ms-header__item:nth-child(7) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #7/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(7) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #7/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(7) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #8": ".ms-header__desktop .ms-header__item:nth-child(8) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #8/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(8) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #8/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(8) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #9": ".ms-header__desktop .ms-header__item:nth-child(9) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #9/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(9) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #9/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(9) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #10": ".ms-header__desktop .ms-header__item:nth-child(10) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #10/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(10) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #10/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(10) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1941,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1935 px are inside them (coat of arms 632, icons 115, arrows 81, corners 8, site logo 416, SI-PASS 683), 0 px elsewhere (measured 1935 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    },
+    {
+      "name": "all-blue",
+      "variant": "Navigation=Blue",
+      "story": "gradniki-glava--variants",
+      "root": "[data-variant='Desktop / Two rows / Navigation=Blue'] .ms-header",
+      "nodes": {
+        "Zgornja vrstica / identiteta in orodja": ".ms-header__desktop .ms-header__bar",
+        "Zgornja vrstica / identiteta in orodja/Izvorna logotipa RS in SPOT": ".ms-header__desktop .ms-header__brand",
+        "Zgornja vrstica / identiteta in orodja/Izvorna logotipa RS in SPOT/RS_gov_si-logo--white 1": ".ms-header__desktop .ms-header__logo--gov",
+        "Zgornja vrstica / identiteta in orodja/Izvorna logotipa RS in SPOT/SPOT_logo 1": ".ms-header__desktop .ms-header__logo--site",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava": ".ms-header__desktop .ms-header__side",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31": ".ms-header__desktop .ms-header__tools",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Pomoč": ".ms-header__desktop .ms-header__tool--help .ms-header__tool-label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27": ".ms-header__desktop .ms-header__tool--language",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27/Group 30": ".ms-header__desktop .ms-header__tool--language",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27/Group 30/SI": ".ms-header__desktop .ms-header__tool--language .ms-header__tool-label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 27/Group 30/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__tool--language .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28": ".ms-header__desktop .ms-header__tool--search",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29": ".ms-header__desktop .ms-header__tool--search",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Iskanje": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group/_x34__4_": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group/_x34__4_/Group": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Group 31/Group 28/Group 29/Group/_x34__4_/Group/Vector": {
+          "selector": ".ms-header__desktop .ms-header__tool--search .ms-header__tool-icon path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba": ".ms-header__desktop .ms-header__main",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Button / Primary": ".ms-header__desktop .ms-header__action",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Button / Primary/Label": ".ms-header__desktop .ms-header__action .ms-button__label",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Frame 6": ".ms-header__desktop .ms-header__login",
+        "Zgornja vrstica / identiteta in orodja/Iskanje, pomoč, jezik in prijava/Obstoječa gumba/Frame 6/Layer 1": ".ms-header__desktop .ms-header__login-image",
+        "Spodnja navigacija / wrap / 10 postavk": ".ms-header__desktop .ms-header__strip",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(1) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #2": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #2/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #2/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(2) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #3": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #3/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #3/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(3) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #4": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #4/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #4/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(4) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #5": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #5/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #5/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(5) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #6": ".ms-header__desktop .ms-header__item:nth-child(6) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #6/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(6) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #6/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(6) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #7": ".ms-header__desktop .ms-header__item:nth-child(7) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #7/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(7) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #7/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(7) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #8": ".ms-header__desktop .ms-header__item:nth-child(8) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #8/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(8) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #8/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(8) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #9": ".ms-header__desktop .ms-header__item:nth-child(9) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #9/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(9) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #9/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(9) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        },
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #10": ".ms-header__desktop .ms-header__item:nth-child(10) .ms-header__link",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #10/Naslov 1": ".ms-header__desktop .ms-header__item:nth-child(10) .ms-header__label",
+        "Spodnja navigacija / wrap / 10 postavk/FINAL / Header / Menu item / B modri pas #10/Down_Arrow_3_": {
+          "selector": ".ms-header__desktop .ms-header__item:nth-child(10) .ms-header__arrow path",
+          "skip": [
+            "background",
+            "border",
+            "radius"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 1942,
+          "reason": "edges of the vector graphics and rounded corners: Chromium anti-aliases them in 4 coverage levels, Figma in 16; all 1936 px are inside them (coat of arms 632, icons 115, arrows 81, corners 8, site logo 416, SI-PASS 684), 0 px elsewhere (measured 1936 px; + 6 px, by which two loads of the same page differ in anti-aliasing)"
+        }
+      ]
+    }
+  ]
+}

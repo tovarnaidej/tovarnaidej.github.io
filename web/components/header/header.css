@@ -1,0 +1,894 @@
+/*
+ * Glava (site header). Figma: "FINAL / Header / Desktop / Inline | Dropdown | Compact | Two rows"
+ * (5189:175, 5190:1835, 5190:1848, 5190:1866), "FINAL / Header / Mobile" (5190:1863) and
+ * "FINAL / Header / Menu item / A bela | B modri pas" (5169:49, 5169:52); every value here is on
+ * the checklist in FIGMA.md. Needs web/tokens.css, public/fonts/republika-web.css, the CSS of
+ * Gumb (button.css) and of Iskalnik (search.css).
+ *
+ * <header class="ms-header ms-header--inline|dropdown|compact|two-rows ms-header--light|blue">
+ *   <div class="ms-header__desktop">                        (shown from the layout's width on)
+ *     <div class="ms-header__bar">
+ *       <div class="ms-header__brand"> a.ms-header__logo--gov > img, a.ms-header__logo--site > img </div>
+ *       Inline:    <div class="ms-header__main"> nav, Gumb, login, search (icon), language </div>
+ *       Dropdown:  <div class="ms-header__side"> <div class="ms-header__tools"> search, help, language </div>
+ *                                                <div class="ms-header__main"> nav, Gumb, login </div> </div>
+ *       Two rows:  as Dropdown without the nav; below the bar <div class="ms-header__strip"> nav </div>
+ *       Compact:   <div class="ms-header__main"> search, login, language, button.ms-header__toggle </div>;
+ *                  below the bar <nav class="ms-header__mega"> ul.ms-header__columns > li.ms-header__column </nav>
+ *     </div>
+ *   </div>
+ *   <div class="ms-header__mobile">                         (shown below that width)
+ *     <div class="ms-header__mobile-bar"> the two logos, button.ms-header__toggle </div>
+ *     <div class="ms-header__drawer [ms-header__drawer--submenu]">
+ *       <nav class="ms-header__mobile-nav"> ul.ms-header__mobile-list > li.ms-header__mobile-item
+ *            > button.ms-header__mobile-link + div.ms-header__submenu (button.ms-header__back, ul) </nav>
+ *       <div class="ms-header__mobile-rest"> divider, help + language, Gumb + login, Iskalnik (compact) </div>
+ *     </div>
+ *   </div>
+ * </header>
+ * nav: <nav class="ms-header__nav"><ul class="ms-header__list">
+ *        <li class="ms-header__item [ms-header__item--open] [ms-header__item--current]">
+ *          <a class="ms-header__link" href [aria-current="page"]><span class="ms-header__label">…</span></a>
+ *          or <button class="ms-header__link" aria-expanded aria-controls>label, svg.ms-header__arrow</button>
+ *             <div class="ms-header__panel" [hidden]><ul class="ms-header__sublist">
+ *               <li class="ms-header__subitem"><a class="ms-header__sublink"><span class="ms-header__sublabel">…</span></a></li>
+ *             </ul></div>
+ *        </li></ul></nav>
+ *
+ * The desktop part shows from the width its Figma content needs with the 100 px side paddings
+ * (the header's own width, a container query): Inline 200 + 872 + 200 = 1272 and Dropdown
+ * 200 + 859 + 200 = 1259 -> 1280; Compact 365 + 365 + 200 = 930 -> 960; Two rows (its
+ * navigation wraps) 200 + 327 + 200 = 727 -> 768. Below it the mobile part shows. The header
+ * takes its width from its parent (inline-size containment).
+ */
+
+.ms-header {
+  container: ms-header / inline-size;
+
+  /* Theme Light (local custom properties of this file; the values are tokens) */
+  --ms-header-fill: var(--ms-color-surface-base);
+  --ms-header-text: var(--ms-color-text-primary);
+  --ms-header-open-text: var(--ms-color-text-action);
+  --ms-header-line: var(--ms-color-border-primary);
+  --ms-header-panel-fill: var(--ms-color-surface-base);
+  --ms-header-panel-stroke: var(--ms-color-border-primary-31);
+  --ms-header-active-fill: var(--ms-color-action-primary);
+  --ms-header-active-text: var(--ms-color-text-on-primary);
+  --ms-header-focus: var(--ms-color-border-focus);
+}
+
+/* Theme Blue. Two rows (Navigation=Blue): only the navigation strip; its bar stays Light. */
+.ms-header--blue:not(.ms-header--two-rows) .ms-header__desktop,
+.ms-header--blue.ms-header--two-rows .ms-header__strip,
+.ms-header--blue .ms-header__mobile {
+  --ms-header-fill: var(--ms-color-action-primary);
+  --ms-header-text: var(--ms-color-text-on-primary);
+  --ms-header-open-text: var(--ms-color-text-on-primary);
+  --ms-header-line: var(--ms-color-surface-base);
+  --ms-header-panel-fill: var(--ms-color-surface-base-0);
+  --ms-header-panel-stroke: var(--ms-color-surface-base-31);
+  --ms-header-active-fill: var(--ms-color-surface-base);
+  --ms-header-active-text: var(--ms-color-text-action);
+  --ms-header-focus: var(--ms-color-text-on-primary);
+}
+
+/* ---- Which part shows: the mobile one, and the desktop one from the layout's width on */
+.ms-header__desktop {
+  display: none;
+}
+
+@container ms-header (min-width: 1280px) {
+  .ms-header--inline > .ms-header__desktop,
+  .ms-header--dropdown > .ms-header__desktop {
+    display: block;
+  }
+
+  .ms-header--inline > .ms-header__mobile,
+  .ms-header--dropdown > .ms-header__mobile {
+    display: none;
+  }
+}
+
+@container ms-header (min-width: 960px) {
+  .ms-header--compact > .ms-header__desktop {
+    display: block;
+  }
+
+  .ms-header--compact > .ms-header__mobile {
+    display: none;
+  }
+}
+
+@container ms-header (min-width: 768px) {
+  .ms-header--two-rows > .ms-header__desktop {
+    display: block;
+  }
+
+  .ms-header--two-rows > .ms-header__mobile {
+    display: none;
+  }
+}
+
+/* ---- Shared parts */
+
+/* Buttons that look like text or an icon */
+.ms-header__link,
+.ms-header__tool,
+.ms-header__toggle,
+.ms-header__mobile-link,
+.ms-header__back {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* Keyboard focus (Figma draws none): a 2 px ring, Color/Border/Focus, white on the blue theme */
+.ms-header :is(a, button):focus-visible {
+  outline: 2px solid var(--ms-header-focus);
+  outline-offset: 2px;
+}
+
+/* Logos: the Figma graphics, 85 x 25 and 200 x 44 */
+.ms-header__logo {
+  display: block;
+  flex: none;
+}
+
+.ms-header__logo-image {
+  display: block;
+}
+
+/* "Down_Arrow_3_" 7 x 4 beside a text: Figma has it half a px below the middle of the text box
+   (17 high: y 7, 25 high: y 11) */
+.ms-header__arrow {
+  display: block;
+  flex: none;
+  margin-top: 1px;
+  overflow: visible;
+}
+
+/* Prijava SI-PASS: 158 x 48, radius 5, white; Light a 1 px stroke Color/Text/Primary (INSIDE),
+   Blue none. The graphic 127 x 26 is at 15, 11 of the box. */
+.ms-header__login {
+  box-sizing: border-box;
+  display: block;
+  flex: none;
+  width: 158px;
+  height: 48px;
+  margin: 0;
+  padding: 10px 0 0 14px;
+  border: 1px solid var(--ms-color-text-primary);
+  border-radius: 5px;
+  background-color: var(--ms-color-surface-base);
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.ms-header__login-image {
+  display: block;
+}
+
+.ms-header--blue:not(.ms-header--two-rows) .ms-header__login {
+  padding: 11px 0 0 15px;
+  border-width: 0;
+}
+
+/* Dropdown and Two rows ("Frame 6", Auto Layout with the stroke in the layout, padding
+   11 / 16 / 11 / 15): the graphic at 16, 12. Dropdown Blue: a 1 px stroke Color/Surface/Base. */
+.ms-header--dropdown .ms-header__desktop .ms-header__login,
+.ms-header--two-rows .ms-header__desktop .ms-header__login {
+  padding: 11px 0 0 15px;
+  border-width: 1px;
+}
+
+.ms-header--blue.ms-header--dropdown .ms-header__desktop .ms-header__login {
+  border-color: var(--ms-color-surface-base);
+}
+
+/* Gumb (Primary) on the blue theme: Figma overrides the instance's fill (Color/Surface/Base) and
+   label (Color/Components/Blue/162033). Gumb has no such variant; its states stay the default
+   look here (Figma draws none). */
+.ms-header--blue:not(.ms-header--two-rows) .ms-header__action.ms-button--primary,
+.ms-header--blue.ms-header--two-rows .ms-header__mobile .ms-header__action.ms-button--primary {
+  --ms-button-fill: var(--ms-color-surface-base);
+  color: var(--ms-color-components-blue-162033);
+}
+
+.ms-header--blue:not(.ms-header--two-rows) .ms-header__action.ms-button--primary:focus-visible,
+.ms-header--blue.ms-header--two-rows .ms-header__mobile .ms-header__action.ms-button--primary:focus-visible {
+  outline-color: var(--ms-color-components-blue-162033);
+}
+
+/* Tools: "Iskanje" + magnifier 16, "Pomoč", "SI" + arrow. Regular 16 / 17, tracking 0.1;
+   6 px between a text and its graphic. */
+.ms-header__tool {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  font: var(--ms-type-body-16-17-regular-tracking-0_1px);
+  letter-spacing: var(--ms-type-body-16-17-regular-tracking-0_1px-letter-spacing);
+  color: var(--ms-header-text);
+  white-space: nowrap;
+}
+
+.ms-header__tool-label {
+  width: calc-size(max-content, round(up, size + 0.05px, 1px));
+}
+
+/* the magnifier 16 is at y 1 of the 17 px text box */
+.ms-header__tool-icon {
+  display: block;
+  flex: none;
+  margin-top: 1px;
+}
+
+.ms-header__tool--icon .ms-header__tool-icon {
+  margin-top: 0;
+}
+
+.ms-header__tool:hover .ms-header__tool-label {
+  text-decoration: underline;
+}
+
+/* ---- Desktop: the bar. Content 1240 wide, 100 px beside it at 1440 (wider: centred). */
+.ms-header__bar,
+.ms-header__strip,
+.ms-header__mega {
+  box-sizing: border-box;
+  padding-inline: max(100px, calc((100% - 1240px) / 2));
+  background-color: var(--ms-header-fill);
+  color: var(--ms-header-text);
+}
+
+.ms-header__bar {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Inline, Dropdown: 111 high; the logos at y 12, the row of the navigation at y 49 (48 high) */
+.ms-header--inline .ms-header__bar,
+.ms-header--dropdown .ms-header__bar {
+  align-items: flex-start;
+  min-height: 111px;
+  padding-block: 12px 14px;
+}
+
+/* The logos one below the other: 14 px apart on Light (y 12 and 51), 15 on Blue (y 12 and 52) */
+.ms-header__brand {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.ms-header--blue:is(.ms-header--inline, .ms-header--dropdown) .ms-header__brand {
+  gap: 15px;
+}
+
+/* The row: navigation, Gumb, login (Inline also search and language), 48 high, centred. A grid
+   with a second row for the open submenu: the submenu is part of the header's height. */
+.ms-header__main {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: 48px auto;
+  align-items: center;
+}
+
+.ms-header__main > * {
+  grid-row: 1;
+}
+
+.ms-header__main > .ms-header__nav {
+  grid-row: 1 / span 2;
+  align-self: stretch;
+}
+
+.ms-header--inline .ms-header__main {
+  column-gap: 29px;
+  margin-top: 37px;
+}
+
+.ms-header--inline .ms-header__list {
+  column-gap: 29px;
+}
+
+/* Inline: the arrow of "SI" is 5 px from the text */
+.ms-header--inline .ms-header__desktop .ms-header__tool--language {
+  gap: 5px;
+}
+
+/* Dropdown: the tools at the top right (y 16), 16 px below them the row */
+.ms-header__side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.ms-header--dropdown .ms-header__side {
+  padding-top: 4px;
+}
+
+.ms-header__tools {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.ms-header--dropdown .ms-header__main,
+.ms-header--dropdown .ms-header__list {
+  column-gap: 28px;
+}
+
+/* ---- The navigation row (Inline, Dropdown) */
+.ms-header__nav {
+  display: grid;
+}
+
+.ms-header__list {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: 48px auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ms-header__item {
+  display: grid;
+  grid-row: 1 / span 2;
+  grid-template-rows: subgrid;
+}
+
+/* An item: Regular 16 / 25, tracking 0.1; with a submenu the arrow 12 px after the text */
+.ms-header__link {
+  display: flex;
+  grid-row: 1;
+  align-items: center;
+  align-self: center;
+  gap: 12px;
+  font: var(--ms-type-body-16-25-regular-tracking-0_1px);
+  letter-spacing: var(--ms-type-body-16-25-regular-tracking-0_1px-letter-spacing);
+  color: var(--ms-header-text);
+  white-space: nowrap;
+}
+
+/* Figma's hug box is a whole px, rounded up, the text at its right edge (RIGHT). Chromium adds
+   the glyph advances in 1 / 64 px and ends up to 0.03 px short of Figma's sum ("Naslov 3":
+   58.98, Figma above 59 -> 60): 0.05 before rounding. */
+.ms-header__label {
+  width: calc-size(max-content, round(up, size + 0.05px, 1px));
+  text-align: right;
+}
+
+a.ms-header__link:hover .ms-header__label,
+button.ms-header__link:hover .ms-header__label {
+  text-decoration: underline;
+}
+
+/* The open item (Figma State=Open, Active) and the current page: Bold, Color/Text/Action on
+   Light; the arrow of the open item points up */
+.ms-header__item--open > .ms-header__link,
+.ms-header__item--current > .ms-header__link {
+  font: var(--ms-type-label-16-25-bold-tracking-0_1px);
+  letter-spacing: var(--ms-type-label-16-25-bold-tracking-0_1px-letter-spacing);
+}
+
+.ms-header__item--open > .ms-header__link .ms-header__label,
+.ms-header__item--current > .ms-header__link .ms-header__label {
+  color: var(--ms-header-open-text);
+}
+
+.ms-header__item--open > .ms-header__link .ms-header__arrow {
+  transform: scaleY(-1);
+}
+
+/* The submenu: 229 wide, 2 px below the row, its right edge 4 px left of the item's; the header
+   ends 12 px below it (its bottom padding is 14: -2). The box takes no width in the row. */
+.ms-header__panel {
+  grid-row: 2;
+  justify-self: end;
+  width: 0;
+  margin: 2px 4px -2px 0;
+}
+
+.ms-header__panel[hidden] {
+  display: none;
+}
+
+/* 1 px stroke (INSIDE) at 31 %, radius 8, padding 11 / 10 inside it, 6 px between the items */
+.ms-header__sublist {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 229px;
+  margin: 0 0 0 -229px;
+  padding: 11px 10px;
+  border: 1px solid var(--ms-header-panel-stroke);
+  border-radius: 8px;
+  background-color: var(--ms-header-panel-fill);
+  list-style: none;
+}
+
+/* A submenu item: 207 x 42, Regular 17 / 25, tracking 0.1 */
+.ms-header__sublink {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 42px;
+  font: var(--ms-type-title-medium-regular);
+  letter-spacing: var(--ms-type-title-medium-regular-letter-spacing);
+  color: var(--ms-header-text);
+  text-decoration: none;
+}
+
+.ms-header__sublabel {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* Figma State=Active (the current page; here also under the pointer): a band 6 px above and
+   below the item, from the left stroke to the right one (Light: over the right stroke) */
+.ms-header__sublink[aria-current='page']::before,
+.ms-header__sublink:hover::before {
+  position: absolute;
+  inset: -6px -10px;
+  background-color: var(--ms-header-active-fill);
+  content: '';
+}
+
+.ms-header--light .ms-header__sublink[aria-current='page']::before,
+.ms-header--light .ms-header__sublink:hover::before {
+  right: -11px;
+}
+
+.ms-header__sublink[aria-current='page'],
+.ms-header__sublink:hover {
+  color: var(--ms-header-active-text);
+}
+
+/* ---- Two rows: the bar 111 high, logos (200 x 84) and tools + buttons (81 high) centred; the
+   buttons 28 px apart */
+.ms-header--two-rows .ms-header__bar {
+  align-items: center;
+  min-height: 111px;
+}
+
+/* (111 - 84) / 2 = 13.5: Chromium paints an image at a whole CSS px, so the box is at 13 and the
+   images are half a px lower in a transform */
+.ms-header--two-rows .ms-header__brand {
+  align-self: flex-start;
+  height: 84px;
+  margin-top: 13px;
+}
+
+.ms-header--two-rows .ms-header__desktop .ms-header__logo-image {
+  transform: translateY(0.5px);
+}
+
+.ms-header--two-rows .ms-header__main {
+  column-gap: 28px;
+}
+
+/* The navigation strip: items 57 high (padding 16 above and below the 25 px text), 49 px apart,
+   wrapping; the arrow in the middle of the item */
+.ms-header--two-rows .ms-header__list {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 49px;
+}
+
+.ms-header--two-rows .ms-header__item {
+  position: relative;
+  display: block;
+}
+
+.ms-header--two-rows .ms-header__link {
+  padding: 16px 0;
+}
+
+.ms-header--two-rows .ms-header__link .ms-header__arrow {
+  margin-top: 0;
+}
+
+/* Figma draws no open submenu for Two rows: the Dropdown one, over the page below the strip */
+.ms-header--two-rows .ms-header__panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1;
+  width: auto;
+  margin: 0;
+}
+
+.ms-header--two-rows .ms-header__sublist {
+  margin: 0;
+  background-color: var(--ms-header-fill);
+}
+
+/* ---- Compact: the bar 72 high, everything centred; the logos side by side, 80 px apart */
+.ms-header--compact .ms-header__bar {
+  align-items: center;
+  min-height: 72px;
+}
+
+/* the 25 px logo is at (44 - 25) / 2 = 9.5 of the 44 px one: 9 and half a px in a transform
+   (Chromium paints an image at a whole CSS px) */
+.ms-header--compact .ms-header__brand {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 80px;
+}
+
+.ms-header--compact .ms-header__desktop .ms-header__logo--gov {
+  margin-top: 9px;
+}
+
+.ms-header--compact .ms-header__desktop .ms-header__logo--gov .ms-header__logo-image {
+  transform: translateY(0.5px);
+}
+
+.ms-header--compact .ms-header__main {
+  grid-template-rows: auto;
+  column-gap: 30px;
+}
+
+/* Figma: "Iskanje" at y 27 and "SI" at y 28 (a 17 px box has no whole px middle in 72) */
+.ms-header--compact .ms-header__main > .ms-header__tool--search {
+  margin-bottom: 1px;
+}
+
+.ms-header--compact .ms-header__main > .ms-header__tool--language {
+  margin-top: 1px;
+}
+
+/* The menu button: the icon's box, 18 x 18 (the pointer and touch area reaches 13 px around it) */
+.ms-header__toggle {
+  position: relative;
+  display: block;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  color: var(--ms-header-text);
+}
+
+.ms-header__toggle::before {
+  position: absolute;
+  inset: -13px;
+  content: '';
+}
+
+.ms-header__toggle-icon {
+  display: block;
+}
+
+/* The close icon 16 x 16 at 2, 2 of the 18 px box. Figma strokes it 0.5 px INSIDE: on Light with
+   Color/Surface/Base, the colour of the bar, which thins the icon (here a 1 px stroke in the
+   middle of the outline, its outer half on the bar); on Compact Blue the stroke is white as the
+   icon and shows nothing. */
+.ms-header__toggle-icon--close {
+  margin: 2px 0 0 2px;
+  overflow: visible;
+}
+
+.ms-header--light .ms-header__toggle-icon--close {
+  stroke: var(--ms-color-surface-base);
+  stroke-width: 1px;
+}
+
+/* The menu: a 1 px top stroke Color/Border/Primary (INSIDE), columns 190 wide and 20 apart
+   (six in 1240), 40 px below the stroke... 65 px below the last link */
+.ms-header__mega {
+  padding-block: 39px 65px;
+  border-top: 1px solid var(--ms-color-border-primary);
+}
+
+.ms-header__mega[hidden] {
+  display: none;
+}
+
+.ms-header__columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 40px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ms-header__column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  min-width: 0;
+}
+
+/* Column title: Bold 18 / 25, tracking 0.1 */
+.ms-header__heading {
+  font: var(--ms-type-title-18-25-bold-tracking-0_1px);
+  letter-spacing: var(--ms-type-title-18-25-bold-tracking-0_1px-letter-spacing);
+  color: var(--ms-header-text);
+  text-decoration: none;
+}
+
+/* the browser draws Bold 18 in a 25 px line 1 px higher than Figma (it rounds ascent and descent
+   apart and centres them) */
+.ms-header__heading-text {
+  position: relative;
+  top: var(--ms-type-title-18-25-bold-tracking-0_1px-top);
+}
+
+.ms-header__column-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Column link: Regular 16 / 24, tracking 0.1 */
+.ms-header__column-link {
+  display: block;
+  font: var(--ms-type-body-16-24-regular-tracking-0_1px);
+  letter-spacing: var(--ms-type-body-16-24-regular-tracking-0_1px-letter-spacing);
+  color: var(--ms-header-text);
+  text-decoration: none;
+}
+
+a.ms-header__heading:hover,
+.ms-header__column-link:hover {
+  text-decoration: underline;
+}
+
+.ms-header__heading[aria-current='page'],
+.ms-header__column-link[aria-current='page'] {
+  font-weight: 700;
+}
+
+/* ---- Mobile (Figma 375 wide; the phone's status bar is not part of the header). The bar:
+   56 high, the logos row (28 high) at y 7; 20 px at the left, 15 at the right; the logos and the
+   menu button spread over the width. */
+.ms-header__mobile {
+  background-color: var(--ms-header-fill);
+  color: var(--ms-header-text);
+}
+
+.ms-header__mobile-bar {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 56px;
+  padding: 7px 15px 21px 20px;
+}
+
+/* The 25 px logo is at (28 - 25) / 2 = 1.5 of the row: 1 and half a px in a transform (Chromium
+   paints an image at a whole CSS px) */
+.ms-header__mobile-bar .ms-header__logo--gov {
+  align-self: flex-start;
+  margin-top: 1px;
+}
+
+.ms-header__mobile-bar .ms-header__logo--gov .ms-header__logo-image {
+  transform: translateY(0.5px);
+}
+
+/* The site logo at 127 x 28 */
+.ms-header__mobile-bar .ms-header__logo--site .ms-header__logo-image {
+  width: 127px;
+  height: 28px;
+}
+
+/* The menu icon at 20 x 20 (its three bars 20 x 14.44), the close icon 16 x 16: the button is
+   the icon's box */
+.ms-header__mobile-bar .ms-header__toggle {
+  width: auto;
+  height: auto;
+}
+
+.ms-header__mobile-bar .ms-header__toggle-icon--menu {
+  width: 20px;
+  height: 20px;
+}
+
+/* Mobile: the stroke is in the colour of the bar on both themes (Blue: Color/Action/Primary) */
+.ms-header__mobile-bar .ms-header__toggle-icon--close {
+  margin: 0;
+  stroke: var(--ms-header-fill);
+  stroke-width: 1px;
+}
+
+/* The menu: a 1 px top stroke (Light Color/Border/Primary, Blue Color/Surface/Base), 20 px at the
+   sides; it fills the window below the bar. */
+.ms-header__drawer {
+  box-sizing: border-box;
+  min-height: var(--ms-header-menu-min-height, calc(100dvh - 56px));
+  padding: 32px 20px;
+  border-top: 1px solid var(--ms-header-line);
+  background-color: var(--ms-header-fill);
+}
+
+.ms-header__drawer[hidden] {
+  display: none;
+}
+
+/* Items: Regular 16 / 25, tracking 0.1, 16 px apart; the arrow (5 x 10) at the right */
+.ms-header__mobile-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ms-header__mobile-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  font: var(--ms-type-body-16-25-regular-tracking-0_1px);
+  letter-spacing: var(--ms-type-body-16-25-regular-tracking-0_1px-letter-spacing);
+  color: var(--ms-header-text);
+}
+
+.ms-header__mobile-label {
+  width: calc-size(max-content, round(up, size + 0.05px, 1px));
+}
+
+.ms-header__mobile-item--current > .ms-header__mobile-link {
+  font: var(--ms-type-label-16-25-bold-tracking-0_1px);
+  letter-spacing: var(--ms-type-label-16-25-bold-tracking-0_1px-letter-spacing);
+}
+
+/* the arrow is half a px below the middle of the 25 px text box (y 8) */
+.ms-header__chevron {
+  display: block;
+  flex: none;
+  margin-top: 1px;
+  overflow: visible;
+}
+
+/* Below the items, each 30 px from the one above: the divider (7 high, a 1 px line
+   Color/Surface/Subtle at its y 3), "Pomoč" and the language, Gumb and login (20 px apart, Gumb
+   takes the rest of the width); 16 px below them Iskalnik (Compact). */
+.ms-header__mobile-rest {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.ms-header__divider {
+  display: block;
+  height: 7px;
+}
+
+.ms-header__divider-line {
+  display: block;
+  height: 1px;
+  margin-top: 3px;
+  background-color: var(--ms-color-surface-subtle);
+}
+
+.ms-header__mobile-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ms-header__mobile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 20px;
+}
+
+/* Gumb takes the rest of the row (375: 157); where its label has no room beside the login, the
+   login goes below it */
+.ms-header__mobile-actions .ms-header__action {
+  flex: 1 1 auto;
+}
+
+.ms-header__mobile-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Iskalnik on the blue theme: Figma overrides the instance (field without a fill, text and icon
+   Color/Text/On primary, the button Color/Surface/Base with a Color/Text/Action arrow). */
+.ms-header--blue .ms-header__search .ms-search__field {
+  background-color: var(--ms-color-surface-base-0);
+}
+
+.ms-header--blue .ms-header__search .ms-search__icon,
+.ms-header--blue .ms-header__search .ms-search__input,
+.ms-header--blue .ms-header__search .ms-search__input::placeholder {
+  color: var(--ms-color-text-on-primary);
+}
+
+.ms-header--blue .ms-header__search .ms-search__input {
+  caret-color: var(--ms-color-text-on-primary);
+}
+
+/* Figma draws no states of this instance: the button stays white under the pointer, the field's
+   focus stroke (2 px in Iskalnik) is white */
+.ms-header--blue .ms-header__search .ms-search__form .ms-search__action,
+.ms-header--blue .ms-header__search:not(.ms-search--disabled) .ms-search__form:hover .ms-search__action {
+  background-color: var(--ms-color-surface-base);
+  color: var(--ms-color-text-action);
+}
+
+.ms-header--blue .ms-header__search:not(.ms-search--disabled) .ms-search__form .ms-search__field:has(.ms-search__input:focus) {
+  border-color: var(--ms-color-text-on-primary);
+}
+
+/* ---- Mobile submenu (Figma State=Submenu): only the open item's submenu shows */
+.ms-header__drawer--submenu .ms-header__mobile-item:not(.ms-header__mobile-item--open),
+.ms-header__drawer--submenu .ms-header__mobile-item--open > .ms-header__mobile-link,
+.ms-header__drawer--submenu .ms-header__mobile-rest {
+  display: none;
+}
+
+.ms-header__submenu[hidden] {
+  display: none;
+}
+
+/* "‹ Naslov": the arrow at the left, 20 px after it the title, Bold 16 / 25, tracking 0.1 */
+.ms-header__back {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font: var(--ms-type-label-16-25-bold-tracking-0_1px);
+  letter-spacing: var(--ms-type-label-16-25-bold-tracking-0_1px-letter-spacing);
+  color: var(--ms-header-text);
+}
+
+/* The pages: Regular 14 / 25, tracking 0.1, under the title (x 25), 20 px below it, 12 apart */
+.ms-header__submenu-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 20px 0 0;
+  padding: 0 0 0 25px;
+  list-style: none;
+}
+
+.ms-header__submenu-link {
+  display: block;
+  width: calc-size(max-content, round(up, size + 0.05px, 1px));
+  font: var(--ms-type-body-14-25-regular-tracking-0_1px);
+  letter-spacing: var(--ms-type-body-14-25-regular-tracking-0_1px-letter-spacing);
+  color: var(--ms-header-text);
+  text-decoration: none;
+}
+
+.ms-header__submenu-link[aria-current='page'] {
+  font-weight: 700;
+}
+
+a.ms-header__mobile-link:hover .ms-header__mobile-label,
+button.ms-header__mobile-link:hover .ms-header__mobile-label,
+.ms-header__back:hover .ms-header__back-label,
+.ms-header__submenu-link:hover {
+  text-decoration: underline;
+}
