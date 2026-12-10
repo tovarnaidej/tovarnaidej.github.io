@@ -96,6 +96,8 @@
   --ms-shadow-search-suggestions: 0 8px 20px 0 rgb(15 23 41 / 0.14); /* Iskalnik, predlogi: fitted to the Figma export, error 0.5 / 255 */
   --ms-shadow-modal: 0 8px 28px 0 rgb(0 0 0 / 0.18); /* Modalno okno: Figma DROP_SHADOW #000 18 %, 0 / 8, blur 28 */
   --ms-color-modal-backdrop: rgb(24 33 37 / 0.6); /* Modalno okno: not in Figma (an assumption: Color/Components/Neutral/182125 at 60 %) */
+  --ms-shadow-contact-block: 0 3px 12px 0 rgb(0 0 0 / 0.14); /* Kontaktni in podporni blok: Figma DROP_SHADOW #000 14 %, 0 / 3, blur 12 */
+  --ms-shadow-filters: 0 2px 8px 0 rgb(0 0 0 / 0.06); /* Filtri in sortiranje: Figma DROP_SHADOW #000 6 %, 0 / 2, blur 8 */
   --ms-shadow-accordion-hover: 0 4px 10px 0 rgb(0 0 0 / 0.125); /* Harmonika, Hover: fitted to the Figma export (the bridge gives no effects), alpha within 2 / 255 */
 
   /*
@@ -156,6 +158,7 @@
   --ms-type-label-12-17-bold: 700 12px/17px var(--ms-font-family); /* Republika/Components/Label/12–17/Bold */
   --ms-type-label-13-18-bold: 700 13px/18px var(--ms-font-family); /* Republika/Components/Label/13–18/Bold */
   --ms-type-label-13-19-bold: 700 13px/19px var(--ms-font-family); /* Republika/Components/Label/13–19/Bold */
+  --ms-type-label-13-19-bold-top: 1px;
   --ms-type-label-13-20-bold: 700 13px/20px var(--ms-font-family); /* Republika/Components/Label/13–20/Bold */
   --ms-type-label-13_94-21_32-bold: 700 13.94px/21.32px var(--ms-font-family); /* Republika/Components/Label/13.94–21.32/Bold */
   --ms-type-label-14-20-bold: 700 14px/20px var(--ms-font-family); /* Republika/Components/Label/14–20/Bold */
@@ -173,6 +176,7 @@
   --ms-type-label-15-auto-bold: 700 15px/21px var(--ms-font-family); /* Republika/Components/Label/15–Auto/Bold */
   --ms-type-label-16-23-bold: 700 16px/23px var(--ms-font-family); /* Republika/Components/Label/16–23/Bold */
   --ms-type-label-16-23-medium: 500 16px/23px var(--ms-font-family); /* Republika/Components/Label/16–23/Medium */
+  --ms-type-label-16-23-medium-top: 1px;
   --ms-type-label-16-24-bold: 700 16px/24px var(--ms-font-family); /* Republika/Components/Label/16–24/Bold */
   --ms-type-label-16-25-bold-tracking-0_1px: 700 16px/25px var(--ms-font-family); /* Republika/Components/Label/16–25/Bold · tracking 0.1px */
   --ms-type-label-16-25-bold-tracking-0_1px-letter-spacing: 0.1px;

@@ -4992,4 +4992,977 @@ flows:
     frameHeight: 246
     state: "FINAL / Search / Suggestions, dosežen s koraki: focus:.ms-search__input ;; key:D ;; key:i ;; key:g ;; key:ArrowDown."
     reach: "Zgodba Privzeto z args value:;active:none; koraki focus:.ms-search__input ;; key:D ;; key:i ;; key:g ;; key:ArrowDown."
-
+- id: modal-vse-razlicice
+  title: "46. Modalno okno: Vse različice"
+  screens:
+  - n: 334
+    title: "Modalno okno · Vse različice · Viewport=Desktop, Type=Info"
+    node: "5055:3422"
+    source: figma
+    ref: modalna-okna/modal/viewport-desktop-type-info.png
+    story: gradniki-modalno-okno--variants
+    selector: "[data-variant='Viewport=Desktop, Type=Info'] .ms-modal"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 291
+    state: "Viewport=Desktop, Type=Info."
+    reach: "Zgodba Vse različice."
+  - n: 335
+    title: "Modalno okno · Vse različice · Viewport=Desktop, Type=Success"
+    node: "5055:3434"
+    source: figma
+    ref: modalna-okna/modal/viewport-desktop-type-success.png
+    story: gradniki-modalno-okno--variants
+    selector: "[data-variant='Viewport=Desktop, Type=Success'] .ms-modal"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 291
+    state: "Viewport=Desktop, Type=Success."
+    reach: "Zgodba Vse različice."
+  - n: 336
+    title: "Modalno okno · Vse različice · Viewport=Desktop, Type=Error"
+    node: "5055:3446"
+    source: figma
+    ref: modalna-okna/modal/viewport-desktop-type-error.png
+    story: gradniki-modalno-okno--variants
+    selector: "[data-variant='Viewport=Desktop, Type=Error'] .ms-modal"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 346
+    state: "Viewport=Desktop, Type=Error."
+    reach: "Zgodba Vse različice."
+  - n: 337
+    title: "Modalno okno · Vse različice · Viewport=Mobile, Type=Info"
+    node: "5055:3463"
+    source: figma
+    ref: modalna-okna/modal/viewport-mobile-type-info.png
+    story: gradniki-modalno-okno--variants
+    selector: "[data-variant='Viewport=Mobile, Type=Info'] .ms-modal"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 295
+    state: "Viewport=Mobile, Type=Info."
+    reach: "Zgodba Vse različice."
+  - n: 338
+    title: "Modalno okno · Vse različice · Viewport=Mobile, Type=Confirm"
+    node: "5055:3475"
+    source: figma
+    ref: modalna-okna/modal/viewport-mobile-type-confirm.png
+    story: gradniki-modalno-okno--variants
+    selector: "[data-variant='Viewport=Mobile, Type=Confirm'] .ms-modal"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 273
+    state: "Viewport=Mobile, Type=Confirm."
+    reach: "Zgodba Vse različice."
+  - n: 339
+    title: "Modalno okno · Vse različice · Viewport=Mobile, Type=Success"
+    node: "5055:3490"
+    source: figma
+    ref: modalna-okna/modal/viewport-mobile-type-success.png
+    story: gradniki-modalno-okno--variants
+    selector: "[data-variant='Viewport=Mobile, Type=Success'] .ms-modal"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 295
+    state: "Viewport=Mobile, Type=Success."
+    reach: "Zgodba Vse različice."
+  - n: 340
+    title: "Modalno okno · Vse različice · Viewport=Mobile, Type=Error"
+    node: "5055:3503"
+    source: figma
+    ref: modalna-okna/modal/viewport-mobile-type-error.png
+    story: gradniki-modalno-okno--variants
+    selector: "[data-variant='Viewport=Mobile, Type=Error'] .ms-modal"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 370
+    state: "Viewport=Mobile, Type=Error."
+    reach: "Zgodba Vse različice."
+  - n: 341
+    title: "Modalno okno · Vse različice · Viewport=Desktop, Type=Confirm"
+    node: "5055:3520"
+    source: figma
+    ref: modalna-okna/modal/viewport-desktop-type-confirm.png
+    story: gradniki-modalno-okno--variants
+    selector: "[data-variant='Viewport=Desktop, Type=Confirm'] .ms-modal"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 592
+    frameHeight: 293
+    state: "Viewport=Desktop, Type=Confirm."
+    reach: "Zgodba Vse različice."
+- id: filters-vse-razlicice
+  title: "47. Filtri in sortiranje: Vse različice"
+  screens:
+  - n: 342
+    title: "Filtri in sortiranje · Vse različice · Viewport=Desktop, State=Default"
+    node: "5054:2808"
+    source: figma
+    ref: filtri/filters/viewport-desktop-state-default.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 649
+    state: "Viewport=Desktop, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 343
+    title: "Filtri in sortiranje · Vse različice · Viewport=Desktop, State=Open"
+    node: "5054:2856"
+    source: figma
+    ref: filtri/filters/viewport-desktop-state-open.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Open'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 785
+    state: "Viewport=Desktop, State=Open."
+    reach: "Zgodba Vse različice."
+  - n: 344
+    title: "Filtri in sortiranje · Vse različice · Viewport=Desktop, State=Applied"
+    node: "5054:2920"
+    source: figma
+    ref: filtri/filters/viewport-desktop-state-applied.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Applied'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 700
+    state: "Viewport=Desktop, State=Applied."
+    reach: "Zgodba Vse različice."
+  - n: 345
+    title: "Filtri in sortiranje · Vse različice · Viewport=Desktop, State=Loading"
+    node: "5054:2977"
+    source: figma
+    ref: filtri/filters/viewport-desktop-state-loading.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Loading'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 125
+    state: "Viewport=Desktop, State=Loading."
+    reach: "Zgodba Vse različice."
+  - n: 346
+    title: "Filtri in sortiranje · Vse različice · Viewport=Desktop, State=Empty"
+    node: "5054:2980"
+    source: figma
+    ref: filtri/filters/viewport-desktop-state-empty.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Empty'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 125
+    state: "Viewport=Desktop, State=Empty."
+    reach: "Zgodba Vse različice."
+  - n: 347
+    title: "Filtri in sortiranje · Vse različice · Viewport=Desktop, State=Error"
+    node: "5054:2983"
+    source: figma
+    ref: filtri/filters/viewport-desktop-state-error.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Error'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 186
+    state: "Viewport=Desktop, State=Error."
+    reach: "Zgodba Vse različice."
+  - n: 348
+    title: "Filtri in sortiranje · Vse različice · Viewport=Desktop, State=Disabled"
+    node: "5054:2988"
+    source: figma
+    ref: filtri/filters/viewport-desktop-state-disabled.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 649
+    state: "Viewport=Desktop, State=Disabled."
+    reach: "Zgodba Vse različice."
+  - n: 349
+    title: "Filtri in sortiranje · Vse različice · Viewport=Mobile, State=Default"
+    node: "5054:3036"
+    source: figma
+    ref: filtri/filters/viewport-mobile-state-default.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Mobile, State=Default'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 712
+    state: "Viewport=Mobile, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 350
+    title: "Filtri in sortiranje · Vse različice · Viewport=Mobile, State=Open"
+    node: "5054:3086"
+    source: figma
+    ref: filtri/filters/viewport-mobile-state-open.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Mobile, State=Open'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 848
+    state: "Viewport=Mobile, State=Open."
+    reach: "Zgodba Vse različice."
+  - n: 351
+    title: "Filtri in sortiranje · Vse različice · Viewport=Mobile, State=Applied"
+    node: "5054:3151"
+    source: figma
+    ref: filtri/filters/viewport-mobile-state-applied.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Mobile, State=Applied'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 763
+    state: "Viewport=Mobile, State=Applied."
+    reach: "Zgodba Vse različice."
+  - n: 352
+    title: "Filtri in sortiranje · Vse različice · Viewport=Mobile, State=Loading"
+    node: "5054:3210"
+    source: figma
+    ref: filtri/filters/viewport-mobile-state-loading.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Mobile, State=Loading'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 125
+    state: "Viewport=Mobile, State=Loading."
+    reach: "Zgodba Vse različice."
+  - n: 353
+    title: "Filtri in sortiranje · Vse različice · Viewport=Mobile, State=Empty"
+    node: "5054:3213"
+    source: figma
+    ref: filtri/filters/viewport-mobile-state-empty.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Mobile, State=Empty'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 125
+    state: "Viewport=Mobile, State=Empty."
+    reach: "Zgodba Vse različice."
+  - n: 354
+    title: "Filtri in sortiranje · Vse različice · Viewport=Mobile, State=Error"
+    node: "5054:3216"
+    source: figma
+    ref: filtri/filters/viewport-mobile-state-error.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Mobile, State=Error'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 186
+    state: "Viewport=Mobile, State=Error."
+    reach: "Zgodba Vse različice."
+  - n: 355
+    title: "Filtri in sortiranje · Vse različice · Viewport=Mobile, State=Disabled"
+    node: "5054:3221"
+    source: figma
+    ref: filtri/filters/viewport-mobile-state-disabled.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Mobile, State=Disabled'] .ms-filters__box"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 712
+    state: "Viewport=Mobile, State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: filters-interakcija
+  title: "48. Filtri in sortiranje: prava interakcija in širine iz Figme"
+  screens:
+  - n: 356
+    title: "Filtri in sortiranje · prava interakcija · Viewport=Desktop, State=Open"
+    node: "5054:2856"
+    source: figma
+    ref: filtri/filters/viewport-desktop-state-open.png
+    story: gradniki-filtri-in-sortiranje--default
+    selector: ".ms-filters__box"
+    args: "state:default;viewport:desktop"
+    steps: "click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle ;; click:.ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle"
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 785
+    state: "Viewport=Desktop, State=Open, dosežen s koraki: click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle ;; click:.ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle."
+    reach: "Zgodba Privzeto z args state:default;viewport:desktop; koraki click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle ;; click:.ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle."
+  - n: 357
+    title: "Filtri in sortiranje · prava interakcija · Viewport=Desktop, State=Applied"
+    node: "5054:2920"
+    source: figma
+    ref: filtri/filters/viewport-desktop-state-applied.png
+    story: gradniki-filtri-in-sortiranje--default
+    selector: ".ms-filters__box"
+    args: "state:default;viewport:desktop"
+    steps: "click:.ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle"
+    bg: '#ffffff'
+    frameWidth: 392
+    frameHeight: 700
+    state: "Viewport=Desktop, State=Applied, dosežen s koraki: click:.ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle."
+    reach: "Zgodba Privzeto z args state:default;viewport:desktop; koraki click:.ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle."
+  - n: 358
+    title: "Filtri in sortiranje · prava interakcija · Viewport=Mobile, State=Open"
+    node: "5054:3086"
+    source: figma
+    ref: filtri/filters/viewport-mobile-state-open.png
+    story: gradniki-filtri-in-sortiranje--default
+    selector: ".ms-filters__box"
+    args: "state:default;viewport:mobile"
+    steps: "click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle ;; click:.ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle"
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 848
+    state: "Viewport=Mobile, State=Open, dosežen s koraki: click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle ;; click:.ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle."
+    reach: "Zgodba Privzeto z args state:default;viewport:mobile; koraki click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle ;; click:.ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle."
+  - n: 359
+    title: "Filtri in sortiranje · prava interakcija · Viewport=Mobile, State=Applied"
+    node: "5054:3151"
+    source: figma
+    ref: filtri/filters/viewport-mobile-state-applied.png
+    story: gradniki-filtri-in-sortiranje--default
+    selector: ".ms-filters__box"
+    args: "state:default;viewport:mobile"
+    steps: "click:.ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle"
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 763
+    state: "Viewport=Mobile, State=Applied, dosežen s koraki: click:.ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle."
+    reach: "Zgodba Privzeto z args state:default;viewport:mobile; koraki click:.ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label ;; click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle."
+- id: sort-select-vse-razlicice
+  title: "49. Filtri, izbira razvrščanja: Vse različice"
+  screens:
+  - n: 360
+    title: "Filtri, izbira razvrščanja · Vse različice · State=Default"
+    node: "5272:786"
+    source: figma
+    ref: filtri/sort-select/state-default.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__select-wrap"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 214
+    frameHeight: 78
+    state: "State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 361
+    title: "Filtri, izbira razvrščanja · Vse različice · State=Disabled"
+    node: "5272:793"
+    source: figma
+    ref: filtri/sort-select/state-disabled.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__select-wrap"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 204
+    frameHeight: 78
+    state: "State=Disabled."
+    reach: "Zgodba Vse različice."
+- id: checkbox-vse-razlicice
+  title: "50. Filtri, potrditveno polje: Vse različice"
+  screens:
+  - n: 362
+    title: "Filtri, potrditveno polje · Vse različice · State=Unchecked primary"
+    node: "5272:790"
+    source: figma
+    ref: filtri/checkbox/state-unchecked-primary.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 52
+    frameHeight: 52
+    state: "State=Unchecked primary."
+    reach: "Zgodba Vse različice."
+  - n: 363
+    title: "Filtri, potrditveno polje · Vse različice · State=Checked"
+    node: "5272:791"
+    source: figma
+    ref: filtri/checkbox/state-checked.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Applied'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 52
+    frameHeight: 52
+    state: "State=Checked."
+    reach: "Zgodba Vse različice."
+  - n: 364
+    title: "Filtri, potrditveno polje · Vse različice · State=Unchecked neutral"
+    node: "5272:794"
+    source: figma
+    ref: filtri/checkbox/state-unchecked-neutral.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 52
+    frameHeight: 52
+    state: "State=Unchecked neutral."
+    reach: "Zgodba Vse različice."
+- id: filter-option-vse-razlicice
+  title: "51. Filtri, možnost filtra: Vse različice"
+  screens:
+  - n: 365
+    title: "Filtri, možnost filtra · Vse različice · State=Default, Variant=1"
+    node: "5272:2596"
+    source: figma
+    ref: filtri/filter-option/state-default-variant-1.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 175
+    frameHeight: 54
+    state: "State=Default, Variant=1."
+    reach: "Zgodba Vse različice."
+  - n: 366
+    title: "Filtri, možnost filtra · Vse različice · State=Default, Variant=2"
+    node: "5272:2599"
+    source: figma
+    ref: filtri/filter-option/state-default-variant-2.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 188
+    frameHeight: 54
+    state: "State=Default, Variant=2."
+    reach: "Zgodba Vse različice."
+  - n: 367
+    title: "Filtri, možnost filtra · Vse različice · State=Default, Variant=3"
+    node: "5272:2600"
+    source: figma
+    ref: filtri/filter-option/state-default-variant-3.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 230
+    frameHeight: 54
+    state: "State=Default, Variant=3."
+    reach: "Zgodba Vse različice."
+  - n: 368
+    title: "Filtri, možnost filtra · Vse različice · State=Default, Variant=4"
+    node: "5272:2601"
+    source: figma
+    ref: filtri/filter-option/state-default-variant-4.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 185
+    frameHeight: 54
+    state: "State=Default, Variant=4."
+    reach: "Zgodba Vse različice."
+  - n: 369
+    title: "Filtri, možnost filtra · Vse različice · State=Applied, Variant=5"
+    node: "5272:2602"
+    source: figma
+    ref: filtri/filter-option/state-applied-variant-5.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Applied'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 175
+    frameHeight: 54
+    state: "State=Applied, Variant=5."
+    reach: "Zgodba Vse različice."
+  - n: 370
+    title: "Filtri, možnost filtra · Vse različice · State=Disabled, Variant=6"
+    node: "5272:2603"
+    source: figma
+    ref: filtri/filter-option/state-disabled-variant-6.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 175
+    frameHeight: 54
+    state: "State=Disabled, Variant=6."
+    reach: "Zgodba Vse različice."
+  - n: 371
+    title: "Filtri, možnost filtra · Vse različice · State=Disabled, Variant=7"
+    node: "5272:2604"
+    source: figma
+    ref: filtri/filter-option/state-disabled-variant-7.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 226
+    frameHeight: 54
+    state: "State=Disabled, Variant=7."
+    reach: "Zgodba Vse različice."
+  - n: 372
+    title: "Filtri, možnost filtra · Vse različice · State=Disabled, Variant=8"
+    node: "5272:2605"
+    source: figma
+    ref: filtri/filter-option/state-disabled-variant-8.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 188
+    frameHeight: 54
+    state: "State=Disabled, Variant=8."
+    reach: "Zgodba Vse različice."
+  - n: 373
+    title: "Filtri, možnost filtra · Vse različice · State=Disabled, Variant=9"
+    node: "5272:2606"
+    source: figma
+    ref: filtri/filter-option/state-disabled-variant-9.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 230
+    frameHeight: 54
+    state: "State=Disabled, Variant=9."
+    reach: "Zgodba Vse različice."
+  - n: 374
+    title: "Filtri, možnost filtra · Vse različice · State=Disabled, Variant=10"
+    node: "5272:2607"
+    source: figma
+    ref: filtri/filter-option/state-disabled-variant-10.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 185
+    frameHeight: 54
+    state: "State=Disabled, Variant=10."
+    reach: "Zgodba Vse različice."
+- id: filters-button-vse-razlicice
+  title: "52. Filtri, gumb: Vse različice"
+  screens:
+  - n: 375
+    title: "Filtri, gumb · Vse različice · State=Error, Appearance=Light, Size=49px, Viewport=Desktop"
+    node: "5272:792"
+    source: figma
+    ref: filtri/filters-button/state-error-appearance-light-size-49px-viewport-desktop.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Desktop, State=Error'] .ms-filters__retry"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 167
+    frameHeight: 81
+    state: "State=Error, Appearance=Light, Size=49px, Viewport=Desktop."
+    reach: "Zgodba Vse različice."
+  - n: 376
+    title: "Filtri, gumb · Vse različice · State=Default, Appearance=Filled, Size=47px, Viewport=Mobile"
+    node: "5272:795"
+    source: figma
+    ref: filtri/filters-button/state-default-appearance-filled-size-47px-viewport-mobile.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Mobile, State=Default'] .ms-filters__apply"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 341
+    frameHeight: 79
+    state: "State=Default, Appearance=Filled, Size=47px, Viewport=Mobile."
+    reach: "Zgodba Vse različice."
+  - n: 377
+    title: "Filtri, gumb · Vse različice · State=Disabled, Appearance=Light, Size=47px, Viewport=Mobile"
+    node: "5272:796"
+    source: figma
+    ref: filtri/filters-button/state-disabled-appearance-light-size-47px-viewport-mobile.png
+    story: gradniki-filtri-in-sortiranje--variants
+    selector: "[data-variant='Viewport=Mobile, State=Disabled'] .ms-filters__apply"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 341
+    frameHeight: 79
+    state: "State=Disabled, Appearance=Light, Size=47px, Viewport=Mobile."
+    reach: "Zgodba Vse različice."
+- id: footer-vse-razlicice
+  title: "53. Noga strani: Vse različice"
+  screens:
+  - n: 378
+    title: "Noga strani · Vse različice · Theme=Light, Viewport=Desktop, Size=Extended, State=Default"
+    node: "5055:3683"
+    source: figma
+    ref: noga/footer/theme-light-viewport-desktop-size-extended-state-default.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Light, Viewport=Desktop, Size=Extended, State=Default'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 361
+    state: "Theme=Light, Viewport=Desktop, Size=Extended, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 379
+    title: "Noga strani · Vse različice · Theme=Light, Viewport=Desktop, Size=Standard, State=Default"
+    node: "5055:3730"
+    source: figma
+    ref: noga/footer/theme-light-viewport-desktop-size-standard-state-default.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Light, Viewport=Desktop, Size=Standard, State=Default'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 294
+    state: "Theme=Light, Viewport=Desktop, Size=Standard, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 380
+    title: "Noga strani · Vse različice · Theme=Light, Viewport=Desktop, Size=Compact, State=Default"
+    node: "5055:3757"
+    source: figma
+    ref: noga/footer/theme-light-viewport-desktop-size-compact-state-default.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Light, Viewport=Desktop, Size=Compact, State=Default'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 212
+    state: "Theme=Light, Viewport=Desktop, Size=Compact, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 381
+    title: "Noga strani · Vse različice · Theme=Light, Viewport=Mobile, Size=Extended, State=Default"
+    node: "5055:3781"
+    source: figma
+    ref: noga/footer/theme-light-viewport-mobile-size-extended-state-default.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Light, Viewport=Mobile, Size=Extended, State=Default'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 690
+    state: "Theme=Light, Viewport=Mobile, Size=Extended, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 382
+    title: "Noga strani · Vse različice · Theme=Light, Viewport=Mobile, Size=Standard, State=Default"
+    node: "5055:4062"
+    source: figma
+    ref: noga/footer/theme-light-viewport-mobile-size-standard-state-default.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Light, Viewport=Mobile, Size=Standard, State=Default'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 555
+    state: "Theme=Light, Viewport=Mobile, Size=Standard, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 383
+    title: "Noga strani · Vse različice · Theme=Light, Viewport=Mobile, Size=Compact, State=Default"
+    node: "5055:3769"
+    source: figma
+    ref: noga/footer/theme-light-viewport-mobile-size-compact-state-default.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Light, Viewport=Mobile, Size=Compact, State=Default'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 367
+    state: "Theme=Light, Viewport=Mobile, Size=Compact, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 384
+    title: "Noga strani · Vse različice · Theme=Dark, Viewport=Desktop, Size=Extended, State=Default"
+    node: "5055:3897"
+    source: figma
+    ref: noga/footer/theme-dark-viewport-desktop-size-extended-state-default.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Dark, Viewport=Desktop, Size=Extended, State=Default'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 361
+    state: "Theme=Dark, Viewport=Desktop, Size=Extended, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 385
+    title: "Noga strani · Vse različice · Theme=Dark, Viewport=Desktop, Size=Extended, State=Focused"
+    node: "5055:3944"
+    source: figma
+    ref: noga/footer/theme-dark-viewport-desktop-size-extended-state-focused.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Dark, Viewport=Desktop, Size=Extended, State=Focused'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 361
+    state: "Theme=Dark, Viewport=Desktop, Size=Extended, State=Focused."
+    reach: "Zgodba Vse različice."
+  - n: 386
+    title: "Noga strani · Vse različice · Theme=Dark, Viewport=Desktop, Size=Standard, State=Default"
+    node: "5055:3841"
+    source: figma
+    ref: noga/footer/theme-dark-viewport-desktop-size-standard-state-default.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Dark, Viewport=Desktop, Size=Standard, State=Default'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 294
+    state: "Theme=Dark, Viewport=Desktop, Size=Standard, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 387
+    title: "Noga strani · Vse različice · Theme=Dark, Viewport=Desktop, Size=Standard, State=Focused"
+    node: "5055:3868"
+    source: figma
+    ref: noga/footer/theme-dark-viewport-desktop-size-standard-state-focused.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Dark, Viewport=Desktop, Size=Standard, State=Focused'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 306
+    state: "Theme=Dark, Viewport=Desktop, Size=Standard, State=Focused."
+    reach: "Zgodba Vse različice."
+  - n: 388
+    title: "Noga strani · Vse različice · Theme=Dark, Viewport=Desktop, Size=Compact, State=Default"
+    node: "5055:3818"
+    source: figma
+    ref: noga/footer/theme-dark-viewport-desktop-size-compact-state-default.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Dark, Viewport=Desktop, Size=Compact, State=Default'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 212
+    state: "Theme=Dark, Viewport=Desktop, Size=Compact, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 389
+    title: "Noga strani · Vse različice · Theme=Dark, Viewport=Desktop, Size=Compact, State=Focused"
+    node: "5055:3829"
+    source: figma
+    ref: noga/footer/theme-dark-viewport-desktop-size-compact-state-focused.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Dark, Viewport=Desktop, Size=Compact, State=Focused'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 212
+    state: "Theme=Dark, Viewport=Desktop, Size=Compact, State=Focused."
+    reach: "Zgodba Vse različice."
+  - n: 390
+    title: "Noga strani · Vse različice · Theme=Dark, Viewport=Mobile, Size=Extended, State=Default"
+    node: "5055:4025"
+    source: figma
+    ref: noga/footer/theme-dark-viewport-mobile-size-extended-state-default.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Dark, Viewport=Mobile, Size=Extended, State=Default'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 690
+    state: "Theme=Dark, Viewport=Mobile, Size=Extended, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 391
+    title: "Noga strani · Vse različice · Theme=Dark, Viewport=Mobile, Size=Standard, State=Default"
+    node: "5055:4004"
+    source: figma
+    ref: noga/footer/theme-dark-viewport-mobile-size-standard-state-default.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Dark, Viewport=Mobile, Size=Standard, State=Default'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 521
+    state: "Theme=Dark, Viewport=Mobile, Size=Standard, State=Default."
+    reach: "Zgodba Vse različice."
+  - n: 392
+    title: "Noga strani · Vse različice · Theme=Dark, Viewport=Mobile, Size=Compact, State=Default"
+    node: "5055:3993"
+    source: figma
+    ref: noga/footer/theme-dark-viewport-mobile-size-compact-state-default.png
+    story: gradniki-noga-strani--variants
+    selector: "[data-variant='Theme=Dark, Viewport=Mobile, Size=Compact, State=Default'] .ms-footer"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 333
+    state: "Theme=Dark, Viewport=Mobile, Size=Compact, State=Default."
+    reach: "Zgodba Vse različice."
+- id: footer-interakcija
+  title: "54. Noga strani: prava interakcija in širine iz Figme"
+  screens:
+  - n: 393
+    title: "Noga strani · prava interakcija · Theme=Dark, Viewport=Desktop, Size=Extended, State=Focused"
+    node: "5055:3944"
+    source: figma
+    ref: noga/footer/theme-dark-viewport-desktop-size-extended-state-focused.png
+    story: gradniki-noga-strani--default
+    selector: ".ms-footer"
+    args: "theme:dark;size:extended;viewport:desktop;state:default"
+    steps: "focus:.ms-footer__legal-item:nth-child(1) .ms-footer__legal-link"
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 361
+    state: "Theme=Dark, Viewport=Desktop, Size=Extended, State=Focused, dosežen s koraki: focus:.ms-footer__legal-item:nth-child(1) .ms-footer__legal-link."
+    reach: "Zgodba Privzeto z args theme:dark;size:extended;viewport:desktop;state:default; koraki focus:.ms-footer__legal-item:nth-child(1) .ms-footer__legal-link."
+  - n: 394
+    title: "Noga strani · prava interakcija · Theme=Dark, Viewport=Desktop, Size=Standard, State=Focused"
+    node: "5055:3868"
+    source: figma
+    ref: noga/footer/theme-dark-viewport-desktop-size-standard-state-focused.png
+    story: gradniki-noga-strani--default
+    selector: ".ms-footer"
+    args: "theme:dark;size:standard;viewport:desktop;state:default"
+    steps: "focus:.ms-footer__legal-item:nth-child(1) .ms-footer__legal-link"
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 306
+    state: "Theme=Dark, Viewport=Desktop, Size=Standard, State=Focused, dosežen s koraki: focus:.ms-footer__legal-item:nth-child(1) .ms-footer__legal-link."
+    reach: "Zgodba Privzeto z args theme:dark;size:standard;viewport:desktop;state:default; koraki focus:.ms-footer__legal-item:nth-child(1) .ms-footer__legal-link."
+- id: contact-block-vse-razlicice
+  title: "55. Kontaktni in podporni blok: Vse različice"
+  screens:
+  - n: 395
+    title: "Kontaktni in podporni blok · Vse različice · Viewport=Mobile"
+    node: "5272:3285"
+    source: figma
+    ref: kontaktni-blok/contact-block/viewport-mobile.png
+    story: gradniki-kontaktni-in-podporni-blok--variants
+    selector: "[data-variant='Viewport=Mobile'] .ms-contact-block"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 375
+    frameHeight: 648
+    state: "Viewport=Mobile."
+    reach: "Zgodba Vse različice."
+  - n: 396
+    title: "Kontaktni in podporni blok · Vse različice · Viewport=Desktop"
+    node: "5272:5677"
+    source: figma
+    ref: kontaktni-blok/contact-block/viewport-desktop.png
+    story: gradniki-kontaktni-in-podporni-blok--variants
+    selector: "[data-variant='Viewport=Desktop'] .ms-contact-block"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 752
+    frameHeight: 387
+    state: "Viewport=Desktop."
+    reach: "Zgodba Vse različice."
+- id: feedback-vse-razlicice
+  title: "56. Odziv uporabnika: Vse različice"
+  screens:
+  - n: 397
+    title: "Odziv uporabnika · Vse različice · State=Prompt"
+    node: "5272:3411"
+    source: figma
+    ref: odziv-uporabnika/feedback/state-prompt.png
+    story: gradniki-odziv-uporabnika--variants
+    selector: "[data-variant='State=Prompt'] .ms-feedback"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 119
+    state: "State=Prompt."
+    reach: "Zgodba Vse različice."
+  - n: 398
+    title: "Odziv uporabnika · Vse različice · State=Form"
+    node: "5272:3421"
+    source: figma
+    ref: odziv-uporabnika/feedback/state-form.png
+    story: gradniki-odziv-uporabnika--variants
+    selector: "[data-variant='State=Form'] .ms-feedback"
+    args: ""
+    steps: ""
+    bg: '#ffffff'
+    frameWidth: 952
+    frameHeight: 466
+    state: "State=Form."
+    reach: "Zgodba Vse različice."
+- id: feedback-interakcija
+  title: "57. Odziv uporabnika: prava interakcija in širine iz Figme"
+  screens:
+  - n: 399
+    title: "Odziv uporabnika · prava interakcija · State=Form"
+    node: "5272:3421"
+    source: figma
+    ref: odziv-uporabnika/feedback/state-form.png
+    story: gradniki-odziv-uporabnika--default
+    selector: ".ms-feedback"
+    args: "state:prompt"
+    steps: "click:.ms-feedback__button--no ;; wait:300"
+    bg: '#ffffff'
+    frameWidth: 952
+    frameHeight: 466
+    state: "State=Form, dosežen s koraki: click:.ms-feedback__button--no ;; wait:300."
+    reach: "Zgodba Privzeto z args state:prompt; koraki click:.ms-feedback__button--no ;; wait:300."
+  - n: 400
+    title: "Odziv uporabnika · prava interakcija · State=Prompt"
+    node: "5272:3411"
+    source: figma
+    ref: odziv-uporabnika/feedback/state-prompt.png
+    story: gradniki-odziv-uporabnika--default
+    selector: ".ms-feedback"
+    args: "state:form"
+    steps: "click:.ms-feedback__button--cancel ;; wait:300"
+    bg: '#ffffff'
+    frameWidth: 1472
+    frameHeight: 119
+    state: "State=Prompt, dosežen s koraki: click:.ms-feedback__button--cancel ;; wait:300."
+    reach: "Zgodba Privzeto z args state:form; koraki click:.ms-feedback__button--cancel ;; wait:300."

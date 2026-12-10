@@ -16,3 +16,13 @@
 .sb-story > [id$='-inner'] .sb-frame__view:has(> .sb-frame__code > .ms-stepper)[style*='width: 1280px'] {
   zoom: 0.73;
 }
+
+/* Noga strani: drawn at its Figma width (1440) and scaled to the 938 px story column (≈ 0.65). */
+.sb-story > [id$='-inner'] .sb-frame__view:has(> .sb-frame__code > .ms-footer)[style*='width: 1440px'] {
+  zoom: 0.65;
+}
+
+/* Odziv uporabnika: Prompt / Sent drawn at their Figma width (1440), scaled to the 938 px column (≈ 0.65). */
+.sb-story > [id$='-inner'] .sb-frame__view:has(> .sb-frame__code > .ms-feedback)[style*='width: 1440px'] {
+  zoom: 0.65;
+}

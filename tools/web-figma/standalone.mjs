@@ -88,7 +88,9 @@ try {
     // the state of the story, reached for real ("standalone"), or the story's own steps
     await runSteps(q, cs.standalone ?? cs.steps);
     await q.waitForTimeout(50);
-    const alone = await shot(q, `#host ${map.root}`);
+    // the case's own root, without the showcase item around it ("Vse različice": [data-variant=…])
+    const aloneRoot = (cs.root ?? map.root).replace(/^\[data-variant=(?:"[^"]*"|'[^']*'|[^\]]*)\]\s+/, '');
+    const alone = await shot(q, `#host ${aloneRoot}`);
     await ctx.close();
 
     fs.writeFileSync(path.join(outDir, `${cs.name}.standalone.html`), page);

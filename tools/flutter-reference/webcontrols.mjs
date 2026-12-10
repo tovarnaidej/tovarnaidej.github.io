@@ -64,6 +64,11 @@ const BY_DESIGN = [
   ['gradniki-kartica-novice', 'Raven naslova', null, 'element naslova (h2 / h3 / h4), videz ostane enak'],
   ['gradniki-kartica-novice', 'Opis slike', null, 'alternativni opis slike (alt), videz ostane enak'],
   ['gradniki-iskalnik', 'Oznaka', null, 'vizualno skrita oznaka polja'],
+  ['gradniki-kontaktni-in-podporni-blok', 'Raven naslova', null, 'element naslovov (h2 … h4, podnaslova raven nižje), videz ostane enak'],
+  ['gradniki-odziv-uporabnika', 'Raven naslova', null, 'element naslovov (h2 … h6), videz ostane enak'],
+  ['gradniki-odziv-uporabnika--default', 'Gumb Da', null, 'v pogledu zgodbe je pas širok 1440: gumb je desno zunaj vidnega dela predogleda (na strani Dokumentacija je pomanjšan in viden)'],
+  ['gradniki-odziv-uporabnika--default', 'Gumb Ne', null, 'v pogledu zgodbe je pas širok 1440: gumb je desno zunaj vidnega dela predogleda (na strani Dokumentacija je pomanjšan in viden)'],
+  ['gradniki-noga-strani', 'Raven naslovov', null, 'element naslovov skupin (h2 … h6), videz ostane enak'],
   ['gradniki-koračnik', 'Postavitev', 'Vodoravna', 'pri širini 1280 je samodejna postavitev že vodoravna'],
   ['gradniki-harmonika', 'Raven naslova', null, 'element naslova vprašanja (h2 / h3 / h4), videz ostane enak'],
   // as in all three catalog apps
@@ -87,6 +92,7 @@ const TAPS = [
   ['gradniki-mobile-izbira-preklopnik', '.si-switch__track', 0.5, 'Vklopljeno', 'true'],
   ['gradniki-harmonika', '.ms-accordion__trigger', 0.5, 'Stanje', 'Odprto'],
   ['gradniki-pas-za-piškotke', '.ms-cookie-bar__button--settings', 0.5, 'Stanje', 'Nastavitve'],
+  ['gradniki-odziv-uporabnika', '.ms-feedback__button--no', 0.5, 'Stanje', 'Obrazec'],
 ];
 
 function diffPixels(a, b, threshold) {
