@@ -1,0 +1,149 @@
+{
+  "ref": ".web-ref/filtri/checkbox/ref.json",
+  "story": "gradniki-filtri-in-sortiranje--default",
+  "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox",
+  "css": [
+    "web/components/filters/filters.css"
+  ],
+  "nodes": {},
+  "cases": [
+    {
+      "name": "state-unchecked-primary",
+      "variant": "State=Unchecked primary",
+      "nodes": {
+        "Icon / ✓": ".ms-filters__check",
+        "Icon / ✓/✓": {
+          "selector": ".ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 8,
+          "reason": "8 px: the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box)"
+        }
+      ],
+      "args": "state:default;viewport:desktop",
+      "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox"
+    },
+    {
+      "name": "all-state-unchecked-primary",
+      "variant": "State=Unchecked primary",
+      "nodes": {
+        "Icon / ✓": ".ms-filters__check",
+        "Icon / ✓/✓": {
+          "selector": ".ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 8,
+          "reason": "8 px: the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox"
+    },
+    {
+      "name": "state-checked",
+      "variant": "State=Checked",
+      "nodes": {
+        "Icon / ✓": ".ms-filters__check",
+        "Icon / ✓/✓": {
+          "selector": ".ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 77,
+          "reason": "77 px: the check (65 + 2 px: Chromium anti-aliases the original path in steps of 1/4 coverage, Figma finer (same shape, centroid within 0.05 device px)) and the box's corners (10)"
+        }
+      ],
+      "args": "state:applied;viewport:desktop",
+      "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox"
+    },
+    {
+      "name": "all-state-checked",
+      "variant": "State=Checked",
+      "nodes": {
+        "Icon / ✓": ".ms-filters__check",
+        "Icon / ✓/✓": {
+          "selector": ".ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 77,
+          "reason": "77 px: the check (65 + 2 px: Chromium anti-aliases the original path in steps of 1/4 coverage, Figma finer (same shape, centroid within 0.05 device px)) and the box's corners (10)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Applied'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox"
+    },
+    {
+      "name": "state-unchecked-neutral",
+      "variant": "State=Unchecked neutral",
+      "nodes": {
+        "Icon / ✓": ".ms-filters__check",
+        "Icon / ✓/✓": {
+          "selector": ".ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 420,
+          "reason": "420 px: in the widget this part exists only in Figma's Disabled panel, which is 72 % opaque (opacity 0.72); the part's own variant is opaque: the neutral checkbox stroke differs by more than the threshold (412 px measured, 414 once) + the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box). Colours, boxes and the panel itself are checked in filters.json (Disabled: 0 px outside text)"
+        }
+      ],
+      "args": "state:disabled;viewport:desktop",
+      "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox"
+    },
+    {
+      "name": "all-state-unchecked-neutral",
+      "variant": "State=Unchecked neutral",
+      "nodes": {
+        "Icon / ✓": ".ms-filters__check",
+        "Icon / ✓/✓": {
+          "selector": ".ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 420,
+          "reason": "420 px: in the widget this part exists only in Figma's Disabled panel, which is 72 % opaque (opacity 0.72); the part's own variant is opaque: the neutral checkbox stroke differs by more than the threshold (412 px measured, 414 once) + the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box). Colours, boxes and the panel itself are checked in filters.json (Disabled: 0 px outside text)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox"
+    }
+  ]
+}

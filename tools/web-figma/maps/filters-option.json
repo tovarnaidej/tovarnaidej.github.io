@@ -1,0 +1,505 @@
+{
+  "ref": ".web-ref/filtri/filter-option/ref.json",
+  "story": "gradniki-filtri-in-sortiranje--default",
+  "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option",
+  "css": [
+    "web/components/filters/filters.css"
+  ],
+  "nodes": {},
+  "cases": [
+    {
+      "name": "state-default-variant-1",
+      "variant": "State=Default, Variant=1",
+      "nodes": {
+        "28": ".ms-filters__option-count",
+        "Gospodarstvo": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 8,
+          "reason": "8 px: the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box)"
+        }
+      ],
+      "args": "state:default;viewport:desktop",
+      "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option"
+    },
+    {
+      "name": "all-state-default-variant-1",
+      "variant": "State=Default, Variant=1",
+      "nodes": {
+        "28": ".ms-filters__option-count",
+        "Gospodarstvo": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 8,
+          "reason": "8 px: the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option"
+    },
+    {
+      "name": "state-default-variant-2",
+      "variant": "State=Default, Variant=2",
+      "nodes": {
+        "14": ".ms-filters__option-count",
+        "Finance in davki": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 8,
+          "reason": "8 px: the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box)"
+        }
+      ],
+      "args": "state:default;viewport:desktop",
+      "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option"
+    },
+    {
+      "name": "all-state-default-variant-2",
+      "variant": "State=Default, Variant=2",
+      "nodes": {
+        "14": ".ms-filters__option-count",
+        "Finance in davki": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 8,
+          "reason": "8 px: the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option"
+    },
+    {
+      "name": "state-default-variant-3",
+      "variant": "State=Default, Variant=3",
+      "nodes": {
+        "6": ".ms-filters__option-count",
+        "Sociala in zaposlovanje": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 8,
+          "reason": "8 px: the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box)"
+        }
+      ],
+      "args": "state:default;viewport:desktop",
+      "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option"
+    },
+    {
+      "name": "all-state-default-variant-3",
+      "variant": "State=Default, Variant=3",
+      "nodes": {
+        "6": ".ms-filters__option-count",
+        "Sociala in zaposlovanje": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 8,
+          "reason": "8 px: the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option"
+    },
+    {
+      "name": "state-default-variant-4",
+      "variant": "State=Default, Variant=4",
+      "nodes": {
+        "5": ".ms-filters__option-count",
+        "Okolje in prostor": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 8,
+          "reason": "8 px: the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box)"
+        }
+      ],
+      "args": "state:default;viewport:desktop",
+      "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option"
+    },
+    {
+      "name": "all-state-default-variant-4",
+      "variant": "State=Default, Variant=4",
+      "nodes": {
+        "5": ".ms-filters__option-count",
+        "Okolje in prostor": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 8,
+          "reason": "8 px: the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option"
+    },
+    {
+      "name": "state-applied-variant-5",
+      "variant": "State=Applied, Variant=5",
+      "nodes": {
+        "28": ".ms-filters__option-count",
+        "Gospodarstvo": ".ms-filters__option-label",
+        "Checkbox / selected": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Checkbox / selected/Icon / ✓": ".ms-filters__check",
+        "Checkbox / selected/Icon / ✓/✓": {
+          "selector": ".ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 77,
+          "reason": "77 px: the check (65 + 2 px: Chromium anti-aliases the original path in steps of 1/4 coverage, Figma finer (same shape, centroid within 0.05 device px)) and the box's corners (10)"
+        }
+      ],
+      "args": "state:applied;viewport:desktop",
+      "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option"
+    },
+    {
+      "name": "all-state-applied-variant-5",
+      "variant": "State=Applied, Variant=5",
+      "nodes": {
+        "28": ".ms-filters__option-count",
+        "Gospodarstvo": ".ms-filters__option-label",
+        "Checkbox / selected": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Checkbox / selected/Icon / ✓": ".ms-filters__check",
+        "Checkbox / selected/Icon / ✓/✓": {
+          "selector": ".ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 77,
+          "reason": "77 px: the check (65 + 2 px: Chromium anti-aliases the original path in steps of 1/4 coverage, Figma finer (same shape, centroid within 0.05 device px)) and the box's corners (10)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Applied'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option"
+    },
+    {
+      "name": "state-disabled-variant-6",
+      "variant": "State=Disabled, Variant=6",
+      "nodes": {
+        "28": ".ms-filters__option-count",
+        "Gospodarstvo": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 420,
+          "reason": "420 px: in the widget this part exists only in Figma's Disabled panel, which is 72 % opaque (opacity 0.72); the part's own variant is opaque: the neutral checkbox stroke differs by more than the threshold (412 px measured, 414 once) + the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box). Colours, boxes and the panel itself are checked in filters.json (Disabled: 0 px outside text)"
+        }
+      ],
+      "args": "state:disabled;viewport:desktop",
+      "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option"
+    },
+    {
+      "name": "all-state-disabled-variant-6",
+      "variant": "State=Disabled, Variant=6",
+      "nodes": {
+        "28": ".ms-filters__option-count",
+        "Gospodarstvo": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 420,
+          "reason": "420 px: in the widget this part exists only in Figma's Disabled panel, which is 72 % opaque (opacity 0.72); the part's own variant is opaque: the neutral checkbox stroke differs by more than the threshold (412 px measured, 414 once) + the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box). Colours, boxes and the panel itself are checked in filters.json (Disabled: 0 px outside text)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option"
+    },
+    {
+      "name": "state-disabled-variant-7",
+      "variant": "State=Disabled, Variant=7",
+      "nodes": {
+        "21": ".ms-filters__option-count",
+        "Prebivalstvo in družba": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 420,
+          "reason": "420 px: in the widget this part exists only in Figma's Disabled panel, which is 72 % opaque (opacity 0.72); the part's own variant is opaque: the neutral checkbox stroke differs by more than the threshold (412 px measured, 414 once) + the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box). Colours, boxes and the panel itself are checked in filters.json (Disabled: 0 px outside text)"
+        }
+      ],
+      "args": "state:disabled;viewport:desktop",
+      "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option"
+    },
+    {
+      "name": "all-state-disabled-variant-7",
+      "variant": "State=Disabled, Variant=7",
+      "nodes": {
+        "21": ".ms-filters__option-count",
+        "Prebivalstvo in družba": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 420,
+          "reason": "420 px: in the widget this part exists only in Figma's Disabled panel, which is 72 % opaque (opacity 0.72); the part's own variant is opaque: the neutral checkbox stroke differs by more than the threshold (412 px measured, 414 once) + the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box). Colours, boxes and the panel itself are checked in filters.json (Disabled: 0 px outside text)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option"
+    },
+    {
+      "name": "state-disabled-variant-8",
+      "variant": "State=Disabled, Variant=8",
+      "nodes": {
+        "14": ".ms-filters__option-count",
+        "Finance in davki": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 420,
+          "reason": "420 px: in the widget this part exists only in Figma's Disabled panel, which is 72 % opaque (opacity 0.72); the part's own variant is opaque: the neutral checkbox stroke differs by more than the threshold (412 px measured, 414 once) + the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box). Colours, boxes and the panel itself are checked in filters.json (Disabled: 0 px outside text)"
+        }
+      ],
+      "args": "state:disabled;viewport:desktop",
+      "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option"
+    },
+    {
+      "name": "all-state-disabled-variant-8",
+      "variant": "State=Disabled, Variant=8",
+      "nodes": {
+        "14": ".ms-filters__option-count",
+        "Finance in davki": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 420,
+          "reason": "420 px: in the widget this part exists only in Figma's Disabled panel, which is 72 % opaque (opacity 0.72); the part's own variant is opaque: the neutral checkbox stroke differs by more than the threshold (412 px measured, 414 once) + the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box). Colours, boxes and the panel itself are checked in filters.json (Disabled: 0 px outside text)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option"
+    },
+    {
+      "name": "state-disabled-variant-9",
+      "variant": "State=Disabled, Variant=9",
+      "nodes": {
+        "6": ".ms-filters__option-count",
+        "Sociala in zaposlovanje": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 420,
+          "reason": "420 px: in the widget this part exists only in Figma's Disabled panel, which is 72 % opaque (opacity 0.72); the part's own variant is opaque: the neutral checkbox stroke differs by more than the threshold (412 px measured, 414 once) + the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box). Colours, boxes and the panel itself are checked in filters.json (Disabled: 0 px outside text)"
+        }
+      ],
+      "args": "state:disabled;viewport:desktop",
+      "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option"
+    },
+    {
+      "name": "all-state-disabled-variant-9",
+      "variant": "State=Disabled, Variant=9",
+      "nodes": {
+        "6": ".ms-filters__option-count",
+        "Sociala in zaposlovanje": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 420,
+          "reason": "420 px: in the widget this part exists only in Figma's Disabled panel, which is 72 % opaque (opacity 0.72); the part's own variant is opaque: the neutral checkbox stroke differs by more than the threshold (412 px measured, 414 once) + the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box). Colours, boxes and the panel itself are checked in filters.json (Disabled: 0 px outside text)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option"
+    },
+    {
+      "name": "state-disabled-variant-10",
+      "variant": "State=Disabled, Variant=10",
+      "nodes": {
+        "5": ".ms-filters__option-count",
+        "Okolje in prostor": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 420,
+          "reason": "420 px: in the widget this part exists only in Figma's Disabled panel, which is 72 % opaque (opacity 0.72); the part's own variant is opaque: the neutral checkbox stroke differs by more than the threshold (412 px measured, 414 once) + the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box). Colours, boxes and the panel itself are checked in filters.json (Disabled: 0 px outside text)"
+        }
+      ],
+      "args": "state:disabled;viewport:desktop",
+      "root": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option"
+    },
+    {
+      "name": "all-state-disabled-variant-10",
+      "variant": "State=Disabled, Variant=10",
+      "nodes": {
+        "5": ".ms-filters__option-count",
+        "Okolje in prostor": ".ms-filters__option-label",
+        "Checkbox / default": {
+          "selector": ".ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 420,
+          "reason": "420 px: in the widget this part exists only in Figma's Disabled panel, which is 72 % opaque (opacity 0.72); the part's own variant is opaque: the neutral checkbox stroke differs by more than the threshold (412 px measured, 414 once) + the outer arc of the checkbox corners (radius 3): up to 2 px per corner, varying between renders (0 to 8 per box). Colours, boxes and the panel itself are checked in filters.json (Disabled: 0 px outside text)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "ref": ".web-ref/filtri/filters-button/ref.json",
+  "story": "gradniki-filtri-in-sortiranje--default",
+  "root": ":is(.ms-filters__retry, .ms-filters__apply)",
+  "css": [
+    "web/components/filters/filters.css"
+  ],
+  "nodes": {},
+  "cases": [
+    {
+      "name": "state-error-appearance-light-size-49px-viewport-desktop",
+      "variant": "State=Error, Appearance=Light, Size=49px, Viewport=Desktop",
+      "nodes": {
+        "Poskusi znova": ".ms-filters__retry .ms-filters__button-label"
+      },
+      "args": "state:error;viewport:desktop",
+      "root": ".ms-filters__retry"
+    },
+    {
+      "name": "all-state-error-appearance-light-size-49px-viewport-desktop",
+      "variant": "State=Error, Appearance=Light, Size=49px, Viewport=Desktop",
+      "nodes": {
+        "Poskusi znova": ".ms-filters__retry .ms-filters__button-label"
+      },
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Error'] .ms-filters__retry"
+    },
+    {
+      "name": "state-default-appearance-filled-size-47px-viewport-mobile",
+      "variant": "State=Default, Appearance=Filled, Size=47px, Viewport=Mobile",
+      "nodes": {
+        "Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Poskusi znova",
+          "prop": "text",
+          "reason": "the part's label is Figma's \"Poskusi znova\"; the widget's apply button says \"Uporabi filtre\" (Mobile Default / Disabled variants of the panel), its label is checked in filters.json"
+        },
+        {
+          "node": "Poskusi znova",
+          "prop": "box w",
+          "max": 6,
+          "reason": "the label hugs \"Uporabi filtre\" (95), Figma's part \"Poskusi znova\" (101)"
+        },
+        {
+          "node": "Poskusi znova",
+          "prop": "box x",
+          "max": 3,
+          "reason": "the label is centred: (309 - 95) / 2 = 107, Figma's 101 wide label at 104"
+        }
+      ],
+      "args": "state:default;viewport:mobile",
+      "root": ".ms-filters__apply"
+    },
+    {
+      "name": "all-state-default-appearance-filled-size-47px-viewport-mobile",
+      "variant": "State=Default, Appearance=Filled, Size=47px, Viewport=Mobile",
+      "nodes": {
+        "Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Poskusi znova",
+          "prop": "text",
+          "reason": "the part's label is Figma's \"Poskusi znova\"; the widget's apply button says \"Uporabi filtre\" (Mobile Default / Disabled variants of the panel), its label is checked in filters.json"
+        },
+        {
+          "node": "Poskusi znova",
+          "prop": "box w",
+          "max": 6,
+          "reason": "the label hugs \"Uporabi filtre\" (95), Figma's part \"Poskusi znova\" (101)"
+        },
+        {
+          "node": "Poskusi znova",
+          "prop": "box x",
+          "max": 3,
+          "reason": "the label is centred: (309 - 95) / 2 = 107, Figma's 101 wide label at 104"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Default'] .ms-filters__apply"
+    },
+    {
+      "name": "state-disabled-appearance-light-size-47px-viewport-mobile",
+      "variant": "State=Disabled, Appearance=Light, Size=47px, Viewport=Mobile",
+      "nodes": {
+        "Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Poskusi znova",
+          "prop": "text",
+          "reason": "the part's label is Figma's \"Poskusi znova\"; the widget's apply button says \"Uporabi filtre\" (Mobile Default / Disabled variants of the panel), its label is checked in filters.json"
+        },
+        {
+          "node": "Poskusi znova",
+          "prop": "box w",
+          "max": 6,
+          "reason": "the label hugs \"Uporabi filtre\" (95), Figma's part \"Poskusi znova\" (101)"
+        },
+        {
+          "node": "Poskusi znova",
+          "prop": "box x",
+          "max": 3,
+          "reason": "the label is centred: (309 - 95) / 2 = 107, Figma's 101 wide label at 104"
+        }
+      ],
+      "args": "state:disabled;viewport:mobile",
+      "root": ".ms-filters__apply"
+    },
+    {
+      "name": "all-state-disabled-appearance-light-size-47px-viewport-mobile",
+      "variant": "State=Disabled, Appearance=Light, Size=47px, Viewport=Mobile",
+      "nodes": {
+        "Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Poskusi znova",
+          "prop": "text",
+          "reason": "the part's label is Figma's \"Poskusi znova\"; the widget's apply button says \"Uporabi filtre\" (Mobile Default / Disabled variants of the panel), its label is checked in filters.json"
+        },
+        {
+          "node": "Poskusi znova",
+          "prop": "box w",
+          "max": 6,
+          "reason": "the label hugs \"Uporabi filtre\" (95), Figma's part \"Poskusi znova\" (101)"
+        },
+        {
+          "node": "Poskusi znova",
+          "prop": "box x",
+          "max": 3,
+          "reason": "the label is centred: (309 - 95) / 2 = 107, Figma's 101 wide label at 104"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Disabled'] .ms-filters__apply"
+    }
+  ]
+}

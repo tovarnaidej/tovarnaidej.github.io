@@ -1,0 +1,2580 @@
+{
+  "ref": ".web-ref/filtri/filters/ref.json",
+  "story": "gradniki-filtri-in-sortiranje--default",
+  "root": ".ms-filters__box",
+  "css": [
+    "web/components/filters/filters.css"
+  ],
+  "nodes": {},
+  "cases": [
+    {
+      "name": "desktop-default",
+      "variant": "Viewport=Desktop, State=Default",
+      "args": "state:default;viewport:desktop",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": ".ms-filters__title-text",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 236,
+          "reason": "236 px = 4 chevrons x 49 + 5 checkboxes x 8: Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box)"
+        }
+      ]
+    },
+    {
+      "name": "all-desktop-default",
+      "variant": "Viewport=Desktop, State=Default",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__box",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": ".ms-filters__title-text",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 236,
+          "reason": "236 px = 4 chevrons x 49 + 5 checkboxes x 8: Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box)"
+        }
+      ]
+    },
+    {
+      "name": "desktop-open",
+      "variant": "Viewport=Desktop, State=Open",
+      "args": "state:open;viewport:desktop",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": ".ms-filters__title",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Filter option": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option",
+        "Filter group / Vir podatkov/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Vir podatkov/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Vir podatkov/Filter option/28": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Filter option": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option",
+        "Filter group / Vrsta vsebine/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Vrsta vsebine/Filter option/28": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider"
+      },
+      "accept": [
+        {
+          "node": "Filter group / Področje/Group header",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: in this variant the title of the group is a fixed 8 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Področje/Group header/Področje",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: the group title's box is fixed, 8 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 8,
+          "reason": "the icon follows the hugging title (Neskladja 2): 8 px left of Figma's"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header",
+          "prop": "box w",
+          "max": 12,
+          "reason": "Figma: in this variant the title of the group is a fixed 12 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/Vir podatkov",
+          "prop": "box w",
+          "max": 12,
+          "reason": "Figma: the group title's box is fixed, 12 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 12,
+          "reason": "the icon follows the hugging title (Neskladja 2): 12 px left of Figma's"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/Vir podatkov",
+          "prop": "ink right",
+          "max": 14.5,
+          "reason": "the web icon (12 px further left) lies in the region of Figma's 12 px wider title box; the text's own right edge is within 0.5 (Default)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 613,
+          "reason": "613 px = sort chevron 49 + Področje icon 226 + Vir podatkov icon 217 + Vrsta vsebine chevron 49 + 9 checkboxes x 8: Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box); Figma draws the group icons of open groups 8 / 12 px further right (stale fixed title widths, FIGMA.md Neskladja 2): the web icon and Figma's each count where the other is not"
+        }
+      ]
+    },
+    {
+      "name": "all-desktop-open",
+      "variant": "Viewport=Desktop, State=Open",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Open'] .ms-filters__box",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": ".ms-filters__title",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Filter option": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option",
+        "Filter group / Vir podatkov/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Vir podatkov/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Vir podatkov/Filter option/28": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Filter option": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option",
+        "Filter group / Vrsta vsebine/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Vrsta vsebine/Filter option/28": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider"
+      },
+      "accept": [
+        {
+          "node": "Filter group / Področje/Group header",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: in this variant the title of the group is a fixed 8 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Področje/Group header/Področje",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: the group title's box is fixed, 8 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 8,
+          "reason": "the icon follows the hugging title (Neskladja 2): 8 px left of Figma's"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header",
+          "prop": "box w",
+          "max": 12,
+          "reason": "Figma: in this variant the title of the group is a fixed 12 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/Vir podatkov",
+          "prop": "box w",
+          "max": 12,
+          "reason": "Figma: the group title's box is fixed, 12 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 12,
+          "reason": "the icon follows the hugging title (Neskladja 2): 12 px left of Figma's"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/Vir podatkov",
+          "prop": "ink right",
+          "max": 14.5,
+          "reason": "the web icon (12 px further left) lies in the region of Figma's 12 px wider title box; the text's own right edge is within 0.5 (Default)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 613,
+          "reason": "613 px = sort chevron 49 + Področje icon 226 + Vir podatkov icon 217 + Vrsta vsebine chevron 49 + 9 checkboxes x 8: Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box); Figma draws the group icons of open groups 8 / 12 px further right (stale fixed title widths, FIGMA.md Neskladja 2): the web icon and Figma's each count where the other is not"
+        }
+      ]
+    },
+    {
+      "name": "desktop-applied",
+      "variant": "Viewport=Desktop, State=Applied",
+      "args": "state:applied;viewport:desktop",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": {
+          "selector": ".ms-filters__title-text",
+          "box": false
+        },
+        "Header/Počisti vse": ".ms-filters__clear",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Aktivni filtri": ".ms-filters__chips",
+        "Aktivni filtri/Active filter": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip",
+        "Aktivni filtri/Active filter/Gospodarstvo": ".ms-filters__chip-item:nth-child(1) .ms-filters__chip-label",
+        "Aktivni filtri/Active filter/×": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip-remove",
+        "Aktivni filtri/Active filter/Občinski podatki": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip-label",
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / selected": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Checkbox / selected/Icon / ✓": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__check",
+        "Filter group / Področje/Filter option/Checkbox / selected/Icon / ✓/✓": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider"
+      },
+      "accept": [
+        {
+          "node": "Filter group / Področje/Group header",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: in this variant the title of the group is a fixed 8 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Področje/Group header/Področje",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: the group title's box is fixed, 8 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 8,
+          "reason": "the icon follows the hugging title (Neskladja 2): 8 px left of Figma's"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 482,
+          "reason": "482 px = sort chevron 49 + Področje icon 226 + 2 chevrons x 49 + checked box with its check 77 + 4 checkboxes x 8: Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box); Figma draws the group icons of open groups 8 px further right (stale fixed title widths, FIGMA.md Neskladja 2): the web icon and Figma's each count where the other is not"
+        }
+      ]
+    },
+    {
+      "name": "all-desktop-applied",
+      "variant": "Viewport=Desktop, State=Applied",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Applied'] .ms-filters__box",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": {
+          "selector": ".ms-filters__title-text",
+          "box": false
+        },
+        "Header/Počisti vse": ".ms-filters__clear",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Aktivni filtri": ".ms-filters__chips",
+        "Aktivni filtri/Active filter": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip",
+        "Aktivni filtri/Active filter/Gospodarstvo": ".ms-filters__chip-item:nth-child(1) .ms-filters__chip-label",
+        "Aktivni filtri/Active filter/×": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip-remove",
+        "Aktivni filtri/Active filter/Občinski podatki": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip-label",
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / selected": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Checkbox / selected/Icon / ✓": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__check",
+        "Filter group / Področje/Filter option/Checkbox / selected/Icon / ✓/✓": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider"
+      },
+      "accept": [
+        {
+          "node": "Filter group / Področje/Group header",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: in this variant the title of the group is a fixed 8 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Področje/Group header/Področje",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: the group title's box is fixed, 8 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 8,
+          "reason": "the icon follows the hugging title (Neskladja 2): 8 px left of Figma's"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 482,
+          "reason": "482 px = sort chevron 49 + Področje icon 226 + 2 chevrons x 49 + checked box with its check 77 + 4 checkboxes x 8: Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box); Figma draws the group icons of open groups 8 px further right (stale fixed title widths, FIGMA.md Neskladja 2): the web icon and Figma's each count where the other is not"
+        }
+      ]
+    },
+    {
+      "name": "desktop-loading",
+      "variant": "Viewport=Desktop, State=Loading",
+      "args": "state:loading;viewport:desktop",
+      "nodes": {
+        "Nalaganje filtrov …": ".ms-filters__message-title",
+        "Pripravljamo možnosti filtriranja.": ".ms-filters__message-text"
+      }
+    },
+    {
+      "name": "all-desktop-loading",
+      "variant": "Viewport=Desktop, State=Loading",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Loading'] .ms-filters__box",
+      "nodes": {
+        "Nalaganje filtrov …": ".ms-filters__message-title",
+        "Pripravljamo možnosti filtriranja.": ".ms-filters__message-text"
+      }
+    },
+    {
+      "name": "desktop-empty",
+      "variant": "Viewport=Desktop, State=Empty",
+      "args": "state:empty;viewport:desktop",
+      "nodes": {
+        "Filtri niso na voljo": ".ms-filters__message-title",
+        "Za trenutni nabor rezultatov ni dodatnih možnosti.": ".ms-filters__message-text"
+      }
+    },
+    {
+      "name": "all-desktop-empty",
+      "variant": "Viewport=Desktop, State=Empty",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Empty'] .ms-filters__box",
+      "nodes": {
+        "Filtri niso na voljo": ".ms-filters__message-title",
+        "Za trenutni nabor rezultatov ni dodatnih možnosti.": ".ms-filters__message-text"
+      }
+    },
+    {
+      "name": "desktop-error",
+      "variant": "Viewport=Desktop, State=Error",
+      "args": "state:error;viewport:desktop",
+      "nodes": {
+        "Filtrov ni bilo mogoče naložiti": ".ms-filters__message-title",
+        "Preverite povezavo in poskusite znova.": ".ms-filters__message-text",
+        "Button / Poskusi znova": ".ms-filters__retry",
+        "Button / Poskusi znova/Poskusi znova": ".ms-filters__retry .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Filtrov ni bilo mogoče naložiti",
+          "prop": "box w",
+          "max": 1.05,
+          "reason": "hug width: the browser's advance of the title is 208.98, Figma's box 210 (Figma measures it above 209 and rounds up); ink edges within 0.5"
+        }
+      ]
+    },
+    {
+      "name": "all-desktop-error",
+      "variant": "Viewport=Desktop, State=Error",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Error'] .ms-filters__box",
+      "nodes": {
+        "Filtrov ni bilo mogoče naložiti": ".ms-filters__message-title",
+        "Preverite povezavo in poskusite znova.": ".ms-filters__message-text",
+        "Button / Poskusi znova": ".ms-filters__retry",
+        "Button / Poskusi znova/Poskusi znova": ".ms-filters__retry .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Filtrov ni bilo mogoče naložiti",
+          "prop": "box w",
+          "max": 1.05,
+          "reason": "hug width: the browser's advance of the title is 208.98, Figma's box 210 (Figma measures it above 209 and rounds up); ink edges within 0.5"
+        }
+      ]
+    },
+    {
+      "name": "desktop-disabled",
+      "variant": "Viewport=Desktop, State=Disabled",
+      "args": "state:disabled;viewport:desktop",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": ".ms-filters__title-text",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Prebivalstvo in družba": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/21": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider"
+      }
+    },
+    {
+      "name": "all-desktop-disabled",
+      "variant": "Viewport=Desktop, State=Disabled",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__box",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": ".ms-filters__title-text",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Prebivalstvo in družba": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/21": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider"
+      }
+    },
+    {
+      "name": "mobile-default",
+      "variant": "Viewport=Mobile, State=Default",
+      "args": "state:default;viewport:mobile",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": ".ms-filters__title-text",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider",
+        "Button / Uporabi filtre": ".ms-filters__apply",
+        "Button / Uporabi filtre/Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 237,
+          "reason": "237 px = 4 chevrons x 49 + 5 checkboxes x 8 + 1 (a corner pixel of the apply button): Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box)"
+        }
+      ]
+    },
+    {
+      "name": "all-mobile-default",
+      "variant": "Viewport=Mobile, State=Default",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Default'] .ms-filters__box",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": ".ms-filters__title-text",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider",
+        "Button / Uporabi filtre": ".ms-filters__apply",
+        "Button / Uporabi filtre/Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 237,
+          "reason": "237 px = 4 chevrons x 49 + 5 checkboxes x 8 + 1 (a corner pixel of the apply button): Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box)"
+        }
+      ]
+    },
+    {
+      "name": "mobile-open",
+      "variant": "Viewport=Mobile, State=Open",
+      "args": "state:open;viewport:mobile",
+      "nodes": {
+        "Filtri": ".ms-filters__title",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Filter option": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option",
+        "Filter group / Vir podatkov/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Vir podatkov/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Vir podatkov/Filter option/28": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Filter option": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option",
+        "Filter group / Vrsta vsebine/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Vrsta vsebine/Filter option/28": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider",
+        "Button / Uporabi filtre": ".ms-filters__apply",
+        "Button / Uporabi filtre/Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Filter group / Področje/Group header",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: in this variant the title of the group is a fixed 8 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Področje/Group header/Področje",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: the group title's box is fixed, 8 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 8,
+          "reason": "the icon follows the hugging title (Neskladja 2): 8 px left of Figma's"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header",
+          "prop": "box w",
+          "max": 12,
+          "reason": "Figma: in this variant the title of the group is a fixed 12 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/Vir podatkov",
+          "prop": "box w",
+          "max": 12,
+          "reason": "Figma: the group title's box is fixed, 12 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 12,
+          "reason": "the icon follows the hugging title (Neskladja 2): 12 px left of Figma's"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/Vir podatkov",
+          "prop": "ink right",
+          "max": 14.5,
+          "reason": "the web icon (12 px further left) lies in the region of Figma's 12 px wider title box; the text's own right edge is within 0.5 (Default)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 614,
+          "reason": "614 px = sort chevron 49 + Področje icon 226 + Vir podatkov icon 217 + Vrsta vsebine chevron 49 + 9 checkboxes x 8 + 1 (a corner pixel of the apply button): Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box); Figma draws the group icons of open groups 8 / 12 px further right (stale fixed title widths, FIGMA.md Neskladja 2): the web icon and Figma's each count where the other is not"
+        }
+      ]
+    },
+    {
+      "name": "all-mobile-open",
+      "variant": "Viewport=Mobile, State=Open",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Open'] .ms-filters__box",
+      "nodes": {
+        "Filtri": ".ms-filters__title",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Filter option": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option",
+        "Filter group / Vir podatkov/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Vir podatkov/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Vir podatkov/Filter option/28": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Filter option": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option",
+        "Filter group / Vrsta vsebine/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Vrsta vsebine/Filter option/28": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider",
+        "Button / Uporabi filtre": ".ms-filters__apply",
+        "Button / Uporabi filtre/Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Filter group / Področje/Group header",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: in this variant the title of the group is a fixed 8 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Področje/Group header/Področje",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: the group title's box is fixed, 8 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 8,
+          "reason": "the icon follows the hugging title (Neskladja 2): 8 px left of Figma's"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header",
+          "prop": "box w",
+          "max": 12,
+          "reason": "Figma: in this variant the title of the group is a fixed 12 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/Vir podatkov",
+          "prop": "box w",
+          "max": 12,
+          "reason": "Figma: the group title's box is fixed, 12 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 12,
+          "reason": "the icon follows the hugging title (Neskladja 2): 12 px left of Figma's"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/Vir podatkov",
+          "prop": "ink right",
+          "max": 14.5,
+          "reason": "the web icon (12 px further left) lies in the region of Figma's 12 px wider title box; the text's own right edge is within 0.5 (Default)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 614,
+          "reason": "614 px = sort chevron 49 + Področje icon 226 + Vir podatkov icon 217 + Vrsta vsebine chevron 49 + 9 checkboxes x 8 + 1 (a corner pixel of the apply button): Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box); Figma draws the group icons of open groups 8 / 12 px further right (stale fixed title widths, FIGMA.md Neskladja 2): the web icon and Figma's each count where the other is not"
+        }
+      ]
+    },
+    {
+      "name": "mobile-applied",
+      "variant": "Viewport=Mobile, State=Applied",
+      "args": "state:applied;viewport:mobile",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri (2)": ".ms-filters__title",
+        "Header/Počisti vse": ".ms-filters__clear",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Aktivni filtri": ".ms-filters__chips",
+        "Aktivni filtri/Active filter": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip",
+        "Aktivni filtri/Active filter/Gospodarstvo": ".ms-filters__chip-item:nth-child(1) .ms-filters__chip-label",
+        "Aktivni filtri/Active filter/×": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip-remove",
+        "Aktivni filtri/Active filter/Občinski podatki": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip-label",
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / selected": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Checkbox / selected/Icon / ✓": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__check",
+        "Filter group / Področje/Filter option/Checkbox / selected/Icon / ✓/✓": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider",
+        "Button / Uporabi filtre": ".ms-filters__apply",
+        "Button / Uporabi filtre/Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Filter group / Področje/Group header",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: in this variant the title of the group is a fixed 8 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Področje/Group header/Področje",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: the group title's box is fixed, 8 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 8,
+          "reason": "the icon follows the hugging title (Neskladja 2): 8 px left of Figma's"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 483,
+          "reason": "483 px = sort chevron 49 + Področje icon 226 + 2 chevrons x 49 + checked box with its check 77 + 4 checkboxes x 8 + 1 (a corner pixel of the apply button): Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box); Figma draws the group icons of open groups 8 px further right (stale fixed title widths, FIGMA.md Neskladja 2): the web icon and Figma's each count where the other is not"
+        }
+      ]
+    },
+    {
+      "name": "all-mobile-applied",
+      "variant": "Viewport=Mobile, State=Applied",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Applied'] .ms-filters__box",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri (2)": ".ms-filters__title",
+        "Header/Počisti vse": ".ms-filters__clear",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Aktivni filtri": ".ms-filters__chips",
+        "Aktivni filtri/Active filter": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip",
+        "Aktivni filtri/Active filter/Gospodarstvo": ".ms-filters__chip-item:nth-child(1) .ms-filters__chip-label",
+        "Aktivni filtri/Active filter/×": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip-remove",
+        "Aktivni filtri/Active filter/Občinski podatki": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip-label",
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / selected": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Checkbox / selected/Icon / ✓": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__check",
+        "Filter group / Področje/Filter option/Checkbox / selected/Icon / ✓/✓": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider",
+        "Button / Uporabi filtre": ".ms-filters__apply",
+        "Button / Uporabi filtre/Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Filter group / Področje/Group header",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: in this variant the title of the group is a fixed 8 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Področje/Group header/Področje",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: the group title's box is fixed, 8 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 8,
+          "reason": "the icon follows the hugging title (Neskladja 2): 8 px left of Figma's"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 483,
+          "reason": "483 px = sort chevron 49 + Področje icon 226 + 2 chevrons x 49 + checked box with its check 77 + 4 checkboxes x 8 + 1 (a corner pixel of the apply button): Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box); Figma draws the group icons of open groups 8 px further right (stale fixed title widths, FIGMA.md Neskladja 2): the web icon and Figma's each count where the other is not"
+        }
+      ]
+    },
+    {
+      "name": "mobile-loading",
+      "variant": "Viewport=Mobile, State=Loading",
+      "args": "state:loading;viewport:mobile",
+      "nodes": {
+        "Nalaganje filtrov …": ".ms-filters__message-title",
+        "Pripravljamo možnosti filtriranja.": ".ms-filters__message-text"
+      }
+    },
+    {
+      "name": "all-mobile-loading",
+      "variant": "Viewport=Mobile, State=Loading",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Loading'] .ms-filters__box",
+      "nodes": {
+        "Nalaganje filtrov …": ".ms-filters__message-title",
+        "Pripravljamo možnosti filtriranja.": ".ms-filters__message-text"
+      }
+    },
+    {
+      "name": "mobile-empty",
+      "variant": "Viewport=Mobile, State=Empty",
+      "args": "state:empty;viewport:mobile",
+      "nodes": {
+        "Filtri niso na voljo": ".ms-filters__message-title",
+        "Za trenutni nabor rezultatov ni dodatnih možnosti.": ".ms-filters__message-text"
+      }
+    },
+    {
+      "name": "all-mobile-empty",
+      "variant": "Viewport=Mobile, State=Empty",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Empty'] .ms-filters__box",
+      "nodes": {
+        "Filtri niso na voljo": ".ms-filters__message-title",
+        "Za trenutni nabor rezultatov ni dodatnih možnosti.": ".ms-filters__message-text"
+      }
+    },
+    {
+      "name": "mobile-error",
+      "variant": "Viewport=Mobile, State=Error",
+      "args": "state:error;viewport:mobile",
+      "nodes": {
+        "Filtrov ni bilo mogoče naložiti": ".ms-filters__message-title",
+        "Preverite povezavo in poskusite znova.": ".ms-filters__message-text",
+        "Button / Poskusi znova": ".ms-filters__retry",
+        "Button / Poskusi znova/Poskusi znova": ".ms-filters__retry .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Filtrov ni bilo mogoče naložiti",
+          "prop": "box w",
+          "max": 1.05,
+          "reason": "hug width: the browser's advance of the title is 208.98, Figma's box 210 (Figma measures it above 209 and rounds up); ink edges within 0.5"
+        }
+      ]
+    },
+    {
+      "name": "all-mobile-error",
+      "variant": "Viewport=Mobile, State=Error",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Error'] .ms-filters__box",
+      "nodes": {
+        "Filtrov ni bilo mogoče naložiti": ".ms-filters__message-title",
+        "Preverite povezavo in poskusite znova.": ".ms-filters__message-text",
+        "Button / Poskusi znova": ".ms-filters__retry",
+        "Button / Poskusi znova/Poskusi znova": ".ms-filters__retry .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Filtrov ni bilo mogoče naložiti",
+          "prop": "box w",
+          "max": 1.05,
+          "reason": "hug width: the browser's advance of the title is 208.98, Figma's box 210 (Figma measures it above 209 and rounds up); ink edges within 0.5"
+        }
+      ]
+    },
+    {
+      "name": "mobile-disabled",
+      "variant": "Viewport=Mobile, State=Disabled",
+      "args": "state:disabled;viewport:mobile",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": ".ms-filters__title-text",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Prebivalstvo in družba": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/21": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider",
+        "Button / Uporabi filtre": ".ms-filters__apply",
+        "Button / Uporabi filtre/Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      }
+    },
+    {
+      "name": "all-mobile-disabled",
+      "variant": "Viewport=Mobile, State=Disabled",
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Disabled'] .ms-filters__box",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": ".ms-filters__title-text",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Prebivalstvo in družba": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/21": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider",
+        "Button / Uporabi filtre": ".ms-filters__apply",
+        "Button / Uporabi filtre/Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      }
+    },
+    {
+      "name": "click-desktop-open",
+      "variant": "Viewport=Desktop, State=Open",
+      "args": "state:default;viewport:desktop",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": ".ms-filters__title",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Filter option": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option",
+        "Filter group / Vir podatkov/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Vir podatkov/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Vir podatkov/Filter option/28": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Filter option": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option",
+        "Filter group / Vrsta vsebine/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Vrsta vsebine/Filter option/28": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider"
+      },
+      "accept": [
+        {
+          "node": "Filter group / Področje/Group header",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: in this variant the title of the group is a fixed 8 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Področje/Group header/Področje",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: the group title's box is fixed, 8 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 8,
+          "reason": "the icon follows the hugging title (Neskladja 2): 8 px left of Figma's"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header",
+          "prop": "box w",
+          "max": 12,
+          "reason": "Figma: in this variant the title of the group is a fixed 12 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/Vir podatkov",
+          "prop": "box w",
+          "max": 12,
+          "reason": "Figma: the group title's box is fixed, 12 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 12,
+          "reason": "the icon follows the hugging title (Neskladja 2): 12 px left of Figma's"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/Vir podatkov",
+          "prop": "ink right",
+          "max": 14.5,
+          "reason": "the web icon (12 px further left) lies in the region of Figma's 12 px wider title box; the text's own right edge is within 0.5 (Default)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 613,
+          "reason": "613 px = sort chevron 49 + Področje icon 226 + Vir podatkov icon 217 + Vrsta vsebine chevron 49 + 9 checkboxes x 8: Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box); Figma draws the group icons of open groups 8 / 12 px further right (stale fixed title widths, FIGMA.md Neskladja 2): the web icon and Figma's each count where the other is not"
+        }
+      ],
+      "steps": [
+        "click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "click:.ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle"
+      ],
+      "standalone": []
+    },
+    {
+      "name": "click-desktop-applied",
+      "variant": "Viewport=Desktop, State=Applied",
+      "args": "state:default;viewport:desktop",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri": {
+          "selector": ".ms-filters__title-text",
+          "box": false
+        },
+        "Header/Počisti vse": ".ms-filters__clear",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Aktivni filtri": ".ms-filters__chips",
+        "Aktivni filtri/Active filter": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip",
+        "Aktivni filtri/Active filter/Gospodarstvo": ".ms-filters__chip-item:nth-child(1) .ms-filters__chip-label",
+        "Aktivni filtri/Active filter/×": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip-remove",
+        "Aktivni filtri/Active filter/Občinski podatki": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip-label",
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / selected": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Checkbox / selected/Icon / ✓": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__check",
+        "Filter group / Področje/Filter option/Checkbox / selected/Icon / ✓/✓": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider"
+      },
+      "accept": [
+        {
+          "node": "Filter group / Področje/Group header",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: in this variant the title of the group is a fixed 8 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Področje/Group header/Področje",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: the group title's box is fixed, 8 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 8,
+          "reason": "the icon follows the hugging title (Neskladja 2): 8 px left of Figma's"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 482,
+          "reason": "482 px = sort chevron 49 + Področje icon 226 + 2 chevrons x 49 + checked box with its check 77 + 4 checkboxes x 8: Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box); Figma draws the group icons of open groups 8 px further right (stale fixed title widths, FIGMA.md Neskladja 2): the web icon and Figma's each count where the other is not"
+        }
+      ],
+      "steps": [
+        "click:.ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label",
+        "click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle"
+      ],
+      "standalone": [
+        "click:.ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label"
+      ]
+    },
+    {
+      "name": "click-mobile-open",
+      "variant": "Viewport=Mobile, State=Open",
+      "args": "state:default;viewport:mobile",
+      "nodes": {
+        "Filtri": ".ms-filters__title",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Finance in davki": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/14": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(3) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Sociala in zaposlovanje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/6": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(4) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Okolje in prostor": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/5": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Filter option": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option",
+        "Filter group / Vir podatkov/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Vir podatkov/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Vir podatkov/Filter option/28": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Filter option": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option",
+        "Filter group / Vrsta vsebine/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "Filter group / Vrsta vsebine/Filter option/28": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-count",
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider",
+        "Button / Uporabi filtre": ".ms-filters__apply",
+        "Button / Uporabi filtre/Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Filter group / Področje/Group header",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: in this variant the title of the group is a fixed 8 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Področje/Group header/Področje",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: the group title's box is fixed, 8 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 8,
+          "reason": "the icon follows the hugging title (Neskladja 2): 8 px left of Figma's"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header",
+          "prop": "box w",
+          "max": 12,
+          "reason": "Figma: in this variant the title of the group is a fixed 12 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/Vir podatkov",
+          "prop": "box w",
+          "max": 12,
+          "reason": "Figma: the group title's box is fixed, 12 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 12,
+          "reason": "the icon follows the hugging title (Neskladja 2): 12 px left of Figma's"
+        },
+        {
+          "node": "Filter group / Vir podatkov/Group header/Vir podatkov",
+          "prop": "ink right",
+          "max": 14.5,
+          "reason": "the web icon (12 px further left) lies in the region of Figma's 12 px wider title box; the text's own right edge is within 0.5 (Default)"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 614,
+          "reason": "614 px = sort chevron 49 + Področje icon 226 + Vir podatkov icon 217 + Vrsta vsebine chevron 49 + 9 checkboxes x 8 + 1 (a corner pixel of the apply button): Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box); Figma draws the group icons of open groups 8 / 12 px further right (stale fixed title widths, FIGMA.md Neskladja 2): the web icon and Figma's each count where the other is not"
+        }
+      ],
+      "steps": [
+        "click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "click:.ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle"
+      ],
+      "standalone": []
+    },
+    {
+      "name": "click-mobile-applied",
+      "variant": "Viewport=Mobile, State=Applied",
+      "args": "state:default;viewport:mobile",
+      "nodes": {
+        "Header": {
+          "selector": ".ms-filters__header",
+          "box": false
+        },
+        "Header/Filtri (2)": ".ms-filters__title",
+        "Header/Počisti vse": ".ms-filters__clear",
+        "128 rezultatov": ".ms-filters__results",
+        "Sorting": ".ms-filters__sorting",
+        "Sorting/Razvrsti po": ".ms-filters__sort-label",
+        "Sorting/Sort select": ".ms-filters__select",
+        "Sorting/Sort select/Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "Sorting/Sort select/fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "Sorting/Sort select/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Aktivni filtri": ".ms-filters__chips",
+        "Aktivni filtri/Active filter": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip",
+        "Aktivni filtri/Active filter/Gospodarstvo": ".ms-filters__chip-item:nth-child(1) .ms-filters__chip-label",
+        "Aktivni filtri/Active filter/×": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip-remove",
+        "Aktivni filtri/Active filter/Občinski podatki": ".ms-filters__chip-item:nth-child(2) .ms-filters__chip-label",
+        "Filter group / Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group)",
+        "Filter group / Področje/Group header": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Področje/Group header/Področje": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option",
+        "Filter group / Področje/Filter option/Checkbox / selected": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Filter option/Checkbox / selected/Icon / ✓": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__check",
+        "Filter group / Področje/Filter option/Checkbox / selected/Icon / ✓/✓": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__check path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Področje/Filter option/Gospodarstvo": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-label",
+        "Filter group / Področje/Filter option/28": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__option-count",
+        "Filter group / Področje/Filter option/Checkbox / default": {
+          "selector": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(5) .ms-filters__checkbox",
+          "skip": [
+            "border"
+          ]
+        },
+        "Filter group / Področje/Divider": ".ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group)",
+        "Filter group / Vir podatkov/Group header": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vir podatkov/Group header/Vir podatkov": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vir podatkov/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vir podatkov/Divider": ".ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__divider",
+        "Filter group / Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group)",
+        "Filter group / Vrsta vsebine/Group header": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-toggle",
+        "Filter group / Vrsta vsebine/Group header/Vrsta vsebine": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-title",
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon",
+          "box": false
+        },
+        "Filter group / Vrsta vsebine/Group header/fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__group-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Filter group / Vrsta vsebine/Divider": ".ms-filters__group:nth-child(3 of .ms-filters__group) .ms-filters__divider",
+        "Button / Uporabi filtre": ".ms-filters__apply",
+        "Button / Uporabi filtre/Poskusi znova": ".ms-filters__apply .ms-filters__button-label"
+      },
+      "accept": [
+        {
+          "node": "Filter group / Področje/Group header",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: in this variant the title of the group is a fixed 8 px wider box than its text (FIGMA.md, Neskladja 2); the widget hugs the text as in Default, the icon follows at gap 8"
+        },
+        {
+          "node": "Filter group / Področje/Group header/Področje",
+          "prop": "box w",
+          "max": 8,
+          "reason": "Figma: the group title's box is fixed, 8 px wider than its text (Neskladja 2); same text, same left edge"
+        },
+        {
+          "node": "Filter group / Področje/Group header/fluent:chevron-up-16-regular/Vector",
+          "prop": "box x",
+          "max": 8,
+          "reason": "the icon follows the hugging title (Neskladja 2): 8 px left of Figma's"
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 483,
+          "reason": "483 px = sort chevron 49 + Področje icon 226 + 2 chevrons x 49 + checked box with its check 77 + 4 checkboxes x 8 + 1 (a corner pixel of the apply button): Chromium anti-aliases the original chevron and check paths in steps of 1/4 coverage, Figma finer (centroid within 0.05 device px, same shape); the outer arc of a checkbox corner (radius 3) differs by up to 2 px per corner and varies between renders (0 to 8 px per box); Figma draws the group icons of open groups 8 px further right (stale fixed title widths, FIGMA.md Neskladja 2): the web icon and Figma's each count where the other is not"
+        }
+      ],
+      "steps": [
+        "click:.ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label",
+        "click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle",
+        "click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__option-item:nth-child(2) .ms-filters__option-label",
+        "click:.ms-filters__group:nth-child(2 of .ms-filters__group) .ms-filters__group-toggle"
+      ],
+      "standalone": [
+        "click:.ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label"
+      ]
+    }
+  ]
+}

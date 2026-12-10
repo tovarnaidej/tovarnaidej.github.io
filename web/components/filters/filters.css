@@ -1,0 +1,507 @@
+/*
+ * Filtri in sortiranje (filter and sort panel). Figma: "FINAL / Filters and sorting / Responsive"
+ * (5054:2807) with its parts Sort select, Checkbox / Filters, Filter option, Button / Filters;
+ * every value here is on the checklist in FIGMA.md. Needs web/tokens.css and
+ * public/fonts/republika-web.css.
+ *
+ * <div class="ms-filters [ms-filters--disabled]">
+ *   <section class="ms-filters__box" aria-labelledby="…">
+ *     <div class="ms-filters__header">
+ *       <h2 class="ms-filters__title" id="…"><span class="ms-filters__title-text">Filtri</span><span class="ms-filters__title-count"> (2)</span></h2>
+ *       <button type="button" class="ms-filters__clear">Počisti vse</button>              (with a selection)
+ *     </div>
+ *     <p class="ms-filters__results"><span class="ms-filters__results-text">128 rezultatov</span></p>
+ *     <div class="ms-filters__sorting">
+ *       <label class="ms-filters__sort-label" for="…"><span class="ms-filters__sort-label-text">Razvrsti po</span></label>
+ *       <span class="ms-filters__select-wrap"><select class="ms-filters__select" id="…">…</select><svg class="ms-filters__chevron ms-filters__select-icon">…</svg></span>
+ *     </div>
+ *     <ul class="ms-filters__chips"><li class="ms-filters__chip-item"><button type="button" class="ms-filters__chip" aria-label="Odstrani filter: …">
+ *       <span class="ms-filters__chip-label"><span class="ms-filters__chip-text">…</span></span><span class="ms-filters__chip-remove" aria-hidden="true">×</span>
+ *     </button></li></ul>                                                                  (with a selection)
+ *     <div class="ms-filters__group [ms-filters__group--open]">
+ *       <h3 class="ms-filters__group-heading"><button type="button" class="ms-filters__group-toggle" aria-expanded="…" aria-controls="…">
+ *         <span class="ms-filters__group-title">Področje</span><svg class="ms-filters__chevron ms-filters__group-icon">…</svg>
+ *       </button></h3>
+ *       <ul class="ms-filters__options" id="…" [hidden]><li class="ms-filters__option-item">
+ *         <label class="ms-filters__option [ms-filters__option--disabled]">
+ *           <span class="ms-filters__control"><input type="checkbox" class="ms-filters__input">
+ *             <span class="ms-filters__checkbox" aria-hidden="true"><svg class="ms-filters__check">…</svg></span></span>
+ *           <span class="ms-filters__option-label">Gospodarstvo</span>
+ *           <span class="ms-filters__option-count"><span class="ms-filters__option-count-text">28</span></span>
+ *         </label>
+ *       </li></ul>
+ *       <div class="ms-filters__divider"></div>
+ *     </div>
+ *     <button type="button" class="ms-filters__apply"><span class="ms-filters__button-label">Uporabi filtre</span></button>
+ *   </section>
+ * </div>
+ * Loading / Empty / Error: <div class="ms-filters__box ms-filters__box--message ms-filters__box--loading|empty|error" role="status|alert">
+ *   <p class="ms-filters__message-title">…</p><p class="ms-filters__message-text"><span class="ms-filters__message-text-inner">…</span></p>
+ *   (Error) <button type="button" class="ms-filters__retry"><span class="ms-filters__button-label">Poskusi znova</span></button>
+ * </div>
+ *
+ * Layout by the widget's own width (a container query, not the window's): Desktop from 360 px
+ * (the Desktop variant), Mobile below (the count in the title, the apply button). The widget fills
+ * its column: in a shrink-to-fit parent give it a width.
+ */
+
+.ms-filters {
+  container: ms-filters / inline-size;
+}
+
+/* ---- The frame: Auto Layout vertical, gap 16; the 1 px stroke takes part in the layout (content at
+   21, 21 / 17, 21). Mobile padding 20 / 16, Desktop 20 (below). */
+.ms-filters__box {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 16px;
+  border: 1px solid var(--ms-color-border-default);
+  border-radius: 8px;
+  background-color: var(--ms-color-surface-base);
+  box-shadow: var(--ms-shadow-filters);
+  color: var(--ms-color-text-primary);
+}
+
+.ms-filters--disabled .ms-filters__box {
+  opacity: 0.72;
+}
+
+/* ---- Header: title (fills) and "Počisti vse" (hugs), gap 8, centred. Figma's header in Applied is
+   319 (310) wide for content of 318 (309): the button reaches 1 px into the right padding. */
+.ms-filters__header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  align-self: stretch;
+}
+
+.ms-filters__title {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  font: var(--ms-type-title-20-29-bold);
+  color: var(--ms-color-text-primary);
+  overflow-wrap: anywhere;
+}
+
+.ms-filters__clear {
+  flex: none;
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  margin: 0 -1px 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: var(--ms-type-label-14-20-bold);
+  color: var(--ms-color-text-action);
+  text-align: left;
+  cursor: pointer;
+}
+
+.ms-filters__results {
+  margin: 0;
+  font: var(--ms-type-body-14-20-regular);
+  color: var(--ms-color-text-secondary);
+}
+
+/* The title's text box: a line high (29), as Figma's. */
+.ms-filters__title-text {
+  display: inline-block;
+}
+
+/* Regular 14 / 20 and Medium 14 / 20: the browser draws the glyphs 1.25 px higher than Figma
+   (web/tokens.css); the glyphs move, the box stays. */
+.ms-filters__results-text,
+.ms-filters__sort-label-text,
+.ms-filters__chip-text,
+.ms-filters__option-count-text,
+.ms-filters__message-text-inner {
+  position: relative;
+}
+
+.ms-filters__results-text,
+.ms-filters__option-count-text,
+.ms-filters__message-text-inner {
+  top: var(--ms-type-body-14-20-regular-top);
+}
+
+.ms-filters__sort-label-text,
+.ms-filters__chip-text {
+  top: var(--ms-type-label-14-20-medium-top);
+}
+
+/* ---- Sorting: label above the select, gap 6. */
+.ms-filters__sorting {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.ms-filters__sort-label {
+  font: var(--ms-type-label-14-20-medium);
+  color: var(--ms-color-text-primary);
+}
+
+/* Sort select: a native select. Padding 11 / 12 + the 1 px stroke (text at 13, 12); the right padding
+   12 + icon 20 + gap 8 = 40 keeps the room of the icon. Default: Figma's text box is FIXED 128
+   (1 + 12 + 128 + 8 + 20 + 12 + 1 = 182); Disabled hugs its text (172). */
+.ms-filters__select-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.ms-filters__select {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 11px 40px 11px 12px;
+  border: 1px solid var(--ms-color-border-default);
+  border-radius: 4px;
+  background-color: var(--ms-color-surface-base);
+  font: var(--ms-type-body-15-22-regular);
+  color: var(--ms-color-text-primary);
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.ms-filters__select:enabled {
+  min-width: 182px;
+}
+
+.ms-filters__select:disabled {
+  opacity: 1;
+  color: var(--ms-color-components-neutral-979ea2);
+  cursor: default;
+}
+
+.ms-filters__chevron {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.ms-filters__select-icon {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  color: var(--ms-color-text-primary);
+  pointer-events: none;
+}
+
+.ms-filters__select:disabled + .ms-filters__select-icon {
+  color: var(--ms-color-components-neutral-979ea2);
+}
+
+/* ---- Active filters: a wrapping row, gap 8, rows without spacing (Figma counterAxisSpacing 0). */
+.ms-filters__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ms-filters__chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 6px 8px 6px 10px;
+  border: 0;
+  border-radius: 16px;
+  background-color: var(--ms-color-surface-input);
+  color: var(--ms-color-text-action);
+  cursor: pointer;
+}
+
+.ms-filters__chip-label {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  font: var(--ms-type-label-14-20-medium);
+  text-align: left;
+}
+
+.ms-filters__chip-remove {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  font: var(--ms-type-label-16-23-bold);
+}
+
+/* ---- Filter group: vertical, gap 12, padding 16 / 0; header, options, divider. */
+.ms-filters__group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  align-self: stretch;
+  padding: 16px 0;
+}
+
+.ms-filters__group-heading {
+  margin: 0;
+  font: inherit;
+}
+
+.ms-filters__group-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: var(--ms-type-label-16-23-medium);
+  color: var(--ms-color-text-primary);
+  text-align: left;
+  cursor: pointer;
+}
+
+.ms-filters__group-icon {
+  height: 23px;
+}
+
+.ms-filters__group-title {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: 100%;
+}
+
+/* Medium 16 / 23: the browser draws the glyphs 1 px higher than Figma (measured by the ink: top and
+   bottom edge 1 px above, all three group titles); the glyphs move, the box stays. */
+.ms-filters__group-title-text {
+  position: relative;
+  top: var(--ms-type-label-16-23-medium-top);
+}
+
+.ms-filters__options {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* An option hugs its content up to the width of the group; a longer label wraps. */
+.ms-filters__option-item {
+  max-width: 100%;
+}
+
+.ms-filters__options[hidden] {
+  display: none;
+}
+
+.ms-filters__divider {
+  align-self: stretch;
+  height: 1px;
+  background-color: var(--ms-color-brand-gray-200);
+}
+
+/* ---- Filter option: checkbox, label, count; gap 10, centred. */
+.ms-filters__option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+/* Checkbox: a real input over the drawn box (transparent, same size), so the label, the keyboard and
+   screen readers work. Unchecked primary: stroke 1.5 #3c7b94; Checked: fill #3c7b94, stroke 2, the
+   check 13 x 20 centred; Unchecked neutral (disabled): stroke 1.5 #979ea2. */
+.ms-filters__control {
+  position: relative;
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
+.ms-filters__input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+
+.ms-filters__checkbox {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 3px;
+  background-color: var(--ms-color-surface-base);
+  /* the stroke (INSIDE, 1.5 / 2): an inset shadow, as Chromium draws a 1.5 px border 1 px wide */
+  box-shadow: inset 0 0 0 1.5px var(--ms-color-border-primary);
+}
+
+.ms-filters__check {
+  display: none;
+  flex: none;
+  width: 13px;
+  height: 20px;
+  fill: var(--ms-color-surface-base);
+}
+
+.ms-filters__input:checked + .ms-filters__checkbox {
+  background-color: var(--ms-color-action-primary);
+  box-shadow: inset 0 0 0 2px var(--ms-color-border-primary);
+}
+
+.ms-filters__input:checked + .ms-filters__checkbox .ms-filters__check {
+  display: block;
+}
+
+.ms-filters__input:disabled + .ms-filters__checkbox {
+  box-shadow: inset 0 0 0 1.5px var(--ms-color-components-neutral-979ea2);
+}
+
+.ms-filters__option-label {
+  min-width: 0;
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  font: var(--ms-type-body-15-22-regular);
+  color: var(--ms-color-text-primary);
+  overflow-wrap: anywhere;
+}
+
+.ms-filters__option-count {
+  flex: none;
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  font: var(--ms-type-body-14-20-regular);
+  color: var(--ms-color-text-secondary);
+}
+
+/* ---- Buttons ("FINAL / Button / Filters"): padding 12 / 16, radius 4, label Bold 16 / 23 centred.
+   Filled (apply, Mobile only): fills the width, 47 high; Light (retry): a 1 px stroke INSIDE that
+   takes part in the size (49 high), hugs its label. */
+.ms-filters__apply,
+.ms-filters__retry {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 4px;
+  font: var(--ms-type-label-16-23-bold);
+  text-align: center;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.ms-filters__apply {
+  align-self: stretch;
+  background-color: var(--ms-color-action-primary);
+  color: var(--ms-color-text-on-primary);
+}
+
+.ms-filters__apply:disabled {
+  background-color: var(--ms-color-components-neutral-e8ebed);
+  color: var(--ms-color-components-neutral-b1b6b9);
+  cursor: default;
+}
+
+.ms-filters__retry {
+  border: 1px solid var(--ms-color-border-primary);
+  background-color: var(--ms-color-surface-base);
+  color: var(--ms-color-text-action);
+}
+
+/* The label hugs its text (a whole px, rounded up) and is centred; a longer one wraps. */
+.ms-filters__button-label {
+  flex: none;
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: 100%;
+}
+
+/* ---- Disabled (Figma State=Disabled): grey texts and icons; the open group's icon is #b1b6b9. */
+.ms-filters--disabled .ms-filters__title,
+.ms-filters--disabled .ms-filters__results,
+.ms-filters--disabled .ms-filters__sort-label,
+.ms-filters--disabled .ms-filters__group-toggle,
+.ms-filters__option--disabled .ms-filters__option-label,
+.ms-filters__option--disabled .ms-filters__option-count {
+  color: var(--ms-color-components-neutral-979ea2);
+}
+
+.ms-filters--disabled .ms-filters__group--open .ms-filters__group-icon {
+  color: var(--ms-color-components-neutral-b1b6b9);
+}
+
+.ms-filters__option--disabled,
+.ms-filters__group-toggle:disabled,
+.ms-filters__clear:disabled,
+.ms-filters__chip:disabled {
+  cursor: default;
+}
+
+/* ---- Loading, Empty, Error: a message instead of the filters. Vertical, gap 12, padding 18 / 16 +
+   the 1 px stroke (text at 17, 19), no shadow. */
+.ms-filters__box--message {
+  gap: 12px;
+  padding: 18px 16px;
+  box-shadow: none;
+}
+
+.ms-filters__box--error {
+  border-color: var(--ms-color-status-error);
+}
+
+.ms-filters__message-title {
+  margin: 0;
+  font: var(--ms-type-label-16-23-bold);
+  color: var(--ms-color-text-primary);
+}
+
+.ms-filters__message-text {
+  margin: 0;
+  font: var(--ms-type-body-14-20-regular);
+  color: var(--ms-color-text-secondary);
+}
+
+.ms-filters__box--empty .ms-filters__message-title {
+  color: var(--ms-color-components-neutral-192226);
+}
+
+.ms-filters__box--empty .ms-filters__message-text {
+  color: var(--ms-color-components-neutral-5b666b);
+}
+
+.ms-filters__box--error .ms-filters__message-title {
+  color: var(--ms-color-status-error);
+}
+
+/* Not in Figma (FIGMA.md, Predpostavke): a 2 px focus ring from the keyboard. */
+.ms-filters__select:focus-visible,
+.ms-filters__clear:focus-visible,
+.ms-filters__chip:focus-visible,
+.ms-filters__group-toggle:focus-visible,
+.ms-filters__apply:focus-visible,
+.ms-filters__retry:focus-visible,
+.ms-filters__input:focus-visible + .ms-filters__checkbox {
+  outline: 2px solid var(--ms-color-border-focus);
+  outline-offset: 2px;
+}
+
+/* ---- Desktop (360 in Figma): padding 20 on all sides; no count in the title and no apply button
+   (the filters apply at once). */
+@container ms-filters (min-width: 360px) {
+  .ms-filters__box:not(.ms-filters__box--message) {
+    padding: 20px;
+  }
+
+  .ms-filters__title-count,
+  .ms-filters__apply {
+    display: none;
+  }
+}

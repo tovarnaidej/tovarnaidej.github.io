@@ -1,0 +1,119 @@
+{
+  "ref": ".web-ref/filtri/sort-select/ref.json",
+  "story": "gradniki-filtri-in-sortiranje--default",
+  "root": ".ms-filters__select-wrap",
+  "css": [
+    "web/components/filters/filters.css"
+  ],
+  "nodes": {},
+  "cases": [
+    {
+      "name": "state-default",
+      "variant": "State=Default",
+      "nodes": {
+        "Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 49,
+          "reason": "49 px: the chevron: Chromium anti-aliases the original path in steps of 1/4 coverage, Figma finer (same shape, centroid within 0.05 device px)"
+        }
+      ],
+      "args": "state:default;viewport:desktop",
+      "root": ".ms-filters__select-wrap"
+    },
+    {
+      "name": "all-state-default",
+      "variant": "State=Default",
+      "nodes": {
+        "Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 49,
+          "reason": "49 px: the chevron: Chromium anti-aliases the original path in steps of 1/4 coverage, Figma finer (same shape, centroid within 0.05 device px)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Default'] .ms-filters__select-wrap"
+    },
+    {
+      "name": "state-disabled",
+      "variant": "State=Disabled",
+      "nodes": {
+        "Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 49,
+          "reason": "49 px: the chevron: Chromium anti-aliases the original path in steps of 1/4 coverage, Figma finer (same shape, centroid within 0.05 device px)"
+        }
+      ],
+      "args": "state:disabled;viewport:desktop",
+      "root": ".ms-filters__select-wrap"
+    },
+    {
+      "name": "all-state-disabled",
+      "variant": "State=Disabled",
+      "nodes": {
+        "Najbolj relevantno": {
+          "selector": ".ms-filters__select option:checked",
+          "box": false
+        },
+        "fluent:chevron-up-16-regular": ".ms-filters__select-icon",
+        "fluent:chevron-up-16-regular/Vector": {
+          "selector": ".ms-filters__select-icon path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 49,
+          "reason": "49 px: the chevron: Chromium anti-aliases the original path in steps of 1/4 coverage, Figma finer (same shape, centroid within 0.05 device px)"
+        }
+      ],
+      "story": "gradniki-filtri-in-sortiranje--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__select-wrap"
+    }
+  ]
+}
