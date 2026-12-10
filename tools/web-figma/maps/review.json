@@ -1,0 +1,98 @@
+{
+  "ref": ".web-ref/review/ref.json",
+  "story": "gradniki-pregled-pred-oddajo--default",
+  "root": ".ms-review",
+  "css": [
+    "web/components/review/review.css"
+  ],
+  "nodes": {
+    "Review / Osebni podatki": ".ms-review__row:nth-child(1)",
+    "Review / Osebni podatki/Data/Osebni podatki": ".ms-review__row:nth-child(1) .ms-review__title",
+    "Review / Osebni podatki/Data/Ana Novak · ana@example.si": ".ms-review__row:nth-child(1) .ms-review__value",
+    "Review / Osebni podatki/Edit action": ".ms-review__row:nth-child(1) .ms-review__action",
+    "Review / Naslov": ".ms-review__row:nth-child(2)",
+    "Review / Naslov/Data/Naslov": ".ms-review__row:nth-child(2) .ms-review__title",
+    "Review / Naslov/Data/Dunajska cesta 1, 1000 Ljubljana": ".ms-review__row:nth-child(2) .ms-review__value",
+    "Review / Naslov/Edit action": ".ms-review__row:nth-child(2) .ms-review__action",
+    "Review / Dokumenti": ".ms-review__row:nth-child(3)",
+    "Review / Dokumenti/Data/Dokumenti": ".ms-review__row:nth-child(3) .ms-review__title",
+    "Review / Dokumenti/Data/potrdilo.pdf · 1,8 MB": ".ms-review__row:nth-child(3) .ms-review__value",
+    "Review / Dokumenti/Data/Dokument manjka": ".ms-review__row:nth-child(3) .ms-review__value",
+    "Review / Dokumenti/Edit action": ".ms-review__row:nth-child(3) .ms-review__action"
+  },
+  "ignore": [
+    "Review / Osebni podatki/Data",
+    "Review / Naslov/Data",
+    "Review / Dokumenti/Data"
+  ],
+  "cases": [
+    {
+      "name": "desktop-complete",
+      "variant": "Layout=Desktop, State=Complete",
+      "args": "state:complete;layout:desktop",
+      "nodes": {
+        "Heading": ".ms-review__heading"
+      }
+    },
+    {
+      "name": "desktop-missing",
+      "variant": "Layout=Desktop, State=Missing",
+      "args": "state:missing;layout:desktop",
+      "nodes": {
+        "Heading": ".ms-review__heading"
+      }
+    },
+    {
+      "name": "mobile-complete",
+      "variant": "Layout=Mobile, State=Complete",
+      "args": "state:complete;layout:mobile",
+      "nodes": {
+        "Heading": ".ms-review__heading"
+      }
+    },
+    {
+      "name": "mobile-missing",
+      "variant": "Layout=Mobile, State=Missing",
+      "args": "state:missing;layout:mobile",
+      "nodes": {
+        "Heading": ".ms-review__heading"
+      }
+    },
+    {
+      "name": "all-desktop-complete",
+      "variant": "Layout=Desktop, State=Complete",
+      "story": "gradniki-pregled-pred-oddajo--variants",
+      "root": "[data-variant='Layout=Desktop, State=Complete'] .ms-review",
+      "nodes": {
+        "Heading": ".ms-review__heading"
+      }
+    },
+    {
+      "name": "all-desktop-missing",
+      "variant": "Layout=Desktop, State=Missing",
+      "story": "gradniki-pregled-pred-oddajo--variants",
+      "root": "[data-variant='Layout=Desktop, State=Missing'] .ms-review",
+      "nodes": {
+        "Heading": ".ms-review__heading"
+      }
+    },
+    {
+      "name": "all-mobile-complete",
+      "variant": "Layout=Mobile, State=Complete",
+      "story": "gradniki-pregled-pred-oddajo--variants",
+      "root": "[data-variant='Layout=Mobile, State=Complete'] .ms-review",
+      "nodes": {
+        "Heading": ".ms-review__heading"
+      }
+    },
+    {
+      "name": "all-mobile-missing",
+      "variant": "Layout=Mobile, State=Missing",
+      "story": "gradniki-pregled-pred-oddajo--variants",
+      "root": "[data-variant='Layout=Mobile, State=Missing'] .ms-review",
+      "nodes": {
+        "Heading": ".ms-review__heading"
+      }
+    }
+  ]
+}

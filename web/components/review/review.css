@@ -1,0 +1,149 @@
+/*
+ * Pregled pred oddajo (review of the entered data). Figma: "FINAL / Form / Review" (3604:9089);
+ * every value here is on the checklist in FIGMA.md. Needs web/tokens.css and
+ * public/fonts/republika-web.css.
+ *
+ * <div class="ms-review [ms-review--missing]">
+ *   <h2 class="ms-review__heading"><span class="ms-review__heading-text">…</span></h2>
+ *   <dl class="ms-review__list">
+ *     <div class="ms-review__row">
+ *       <dt class="ms-review__title" id="…">…</dt>
+ *       <dd class="ms-review__value [ms-review__value--missing]"><span class="ms-review__value-text">…</span></dd>
+ *       <dd class="ms-review__actions">
+ *         <a class="ms-review__action" href="…" id="…" aria-labelledby="<action id> <title id>">Uredi</a>
+ *         (or <button type="button" class="ms-review__action" …>)
+ *       </dd>
+ *     </div>
+ *   </dl>
+ * </div>
+ *
+ * Layout by the card's own width (a container query, not the window's): Desktop when its content
+ * is at least 530 px wide (Data 480 + gap 16 + "Uredi" 34; the card is then 578 px or wider),
+ * Mobile below. The card fills its column: it takes its width from the parent (inline-size
+ * containment), so in a shrink-to-fit parent (inline-block, a flex row item) give it a width.
+ */
+
+/* The card. The stroke is inside the size and takes part in the layout (Figma: content at 25, 25),
+   but Figma's rows and heading keep the width of the card without stroke (640 − 2 × 24 = 592,
+   390 → 342): they reach 2 px into the right padding. Right padding 24 − 2 × 1 = 22 copies that. */
+.ms-review {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px 22px 24px 24px;
+  border: 1px solid var(--ms-color-components-neutral-d9dde5);
+  border-radius: 12px;
+  background: var(--ms-color-surface-base);
+  container: ms-review / inline-size;
+}
+
+/* Figma State=Missing has no stroke (content at 24, 24, 592 / 342 wide); see FIGMA.md, Predpostavke. */
+.ms-review--missing {
+  border-width: 0;
+  padding-right: 24px;
+}
+
+.ms-review__heading {
+  margin: 0;
+  font: var(--ms-type-title-22-auto-bold);
+  color: var(--ms-color-text-primary);
+  overflow-wrap: anywhere;
+}
+
+/* Figma draws Bold 22 (AUTO, box 32) 1 px lower than a browser does with line-height 32 (Chromium
+   rounds ascent 24.40 and descent 7.11 to 24 + 7: baseline 0.5 + 24 = 24.5; Figma 25.5, measured
+   by the ink). The glyphs move, the box stays where Figma has it. The offset belongs to the text
+   style (web/tokens.css). */
+.ms-review__heading-text {
+  position: relative;
+  top: var(--ms-type-title-22-auto-bold-top);
+}
+
+.ms-review__list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+/* A row: title over value (gap 4), the action below them (gap 16 = row gap 4 + margin 12).
+   Figma's "Data" frame has no element: a <div> in a <dl> holds only <dt> and <dd>. */
+.ms-review__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 4px;
+  padding: 12px 0;
+}
+
+.ms-review__title {
+  font: var(--ms-type-label-14-auto-bold);
+  color: var(--ms-color-text-primary);
+  overflow-wrap: anywhere;
+}
+
+.ms-review__value {
+  margin: 0;
+  font: var(--ms-type-body-14-auto-regular);
+  color: var(--ms-color-brand-gray-700);
+  overflow-wrap: anywhere;
+}
+
+/* Regular 14 (AUTO, box 16): Chromium's baseline is 12.5 (ascent 12.82 + descent 3.64 rounded to
+   13 + 4 = 17, centred in 16), Figma's 13.75, measured by the ink: the glyphs move 1.25 px down. */
+.ms-review__value-text {
+  position: relative;
+  top: var(--ms-type-body-14-auto-regular-top);
+}
+
+.ms-review__value--missing {
+  color: var(--ms-color-status-error);
+}
+
+.ms-review__actions {
+  display: flex;
+  margin: 12px 0 0;
+}
+
+/* "Uredi": a link or a button that looks the same. */
+.ms-review__action {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: var(--ms-type-label-14-auto-bold);
+  color: var(--ms-color-text-action);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Not in Figma (FIGMA.md, Predpostavke): underline on hover, a 2 px focus ring from the keyboard. */
+.ms-review__action:hover {
+  text-decoration: underline;
+}
+
+.ms-review__action:focus-visible {
+  outline: 2px solid var(--ms-color-action-primary);
+  outline-offset: 2px;
+}
+
+/* Desktop: Data 480 wide, the action 16 px after it, on the title's line. The heading's box hugs
+   its text as in Figma. The query measures the card's content box (640 − 2 × 24 = 592 in both
+   states: stroke 1 + padding 24 / 22, or no stroke + padding 24). */
+@container ms-review (min-width: 530px) {
+  .ms-review__heading {
+    align-self: flex-start;
+  }
+
+  .ms-review__row {
+    grid-template-columns: minmax(0, 480px) max-content;
+    column-gap: 16px;
+  }
+
+  .ms-review__actions {
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: 0;
+  }
+}
