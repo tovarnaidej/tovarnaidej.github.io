@@ -1,0 +1,451 @@
+{
+  "ref": ".web-ref/gumbi/primary/ref.json",
+  "story": "gradniki-gumb--default",
+  "root": ".ms-button",
+  "css": [
+    "web/components/button/button.css"
+  ],
+  "nodes": {
+    "Label": ".ms-button__label"
+  },
+  "cases": [
+    {
+      "name": "small-default",
+      "variant": "Size=Small, State=Default",
+      "args": "hierarchy:primary;size:small;state:default"
+    },
+    {
+      "name": "small-hover",
+      "variant": "Size=Small, State=Hover",
+      "args": "hierarchy:primary;size:small;state:hover",
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "small-hover-real",
+      "variant": "Size=Small, State=Hover",
+      "args": "hierarchy:primary;size:small;state:default",
+      "steps": [
+        "hover:.ms-button"
+      ],
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "small-focus",
+      "variant": "Size=Small, State=Focus",
+      "args": "hierarchy:primary;size:small;state:focus",
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "small-focus-real",
+      "variant": "Size=Small, State=Focus",
+      "args": "hierarchy:primary;size:small;state:default",
+      "steps": [
+        "key:Tab"
+      ],
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "small-pressed",
+      "variant": "Size=Small, State=Pressed",
+      "args": "hierarchy:primary;size:small;state:pressed",
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "small-pressed-real",
+      "variant": "Size=Small, State=Pressed",
+      "args": "hierarchy:primary;size:small;state:default",
+      "steps": [
+        "down:.ms-button"
+      ],
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "small-disabled",
+      "variant": "Size=Small, State=Disabled",
+      "args": "hierarchy:primary;size:small;state:disabled"
+    },
+    {
+      "name": "medium-default",
+      "variant": "Size=Medium, State=Default",
+      "args": "hierarchy:primary;size:medium;state:default"
+    },
+    {
+      "name": "medium-hover",
+      "variant": "Size=Medium, State=Hover",
+      "args": "hierarchy:primary;size:medium;state:hover",
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "medium-hover-real",
+      "variant": "Size=Medium, State=Hover",
+      "args": "hierarchy:primary;size:medium;state:default",
+      "steps": [
+        "hover:.ms-button"
+      ],
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "medium-focus",
+      "variant": "Size=Medium, State=Focus",
+      "args": "hierarchy:primary;size:medium;state:focus",
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "medium-focus-real",
+      "variant": "Size=Medium, State=Focus",
+      "args": "hierarchy:primary;size:medium;state:default",
+      "steps": [
+        "key:Tab"
+      ],
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "medium-pressed",
+      "variant": "Size=Medium, State=Pressed",
+      "args": "hierarchy:primary;size:medium;state:pressed",
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "medium-pressed-real",
+      "variant": "Size=Medium, State=Pressed",
+      "args": "hierarchy:primary;size:medium;state:default",
+      "steps": [
+        "down:.ms-button"
+      ],
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "medium-disabled",
+      "variant": "Size=Medium, State=Disabled",
+      "args": "hierarchy:primary;size:medium;state:disabled",
+      "accept": [
+        {
+          "node": "(root)",
+          "prop": "width",
+          "max": 2,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "box y",
+          "max": 3.5,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "box w",
+          "max": 2,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "box h",
+          "max": 7,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "font-weight",
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "ink top",
+          "max": 2.5,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "ink bottom",
+          "max": 3,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "(png)",
+          "prop": "size",
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 466,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1). Razlika je pas 2 px na desni (širina 101 proti 99) in robovi besedila Medium proti Bold."
+        }
+      ]
+    },
+    {
+      "name": "large-default",
+      "variant": "Size=Large, State=Default",
+      "args": "hierarchy:primary;size:large;state:default"
+    },
+    {
+      "name": "large-hover",
+      "variant": "Size=Large, State=Hover",
+      "args": "hierarchy:primary;size:large;state:hover",
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "large-hover-real",
+      "variant": "Size=Large, State=Hover",
+      "args": "hierarchy:primary;size:large;state:default",
+      "steps": [
+        "hover:.ms-button"
+      ],
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "large-focus",
+      "variant": "Size=Large, State=Focus",
+      "args": "hierarchy:primary;size:large;state:focus",
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "large-focus-real",
+      "variant": "Size=Large, State=Focus",
+      "args": "hierarchy:primary;size:large;state:default",
+      "steps": [
+        "key:Tab"
+      ],
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "large-pressed",
+      "variant": "Size=Large, State=Pressed",
+      "args": "hierarchy:primary;size:large;state:pressed",
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "large-pressed-real",
+      "variant": "Size=Large, State=Pressed",
+      "args": "hierarchy:primary;size:large;state:default",
+      "steps": [
+        "down:.ms-button"
+      ],
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "large-disabled",
+      "variant": "Size=Large, State=Disabled",
+      "args": "hierarchy:primary;size:large;state:disabled"
+    },
+    {
+      "name": "all-small-default",
+      "variant": "Size=Small, State=Default",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Small, State=Default'] .ms-button"
+    },
+    {
+      "name": "all-small-hover",
+      "variant": "Size=Small, State=Hover",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Small, State=Hover'] .ms-button",
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "all-small-focus",
+      "variant": "Size=Small, State=Focus",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Small, State=Focus'] .ms-button",
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "all-small-pressed",
+      "variant": "Size=Small, State=Pressed",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Small, State=Pressed'] .ms-button",
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "all-small-disabled",
+      "variant": "Size=Small, State=Disabled",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Small, State=Disabled'] .ms-button"
+    },
+    {
+      "name": "all-medium-default",
+      "variant": "Size=Medium, State=Default",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Medium, State=Default'] .ms-button"
+    },
+    {
+      "name": "all-medium-hover",
+      "variant": "Size=Medium, State=Hover",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Medium, State=Hover'] .ms-button",
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "all-medium-focus",
+      "variant": "Size=Medium, State=Focus",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Medium, State=Focus'] .ms-button",
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "all-medium-pressed",
+      "variant": "Size=Medium, State=Pressed",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Medium, State=Pressed'] .ms-button",
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "all-medium-disabled",
+      "variant": "Size=Medium, State=Disabled",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Medium, State=Disabled'] .ms-button",
+      "accept": [
+        {
+          "node": "(root)",
+          "prop": "width",
+          "max": 2,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "box y",
+          "max": 3.5,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "box w",
+          "max": 2,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "box h",
+          "max": 7,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "font-weight",
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "ink top",
+          "max": 2.5,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "ink right",
+          "max": 2,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "Label",
+          "prop": "ink bottom",
+          "max": 3,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "(png)",
+          "prop": "size",
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1)."
+        },
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 466,
+          "reason": "Figma: samo Primary / Medium / Disabled (3604:9278) ima besedilo Republika Medium 16 (59 x 16, gumb 99); vse druge Medium variante Bold 16 (61 x 23, gumb 101). Gradnik uporabi Bold 16 (FIGMA.md, Nedoslednosti 1). Razlika je pas 2 px na desni (širina 101 proti 99) in robovi besedila Medium proti Bold."
+        }
+      ]
+    },
+    {
+      "name": "all-large-default",
+      "variant": "Size=Large, State=Default",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Large, State=Default'] .ms-button"
+    },
+    {
+      "name": "all-large-hover",
+      "variant": "Size=Large, State=Hover",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Large, State=Hover'] .ms-button",
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "all-large-focus",
+      "variant": "Size=Large, State=Focus",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Large, State=Focus'] .ms-button",
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "all-large-pressed",
+      "variant": "Size=Large, State=Pressed",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Large, State=Pressed'] .ms-button",
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "all-large-disabled",
+      "variant": "Size=Large, State=Disabled",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Primary: Size=Large, State=Disabled'] .ms-button"
+    }
+  ]
+}

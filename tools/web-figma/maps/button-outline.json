@@ -1,0 +1,331 @@
+{
+  "ref": ".web-ref/gumbi/outline/ref.json",
+  "story": "gradniki-gumb--default",
+  "root": ".ms-button",
+  "css": [
+    "web/components/button/button.css"
+  ],
+  "nodes": {
+    "Label": ".ms-button__label"
+  },
+  "cases": [
+    {
+      "name": "small-default",
+      "variant": "Size=Small, State=Default",
+      "args": "hierarchy:outline;size:small;state:default"
+    },
+    {
+      "name": "small-hover",
+      "variant": "Size=Small, State=Hover",
+      "args": "hierarchy:outline;size:small;state:hover",
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "small-hover-real",
+      "variant": "Size=Small, State=Hover",
+      "args": "hierarchy:outline;size:small;state:default",
+      "steps": [
+        "hover:.ms-button"
+      ],
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "small-focus",
+      "variant": "Size=Small, State=Focus",
+      "args": "hierarchy:outline;size:small;state:focus",
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "small-focus-real",
+      "variant": "Size=Small, State=Focus",
+      "args": "hierarchy:outline;size:small;state:default",
+      "steps": [
+        "key:Tab"
+      ],
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "small-pressed",
+      "variant": "Size=Small, State=Pressed",
+      "args": "hierarchy:outline;size:small;state:pressed",
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "small-pressed-real",
+      "variant": "Size=Small, State=Pressed",
+      "args": "hierarchy:outline;size:small;state:default",
+      "steps": [
+        "down:.ms-button"
+      ],
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "small-disabled",
+      "variant": "Size=Small, State=Disabled",
+      "args": "hierarchy:outline;size:small;state:disabled"
+    },
+    {
+      "name": "medium-default",
+      "variant": "Size=Medium, State=Default",
+      "args": "hierarchy:outline;size:medium;state:default"
+    },
+    {
+      "name": "medium-hover",
+      "variant": "Size=Medium, State=Hover",
+      "args": "hierarchy:outline;size:medium;state:hover",
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "medium-hover-real",
+      "variant": "Size=Medium, State=Hover",
+      "args": "hierarchy:outline;size:medium;state:default",
+      "steps": [
+        "hover:.ms-button"
+      ],
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "medium-focus",
+      "variant": "Size=Medium, State=Focus",
+      "args": "hierarchy:outline;size:medium;state:focus",
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "medium-focus-real",
+      "variant": "Size=Medium, State=Focus",
+      "args": "hierarchy:outline;size:medium;state:default",
+      "steps": [
+        "key:Tab"
+      ],
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "medium-pressed",
+      "variant": "Size=Medium, State=Pressed",
+      "args": "hierarchy:outline;size:medium;state:pressed",
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "medium-pressed-real",
+      "variant": "Size=Medium, State=Pressed",
+      "args": "hierarchy:outline;size:medium;state:default",
+      "steps": [
+        "down:.ms-button"
+      ],
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "medium-disabled",
+      "variant": "Size=Medium, State=Disabled",
+      "args": "hierarchy:outline;size:medium;state:disabled"
+    },
+    {
+      "name": "large-default",
+      "variant": "Size=Large, State=Default",
+      "args": "hierarchy:outline;size:large;state:default"
+    },
+    {
+      "name": "large-hover",
+      "variant": "Size=Large, State=Hover",
+      "args": "hierarchy:outline;size:large;state:hover",
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "large-hover-real",
+      "variant": "Size=Large, State=Hover",
+      "args": "hierarchy:outline;size:large;state:default",
+      "steps": [
+        "hover:.ms-button"
+      ],
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "large-focus",
+      "variant": "Size=Large, State=Focus",
+      "args": "hierarchy:outline;size:large;state:focus",
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "large-focus-real",
+      "variant": "Size=Large, State=Focus",
+      "args": "hierarchy:outline;size:large;state:default",
+      "steps": [
+        "key:Tab"
+      ],
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "large-pressed",
+      "variant": "Size=Large, State=Pressed",
+      "args": "hierarchy:outline;size:large;state:pressed",
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "large-pressed-real",
+      "variant": "Size=Large, State=Pressed",
+      "args": "hierarchy:outline;size:large;state:default",
+      "steps": [
+        "down:.ms-button"
+      ],
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "large-disabled",
+      "variant": "Size=Large, State=Disabled",
+      "args": "hierarchy:outline;size:large;state:disabled"
+    },
+    {
+      "name": "all-small-default",
+      "variant": "Size=Small, State=Default",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Small, State=Default'] .ms-button"
+    },
+    {
+      "name": "all-small-hover",
+      "variant": "Size=Small, State=Hover",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Small, State=Hover'] .ms-button",
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "all-small-focus",
+      "variant": "Size=Small, State=Focus",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Small, State=Focus'] .ms-button",
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "all-small-pressed",
+      "variant": "Size=Small, State=Pressed",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Small, State=Pressed'] .ms-button",
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "all-small-disabled",
+      "variant": "Size=Small, State=Disabled",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Small, State=Disabled'] .ms-button"
+    },
+    {
+      "name": "all-medium-default",
+      "variant": "Size=Medium, State=Default",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Medium, State=Default'] .ms-button"
+    },
+    {
+      "name": "all-medium-hover",
+      "variant": "Size=Medium, State=Hover",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Medium, State=Hover'] .ms-button",
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "all-medium-focus",
+      "variant": "Size=Medium, State=Focus",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Medium, State=Focus'] .ms-button",
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "all-medium-pressed",
+      "variant": "Size=Medium, State=Pressed",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Medium, State=Pressed'] .ms-button",
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "all-medium-disabled",
+      "variant": "Size=Medium, State=Disabled",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Medium, State=Disabled'] .ms-button"
+    },
+    {
+      "name": "all-large-default",
+      "variant": "Size=Large, State=Default",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Large, State=Default'] .ms-button"
+    },
+    {
+      "name": "all-large-hover",
+      "variant": "Size=Large, State=Hover",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Large, State=Hover'] .ms-button",
+      "standalone": [
+        "hover:.ms-button"
+      ]
+    },
+    {
+      "name": "all-large-focus",
+      "variant": "Size=Large, State=Focus",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Large, State=Focus'] .ms-button",
+      "standalone": [
+        "focus:.ms-button"
+      ]
+    },
+    {
+      "name": "all-large-pressed",
+      "variant": "Size=Large, State=Pressed",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Large, State=Pressed'] .ms-button",
+      "standalone": [
+        "down:.ms-button"
+      ]
+    },
+    {
+      "name": "all-large-disabled",
+      "variant": "Size=Large, State=Disabled",
+      "story": "gradniki-gumb--variants",
+      "root": "[data-variant='FINAL / Button / Outline: Size=Large, State=Disabled'] .ms-button"
+    }
+  ]
+}
