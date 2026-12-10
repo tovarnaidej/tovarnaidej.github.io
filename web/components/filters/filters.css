@@ -343,10 +343,13 @@
   box-shadow: inset 0 0 0 1.5px var(--ms-color-border-primary);
 }
 
+/* FINAL / Icon / Check / Filters, 13 x 20, centred: x 3.5. The svg is 14 wide at x 3 and has the
+   half px in its viewBox (Chromium draws an svg at a whole CSS px: at 3.5 the check was 0.5 px
+   right of Figma's). */
 .ms-filters__check {
   display: none;
   flex: none;
-  width: 13px;
+  width: 14px;
   height: 20px;
   fill: var(--ms-color-surface-base);
 }

@@ -147,6 +147,9 @@ postavitev izbere po svoji širini (container query `ms-feedback`):
 
 ## Prilagoditve brskalnika
 
+0. **Kljukica na pol pike:** 13 × 20 na sredini polja 22 × 22 je pri x 4,5. Chromium `<svg>` nariše na
+   celo CSS piko, zato je `<svg>` širok 14 (x 4), polovica pike pa je v `viewBox` (`-0.5 0 14 20`), kot
+   v Filtrih. Figma označenega polja tu ne riše (predpostavka), zato primerjave s Figmo ni.
 1. **Vprašanje Bold 18 / 27:** brskalnik ga nariše 1 px višje kot Figma; premik je v tokenu
    `--ms-type-title-18-27-bold-top` (notranji `span`, okvir ostane).
 2. **Okvirji besedil po vsebini** so v Figmi cele pike, zaokrožene navzgor; kjer za besedilom stoji

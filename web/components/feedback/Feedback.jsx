@@ -196,7 +196,9 @@ export function Feedback({
                 checked={checked}
                 onChange={changeReply}
               />
-              <svg className="ms-feedback__check" width="13" height="20" viewBox="0 0 13 20" aria-hidden="true" focusable="false">
+              {/* 13 x 20 in the middle of the 22 px box is at x 4.5; Chromium draws an svg at a whole
+                  CSS px, so the svg is 14 wide (x 4) with the half px in its viewBox */}
+              <svg className="ms-feedback__check" width="14" height="20" viewBox="-0.5 0 14 20" aria-hidden="true" focusable="false">
                 <path d={CHECK_PATH} fill="currentColor" />
               </svg>
             </span>

@@ -141,6 +141,10 @@ Variant 2), puščica odprte skupine Področje **#b1b6b9** (Variant 3). Divider 
 
 ## Prilagoditve brskalnika
 
+- **Kljukica na pol pike:** Figma ima `Icon / ✓` (13 × 20) na sredini polja 20 × 20, pri x 3,5. Chromium
+  `<svg>` nariše na celo CSS piko (pri 3,5 je bila kljukica 0,47 px desno od Figmine, izmerjeno s
+  težiščem črnila). Zato je `<svg>` širok 14 (x 3), polovica pike pa je v `viewBox` (`-0.5 0 14 20`);
+  težišče je zdaj v 0,03 px.
 - **Obroba v postavitvi:** Figma ima obrobe vključene v Auto Layout; v CSS je to `box-sizing: border-box`
   z obrobo in paddingom Figme (okvir 1 + 20, izbirnik 1 + 12 / 1 + 11, gumb Light 1 + 12 → 49).
 - **Izbirnik je nativen `<select>`** (`appearance: none`): obroba, padding in pisava so na njem, puščica je

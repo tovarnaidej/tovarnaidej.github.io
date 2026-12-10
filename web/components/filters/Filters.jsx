@@ -258,7 +258,9 @@ export function Filters({
                             onChange={(event) => toggleOption({ ...option, group }, event.target.checked)}
                           />
                           <span className="ms-filters__checkbox" aria-hidden="true">
-                            <svg className="ms-filters__check" viewBox="0 0 13 20" focusable="false">
+                            {/* 13 x 20 in the middle of the 20 px box is at x 3.5; Chromium draws an svg at a
+                                whole CSS px, so the svg is 14 wide (x 3) with the half px in its viewBox */}
+                            <svg className="ms-filters__check" viewBox="-0.5 0 14 20" focusable="false">
                               <path d={CHECK} />
                             </svg>
                           </span>

@@ -2576,5 +2576,13 @@
         "click:.ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__option-label"
       ]
     }
+  ],
+  "accept": [
+    {
+      "node": "Filter group / Področje/Filter option/Checkbox / selected/Icon / ✓",
+      "prop": "box w",
+      "max": 1,
+      "reason": "the svg is 14 wide at a whole px with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the check itself is at Figma x 3.5 (centroid within 0.05 px)"
+    }
   ]
 }

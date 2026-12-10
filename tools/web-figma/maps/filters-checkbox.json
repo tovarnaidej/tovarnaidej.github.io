@@ -69,8 +69,8 @@
         {
           "node": "(png)",
           "prop": "pixels outside text",
-          "max": 77,
-          "reason": "77 px: the check (65 + 2 px: Chromium anti-aliases the original path in steps of 1/4 coverage, Figma finer (same shape, centroid within 0.05 device px)) and the box's corners (10)"
+          "max": 20,
+          "reason": "13 px: the edges of the check and the corners of the box (Chromium anti-aliases the original path in steps of 1/4 coverage, Figma finer; same shape, centroid within 0.05 px)"
         }
       ],
       "args": "state:applied;viewport:desktop",
@@ -92,8 +92,8 @@
         {
           "node": "(png)",
           "prop": "pixels outside text",
-          "max": 77,
-          "reason": "77 px: the check (65 + 2 px: Chromium anti-aliases the original path in steps of 1/4 coverage, Figma finer (same shape, centroid within 0.05 device px)) and the box's corners (10)"
+          "max": 20,
+          "reason": "13 px: the edges of the check and the corners of the box (Chromium anti-aliases the original path in steps of 1/4 coverage, Figma finer; same shape, centroid within 0.05 px)"
         }
       ],
       "story": "gradniki-filtri-in-sortiranje--variants",
@@ -144,6 +144,14 @@
       ],
       "story": "gradniki-filtri-in-sortiranje--variants",
       "root": "[data-variant='Viewport=Desktop, State=Disabled'] .ms-filters__group:nth-child(1 of .ms-filters__group) .ms-filters__option-item:nth-child(1) .ms-filters__checkbox"
+    }
+  ],
+  "accept": [
+    {
+      "node": "Icon / ✓",
+      "prop": "box w",
+      "max": 1,
+      "reason": "the svg is 14 wide at a whole px with the half px in its viewBox (Chromium draws an svg at a whole CSS px); the check itself is at Figma x 3.5 (centroid within 0.05 px)"
     }
   ]
 }

@@ -291,13 +291,14 @@
   background-color: var(--ms-color-action-primary);
 }
 
-/* the check (13 x 20) in the middle of the box: (22 - 13) / 2, (22 - 20) / 2 */
+/* the check (13 x 20) in the middle of the box: (22 - 13) / 2 = 4.5, (22 - 20) / 2 = 1. The svg is
+   14 wide at x 4 with the half px in its viewBox (Chromium draws an svg at a whole CSS px). */
 .ms-feedback__check {
   position: absolute;
   top: 1px;
-  left: 4.5px;
+  left: 4px;
   display: none;
-  width: 13px;
+  width: 14px;
   height: 20px;
   color: var(--ms-color-surface-base);
   pointer-events: none;
