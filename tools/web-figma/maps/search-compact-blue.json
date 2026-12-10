@@ -1,0 +1,59 @@
+{
+  "ref": ".web-ref/iskalnik/compact-blue/ref.json",
+  "story": "gradniki-iskalnik--default",
+  "root": ".ms-search__form",
+  "css": [
+    "web/components/search/search.css"
+  ],
+  "surface": "#3c7b94",
+  "nodes": {
+    "Field": ".ms-search__field",
+    "Field/Search icon": ".ms-search__icon",
+    "Field/Search icon/Vector": {
+      "selector": ".ms-search__icon path",
+      "box": false,
+      "skip": [
+        "background",
+        "border",
+        "radius"
+      ]
+    },
+    "Field/Query": {
+      "selector": ".ms-search__input",
+      "box": false
+    },
+    "Action": ".ms-search__action"
+  },
+  "ignore": [
+    "Action/→"
+  ],
+  "cases": [
+    {
+      "name": "blue-default",
+      "variant": "Theme=Blue, State=Default",
+      "args": "variant:compact;theme:blue;state:default",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 6,
+          "reason": "the magnifier edges, as in Compact on a light page: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels. The arrow is not compared: the instance in the header is an older one with the text \"→\" (Bold 15), Iskalnik draws the FINAL icon (layer Action/→ in ignore)"
+        }
+      ]
+    },
+    {
+      "name": "all-blue-default",
+      "variant": "Theme=Blue, State=Default",
+      "story": "gradniki-iskalnik--variants",
+      "root": "[data-set='compact'] [data-variant='Theme=Blue, State=Default'] .ms-search__form",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 6,
+          "reason": "the magnifier edges, as in Compact on a light page: Chromium anti-aliases the outline of the original icon at 2x with up to 1/8 less or more coverage than Figma on single edge pixels. The arrow is not compared: the instance in the header is an older one with the text \"→\" (Bold 15), Iskalnik draws the FINAL icon (layer Action/→ in ignore)"
+        }
+      ]
+    }
+  ]
+}

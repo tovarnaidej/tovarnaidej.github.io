@@ -229,6 +229,32 @@ Senca panela: bridge učinkov ne vrne; izvoz ima okoli panela senco (alfa do 7 /
 16. **Vsebina rezultatov** je 710 široka (760 − 2 × 24 − 2 × 1); Figma ima besedila fiksno 712 na
     x 25, 2 px čez rob vsebine. Prelomi so enaki.
 
+## Modra tema (`theme="blue"`): primerek v mobilni glavi, ne varianta setov
+
+Seti Iskalnik nimajo iskalnika za modro podlago. Figma ga ima samo kot primerek `Search / Compact` v
+mobilnem meniju glave (stran Glava, `FINAL / Header / Mobile`, Theme=Blue, State=Open, `5190:1863`),
+335 × 56, s preglasitvami:
+
+| | Compact, State=Default | Primerek v glavi, Theme=Blue |
+|---|---|---|
+| Polje, polnilo | `#ffffff` Color/Surface/Base | brez (Color/Surface/Base / 0%) |
+| Polje, obroba | 1 px `#d9dde5` | enako |
+| Lupa | `#3c7b94` | `#ffffff` (Color/Surface/Base) |
+| Namig | Regular 16 `#57585a` | Regular 16 `#ffffff` Color/Text/On primary |
+| Gumb, polnilo | `#3c7b94` Color/Action/Primary | `#ffffff` Color/Surface/Base |
+| Gumb, puščica | `#ffffff` | `#3c7b94` Color/Text/Action |
+
+- Podlaga pod iskalnikom je `#3c7b94` (polnilo glave).
+- Primerek je starejši: puščica je besedilo »→« (Bold 15), v setu FINAL ikona. Velja FINAL (ikona);
+  v primerjavi je plast `Action/→` izvzeta.
+- Figma riše samo State=Default. **Predpostavke:** pod kazalcem vrstica ostane enaka (obroba
+  `#d9dde5`, gumb bel); ob fokusu je obroba polja 2 px bela (kot Compact, v barvi besedila); vneseno
+  besedilo in kazalec sta bela; Napaka (rdeča obroba) in Onemogočeno (prosojnost 45 %) ostaneta kot
+  v Compact.
+- Universal in Embedded action modre teme v Figmi nimata: `theme="blue"` ju ne spremeni.
+- Referenca za primerjavo je izrez primerka iz izvoza glave (`tools/web-figma/instref.mjs`,
+  `.web-ref/iskalnik/compact-blue/`), mapa `tools/web-figma/maps/search-compact-blue.json`.
+
 ## Predpostavke (Figma jih ne določa)
 
 - **Stanje »Rezultati«:** ko so prikazani rezultati (`results`), ima Universal vrstica obrobo 1

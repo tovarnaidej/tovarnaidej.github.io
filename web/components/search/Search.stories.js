@@ -38,6 +38,18 @@ const SIZES = {
 };
 const SIZE_KEYS = Object.keys(SIZES);
 
+// The surface the row stands on. The Iskalnik sets are drawn on a light page; "blue" is Compact
+// as Figma overrides its instance in the mobile header (Theme=Blue, 335 wide), the only look
+// Figma has for a blue surface, drawn in Default only.
+const THEMES = {
+  light: { label: 'Svetla' },
+  blue: { label: 'Modra (Compact na modri podlagi)' },
+};
+const THEME_KEYS = Object.keys(THEMES);
+const BLUE_SURFACE = 'var(--ms-color-action-primary)'; // the header's blue bar: Color/Action/Primary
+const BLUE_PX = 335;
+const BLUE_VARIANT = 'Theme=Blue, State=Default';
+
 // The Figma property State of the rows, in Figma's order (Embedded has no Results): what each
 // variant shows and how the widget gets there (props, or a pseudo-state StoryFrame forces).
 const STATES = {
@@ -73,8 +85,9 @@ const ACTIVE_LABELS = { first: 'Prvi (Figma)', second: 'Drugi', third: 'Tretji',
 // Widths: the Figma set's, and the mobile examples of the page (390, widget 342).
 const WIDTHS = { figma: 'Širina iz Figme', mobile: '342 px (mobilni primer, zaslon 390)' };
 const WIDTH_KEYS = Object.keys(WIDTHS);
-const widthOf = (variant, size, width) => {
+const widthOf = (variant, size, width, blue) => {
   if (width === 'mobile') return 342;
+  if (blue) return BLUE_PX;
   return variant === 'embedded' ? SIZES[size].px : VARIANTS[variant].px;
 };
 const figmaName = (variant, size, state) =>
@@ -109,6 +122,13 @@ const select = (name, description, table, keys, extra = {}) => ({
 const ARG_TYPES = {
   variant: select('Različica', 'Figma: component set (Universal, Compact, Embedded action).', VARIANTS, VARIANT_KEYS),
   size: select('Velikost', 'Figma: Size (Embedded action).', SIZES, SIZE_KEYS, { if: { arg: 'variant', eq: 'embedded' } }),
+  theme: select(
+    'Tema',
+    'Podlaga, na kateri stoji iskalnik. Modra: Figma, primerek Compact v mobilni glavi (Theme=Blue, širok 335 px); samo različica Compact.',
+    THEMES,
+    THEME_KEYS,
+    { if: { arg: 'variant', eq: 'compact' } },
+  ),
   state: select('Stanje', 'Figma: State. Izbira pokaže vsebino te različice (vrednost, namig).', STATES, STATE_KEYS),
   placeholder: { name: 'Namig', description: 'Viden v praznem polju.', type: { name: 'string' }, control: 'text', if: { arg: 'value', truthy: false } },
   value: { name: 'Vrednost', type: { name: 'string' }, control: 'text' },
@@ -127,6 +147,7 @@ export default {
           '',
           '- Polje in gumb sta v eni vrstici; iskalnik zapolni stolpec do 760 px. Na ozkem zaslonu polje zapolni razpoložljiv prostor, gumb ostane najmanj 44 px širok.',
           '- Obrazec ima `role="search"`, polje oznako (vizualno skrito) in `type="search"`; predlogi so seznam `listbox` (puščici, Enter, Escape); rezultati imajo stanje v živem območju (`role="status"`).',
+          '- Na modri podlagi (`theme="blue"`, mobilni meni glave) je različica Compact brez polnila polja, z belim besedilom in belim gumbom. Figma jo riše samo v stanju Privzeto (primerek v mobilni glavi, Theme=Blue): pod kazalcem ostane enaka, obroba polja je ob fokusu bela.',
           '- Napaka polja ni označena samo z barvo: obroba in `aria-invalid`, besedilo napake pa da stran (npr. stanje Napaka rezultatov).',
         ].join('\n'),
       },
@@ -166,7 +187,25 @@ export const Variants = {
       'div',
       null,
       h('div', { 'data-set': 'universal' }, h(Showcase, null, ...ROW_STATES.map((state) => rowItem('universal', 'large', state)))),
-      h('div', { 'data-set': 'compact' }, h(Showcase, null, ...ROW_STATES.map((state) => rowItem('compact', 'large', state)))),
+      h(
+        'div',
+        { 'data-set': 'compact' },
+        h(
+          Showcase,
+          null,
+          ...ROW_STATES.map((state) => rowItem('compact', 'large', state)),
+          // not a variant of the set: the instance in the mobile header, Theme=Blue
+          h(
+            ShowcaseItem,
+            { key: BLUE_VARIANT, label: 'Compact · Privzeto, modra tema', note: 'Figma: primerek v mobilni glavi (Theme=Blue), samo stanje Privzeto', variant: BLUE_VARIANT },
+            h(
+              StoryFrame,
+              { width: BLUE_PX, surface: BLUE_SURFACE, props: { variant: 'compact', theme: 'blue' } },
+              h(Field, { variant: 'compact', theme: 'blue', placeholder: PLACEHOLDER }),
+            ),
+          ),
+        ),
+      ),
       h(
         'div',
         { 'data-set': 'embedded' },
@@ -216,6 +255,7 @@ export const Default = {
   args: {
     variant: 'universal',
     size: 'large',
+    theme: 'light',
     state: 'default',
     placeholder: PLACEHOLDER,
     value: '',
@@ -223,8 +263,10 @@ export const Default = {
     label: searchDefaults.label,
     width: 'figma',
   },
-  render: ({ variant, size, state, width, ...args }, { initialArgs }) => {
+  render: ({ variant, size, state, width, theme, ...args }, { initialArgs }) => {
     const [, updateArgs] = useArgs();
+    // "Tema" is hidden for the other variants (Storybook then leaves the arg out)
+    const blue = theme === 'blue' && variant === 'compact';
     // "Namig" is hidden while the field has a value; Storybook then leaves the arg out, and the
     // field keeps the last one.
     const placeholder = useRef(initialArgs.placeholder);
@@ -251,6 +293,7 @@ export const Default = {
     const props = {
       variant,
       size: variant === 'embedded' ? size : undefined,
+      theme: blue ? 'blue' : undefined,
       label: args.label,
       placeholder: ph,
       actionLabel: args.actionLabel,
@@ -259,7 +302,7 @@ export const Default = {
     };
     return h(
       StoryFrame,
-      { force: STATES[state].force, width: widthOf(variant, size, width), props: shownProps(props) },
+      { force: STATES[state].force, width: widthOf(variant, size, width, blue), surface: blue ? BLUE_SURFACE : undefined, props: shownProps(props) },
       h(Field, { ...props, onValue: (next) => updateArgs({ value: next }) }),
     );
   },

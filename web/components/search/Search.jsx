@@ -8,6 +8,7 @@ import './search.css';
 export const searchDefaults = {
   variant: 'universal',
   size: 'large',
+  theme: 'light',
   label: 'Iskalni izraz',
   placeholder: 'Kaj iščete?',
   actionLabel: 'Iskanje',
@@ -21,6 +22,8 @@ export const searchDefaults = {
 export const SEARCH_VARIANTS = ['universal', 'compact', 'embedded'];
 /** Figma Size of "Embedded action": Large 56, Compact 48. */
 export const SEARCH_SIZES = ['large', 'compact'];
+/** The surface the row stands on: light (the Iskalnik sets), blue (Compact in the header's Theme=Blue). */
+export const SEARCH_THEMES = ['light', 'blue'];
 /** Figma State of "FINAL / Search / Results". */
 export const RESULTS_STATES = ['loading', 'results', 'empty', 'error'];
 
@@ -115,6 +118,7 @@ const suggestionLabel = (s) => (typeof s === 'string' ? s : s.label);
 export function Search({
   variant = searchDefaults.variant,
   size = searchDefaults.size,
+  theme = searchDefaults.theme,
   label = searchDefaults.label,
   placeholder = searchDefaults.placeholder,
   actionLabel = searchDefaults.actionLabel,
@@ -205,6 +209,7 @@ export function Search({
     'ms-search',
     `ms-search--${variant}`,
     variant === 'embedded' && `ms-search--size-${size}`,
+    theme === 'blue' && 'ms-search--theme-blue',
     error && 'ms-search--error',
     disabled && 'ms-search--disabled',
     results && 'ms-search--with-results',
@@ -327,6 +332,8 @@ Search.propTypes = {
   variant: PropTypes.oneOf(SEARCH_VARIANTS),
   /** Figma Size ugnezdene različice: large 56 px (gumb z besedilom), compact 48 px (gumb z ikono). */
   size: PropTypes.oneOf(SEARCH_SIZES),
+  /** Podlaga: light (privzeto) ali blue, različica Compact na modri podlagi (Figma: primerek v mobilni glavi, Theme=Blue). */
+  theme: PropTypes.oneOf(SEARCH_THEMES),
   /** Oznaka polja za bralnike zaslona (vizualno skrita). */
   label: PropTypes.string,
   /** Namig v praznem polju. Iskalnik ga potrebuje (stanje »Privzeto« prepozna po prikazanem namigu). */

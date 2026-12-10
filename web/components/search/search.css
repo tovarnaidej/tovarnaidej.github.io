@@ -5,7 +5,7 @@
  * web/tokens.css and public/fonts/republika-web.css.
  *
  * <div class="ms-search ms-search--universal | --compact | --embedded ms-search--size-large | --size-compact
- *             [ms-search--error] [ms-search--disabled] [ms-search--with-results]">
+ *             [ms-search--theme-blue] [ms-search--error] [ms-search--disabled] [ms-search--with-results]">
  *   <form class="ms-search__form" role="search">
  *     <div class="ms-search__field">
  *       <svg class="ms-search__icon">…</svg>                 (not in Embedded)
@@ -244,6 +244,41 @@
 /* Hover: the button #174859 (every set). */
 .ms-search:not(.ms-search--disabled) .ms-search__form:hover .ms-search__action {
   background-color: var(--ms-color-brand-blue-700);
+}
+
+/* ---- Compact on the blue theme (ms-search--theme-blue). Not a variant of the Iskalnik sets: Figma
+   overrides the instance in the mobile header (FINAL / Header / Mobile, Theme=Blue): the field
+   has no fill (Color/Surface/Base / 0%) and the stroke of Compact, text and icon are
+   Color/Text/On primary, the button is Color/Surface/Base with a Color/Text/Action arrow. Figma
+   draws Default only: under the pointer the row keeps that look, and the field's focus stroke
+   (2 px, as in Compact) is Color/Text/On primary. */
+.ms-search--compact.ms-search--theme-blue .ms-search__field {
+  background-color: var(--ms-color-surface-base-0);
+}
+
+.ms-search--compact.ms-search--theme-blue .ms-search__icon,
+.ms-search--compact.ms-search--theme-blue .ms-search__input,
+.ms-search--compact.ms-search--theme-blue .ms-search__input:focus,
+.ms-search--compact.ms-search--theme-blue .ms-search__input::placeholder {
+  color: var(--ms-color-text-on-primary);
+}
+
+.ms-search--compact.ms-search--theme-blue .ms-search__input {
+  caret-color: var(--ms-color-text-on-primary);
+}
+
+.ms-search--compact.ms-search--theme-blue .ms-search__form .ms-search__action,
+.ms-search--compact.ms-search--theme-blue:not(.ms-search--disabled) .ms-search__form:hover .ms-search__action {
+  background-color: var(--ms-color-surface-base);
+  color: var(--ms-color-text-action);
+}
+
+.ms-search--compact.ms-search--theme-blue:not(.ms-search--disabled, .ms-search--error) .ms-search__form:hover .ms-search__field {
+  border-color: var(--ms-color-components-neutral-d9dde5);
+}
+
+.ms-search--compact.ms-search--theme-blue:not(.ms-search--disabled) .ms-search__form .ms-search__field:has(.ms-search__input:focus) {
+  border-color: var(--ms-color-text-on-primary);
 }
 
 /* ---- Embedded action: the row is the field (stroke, radius 8, white), the input area fills it
