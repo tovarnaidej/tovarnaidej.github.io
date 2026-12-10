@@ -1,0 +1,203 @@
+/*
+ * Drobtinice (breadcrumbs). Figma: "FINAL / Navigation / Breadcrumbs" (5054:2664); every value
+ * here is on the checklist in FIGMA.md. Needs web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <nav class="ms-breadcrumbs [ms-breadcrumbs--disabled]" aria-label="Drobtinice">
+ *   <ol class="ms-breadcrumbs__list">
+ *     <li class="ms-breadcrumbs__item">
+ *       <a class="ms-breadcrumbs__link" href="…"><span class="ms-breadcrumbs__label">Domov</span></a>
+ *     </li>
+ *     <li class="ms-breadcrumbs__item">
+ *       <span class="ms-breadcrumbs__separator" aria-hidden="true">›</span>
+ *       <a class="ms-breadcrumbs__link" href="…">
+ *         <span class="ms-breadcrumbs__label">Storitve</span>
+ *         <span class="ms-breadcrumbs__back"><span aria-hidden="true">‹ </span>Nazaj</span>  (parent level only)
+ *       </a>
+ *     </li>
+ *     <li class="ms-breadcrumbs__item">
+ *       <span class="ms-breadcrumbs__separator" aria-hidden="true">›</span>
+ *       <span class="ms-breadcrumbs__current" aria-current="page"><span class="ms-breadcrumbs__current-text">Otroški dodatek</span></span>
+ *     </li>
+ *   </ol>
+ * </nav>
+ * (disabled: the links have no href)
+ *
+ * Layout by the widget's own width (a container query, not the window's): Desktop (the whole
+ * trail) when the nav is at least 560 px wide, below that Mobile (only the parent level, as
+ * "‹ Nazaj", and the current page). The nav fills its column: it takes its width from the parent
+ * (inline-size containment), so in a shrink-to-fit parent give it a width. The trail itself hugs
+ * its content, as the Figma frame does.
+ */
+
+.ms-breadcrumbs {
+  container: ms-breadcrumbs / inline-size;
+}
+
+/* The Figma variant frame: Auto Layout horizontal, gap 8, padding 12, width by content. Its
+   radius 12 is left out: the frame has no fill and no stroke, so it never shows. Items are centred vertically: Figma's "Frame 1" / "Frame 2" (the row
+   of the Focused variants, counter axis CENTER) has the same box as the list's content. */
+.ms-breadcrumbs__list {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 0 8px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+  padding: 12px;
+  list-style: none;
+}
+
+.ms-breadcrumbs__item {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Only the current page gives way when the row is too narrow: its text wraps. */
+.ms-breadcrumbs__item:last-child {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.ms-breadcrumbs__separator {
+  flex: none;
+}
+
+/* Mobile: only the parent level and the current page; the parent's separator goes with the levels
+   before it. The parent link shows "‹ Nazaj" instead of its label. */
+.ms-breadcrumbs__item:not(:nth-last-child(-n + 2)),
+.ms-breadcrumbs__item:nth-last-child(2) > .ms-breadcrumbs__separator,
+.ms-breadcrumbs__label:has(+ .ms-breadcrumbs__back) {
+  display: none;
+}
+
+/* Texts: Regular 15/22 (links, separators), Medium 15/22 (current page). Each box hugs its text
+   rounded up to a whole px, as Figma's text boxes (46 for "Domov", 6 for "›"). */
+.ms-breadcrumbs__label,
+.ms-breadcrumbs__back,
+.ms-breadcrumbs__separator,
+.ms-breadcrumbs__current {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Figma's boxes of "‹ Nazaj" (50) and of the current page (117) are fixed, wider than their texts
+   (46 and 104 here): the space after "‹ Nazaj" is 12 px to the separator, not 8. The widths are
+   minimums, so a longer text still fits (FIGMA.md, Nedoslednosti). */
+.ms-breadcrumbs__back {
+  min-width: 50px;
+}
+
+.ms-breadcrumbs__current {
+  min-width: 117px;
+}
+
+.ms-breadcrumbs__separator {
+  font: var(--ms-type-body-15-22-regular);
+  color: var(--ms-color-text-primary);
+}
+
+.ms-breadcrumbs__current {
+  font: var(--ms-type-label-15-22-medium);
+  color: var(--ms-color-text-primary);
+}
+
+/* Medium 15/22: the browser draws the glyphs higher than Figma (measured by the ink: 1.15 px; at 2x
+   Chromium puts glyphs on whole device px, so 1 px). The glyphs move, the box stays where Figma
+   has it. No token for this style yet. */
+.ms-breadcrumbs__current-text {
+  position: relative;
+  top: var(--ms-type-label-15-22-medium-top);
+}
+
+.ms-breadcrumbs__link {
+  box-sizing: border-box;
+  display: flex;
+  min-width: 0;
+  font: var(--ms-type-body-15-22-regular);
+  color: var(--ms-color-text-action);
+  text-decoration: none;
+}
+
+/* Hover (Figma State=Hover): the whole trail casts a drop shadow (x 0, y 4, blur 12, #000000 at
+   12 %; the frame has no fill, so Figma casts it from the texts). */
+.ms-breadcrumbs__list:has(.ms-breadcrumbs__link:any-link:hover) {
+  text-shadow: 0 4px 12px rgb(0 0 0 / 0.12);
+}
+
+/* Focus from the keyboard (Figma State=Focused, Mobile): a 3 px ring #005fcc, radius 4, 8 px from
+   the text. The ring is part of the layout, as in Figma: the link grows by 22 px. */
+.ms-breadcrumbs__link:focus-visible {
+  padding: 8px;
+  border: 3px solid var(--ms-color-components-blue-005fcc);
+  border-radius: 4px;
+  outline: none;
+}
+
+/* Disabled: the trail at opacity 72 %, texts grey; Mobile has "‹ Nazaj" in #5f6368. */
+.ms-breadcrumbs--disabled .ms-breadcrumbs__list {
+  opacity: 0.72;
+}
+
+.ms-breadcrumbs--disabled .ms-breadcrumbs__link {
+  color: var(--ms-color-components-neutral-5f6368);
+}
+
+.ms-breadcrumbs--disabled .ms-breadcrumbs__separator,
+.ms-breadcrumbs--disabled .ms-breadcrumbs__current {
+  color: var(--ms-color-components-neutral-757e82);
+}
+
+/* Desktop: the whole trail. */
+@container ms-breadcrumbs (min-width: 560px) {
+  /* A long trail wraps between levels (Mobile keeps one row: the current page's text wraps). */
+  .ms-breadcrumbs__list {
+    flex-wrap: wrap;
+  }
+
+  .ms-breadcrumbs__item:not(:nth-last-child(-n + 2)) {
+    display: flex;
+  }
+
+  .ms-breadcrumbs__item:nth-last-child(2) > .ms-breadcrumbs__separator,
+  .ms-breadcrumbs__label:has(+ .ms-breadcrumbs__back) {
+    display: block;
+  }
+
+  .ms-breadcrumbs__back {
+    display: none;
+  }
+
+  /* Hover: the link's text is underlined (Figma: Link/15–22/Regular · underline). */
+  .ms-breadcrumbs__link:any-link:hover .ms-breadcrumbs__label {
+    font: var(--ms-type-link-15-22-regular-underline);
+    text-decoration: underline;
+    text-decoration-thickness: from-font;
+    text-underline-position: from-font;
+  }
+
+  /* Focus: a 2 px ring #3c7b94 (Color/Border/Primary), radius 2, 2 / 4 px from the text. Part of
+     the layout as in Figma: the link grows by 12 × 8 px. */
+  .ms-breadcrumbs__link:focus-visible {
+    padding: 2px 4px;
+    border: 2px solid var(--ms-color-border-primary);
+    border-radius: 2px;
+  }
+
+  .ms-breadcrumbs--disabled .ms-breadcrumbs__link {
+    color: var(--ms-color-components-neutral-757e82);
+  }
+
+  /* Figma Desktop / Disabled has the current page in Bold (Mobile keeps Medium): FIGMA.md. */
+  .ms-breadcrumbs--disabled .ms-breadcrumbs__current {
+    font: var(--ms-type-label-15-22-bold);
+  }
+
+  /* Bold 15/22 is drawn where Figma has it (ink within 0.1 px): no glyph offset. */
+  .ms-breadcrumbs--disabled .ms-breadcrumbs__current-text {
+    top: 0;
+  }
+}

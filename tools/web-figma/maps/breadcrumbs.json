@@ -1,0 +1,191 @@
+{
+  "ref": ".web-ref/drobtinice/breadcrumbs/ref.json",
+  "story": "gradniki-drobtinice--default",
+  "root": ".ms-breadcrumbs__list",
+  "frame": true,
+  "css": [
+    "web/components/breadcrumbs/breadcrumbs.css"
+  ],
+  "nodes": {
+    "Domov": ".ms-breadcrumbs__item:nth-child(1) .ms-breadcrumbs__label",
+    "›": ".ms-breadcrumbs__item:nth-child(3) .ms-breadcrumbs__separator",
+    "Storitve": ".ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__label",
+    "Otroški dodatek": ".ms-breadcrumbs__current",
+    "‹ Nazaj": ".ms-breadcrumbs__back",
+    "Frame 1": {
+      "selector": ".ms-breadcrumbs__list",
+      "box": false
+    },
+    "Frame 1/Domov": ".ms-breadcrumbs__item:nth-child(1) .ms-breadcrumbs__label",
+    "Frame 1/›": ".ms-breadcrumbs__item:nth-child(3) .ms-breadcrumbs__separator",
+    "Frame 1/Focus ring — posamezna povezava": ".ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link",
+    "Frame 1/Focus ring — posamezna povezava/Storitve": ".ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__label",
+    "Frame 1/Otroški dodatek": ".ms-breadcrumbs__current",
+    "Frame 2": {
+      "selector": ".ms-breadcrumbs__list",
+      "box": false
+    },
+    "Frame 2/Focus ring / Active breadcrumb": ".ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link",
+    "Frame 2/Focus ring / Active breadcrumb/‹ Nazaj": ".ms-breadcrumbs__back",
+    "Frame 2/›": ".ms-breadcrumbs__item:nth-child(3) .ms-breadcrumbs__separator",
+    "Frame 2/Otroški dodatek": ".ms-breadcrumbs__current"
+  },
+  "cases": [
+    {
+      "name": "desktop-default",
+      "variant": "Viewport=Desktop, State=Default",
+      "args": "state:default;viewport:desktop"
+    },
+    {
+      "name": "desktop-hover",
+      "variant": "Viewport=Desktop, State=Hover",
+      "args": "state:hover;viewport:desktop",
+      "standalone": [
+        "hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ]
+    },
+    {
+      "name": "desktop-focused",
+      "variant": "Viewport=Desktop, State=Focused",
+      "args": "state:focused;viewport:desktop",
+      "standalone": [
+        "focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ]
+    },
+    {
+      "name": "desktop-disabled",
+      "variant": "Viewport=Desktop, State=Disabled",
+      "args": "state:disabled;viewport:desktop"
+    },
+    {
+      "name": "mobile-default",
+      "variant": "Viewport=Mobile, State=Default",
+      "args": "state:default;viewport:mobile"
+    },
+    {
+      "name": "mobile-hover",
+      "variant": "Viewport=Mobile, State=Hover",
+      "args": "state:hover;viewport:mobile",
+      "standalone": [
+        "hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ]
+    },
+    {
+      "name": "mobile-focused",
+      "variant": "Viewport=Mobile, State=Focused",
+      "args": "state:focused;viewport:mobile",
+      "standalone": [
+        "focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ]
+    },
+    {
+      "name": "mobile-disabled",
+      "variant": "Viewport=Mobile, State=Disabled",
+      "args": "state:disabled;viewport:mobile"
+    },
+    {
+      "name": "desktop-hover-real",
+      "variant": "Viewport=Desktop, State=Hover",
+      "args": "state:default;viewport:desktop",
+      "steps": [
+        "hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ],
+      "standalone": [
+        "hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ]
+    },
+    {
+      "name": "desktop-focused-real",
+      "variant": "Viewport=Desktop, State=Focused",
+      "args": "state:default;viewport:desktop",
+      "steps": [
+        "focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ],
+      "standalone": [
+        "focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ]
+    },
+    {
+      "name": "mobile-hover-real",
+      "variant": "Viewport=Mobile, State=Hover",
+      "args": "state:default;viewport:mobile",
+      "steps": [
+        "hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ],
+      "standalone": [
+        "hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ]
+    },
+    {
+      "name": "mobile-focused-real",
+      "variant": "Viewport=Mobile, State=Focused",
+      "args": "state:default;viewport:mobile",
+      "steps": [
+        "focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ],
+      "standalone": [
+        "focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ]
+    },
+    {
+      "name": "all-desktop-default",
+      "variant": "Viewport=Desktop, State=Default",
+      "story": "gradniki-drobtinice--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Default'] .ms-breadcrumbs__list"
+    },
+    {
+      "name": "all-desktop-hover",
+      "variant": "Viewport=Desktop, State=Hover",
+      "story": "gradniki-drobtinice--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Hover'] .ms-breadcrumbs__list",
+      "standalone": [
+        "hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ]
+    },
+    {
+      "name": "all-desktop-focused",
+      "variant": "Viewport=Desktop, State=Focused",
+      "story": "gradniki-drobtinice--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Focused'] .ms-breadcrumbs__list",
+      "standalone": [
+        "focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ]
+    },
+    {
+      "name": "all-desktop-disabled",
+      "variant": "Viewport=Desktop, State=Disabled",
+      "story": "gradniki-drobtinice--variants",
+      "root": "[data-variant='Viewport=Desktop, State=Disabled'] .ms-breadcrumbs__list"
+    },
+    {
+      "name": "all-mobile-default",
+      "variant": "Viewport=Mobile, State=Default",
+      "story": "gradniki-drobtinice--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Default'] .ms-breadcrumbs__list"
+    },
+    {
+      "name": "all-mobile-hover",
+      "variant": "Viewport=Mobile, State=Hover",
+      "story": "gradniki-drobtinice--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Hover'] .ms-breadcrumbs__list",
+      "standalone": [
+        "hover:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ]
+    },
+    {
+      "name": "all-mobile-focused",
+      "variant": "Viewport=Mobile, State=Focused",
+      "story": "gradniki-drobtinice--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Focused'] .ms-breadcrumbs__list",
+      "standalone": [
+        "focus:.ms-breadcrumbs__item:nth-child(2) .ms-breadcrumbs__link"
+      ]
+    },
+    {
+      "name": "all-mobile-disabled",
+      "variant": "Viewport=Mobile, State=Disabled",
+      "story": "gradniki-drobtinice--variants",
+      "root": "[data-variant='Viewport=Mobile, State=Disabled'] .ms-breadcrumbs__list"
+    }
+  ]
+}
