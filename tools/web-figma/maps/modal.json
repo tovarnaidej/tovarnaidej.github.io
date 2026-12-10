@@ -1,0 +1,245 @@
+{
+  "ref": ".web-ref/modalna-okna/modal/ref.json",
+  "story": "gradniki-modalno-okno--default",
+  "root": ".ms-modal",
+  "css": [
+    "web/components/modal/modal.css"
+  ],
+  "nodes": {
+    "Modal header": ".ms-modal__header",
+    "Rectangle": ".ms-modal__divider",
+    "Modal content": ".ms-modal__content",
+    "Modal header/Close button": ".ms-modal__close",
+    "Modal header/Close button/×": ".ms-modal__close-glyph",
+    "Modal header/Frame 4": {
+      "selector": ".ms-modal__title",
+      "box": false
+    },
+    "Modal header/Frame 4/Close button": ".ms-modal__close",
+    "Modal header/Frame 4/Close button/×": ".ms-modal__close-glyph",
+    "Modal header/Frame 4/Vloga je bila uspešno oddana": ".ms-modal__title",
+    "Modal content/Error note": ".ms-modal__note",
+    "Modal content/Error note/Koda napake: E-104": ".ms-modal__note-text",
+    "Modal header/Status icon / Info": ".ms-modal__icon",
+    "Modal header/Status icon / Error": ".ms-modal__icon",
+    "Modal header/Status icon / Info/i": ".ms-modal__glyph",
+    "Modal header/Status icon / Error/!": ".ms-modal__glyph",
+    "Modal header/Status icon / Success": ".ms-modal__icon",
+    "Modal header/Status icon / Success/Icon / ✓": ".ms-modal__check",
+    "Modal header/Status icon / Success/Icon / ✓/✓": {
+      "selector": ".ms-modal__check path",
+      "skip": [
+        "background"
+      ]
+    },
+    "Modal header/Pomembna informacija": ".ms-modal__title",
+    "Modal header/Vloga je bila uspešno oddana": ".ms-modal__title",
+    "Modal header/Oddaje ni bilo mogoče dokončati": ".ms-modal__title",
+    "Modal header/Potrdite oddajo vloge": ".ms-modal__title",
+    "Modal content/Pred nadaljevanjem preverite vnesene podatke. Po zaprtju okna boste ostali na trenutnem koraku.": ".ms-modal__text",
+    "Modal content/Potrdilo o oddaji je shranjeno v vašem uporabniškem profilu. Kopijo smo poslali tudi na vaš e-naslov.": ".ms-modal__text",
+    "Modal content/Prišlo je do napake. Vaši podatki so ohranjeni, zato lahko varno poskusite znova.": ".ms-modal__text",
+    "Modal content/Po oddaji vloge podatkov ne boste mogli več spreminjati. Ali želite nadaljevati?": ".ms-modal__text",
+    "Button / Razumem": ".ms-modal__button",
+    "Button / Razumem/Razumem": ".ms-modal__button-label",
+    "Button / Zapri": ".ms-modal__button",
+    "Button / Zapri/Razumem": ".ms-modal__button-label",
+    "Frame 1": ".ms-modal__actions",
+    "Frame 1/Button / Nazaj": ".ms-modal__button--light",
+    "Frame 1/Button / Nazaj/Razumem": ".ms-modal__button--light .ms-modal__button-label",
+    "Frame 1/Button / Prekliči": ".ms-modal__button--light",
+    "Frame 1/Button / Prekliči/Razumem": ".ms-modal__button--light .ms-modal__button-label",
+    "Frame 1/Button / Oddaj vlogo": ".ms-modal__button--filled",
+    "Frame 1/Button / Oddaj vlogo/Razumem": ".ms-modal__button--filled .ms-modal__button-label",
+    "Frame 1/Button / Poskusi znova": ".ms-modal__button--filled",
+    "Frame 1/Button / Poskusi znova/Razumem": ".ms-modal__button--filled .ms-modal__button-label",
+    "Frame 2": ".ms-modal__actions",
+    "Frame 2/Button / Nazaj": ".ms-modal__button--light",
+    "Frame 2/Button / Nazaj/Razumem": ".ms-modal__button--light .ms-modal__button-label",
+    "Frame 2/Button / Prekliči": ".ms-modal__button--light",
+    "Frame 2/Button / Prekliči/Razumem": ".ms-modal__button--light .ms-modal__button-label",
+    "Frame 2/Button / Oddaj vlogo": ".ms-modal__button--filled",
+    "Frame 2/Button / Oddaj vlogo/Razumem": ".ms-modal__button--filled .ms-modal__button-label",
+    "Frame 2/Button / Poskusi znova": ".ms-modal__button--filled",
+    "Frame 2/Button / Poskusi znova/Razumem": ".ms-modal__button--filled .ms-modal__button-label",
+    "Frame 3": ".ms-modal__actions",
+    "Frame 3/Button / Nazaj": ".ms-modal__button--light",
+    "Frame 3/Button / Nazaj/Razumem": ".ms-modal__button--light .ms-modal__button-label",
+    "Frame 3/Button / Prekliči": ".ms-modal__button--light",
+    "Frame 3/Button / Prekliči/Razumem": ".ms-modal__button--light .ms-modal__button-label",
+    "Frame 3/Button / Oddaj vlogo": ".ms-modal__button--filled",
+    "Frame 3/Button / Oddaj vlogo/Razumem": ".ms-modal__button--filled .ms-modal__button-label",
+    "Frame 3/Button / Poskusi znova": ".ms-modal__button--filled",
+    "Frame 3/Button / Poskusi znova/Razumem": ".ms-modal__button--filled .ms-modal__button-label",
+    "Frame 5": ".ms-modal__actions",
+    "Frame 5/Button / Nazaj": ".ms-modal__button--light",
+    "Frame 5/Button / Nazaj/Razumem": ".ms-modal__button--light .ms-modal__button-label",
+    "Frame 5/Button / Prekliči": ".ms-modal__button--light",
+    "Frame 5/Button / Prekliči/Razumem": ".ms-modal__button--light .ms-modal__button-label",
+    "Frame 5/Button / Oddaj vlogo": ".ms-modal__button--filled",
+    "Frame 5/Button / Oddaj vlogo/Razumem": ".ms-modal__button--filled .ms-modal__button-label",
+    "Frame 5/Button / Poskusi znova": ".ms-modal__button--filled",
+    "Frame 5/Button / Poskusi znova/Razumem": ".ms-modal__button--filled .ms-modal__button-label"
+  },
+  "ignore": [],
+  "accept": [
+    {
+      "node": "Button / Razumem/Razumem",
+      "prop": "ink right",
+      "max": 1,
+      "reason": "Brskalnik oznako »Razumem« nariše 0,5 px desneje (izmerjeno po stolpcih: zadnji steber »m« 1 napravno piko desno); okvir oznake (x 18, 73 širok) je enak; prag črnila to zaokroži na 1"
+    },
+    {
+      "node": "Modal content/Prišlo je do napake. Vaši podatki so ohranjeni, zato lahko varno poskusite znova.",
+      "prop": "ink right",
+      "max": 1,
+      "reason": "prva vrstica (499 px) je v brskalniku 0,5 px krajša (izmerjeno po stolpcih: konec »poskusite« 1 napravno piko levo; seštevek širin črk); prelomi so enaki"
+    },
+    {
+      "node": "Modal content/Pred nadaljevanjem preverite vnesene podatke. Po zaprtju okna boste ostali na trenutnem koraku.",
+      "prop": "box w",
+      "max": 2,
+      "reason": "Figma: besedilo stalne širine 303 v stolpcu 301 (Mobile Info, Success); v spletu je stolpec, prelomi so enaki"
+    },
+    {
+      "node": "Modal content/Potrdilo o oddaji je shranjeno v vašem uporabniškem profilu. Kopijo smo poslali tudi na vaš e-naslov.",
+      "prop": "box w",
+      "max": 2,
+      "reason": "Figma: besedilo stalne širine 303 v stolpcu 301 (Mobile Info, Success); v spletu je stolpec, prelomi so enaki"
+    },
+    {
+      "node": "Frame 3",
+      "prop": "box w",
+      "max": 90,
+      "reason": "Figma: vrstica gumbov Mobile Confirm je FIXED 211, gumba (142 + 16 + 143 = 301) segata čez njo; v spletu je vrstica široka kot stolpec, gumba sta na enakem mestu"
+    },
+    {
+      "node": "Frame 5",
+      "prop": "box w",
+      "max": 1,
+      "reason": "Figma: vrstica gumbov Mobile Error je FIXED 302 v stolpcu 301, gumba (142 + 16 + 143) sta 301; v spletu je vrstica široka kot stolpec, gumba sta na enakem mestu"
+    }
+  ],
+  "cases": [
+    {
+      "name": "desktop-info",
+      "variant": "Viewport=Desktop, Type=Info",
+      "args": "type:info;viewport:desktop"
+    },
+    {
+      "name": "desktop-success",
+      "variant": "Viewport=Desktop, Type=Success",
+      "args": "type:success;viewport:desktop",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 41,
+          "reason": "kljukica (Icon / Check / Modal): Chromium robove poti v SVG gladi drugače kot Figma; vse različne pike so na robu kljukice, geometrija je ista (vrstični profil enak)"
+        }
+      ]
+    },
+    {
+      "name": "desktop-error",
+      "variant": "Viewport=Desktop, Type=Error",
+      "args": "type:error;viewport:desktop"
+    },
+    {
+      "name": "mobile-info",
+      "variant": "Viewport=Mobile, Type=Info",
+      "args": "type:info;viewport:mobile"
+    },
+    {
+      "name": "mobile-confirm",
+      "variant": "Viewport=Mobile, Type=Confirm",
+      "args": "type:confirm;viewport:mobile"
+    },
+    {
+      "name": "mobile-success",
+      "variant": "Viewport=Mobile, Type=Success",
+      "args": "type:success;viewport:mobile",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 41,
+          "reason": "kljukica (Icon / Check / Modal): Chromium robove poti v SVG gladi drugače kot Figma; vse različne pike so na robu kljukice, geometrija je ista (vrstični profil enak)"
+        }
+      ]
+    },
+    {
+      "name": "mobile-error",
+      "variant": "Viewport=Mobile, Type=Error",
+      "args": "type:error;viewport:mobile"
+    },
+    {
+      "name": "desktop-confirm",
+      "variant": "Viewport=Desktop, Type=Confirm",
+      "args": "type:confirm;viewport:desktop"
+    },
+    {
+      "name": "all-desktop-info",
+      "variant": "Viewport=Desktop, Type=Info",
+      "story": "gradniki-modalno-okno--variants",
+      "root": "[data-variant='Viewport=Desktop, Type=Info'] .ms-modal"
+    },
+    {
+      "name": "all-desktop-success",
+      "variant": "Viewport=Desktop, Type=Success",
+      "story": "gradniki-modalno-okno--variants",
+      "root": "[data-variant='Viewport=Desktop, Type=Success'] .ms-modal",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 41,
+          "reason": "kljukica (Icon / Check / Modal): Chromium robove poti v SVG gladi drugače kot Figma; vse različne pike so na robu kljukice, geometrija je ista (vrstični profil enak)"
+        }
+      ]
+    },
+    {
+      "name": "all-desktop-error",
+      "variant": "Viewport=Desktop, Type=Error",
+      "story": "gradniki-modalno-okno--variants",
+      "root": "[data-variant='Viewport=Desktop, Type=Error'] .ms-modal"
+    },
+    {
+      "name": "all-mobile-info",
+      "variant": "Viewport=Mobile, Type=Info",
+      "story": "gradniki-modalno-okno--variants",
+      "root": "[data-variant='Viewport=Mobile, Type=Info'] .ms-modal"
+    },
+    {
+      "name": "all-mobile-confirm",
+      "variant": "Viewport=Mobile, Type=Confirm",
+      "story": "gradniki-modalno-okno--variants",
+      "root": "[data-variant='Viewport=Mobile, Type=Confirm'] .ms-modal"
+    },
+    {
+      "name": "all-mobile-success",
+      "variant": "Viewport=Mobile, Type=Success",
+      "story": "gradniki-modalno-okno--variants",
+      "root": "[data-variant='Viewport=Mobile, Type=Success'] .ms-modal",
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 41,
+          "reason": "kljukica (Icon / Check / Modal): Chromium robove poti v SVG gladi drugače kot Figma; vse različne pike so na robu kljukice, geometrija je ista (vrstični profil enak)"
+        }
+      ]
+    },
+    {
+      "name": "all-mobile-error",
+      "variant": "Viewport=Mobile, Type=Error",
+      "story": "gradniki-modalno-okno--variants",
+      "root": "[data-variant='Viewport=Mobile, Type=Error'] .ms-modal"
+    },
+    {
+      "name": "all-desktop-confirm",
+      "variant": "Viewport=Desktop, Type=Confirm",
+      "story": "gradniki-modalno-okno--variants",
+      "root": "[data-variant='Viewport=Desktop, Type=Confirm'] .ms-modal"
+    }
+  ]
+}

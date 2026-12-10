@@ -1,0 +1,401 @@
+/*
+ * Modalno okno (modal dialog). Figma: "FINAL / Modal / Responsive" (5055:3421) with its parts
+ * "FINAL / Status / Icon / Modal" (5272:1054), "FINAL / Button / Close / Modal" (5272:1055) and
+ * "FINAL / Button / Modal" (5272:1056); every value here is on the checklist in FIGMA.md. Needs
+ * web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <dialog class="ms-modal ms-modal--info|success|error|confirm" aria-labelledby="t" aria-describedby="d">
+ *   <div class="ms-modal__header">
+ *     <span class="ms-modal__icon" aria-hidden="true">
+ *       <span class="ms-modal__glyph"><span class="ms-modal__glyph-text">i</span></span>
+ *       (success: <svg class="ms-modal__check">…</svg>)
+ *     </span>
+ *     <h2 class="ms-modal__title" id="t">…</h2>
+ *     <button class="ms-modal__close" type="button" aria-label="Zapri okno">
+ *       <span class="ms-modal__close-glyph" aria-hidden="true"><span class="ms-modal__close-glyph-text">×</span></span>
+ *     </button>
+ *   </div>
+ *   <div class="ms-modal__divider"></div>
+ *   <div class="ms-modal__content">
+ *     <p class="ms-modal__text" id="d">…</p>
+ *     <p class="ms-modal__note"><span class="ms-modal__note-text">Koda napake: E-104</span></p>
+ *   </div>
+ *   <div class="ms-modal__actions [ms-modal__actions--pair]">
+ *     <button class="ms-modal__button ms-modal__button--light" type="button"><span class="ms-modal__button-label">Nazaj</span></button>
+ *     <button class="ms-modal__button ms-modal__button--filled" type="button"><span class="ms-modal__button-label">Oddaj vlogo</span></button>
+ *   </div>
+ * </dialog>
+ *
+ * Opened with showModal() it is centred in the window, min(560 px, window - 2 × 16 px) wide, over
+ * a backdrop; open without it (the open attribute, show()) it stands in the flow, as wide as its
+ * column up to 560 px. Layout by the dialog's own width (a container query): Desktop from 480 px,
+ * Mobile below (FIGMA.md, Postavitev po širini).
+ */
+
+/* The colours and the per-variant details Figma draws differently (FIGMA.md, Neskladja v Figmi).
+   Mobile first. */
+.ms-modal {
+  --modal-title: var(--ms-color-text-primary);
+  --modal-close: var(--ms-color-text-primary);
+  --modal-header-overhang: 0px;
+  --modal-filled: var(--ms-color-action-primary);
+  --modal-light-stroke: var(--ms-color-border-primary);
+  --modal-light-text: var(--ms-color-text-action);
+}
+
+.ms-modal--confirm,
+.ms-modal--success,
+.ms-modal--error {
+  --modal-title: var(--ms-color-components-neutral-182125);
+  --modal-close: var(--ms-color-components-neutral-182125);
+}
+
+.ms-modal--success,
+.ms-modal--error {
+  --modal-header-overhang: -1px;
+}
+
+.ms-modal--error {
+  --modal-filled: var(--ms-color-status-error);
+  --modal-light-stroke: var(--ms-color-status-error);
+  --modal-light-text: var(--ms-color-status-error);
+}
+
+/* The Figma variant: Auto Layout vertical, gap 0, padding 20, the 1 px stroke INSIDE and in the
+   layout (the children start at 21), radius 12, a drop shadow. The dialog measures its own width
+   for the layout of its children (inline-size containment: its width never comes from its
+   content). It stands in the flow unless it is modal (below). */
+.ms-modal {
+  container: ms-modal / inline-size;
+  box-sizing: border-box;
+  position: relative;
+  inset: auto;
+  width: min(560px, 100%);
+  max-width: 100%;
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--ms-color-border-default);
+  border-radius: 12px;
+  background: var(--ms-color-surface-base);
+  color: var(--ms-color-text-primary);
+  box-shadow: var(--ms-shadow-modal);
+}
+
+/* Modal (showModal): centred in the window, 16 px from its edges at the most (Figma Mobile: 343 in
+   375), scrolls inside when it is higher than the window. */
+.ms-modal:modal {
+  position: fixed;
+  inset: 0;
+  max-width: calc(100% - 32px);
+  max-height: calc(100% - 32px);
+  margin: auto;
+  overflow: auto;
+}
+
+/* Not in Figma (FIGMA.md, Predpostavke): the page behind a modal dialog is dimmed. */
+.ms-modal::backdrop {
+  background: var(--ms-color-modal-backdrop);
+}
+
+/* Modal header: Auto Layout horizontal, gap 16, MIN / CENTER; Mobile padding 0 / 0 / 16 / 0
+   (60 high). Some variants are 1 px wider than the column (the overhang, Neskladja). */
+.ms-modal__header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-right: var(--modal-header-overhang);
+  padding: 0 0 16px;
+}
+
+/* Status icon: 36 × 36 (Mobile), radius 22, its glyph centred (Auto Layout CENTER / CENTER). */
+.ms-modal__icon {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 22px;
+}
+
+.ms-modal--info .ms-modal__icon,
+.ms-modal--confirm .ms-modal__icon {
+  background: var(--ms-color-components-neutral-f1f7f9);
+  color: var(--ms-color-text-action);
+}
+
+.ms-modal--success .ms-modal__icon {
+  background: var(--ms-color-components-teal-5a9b91-10);
+  color: var(--ms-color-status-success);
+}
+
+.ms-modal--error .ms-modal__icon {
+  background: var(--ms-color-components-neutral-fdefef);
+  color: var(--ms-color-status-error);
+}
+
+/* "i", "!": Bold 22 / 33, the box hugs the text, a whole px rounded up as Figma's (6 / 7). */
+.ms-modal__glyph {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  font: var(--ms-type-title-22-33-bold);
+}
+
+.ms-modal__glyph-text {
+  position: relative;
+  /* measured on the stems of "i" and "!": in the icon the browser draws them 0.5 px lower than
+     Figma (the title in the same style matches without it) */
+  top: -0.5px;
+}
+
+/* Icon / Check / Modal: 20 × 33, the original path, centred: at 8, 1.5 (36) / 12, 5.5 (44).
+   Chromium paints an <svg> at a whole CSS px: laid out 0.5 px higher and moved by a transform,
+   which is not snapped. */
+.ms-modal__check {
+  display: block;
+  flex: none;
+  align-self: flex-start;
+  margin-top: 1px;
+  transform: translateY(0.5px);
+}
+
+/* Title: fills the row (HEIGHT: fixed width, height hugs), Bold 17 / 30 (Mobile). */
+.ms-modal__title {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0;
+  font: var(--ms-type-label-17-30-bold);
+  color: var(--modal-title);
+  overflow-wrap: anywhere;
+}
+
+/* Close: 44 × 44, radius 22, no fill; Mobile: the "×" (Regular 24 / 36) at the right
+   (Auto Layout MAX / CENTER: x 29, y 4). */
+.ms-modal__close {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 22px;
+  background: none;
+  font: var(--ms-type-heading-24-36-regular);
+  color: var(--modal-close);
+  cursor: pointer;
+}
+
+/* the glyph's box hugs it, a whole px rounded up as Figma's (15) */
+.ms-modal__close-glyph {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+}
+
+.ms-modal__close-glyph-text {
+  position: relative;
+  /* Regular 24 / 36 needs no glyph offset (measured on the stem) */
+  top: 0;
+}
+
+/* Figma: Mobile Success puts the title (hug) and the Desktop close button (the "×" centred) in a
+   row with gap 2 that runs 16 px past the header into the padding: the title gets the width of
+   the header − icon − gap − 2 − 44 + 16 (302 → 220), the close button stands right after it. */
+.ms-modal--success .ms-modal__close {
+  justify-content: center;
+  margin-left: -14px;
+  margin-right: -16px;
+}
+
+/* Figma: Mobile Error has the Desktop header (padding top 20, icon 44, 80 high) with the title
+   Bold 17 / 21 (two lines). */
+.ms-modal--error .ms-modal__header {
+  padding-top: 20px;
+}
+
+.ms-modal--error .ms-modal__icon {
+  width: 44px;
+  height: 44px;
+}
+
+.ms-modal--error .ms-modal__title {
+  font: var(--ms-type-label-17-21-bold);
+}
+
+/* Rectangle: the 1 px divider (Color/Brand/Gray/200) across the column. */
+.ms-modal__divider {
+  height: 1px;
+  background: var(--ms-color-brand-gray-200);
+}
+
+/* Modal content: Auto Layout vertical, gap 12, padding 20 / 0 / 20 / 0, MIN. */
+.ms-modal__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 0;
+}
+
+/* The text: Regular 16 / 24, fixed width (HEIGHT); Mobile the column (Figma 303 / 301,
+   Neskladja). */
+.ms-modal__text {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  font: var(--ms-type-body-16-24-regular);
+  color: var(--ms-color-text-primary);
+  overflow-wrap: anywhere;
+}
+
+/* Error note: hugs its text, padding 10 / 12, radius 6; the text Bold 14 / 21 (Mobile). */
+.ms-modal__note {
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: var(--ms-color-components-neutral-fdefef);
+  font: var(--ms-type-label-14-21-bold);
+  color: var(--ms-color-status-error);
+  overflow-wrap: anywhere;
+}
+
+/* the text's box hugs it, a whole px rounded up as Figma's (120 / 121) */
+.ms-modal__note-text {
+  display: block;
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: 100%;
+}
+
+/* The buttons. Mobile: one fills the column (301 × 48); two stand side by side, gap 16, both
+   fixed (142 and 143 in 301: the first is the half rounded down, the second the rest). */
+.ms-modal__actions {
+  display: grid;
+  grid-template-columns: 100%;
+  gap: 16px;
+}
+
+.ms-modal__actions--pair {
+  grid-template-columns: round(down, (100% - 16px) / 2, 1px) minmax(0, 1fr);
+}
+
+/* Button / Modal (a private part, not Gumb: FIGMA.md, Razlika od Gumba): Auto Layout horizontal,
+   gap 8, CENTER / CENTER, padding 12 / 18, radius 4, Bold 16 / 24; 48 high alone, 50 in a pair
+   (Light: 1 + 12 + 24 + 12 + 1; Filled FIXED 50). The stroke (Light) is INSIDE and in the layout. */
+.ms-modal__button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 0;
+  min-height: 48px;
+  margin: 0;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 4px;
+  font: var(--ms-type-label-16-24-bold);
+  text-align: center;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.ms-modal__actions--pair .ms-modal__button {
+  min-height: 50px;
+}
+
+.ms-modal__button--filled {
+  background: var(--modal-filled);
+  color: var(--ms-color-text-on-primary);
+}
+
+.ms-modal__button--light {
+  border: 1px solid var(--modal-light-stroke);
+  background: var(--ms-color-surface-base);
+  color: var(--modal-light-text);
+}
+
+/* the label hugs its text, a whole px rounded up as Figma's (73 for "Razumem"); a label longer
+   than the room wraps (the button may shrink below its label: min-width 0) */
+.ms-modal__button-label {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: 100%;
+}
+
+/* Not in Figma (FIGMA.md, Predpostavke): a 2 px focus ring from the keyboard. */
+.ms-modal__close:focus-visible,
+.ms-modal__button:focus-visible {
+  outline: 2px solid var(--ms-color-border-focus);
+  outline-offset: 2px;
+}
+
+/* Desktop from a dialog 480 px wide: the query measures the content box, 480 − 2 × 1 (stroke)
+   − 2 × 20 (padding) = 438 (Figma: 518 Desktop, 301 Mobile). Header padding 20 / 0 / 16 / 0 (80 high), icon 44, title Bold 22 / 33
+   in Color/Text/Primary, the "×" centred in its 44 × 44 (x 14.5); the text 512 wide; the note
+   Medium 14 / 21; the buttons hug their labels, in a row (gap 16, CENTER). */
+@container ms-modal (min-width: 438px) {
+  /* (the dialog cannot query itself: the per-variant values are set on the header) */
+  .ms-modal__header {
+    --modal-title: var(--ms-color-text-primary);
+    --modal-close: var(--ms-color-text-primary);
+    --modal-header-overhang: 0px;
+  }
+
+  .ms-modal--info .ms-modal__header,
+  .ms-modal--confirm .ms-modal__header {
+    --modal-header-overhang: -1px;
+  }
+
+  .ms-modal--success .ms-modal__header {
+    --modal-close: var(--ms-color-components-neutral-182125);
+  }
+
+  .ms-modal__header,
+  .ms-modal--error .ms-modal__header {
+    padding-top: 20px;
+  }
+
+  .ms-modal__icon,
+  .ms-modal--error .ms-modal__icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  /* Figma: Desktop Confirm has no status icon (Mobile Confirm has the Info icon). */
+  .ms-modal--confirm .ms-modal__icon {
+    display: none;
+  }
+
+  .ms-modal__check {
+    margin-top: 5px;
+  }
+
+  .ms-modal__title,
+  .ms-modal--error .ms-modal__title {
+    font: var(--ms-type-title-22-33-bold);
+  }
+
+  .ms-modal__close,
+  .ms-modal--success .ms-modal__close {
+    justify-content: center;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .ms-modal__text {
+    width: 512px;
+  }
+
+  .ms-modal__note {
+    font: var(--ms-type-label-14-21-medium);
+  }
+
+  .ms-modal__actions {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    max-width: 100%;
+  }
+}
