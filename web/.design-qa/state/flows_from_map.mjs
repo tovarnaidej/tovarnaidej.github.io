@@ -41,7 +41,7 @@ const screen = (o) => {
   return [
     `  - n: ${n}`, `    title: ${q(o.title)}`, `    node: ${q(o.node)}`, `    source: figma`, `    ref: ${o.ref}`, ...(o.refOutset ? [`    refOutset: ${o.refOutset}`] : []),
     `    story: ${o.story}`, `    selector: ${q(o.selector)}`, `    args: ${q(o.args ?? '')}`, `    steps: ${q(o.steps ?? '')}`,
-    `    bg: '#ffffff'`, `    frameWidth: ${o.w + 32}`, `    frameHeight: ${o.h + 32}`, `    state: ${q(o.state)}`, `    reach: ${q(o.reach)}`,
+    `    bg: '${o.bg ?? '#ffffff'}'`, `    frameWidth: ${o.w + 32}`, `    frameHeight: ${o.h + 32}`, `    state: ${q(o.state)}`, `    reach: ${q(o.reach)}`,
   ].join('\n');
 };
 const fromCase = (c, kind) => {
@@ -51,7 +51,7 @@ const fromCase = (c, kind) => {
   return screen({
     title: `${widgetTitle} · ${kind ? `${kind} · ` : ''}${c.variant}`, node: v.id,
     ref: `${widget}/${outer ? v.png.replace(/\.png$/, `.outer${outer}.png`) : v.png}`, refOutset: outer,
-    story: c.story ?? map.story, selector: c.root ?? map.root, args: c.args, steps: st, w: v.width, h: v.height,
+    story: c.story ?? map.story, selector: c.root ?? map.root, args: c.args, steps: st, w: v.width, h: v.height, bg: c.surface ?? map.surface,
     state: `${c.variant}${st ? `, dosežen s koraki: ${st}` : ''}.`,
     reach: `${(c.story ?? map.story).endsWith('--variants') ? 'Zgodba Vse različice' : 'Zgodba Privzeto'}${c.args ? ` z args ${c.args}` : ''}${st ? `; koraki ${st}` : ''}.`,
   });

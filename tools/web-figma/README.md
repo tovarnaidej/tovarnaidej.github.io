@@ -4,6 +4,8 @@ Checks of the web widgets (web/components, the web Storybook on :6007) against F
 - `compare.mjs`: a rendered widget against its Figma reference, numerically and by pixels;
 - `standalone.mjs`: the code of the Koda tab, outside Storybook, against the story;
 - `figref.mjs`: the reference (`ref.json`) from the figma-bridge dumps;
+- `instref.mjs`: the reference of a look Figma has only as an overridden instance inside another
+  component (see below);
 - `outline.mjs`: a compact outline of a node of the page dump with the values that matter
   (`node tools/web-figma/outline.mjs <page dump> <styles dump> <node id> [depth]`).
 
@@ -41,7 +43,7 @@ A case may override `story`, `url`, `root`, `nodes` (merged over the top-level o
 the widget at its top left and nothing below it (Drobtinice: 48 / 80 high for 22 px of content); the
 screenshot is the frame's area from the root's origin and the root's size is only printed. Node selectors are looked up inside the root, so a case can point at one variant of a
 page that shows several (`"root": "[data-variant='State=Error'] .ms-text-field"` in "Vse
-različice"); `standalone.mjs` drops the leading `[data-variant=…]` of such a root, since the
+različice"); `standalone.mjs` drops the leading `[data-…=…]` wrappers of such a root, since the
 Koda tab has the widget alone. A mapped layer that the case's variant does not have is skipped. `accept`: a failing
 check of that layer whose name starts with `prop` (and, with `max`, is no further off than that)
 is printed as `KNOWN` with its reason and not counted; keep the list short and say each entry in
@@ -95,6 +97,17 @@ node tools/web-figma/figref.mjs <page.json> <styles.json> <component set id> <re
 `page.json` = `get_document` of the Figma page, `styles.json` = `get_styles`. The variant PNGs are
 exported with `save_screenshots` at 2x with `clip: true` (transparent background) into the folder of
 `ref.json`, named `<prefix><variant name as a slug>.png` (`State=Default` -> `state-default.png`).
+
+A look that Figma has only as an overridden instance inside another component (Gumb and Iskalnik on
+the blue header) gets its reference from the parent's `ref.json` and export:
+```
+node tools/web-figma/instref.mjs <parent ref.json> "<variant>" "<path of the instance>" <out ref.json> <widget> "<new variant name>"
+```
+The instance's layers come out in its own coordinates and its picture is cut out of the parent's
+export, with the parent's fill behind it. The map then names that fill as `"surface": "#3c7b94"`
+(map or case): `standalone.mjs` puts it behind the copied code, design QA behind the screen
+(`flows_from_map.mjs` writes it as `bg`); the story shows the widget on the same colour
+(`StoryFrame surface`).
 
 ## Test
 `test/fixture.html` reproduces `State=Default` and `State=Error` of the text field from the numbers

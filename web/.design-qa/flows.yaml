@@ -6290,7 +6290,7 @@ flows:
     selector: "[data-variant='Desktop / Two rows / Navigation=Blue'] .ms-header__desktop .ms-header__item:nth-child(1) .ms-header__link"
     args: ""
     steps: ""
-    bg: '#ffffff'
+    bg: '#3c7b94'
     frameWidth: 109
     frameHeight: 89
     state: "FINAL / Header / Menu item / B modri pas."
@@ -6307,6 +6307,7 @@ flows:
     selector: "[data-variant='Mobile / Theme=Light, State=Closed'] .ms-header"
     args: ""
     steps: ""
+    css: ".ms-header{--ms-header-menu-min-height:602px}"
     bg: '#ffffff'
     frameWidth: 407
     frameHeight: 88
@@ -6321,6 +6322,7 @@ flows:
     selector: "[data-variant='Mobile / Theme=Blue, State=Closed'] .ms-header"
     args: ""
     steps: ""
+    css: ".ms-header{--ms-header-menu-min-height:602px}"
     bg: '#ffffff'
     frameWidth: 407
     frameHeight: 88
@@ -6335,6 +6337,7 @@ flows:
     selector: "[data-variant='Mobile / Theme=Light, State=Open'] .ms-header"
     args: ""
     steps: ""
+    css: ".ms-header{--ms-header-menu-min-height:602px}"
     bg: '#ffffff'
     frameWidth: 407
     frameHeight: 690
@@ -6349,6 +6352,7 @@ flows:
     selector: "[data-variant='Mobile / Theme=Blue, State=Open'] .ms-header"
     args: ""
     steps: ""
+    css: ".ms-header{--ms-header-menu-min-height:602px}"
     bg: '#ffffff'
     frameWidth: 407
     frameHeight: 690
@@ -6363,6 +6367,7 @@ flows:
     selector: "[data-variant='Mobile / Theme=Light, State=Submenu'] .ms-header"
     args: ""
     steps: ""
+    css: ".ms-header{--ms-header-menu-min-height:602px}"
     bg: '#ffffff'
     frameWidth: 407
     frameHeight: 690
@@ -6377,6 +6382,7 @@ flows:
     selector: "[data-variant='Mobile / Theme=Blue, State=Submenu'] .ms-header"
     args: ""
     steps: ""
+    css: ".ms-header{--ms-header-menu-min-height:602px}"
     bg: '#ffffff'
     frameWidth: 407
     frameHeight: 690
@@ -6394,6 +6400,7 @@ flows:
     selector: ".ms-header"
     args: "view:mobile;theme:light;mobileState:closed"
     steps: "click:.ms-header__mobile .ms-header__toggle"
+    css: ".ms-header{--ms-header-menu-min-height:602px}"
     bg: '#ffffff'
     frameWidth: 407
     frameHeight: 690
@@ -6408,6 +6415,7 @@ flows:
     selector: ".ms-header"
     args: "view:mobile;theme:blue;mobileState:closed"
     steps: "click:.ms-header__mobile .ms-header__toggle"
+    css: ".ms-header{--ms-header-menu-min-height:602px}"
     bg: '#ffffff'
     frameWidth: 407
     frameHeight: 690
@@ -6422,6 +6430,7 @@ flows:
     selector: ".ms-header"
     args: "view:mobile;theme:light;mobileState:closed"
     steps: "click:.ms-header__mobile .ms-header__toggle ;; wait:300 ;; click:.ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link ;; wait:300"
+    css: ".ms-header{--ms-header-menu-min-height:602px}"
     bg: '#ffffff'
     frameWidth: 407
     frameHeight: 690
@@ -6436,8 +6445,77 @@ flows:
     selector: ".ms-header"
     args: "view:mobile;theme:blue;mobileState:closed"
     steps: "click:.ms-header__mobile .ms-header__toggle ;; wait:300 ;; click:.ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link ;; wait:300"
+    css: ".ms-header{--ms-header-menu-min-height:602px}"
     bg: '#ffffff'
     frameWidth: 407
     frameHeight: 690
     state: "Theme=Blue, State=Submenu, dosežen s koraki: click:.ms-header__mobile .ms-header__toggle ;; wait:300 ;; click:.ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link ;; wait:300."
     reach: "Zgodba Privzeto z args view:mobile;theme:blue;mobileState:closed; koraki click:.ms-header__mobile .ms-header__toggle ;; wait:300 ;; click:.ms-header__mobile .ms-header__mobile-item:nth-child(1) .ms-header__mobile-link ;; wait:300."
+- id: primary-blue-privzeto
+  title: "67. Gumb, modra tema: Privzeto (kontrole)"
+  screens:
+  - n: 433
+    title: "Gumb, modra tema · Theme=Blue, State=Default"
+    node: "5189:158"
+    source: figma
+    ref: gumbi/primary-blue/theme-blue-state-default.png
+    story: gradniki-gumb--default
+    selector: ".ms-button"
+    args: "hierarchy:primary;size:medium;theme:blue;state:default;children:Primer+gumba"
+    steps: ""
+    bg: '#3c7b94'
+    frameWidth: 173
+    frameHeight: 80
+    state: "Theme=Blue, State=Default."
+    reach: "Zgodba Privzeto z args hierarchy:primary;size:medium;theme:blue;state:default;children:Primer+gumba."
+- id: primary-blue-vse-razlicice
+  title: "68. Gumb, modra tema: Vse različice"
+  screens:
+  - n: 434
+    title: "Gumb, modra tema · Vse različice · Theme=Blue, State=Default"
+    node: "5189:158"
+    source: figma
+    ref: gumbi/primary-blue/theme-blue-state-default.png
+    story: gradniki-gumb--variants
+    selector: "[data-variant='Theme=Blue, State=Default'] .ms-button"
+    args: ""
+    steps: ""
+    bg: '#3c7b94'
+    frameWidth: 173
+    frameHeight: 80
+    state: "Theme=Blue, State=Default."
+    reach: "Zgodba Vse različice."
+- id: compact-blue-privzeto
+  title: "69. Iskalnik, modra tema: Privzeto (kontrole)"
+  screens:
+  - n: 435
+    title: "Iskalnik, modra tema · Theme=Blue, State=Default"
+    node: "5190:1453"
+    source: figma
+    ref: iskalnik/compact-blue/theme-blue-state-default.png
+    story: gradniki-iskalnik--default
+    selector: ".ms-search__form"
+    args: "variant:compact;theme:blue;state:default"
+    steps: ""
+    bg: '#3c7b94'
+    frameWidth: 367
+    frameHeight: 88
+    state: "Theme=Blue, State=Default."
+    reach: "Zgodba Privzeto z args variant:compact;theme:blue;state:default."
+- id: compact-blue-vse-razlicice
+  title: "70. Iskalnik, modra tema: Vse različice"
+  screens:
+  - n: 436
+    title: "Iskalnik, modra tema · Vse različice · Theme=Blue, State=Default"
+    node: "5190:1453"
+    source: figma
+    ref: iskalnik/compact-blue/theme-blue-state-default.png
+    story: gradniki-iskalnik--variants
+    selector: "[data-set='compact'] [data-variant='Theme=Blue, State=Default'] .ms-search__form"
+    args: ""
+    steps: ""
+    bg: '#3c7b94'
+    frameWidth: 367
+    frameHeight: 88
+    state: "Theme=Blue, State=Default."
+    reach: "Zgodba Vse različice."

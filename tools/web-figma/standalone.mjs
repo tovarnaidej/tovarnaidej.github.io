@@ -78,7 +78,7 @@ try {
 
     // an empty page on the Storybook origin (the font files come from there)
     const page = `<!doctype html><html lang="sl"><head><meta charset="utf-8"><link rel="stylesheet" href="${BASE}/fonts/republika-web.css">
-<style>body { margin: 0; padding: 24px; background: #fff; } #host { width: ${got.width}px; }</style>
+<style>body { margin: 0; padding: 24px; background: ${cs.surface ?? map.surface ?? '#fff'}; } #host { width: ${got.width}px; }</style>
 <style>${css}</style></head><body><div id="host">${got.html}</div></body></html>`;
     const q = await ctx.newPage();
     const url = `${BASE}/__standalone__/${cs.name}.html`;
@@ -88,8 +88,9 @@ try {
     // the state of the story, reached for real ("standalone"), or the story's own steps
     await runSteps(q, cs.standalone ?? cs.steps);
     await q.waitForTimeout(50);
-    // the case's own root, without the showcase item around it ("Vse različice": [data-variant=…])
-    const aloneRoot = (cs.root ?? map.root).replace(/^\[data-variant=(?:"[^"]*"|'[^']*'|[^\]]*)\]\s+/, '');
+    // the case's own root, without the showcase wrappers around it ("Vse različice":
+    // [data-set=…] [data-variant=…]; the copied code has no data-* attributes)
+    const aloneRoot = (cs.root ?? map.root).replace(/^(?:\[data-[a-z-]+=(?:"[^"]*"|'[^']*'|[^\]]*)\]\s+)+/, '');
     const alone = await shot(q, `#host ${aloneRoot}`);
     await ctx.close();
 

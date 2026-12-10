@@ -77,7 +77,9 @@ prilagodljivosti brskalnika z izračunom, predpostavke. V CSS ni vrednosti, ki j
   58,98, v Figmi okvir 60): tam `+ 0.05px`.
 - **Slika ali SVG na pol pike:** Chromium nariše `<img>` in `<svg>` na celo CSS piko. Grafiko, ki je v
   Figmi na pol pike (y 13,5), postavi na celo piko, polovico pa dodaj s `transform: translateY(0.5px)`
-  (slika) ali v `viewBox` (SVG).
+  (slika) ali v `viewBox` (SVG). Tudi sredinska poravnava da pol pike (ikona 13 v polju 20: 3,5).
+  `compare.mjs` tega ne ujame (okvir sme odstopati 0,5 px): položaj ikone preveri s težiščem črnila
+  proti Figminemu izvozu (kljukica Filtrov je bila 0,47 px desno, v design QA »glajenje robov«).
 - **Premik črk za slog (`--ms-type-…-top`):** brskalnik vzpon in spust zaokroži posebej in ju
   centrira v vrstici, zato nekatere sloge nariše višje kot Figma (Regular 14 v vrstici 16: 1,25 px,
   Bold 22 v 32: 1 px). Izmeri z robom navpičnega stebla; premik gre v token sloga, uporabi ga
@@ -118,6 +120,12 @@ prilagodljivosti brskalnika z izračunom, predpostavke. V CSS ni vrednosti, ki j
   (velja samo znotraj `StoryFrame`).
 - Sestavljen gradnik (Gumb v Modalnem oknu) **uvozi obstoječi gradnik** iz `web/components/` in ga
   ne kopira. Manjkajočo varianto doda lastnik tistega gradnika (glavna seja), ne tuj agent.
+- **Videz, ki ga Figma pozna le kot preglašen primerek** v drugi komponenti (bel Gumb in Iskalnik
+  brez polnila na modri glavi), je varianta tistega gradnika (`theme="blue"`), ne preglasitev
+  njegovih razredov v CSS nadrejenega. Referenco izreže `tools/web-figma/instref.mjs` iz izvoza
+  nadrejene variante; mapa primerjave ima `"surface"` (barva podlage), zgodba `StoryFrame surface`.
+  V »Vse različice« je primerek za varianto seta z opombo, od kod je; stanja, ki jih primerek nima,
+  so predpostavke (`FIGMA.md`).
 - Kontrola, ki namenoma ne spremeni videza (raven naslova, `accept`), gre v `BY_DESIGN` v
   `tools/flutter-reference/webcontrols.mjs` z razlogom; lastnost brez vidnega učinka je lahko tudi
   fiksna v zgodbi.
@@ -143,12 +151,15 @@ prilagodljivosti brskalnika z izračunom, predpostavke. V CSS ni vrednosti, ki j
    namerno prazna sprememba gre v `BY_DESIGN` z razlogom.
 4. Robove besedil meri, ne ocenjuj: okvir črnila pove premalo (hinting podaljša črke za pol pike),
    osnovnico pokaže rob navpičnega stebla (`n`, `i`) na delček pike.
-5. Po **vsakem na novo dodanem gradniku** zaženi `/design-qa`; ob popravkih obstoječega samo na
+5. Zaslon design QA nad 1 % najprej poglej (sprite): sosednji elementi ob delu večjega gradnika,
+   okno zajema, višje od Figminega okvirja, in druga podlaga so stanje zajema, ne razlika gradnika
+   (`web/.design-qa/NOTES.md`). »Glajenje robov« zapiši šele, ko je izmerjeno.
+6. Po **vsakem na novo dodanem gradniku** zaženi `/design-qa`; ob popravkih obstoječega samo na
    izrecno zahtevo. Spletna nastavitev je `web/.design-qa/` (`qa.py … web`), ločena od mobilne.
    Zaslone novega gradnika doda `node web/.design-qa/state/flows_from_map.mjs <mapa> "<Ime>"
    [širine.json]` (iz primerov mape primerjave); poročilo se objavi v isti artefakt
    (`report.artifactUrl`), z vsemi zasloni.
-6. Firefox in Safari: Playwrightova brskalnika nista nameščena; v zaključku povej, da nista
+7. Firefox in Safari: Playwrightova brskalnika nista nameščena; v zaključku povej, da nista
    preverjena.
 
 ## Commit in objava

@@ -17,3 +17,13 @@
 .sb-frame__code {
   display: contents;
 }
+
+/* A coloured surface behind the widget (a widget drawn for a blue bar), 16 px around the view;
+   with a view of fixed width the surface is as wide as the view. */
+.sb-frame__surface {
+  padding: 16px;
+}
+
+.sb-frame__surface--fit {
+  width: fit-content;
+}

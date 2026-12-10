@@ -46,3 +46,18 @@ Things that made screens hard to match, and what fixed them.
   clipped export there.
 - 2026-12-10: "Vse različice" (Pregled pred oddajo) moved by up to 6 px when the viewport shrank to
   the frame: captions wrap. capture_steps.py measures the widget again after the resize.
+- 2026-12-10: a screen of a PART of a bigger widget (a checkbox or the sort select of Filtri, the
+  button of Iskalnik) showed its neighbours in the 16 px around it (the label beside the checkbox,
+  the row below) and scored 1–3 %; the notes first blamed anti-aliasing. capture_steps.py now hides
+  everything that is not the screen's element or inside it (visibility). Look at the sprite before
+  writing "anti-aliasing".
+- 2026-12-10: per-screen `css` in flows.yaml is added to the page: a state the window gives on a
+  real page. Glava, mobile: the menu fills the window, Figma's phone frame gives it 602 px
+  (`.ms-header{--ms-header-menu-min-height:602px}`).
+- 2026-12-10: a widget drawn for a coloured surface (Gumb and Iskalnik with theme blue, the menu item
+  of the blue strip of Glava) has `bg` = that colour: the design (transparent or cut out of the
+  parent's export) and the capture then stand on the same surface. `flows_from_map.mjs` takes it
+  from the map's `"surface"`.
+- 2026-12-10: Noga strani, State=Focused: Figma puts the focus frame into the layout (content moves
+  6 px, the footer grows 12 px) and shows two links focused at once. No page can be in that state:
+  the screens are filed as design issues.

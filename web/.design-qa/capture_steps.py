@@ -4,6 +4,12 @@ Every screen is one web widget in one Figma variant (flows.yaml). All screens us
 load the story's iframe with the screen's args, run its steps (hover:, click:, keys:, wait:),
 then show only that widget, at (pad, pad) of a viewport of the frame's size (widget + 2 x pad) on
 the screen's background, which is what the design image is (state/figma_designs.py).
+
+"Only that widget": everything that is not the screen's element or inside it is hidden
+(visibility, so nothing moves). A part of a bigger widget (a checkbox of Filtri, the button of
+Iskalnik) otherwise shows its neighbours in the pad around it, and the diff counts them.
+A screen's `css` (flows.yaml) is added to the page: a state the window gives in a real page
+(Glava: the mobile menu fills the window; Figma's phone frame is 602 px below the bar).
 """
 
 PAD = 16
@@ -45,6 +51,8 @@ async def _shot(page, ctx):
     await page.add_style_tag(content=(
         f"html,body{{background:{s['bg']} !important}} input,textarea{{caret-color:transparent !important}}"
         " .sb-showcase__caption{visibility:hidden !important}"))
+    if s.get('css'):
+        await page.add_style_tag(content=s['css'])
     await page.evaluate('document.fonts.ready')
     el = page.locator(s['selector']).first
     await el.wait_for(timeout=10000)
@@ -74,14 +82,27 @@ async def _shot(page, ctx):
         [PAD - r2['x'], PAD - r2['y']],
     )
     steps = s.get('steps') or ''
+    await el.evaluate("(e) => e.setAttribute('data-qa-root', '')")
     if 'hover:' in steps or 'down:' in steps:
-        x, y = PAD + r['width'] / 2, PAD + r['height'] - 24
+        # inside the widget (a widget lower than 48 px: its middle)
+        x, y = PAD + r['width'] / 2, PAD + max(r['height'] - 24, r['height'] / 2)
         await page.mouse.move(x, y)
         # the pointer must stay over the hovered element itself (Glava: a link of an open submenu)
         last = [t.partition(':')[2] for t in steps.split(' ;; ') if t.startswith(('hover:', 'down:'))][-1]
         target = page.locator(last).first
         if not await target.evaluate('(el, [x, y]) => el.contains(document.elementFromPoint(x, y))', [x, y]):
             await target.hover()
+        # a hovered element beside the widget stays on the page (hidden, it would lose the pointer)
+        await target.evaluate(
+            """(t) => {
+              const root = document.querySelector('[data-qa-root]');
+              if (!root.contains(t) && !t.contains(root)) t.setAttribute('data-qa-keep', '');
+            }""")
+    # only the widget: the rest of the page is hidden (its own outline, shadow and children stay)
+    await page.add_style_tag(content=(
+        'body *:not([data-qa-root]):not([data-qa-root] *):not([data-qa-keep]):not([data-qa-keep] *)'
+        '{visibility:hidden !important}'
+        ' [data-qa-root],[data-qa-keep]{visibility:visible !important}'))
     await page.wait_for_timeout(200)
 
 
