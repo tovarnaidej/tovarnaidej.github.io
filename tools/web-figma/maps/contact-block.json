@@ -1,0 +1,313 @@
+{
+  "ref": ".web-ref/kontaktni-blok/contact-block/ref.json",
+  "story": "gradniki-kontaktni-in-podporni-blok--default",
+  "root": ".ms-contact-block",
+  "css": [
+    "web/components/contact-block/contact-block.css"
+  ],
+  "nodes": {},
+  "cases": [
+    {
+      "name": "mobile",
+      "variant": "Viewport=Mobile",
+      "args": "viewport:mobile",
+      "nodes": {
+        "Introduction": ".ms-contact-block__intro",
+        "Introduction/Support badge": ".ms-contact-block__badge",
+        "Introduction/Support badge/POMOČ IN PODPORA": ".ms-contact-block__badge-text",
+        "Introduction/Potrebujete pomoč?": ".ms-contact-block__title",
+        "Introduction/Za tehnična vprašanja in pomoč pri uporabi digitalnih storitev smo vam na voljo po telefonu, e-pošti ali prek sporočil.": ".ms-contact-block__text",
+        "Introduction/Opening hours": ".ms-contact-block__hours",
+        "Introduction/Opening hours/Odzivni čas": ".ms-contact-block__hours-label",
+        "Introduction/Opening hours/ponedeljek–petek, 8.00–22.00": ".ms-contact-block__hours-value",
+        "Contact details": ".ms-contact-block__details",
+        "Contact details/Enotni kontaktni center državne uprave": ".ms-contact-block__center",
+        "Contact details/Contact link / 080 20 02": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link",
+        "Contact details/Contact link / 080 20 02/080 20 02": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link-label",
+        "Contact details/Contact link / 080 20 02/Icon / ↗": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link-icon",
+        "Contact details/Contact link / 080 20 02/Icon / ↗/↗": {
+          "selector": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Contact details/Contact link / ekc@gov.si": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link",
+        "Contact details/Contact link / ekc@gov.si/080 20 02": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link-label",
+        "Contact details/Contact link / ekc@gov.si/Icon / ↗": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link-icon",
+        "Contact details/Contact link / ekc@gov.si/Icon / ↗/↗": {
+          "selector": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Contact details/Messaging links": {
+          "selector": ".ms-contact-block__contacts",
+          "box": false
+        },
+        "Contact details/Messaging links/Contact link / Viber": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link",
+        "Contact details/Messaging links/Contact link / Viber/080 20 02": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link-label",
+        "Contact details/Messaging links/Contact link / Viber/Icon / ↗": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link-icon",
+        "Contact details/Messaging links/Contact link / Viber/Icon / ↗/↗": {
+          "selector": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Contact details/Messaging links/Contact link / WhatsApp": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link",
+        "Contact details/Messaging links/Contact link / WhatsApp/080 20 02": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link-label",
+        "Contact details/Messaging links/Contact link / WhatsApp/Icon / ↗": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link-icon",
+        "Contact details/Messaging links/Contact link / WhatsApp/Icon / ↗/↗": {
+          "selector": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Contact details/Divider": ".ms-contact-block__divider",
+        "Contact details/Content support": ".ms-contact-block__support",
+        "Contact details/Content support/Vsebinska pomoč": ".ms-contact-block__support-title",
+        "Contact details/Content support/Za vprašanja o posameznem postopku se obrnite na pristojni organ.": ".ms-contact-block__support-text",
+        "Contact details/Content support/Link / Text and arrow": ".ms-contact-block__more",
+        "Contact details/Content support/Link / Text and arrow/Poiščite pristojni organ": ".ms-contact-block__more-label",
+        "Contact details/Content support/Link / Text and arrow/Icon / Arrow": ".ms-contact-block__more-icon",
+        "Contact details/Content support/Link / Text and arrow/Icon / Arrow/→": {
+          "selector": ".ms-contact-block__more-icon path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "ikone (Icon / ↗ ×4, Icon / Arrow): po ena robna pika na ikono, Chromium jo zgladi z drugo pokritostjo kot Figma (vsota kanalov 88 / 51); okvirji ikon in poti enaki, sosednje pike enake"
+        }
+      ]
+    },
+    {
+      "name": "desktop",
+      "variant": "Viewport=Desktop",
+      "args": "viewport:desktop",
+      "nodes": {
+        "Contact and support block / Responsive": ".ms-contact-block__body",
+        "Contact and support block / Responsive/Introduction": ".ms-contact-block__intro",
+        "Contact and support block / Responsive/Introduction/Support badge": ".ms-contact-block__badge",
+        "Contact and support block / Responsive/Introduction/Support badge/POMOČ IN PODPORA": ".ms-contact-block__badge-text",
+        "Contact and support block / Responsive/Introduction/Potrebujete pomoč?": ".ms-contact-block__title",
+        "Contact and support block / Responsive/Introduction/Za tehnična vprašanja in pomoč pri uporabi digitalnih storitev smo vam na voljo po telefonu, e-pošti ali prek sporočil.": ".ms-contact-block__text",
+        "Contact and support block / Responsive/Introduction/Opening hours": ".ms-contact-block__hours",
+        "Contact and support block / Responsive/Introduction/Opening hours/Odzivni čas": ".ms-contact-block__hours-label",
+        "Contact and support block / Responsive/Introduction/Opening hours/Ponedeljek–petek, 8.00–22.00": ".ms-contact-block__hours-value",
+        "Contact and support block / Responsive/Contact details": ".ms-contact-block__details",
+        "Contact and support block / Responsive/Contact details/Enotni kontaktni center državne uprave": ".ms-contact-block__center",
+        "Contact and support block / Responsive/Contact details/Messaging links": {
+          "selector": ".ms-contact-block__contacts",
+          "box": false
+        },
+        "Contact and support block / Responsive/Contact details/Divider": ".ms-contact-block__divider",
+        "Contact and support block / Responsive/Contact details/Content support": ".ms-contact-block__support",
+        "Contact and support block / Responsive/Contact details/Content support/Vsebinska pomoč": ".ms-contact-block__support-title",
+        "Contact and support block / Responsive/Contact details/Content support/Za vprašanja o posameznem postopku se obrnite na pristojni organ.": ".ms-contact-block__support-text",
+        "Contact and support block / Responsive/Contact details/Content support/Poiščite pristojni organ →": ".ms-contact-block__more",
+        "Contact and support block / Responsive/Contact details/Contact link / 080 20 02": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link",
+        "Contact and support block / Responsive/Contact details/Contact link / 080 20 02/080 20 02": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link-label",
+        "Contact and support block / Responsive/Contact details/Contact link / 080 20 02/↗": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link-icon",
+        "Contact and support block / Responsive/Contact details/Contact link / ekc@gov.si": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link",
+        "Contact and support block / Responsive/Contact details/Contact link / ekc@gov.si/ekc@gov.si": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link-label",
+        "Contact and support block / Responsive/Contact details/Contact link / ekc@gov.si/↗": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link-icon",
+        "Contact and support block / Responsive/Contact details/Messaging links/Contact link / Viber": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link",
+        "Contact and support block / Responsive/Contact details/Messaging links/Contact link / Viber/Viber": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link-label",
+        "Contact and support block / Responsive/Contact details/Messaging links/Contact link / Viber/↗": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link-icon",
+        "Contact and support block / Responsive/Contact details/Messaging links/Contact link / WhatsApp": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link",
+        "Contact and support block / Responsive/Contact details/Messaging links/Contact link / WhatsApp/WhatsApp": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link-label",
+        "Contact and support block / Responsive/Contact details/Messaging links/Contact link / WhatsApp/↗": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link-icon"
+      },
+      "accept": [
+        {
+          "node": "Contact and support block / Responsive/Contact details/Contact link / 080 20 02/↗",
+          "prop": "text",
+          "reason": "Desktop je instanca starejše komponente: »↗« je besedilo (Regular 15 / 22), gradnik riše ikono Icon / ↗ iz dela FINAL (Mobile); okvir 15 × 22 in položaj sta enaka (FIGMA.md, Nedoslednosti 2)"
+        },
+        {
+          "node": "Contact and support block / Responsive/Contact details/Contact link / ekc@gov.si/↗",
+          "prop": "text",
+          "reason": "Desktop je instanca starejše komponente: »↗« je besedilo (Regular 15 / 22), gradnik riše ikono Icon / ↗ iz dela FINAL (Mobile); okvir 15 × 22 in položaj sta enaka (FIGMA.md, Nedoslednosti 2)"
+        },
+        {
+          "node": "Contact and support block / Responsive/Contact details/Messaging links/Contact link / Viber/↗",
+          "prop": "text",
+          "reason": "Desktop je instanca starejše komponente: »↗« je besedilo (Regular 15 / 22), gradnik riše ikono Icon / ↗ iz dela FINAL (Mobile); okvir 15 × 22 in položaj sta enaka (FIGMA.md, Nedoslednosti 2)"
+        },
+        {
+          "node": "Contact and support block / Responsive/Contact details/Messaging links/Contact link / WhatsApp/↗",
+          "prop": "text",
+          "reason": "Desktop je instanca starejše komponente: »↗« je besedilo (Regular 15 / 22), gradnik riše ikono Icon / ↗ iz dela FINAL (Mobile); okvir 15 × 22 in položaj sta enaka (FIGMA.md, Nedoslednosti 2)"
+        },
+        {
+          "node": "Contact and support block / Responsive/Contact details/Content support/Poiščite pristojni organ →",
+          "prop": "text",
+          "reason": "Desktop: povezava je eno besedilo »Poiščite pristojni organ  →« (mešani slogi), gradnik riše del FINAL Link / With arrow / Contact (besedilo + ikona; FIGMA.md, Nedoslednosti 3)"
+        },
+        {
+          "node": "Contact and support block / Responsive/Contact details/Content support/Poiščite pristojni organ →",
+          "prop": "box w",
+          "max": 2,
+          "reason": "Desktop: besedilo s puščico je 174 široko, del FINAL 176 (153 + gap 8 + ikona 15; FIGMA.md, Nedoslednosti 3)"
+        }
+      ]
+    },
+    {
+      "name": "mobile-all",
+      "variant": "Viewport=Mobile",
+      "story": "gradniki-kontaktni-in-podporni-blok--variants",
+      "root": "[data-variant='Viewport=Mobile'] .ms-contact-block",
+      "nodes": {
+        "Introduction": ".ms-contact-block__intro",
+        "Introduction/Support badge": ".ms-contact-block__badge",
+        "Introduction/Support badge/POMOČ IN PODPORA": ".ms-contact-block__badge-text",
+        "Introduction/Potrebujete pomoč?": ".ms-contact-block__title",
+        "Introduction/Za tehnična vprašanja in pomoč pri uporabi digitalnih storitev smo vam na voljo po telefonu, e-pošti ali prek sporočil.": ".ms-contact-block__text",
+        "Introduction/Opening hours": ".ms-contact-block__hours",
+        "Introduction/Opening hours/Odzivni čas": ".ms-contact-block__hours-label",
+        "Introduction/Opening hours/ponedeljek–petek, 8.00–22.00": ".ms-contact-block__hours-value",
+        "Contact details": ".ms-contact-block__details",
+        "Contact details/Enotni kontaktni center državne uprave": ".ms-contact-block__center",
+        "Contact details/Contact link / 080 20 02": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link",
+        "Contact details/Contact link / 080 20 02/080 20 02": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link-label",
+        "Contact details/Contact link / 080 20 02/Icon / ↗": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link-icon",
+        "Contact details/Contact link / 080 20 02/Icon / ↗/↗": {
+          "selector": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Contact details/Contact link / ekc@gov.si": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link",
+        "Contact details/Contact link / ekc@gov.si/080 20 02": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link-label",
+        "Contact details/Contact link / ekc@gov.si/Icon / ↗": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link-icon",
+        "Contact details/Contact link / ekc@gov.si/Icon / ↗/↗": {
+          "selector": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Contact details/Messaging links": {
+          "selector": ".ms-contact-block__contacts",
+          "box": false
+        },
+        "Contact details/Messaging links/Contact link / Viber": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link",
+        "Contact details/Messaging links/Contact link / Viber/080 20 02": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link-label",
+        "Contact details/Messaging links/Contact link / Viber/Icon / ↗": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link-icon",
+        "Contact details/Messaging links/Contact link / Viber/Icon / ↗/↗": {
+          "selector": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Contact details/Messaging links/Contact link / WhatsApp": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link",
+        "Contact details/Messaging links/Contact link / WhatsApp/080 20 02": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link-label",
+        "Contact details/Messaging links/Contact link / WhatsApp/Icon / ↗": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link-icon",
+        "Contact details/Messaging links/Contact link / WhatsApp/Icon / ↗/↗": {
+          "selector": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link-icon path",
+          "skip": [
+            "background"
+          ]
+        },
+        "Contact details/Divider": ".ms-contact-block__divider",
+        "Contact details/Content support": ".ms-contact-block__support",
+        "Contact details/Content support/Vsebinska pomoč": ".ms-contact-block__support-title",
+        "Contact details/Content support/Za vprašanja o posameznem postopku se obrnite na pristojni organ.": ".ms-contact-block__support-text",
+        "Contact details/Content support/Link / Text and arrow": ".ms-contact-block__more",
+        "Contact details/Content support/Link / Text and arrow/Poiščite pristojni organ": ".ms-contact-block__more-label",
+        "Contact details/Content support/Link / Text and arrow/Icon / Arrow": ".ms-contact-block__more-icon",
+        "Contact details/Content support/Link / Text and arrow/Icon / Arrow/→": {
+          "selector": ".ms-contact-block__more-icon path",
+          "skip": [
+            "background"
+          ]
+        }
+      },
+      "accept": [
+        {
+          "node": "(png)",
+          "prop": "pixels outside text",
+          "max": 5,
+          "reason": "ikone (Icon / ↗ ×4, Icon / Arrow): po ena robna pika na ikono, Chromium jo zgladi z drugo pokritostjo kot Figma (vsota kanalov 88 / 51); okvirji ikon in poti enaki, sosednje pike enake"
+        }
+      ]
+    },
+    {
+      "name": "desktop-all",
+      "variant": "Viewport=Desktop",
+      "story": "gradniki-kontaktni-in-podporni-blok--variants",
+      "root": "[data-variant='Viewport=Desktop'] .ms-contact-block",
+      "nodes": {
+        "Contact and support block / Responsive": ".ms-contact-block__body",
+        "Contact and support block / Responsive/Introduction": ".ms-contact-block__intro",
+        "Contact and support block / Responsive/Introduction/Support badge": ".ms-contact-block__badge",
+        "Contact and support block / Responsive/Introduction/Support badge/POMOČ IN PODPORA": ".ms-contact-block__badge-text",
+        "Contact and support block / Responsive/Introduction/Potrebujete pomoč?": ".ms-contact-block__title",
+        "Contact and support block / Responsive/Introduction/Za tehnična vprašanja in pomoč pri uporabi digitalnih storitev smo vam na voljo po telefonu, e-pošti ali prek sporočil.": ".ms-contact-block__text",
+        "Contact and support block / Responsive/Introduction/Opening hours": ".ms-contact-block__hours",
+        "Contact and support block / Responsive/Introduction/Opening hours/Odzivni čas": ".ms-contact-block__hours-label",
+        "Contact and support block / Responsive/Introduction/Opening hours/Ponedeljek–petek, 8.00–22.00": ".ms-contact-block__hours-value",
+        "Contact and support block / Responsive/Contact details": ".ms-contact-block__details",
+        "Contact and support block / Responsive/Contact details/Enotni kontaktni center državne uprave": ".ms-contact-block__center",
+        "Contact and support block / Responsive/Contact details/Messaging links": {
+          "selector": ".ms-contact-block__contacts",
+          "box": false
+        },
+        "Contact and support block / Responsive/Contact details/Divider": ".ms-contact-block__divider",
+        "Contact and support block / Responsive/Contact details/Content support": ".ms-contact-block__support",
+        "Contact and support block / Responsive/Contact details/Content support/Vsebinska pomoč": ".ms-contact-block__support-title",
+        "Contact and support block / Responsive/Contact details/Content support/Za vprašanja o posameznem postopku se obrnite na pristojni organ.": ".ms-contact-block__support-text",
+        "Contact and support block / Responsive/Contact details/Content support/Poiščite pristojni organ →": ".ms-contact-block__more",
+        "Contact and support block / Responsive/Contact details/Contact link / 080 20 02": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link",
+        "Contact and support block / Responsive/Contact details/Contact link / 080 20 02/080 20 02": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link-label",
+        "Contact and support block / Responsive/Contact details/Contact link / 080 20 02/↗": ".ms-contact-block__contacts > li:nth-child(1) .ms-contact-block__link-icon",
+        "Contact and support block / Responsive/Contact details/Contact link / ekc@gov.si": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link",
+        "Contact and support block / Responsive/Contact details/Contact link / ekc@gov.si/ekc@gov.si": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link-label",
+        "Contact and support block / Responsive/Contact details/Contact link / ekc@gov.si/↗": ".ms-contact-block__contacts > li:nth-child(2) .ms-contact-block__link-icon",
+        "Contact and support block / Responsive/Contact details/Messaging links/Contact link / Viber": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link",
+        "Contact and support block / Responsive/Contact details/Messaging links/Contact link / Viber/Viber": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link-label",
+        "Contact and support block / Responsive/Contact details/Messaging links/Contact link / Viber/↗": ".ms-contact-block__contacts > li:nth-child(3) .ms-contact-block__link-icon",
+        "Contact and support block / Responsive/Contact details/Messaging links/Contact link / WhatsApp": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link",
+        "Contact and support block / Responsive/Contact details/Messaging links/Contact link / WhatsApp/WhatsApp": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link-label",
+        "Contact and support block / Responsive/Contact details/Messaging links/Contact link / WhatsApp/↗": ".ms-contact-block__contacts > li:nth-child(4) .ms-contact-block__link-icon"
+      },
+      "accept": [
+        {
+          "node": "Contact and support block / Responsive/Contact details/Contact link / 080 20 02/↗",
+          "prop": "text",
+          "reason": "Desktop je instanca starejše komponente: »↗« je besedilo (Regular 15 / 22), gradnik riše ikono Icon / ↗ iz dela FINAL (Mobile); okvir 15 × 22 in položaj sta enaka (FIGMA.md, Nedoslednosti 2)"
+        },
+        {
+          "node": "Contact and support block / Responsive/Contact details/Contact link / ekc@gov.si/↗",
+          "prop": "text",
+          "reason": "Desktop je instanca starejše komponente: »↗« je besedilo (Regular 15 / 22), gradnik riše ikono Icon / ↗ iz dela FINAL (Mobile); okvir 15 × 22 in položaj sta enaka (FIGMA.md, Nedoslednosti 2)"
+        },
+        {
+          "node": "Contact and support block / Responsive/Contact details/Messaging links/Contact link / Viber/↗",
+          "prop": "text",
+          "reason": "Desktop je instanca starejše komponente: »↗« je besedilo (Regular 15 / 22), gradnik riše ikono Icon / ↗ iz dela FINAL (Mobile); okvir 15 × 22 in položaj sta enaka (FIGMA.md, Nedoslednosti 2)"
+        },
+        {
+          "node": "Contact and support block / Responsive/Contact details/Messaging links/Contact link / WhatsApp/↗",
+          "prop": "text",
+          "reason": "Desktop je instanca starejše komponente: »↗« je besedilo (Regular 15 / 22), gradnik riše ikono Icon / ↗ iz dela FINAL (Mobile); okvir 15 × 22 in položaj sta enaka (FIGMA.md, Nedoslednosti 2)"
+        },
+        {
+          "node": "Contact and support block / Responsive/Contact details/Content support/Poiščite pristojni organ →",
+          "prop": "text",
+          "reason": "Desktop: povezava je eno besedilo »Poiščite pristojni organ  →« (mešani slogi), gradnik riše del FINAL Link / With arrow / Contact (besedilo + ikona; FIGMA.md, Nedoslednosti 3)"
+        },
+        {
+          "node": "Contact and support block / Responsive/Contact details/Content support/Poiščite pristojni organ →",
+          "prop": "box w",
+          "max": 2,
+          "reason": "Desktop: besedilo s puščico je 174 široko, del FINAL 176 (153 + gap 8 + ikona 15; FIGMA.md, Nedoslednosti 3)"
+        }
+      ]
+    }
+  ]
+}

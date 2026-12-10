@@ -1,0 +1,334 @@
+/*
+ * Kontaktni in podporni blok (contact and support block). Figma: "FINAL / Support / Contact block"
+ * (5272:5711) with its parts "FINAL / Badge / Support" (5272:1764), "FINAL / Link / Contact"
+ * (5272:1777) and "FINAL / Link / With arrow / Contact" (5272:1774); every value here is on the
+ * checklist in FIGMA.md. Needs web/tokens.css and public/fonts/republika-web.css.
+ *
+ * <aside class="ms-contact-block" aria-labelledby="…">
+ *   <div class="ms-contact-block__body">
+ *     <div class="ms-contact-block__intro">
+ *       <p class="ms-contact-block__badge"><span class="ms-contact-block__badge-text">…</span></p>
+ *       <h2 class="ms-contact-block__title" id="…">…</h2>
+ *       <p class="ms-contact-block__text">…</p>
+ *       <div class="ms-contact-block__hours">
+ *         <p class="ms-contact-block__hours-label">…</p><p class="ms-contact-block__hours-value">…</p>
+ *       </div>
+ *     </div>
+ *     <div class="ms-contact-block__details">
+ *       <h3 class="ms-contact-block__center">…</h3>
+ *       <ul class="ms-contact-block__contacts">
+ *         <li class="ms-contact-block__contact [ms-contact-block__contact--messenger]">
+ *           <a class="ms-contact-block__link" href="tel:…|mailto:…|…" [rel="external noopener noreferrer"]>
+ *             <span class="ms-contact-block__link-label">…</span>
+ *             <span class="ms-contact-block__hidden"> (odpre …)</span>
+ *             <svg class="ms-contact-block__link-icon" aria-hidden="true">…</svg>
+ *           </a>
+ *         </li>
+ *       </ul>
+ *       <hr class="ms-contact-block__divider">
+ *       <div class="ms-contact-block__support">
+ *         <h3 class="ms-contact-block__support-title">…</h3>
+ *         <p class="ms-contact-block__support-text">…</p>
+ *         <a class="ms-contact-block__more" href="…">
+ *           <span class="ms-contact-block__more-label">…</span><svg class="ms-contact-block__more-icon" aria-hidden="true">…</svg>
+ *         </a>
+ *       </div>
+ *     </div>
+ *   </div>
+ * </aside>
+ *
+ * Layout by the block's own width (a container query, not the window's): Desktop from 704 px, the
+ * narrowest width where Figma's two columns stand side by side without shrinking (padding 32 +
+ * Introduction 280 + gap 40 + Contact details 320 + padding 32); Mobile below. The block takes its
+ * width from its parent (inline-size containment): in a shrink-to-fit parent give it a width.
+ */
+
+/* The outer element only measures the width for the layout (an element cannot query itself). */
+.ms-contact-block {
+  display: block;
+  container: ms-contact-block / inline-size;
+}
+
+/* Mobile (the base): Auto Layout vertical, gap 24, MIN / MIN; padding 32 / 24; the 1 px stroke
+   (INSIDE) takes part in the layout: content at 25, 33. Radius 12, fill Action/Primary, Figma
+   DROP_SHADOW #000 14 %, 0 / 3, blur 12, spread 0. */
+.ms-contact-block__body {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px 24px;
+  border: 1px solid var(--ms-color-components-blue-245b70-variant-2);
+  border-radius: 12px;
+  background: var(--ms-color-action-primary);
+  box-shadow: var(--ms-shadow-contact-block);
+}
+
+/* Introduction: vertical, gap 12, MIN / MIN; it fills the block (Figma FIXED 293). */
+.ms-contact-block__intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+
+.ms-contact-block__intro > *,
+.ms-contact-block__details > *,
+.ms-contact-block__support > * {
+  margin: 0;
+}
+
+/* ---- Badge / Support: a row, CENTER; padding 6 / 10, radius 16, fill Components/Blue/1D4B5C. */
+.ms-contact-block__badge {
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 6px 10px;
+  border-radius: 16px;
+  background: var(--ms-color-components-blue-1d4b5c);
+}
+
+/* Bold 12 / 17, the box hugs the text, a whole px rounded up as Figma's (111) */
+.ms-contact-block__badge-text {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: 100%;
+  font: var(--ms-type-label-12-17-bold);
+  color: var(--ms-color-text-on-primary);
+  overflow-wrap: anywhere;
+}
+
+/* Title: Bold 26 / 38, the width of the column. Mobile: Figma's text is 295, 2 px wider than
+   Introduction (293): the stroke narrowed the frame, not the texts (FIGMA.md, Nedoslednosti 6). */
+.ms-contact-block__title {
+  align-self: stretch;
+  margin-right: -2px;
+  font: var(--ms-type-heading-26-38-bold);
+  color: var(--ms-color-text-on-primary);
+  overflow-wrap: anywhere;
+}
+
+/* Text: Regular 16 / 23, Components/Neutral/E0EDF2; 295 in Mobile as the title. */
+.ms-contact-block__text {
+  align-self: stretch;
+  margin-right: -2px;
+  font: var(--ms-type-body-16-23-regular);
+  color: var(--ms-color-components-neutral-e0edf2);
+  overflow-wrap: anywhere;
+}
+
+/* Opening hours: vertical, gap 3, MIN; hugs its texts. */
+.ms-contact-block__hours {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  max-width: 100%;
+}
+
+/* both texts hug their content, a whole px rounded up as Figma's (71; 193 / 194) */
+.ms-contact-block__hours-label,
+.ms-contact-block__hours-value {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: 100%;
+}
+
+.ms-contact-block__hours-label {
+  margin: 0;
+  font: var(--ms-type-label-14-20-bold);
+  color: var(--ms-color-text-on-primary);
+  overflow-wrap: anywhere;
+}
+
+.ms-contact-block__hours-value {
+  margin: 0;
+  font: var(--ms-type-body-15-22-regular);
+  color: var(--ms-color-components-neutral-e0edf2);
+  overflow-wrap: anywhere;
+}
+
+/* Contact details: vertical, gap 8, MIN / MIN; it fills the block (Figma FIXED 293). */
+.ms-contact-block__details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+}
+
+/* The contact centre: Mobile Bold 18 / 22 as wide as the column (Figma HEIGHT 293); Desktop
+   Bold 18 / 26 hugging its text (below). */
+.ms-contact-block__center {
+  align-self: stretch;
+  font: var(--ms-type-title-18-22-bold);
+  color: var(--ms-color-text-on-primary);
+  overflow-wrap: anywhere;
+}
+
+/* ---- The contact links: one list. Phone and e-mail each take a row; messengers that follow each
+   other share one (Figma "Messaging links": a row, gap 16, WRAP). Rows 8 apart (the gap of
+   Contact details; FIGMA.md, Prilagoditve 2). */
+.ms-contact-block__contacts {
+  display: flex;
+  flex-wrap: wrap;
+  align-self: stretch;
+  gap: 8px 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.ms-contact-block__contact {
+  display: flex;
+  flex: 0 0 100%;
+  min-width: 0;
+}
+
+.ms-contact-block__contact--messenger {
+  flex: none;
+  max-width: 100%;
+}
+
+/* Link / Contact: a row, gap 10, CENTER; padding 8 / 0; Bold 16 / 23 and the "↗" icon (15 × 22). */
+.ms-contact-block__link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+  padding: 8px 0;
+  font: var(--ms-type-label-16-23-bold);
+  color: var(--ms-color-text-on-primary);
+  text-decoration: none;
+}
+
+/* the box hugs the text, a whole px rounded up as Figma's (70): the icon follows it */
+.ms-contact-block__link-label {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+/* Icon / ↗ and Icon / Arrow: 15 × 22, fill Color/Surface/Base. */
+.ms-contact-block__link-icon,
+.ms-contact-block__more-icon {
+  display: block;
+  flex: none;
+  color: var(--ms-color-surface-base);
+}
+
+/* Icon / ↗ is centred on the 23 px label: at 8.5 in the 39 px link. Chromium paints an <svg> at a
+   whole CSS px (8.5 -> 9: measured); laid out at the top of the content (8) and moved by a
+   transform, which is not snapped, it is drawn at 8.5 as in Figma. A label in several lines keeps
+   the icon beside its first line (FIGMA.md, Prilagoditve 5). */
+.ms-contact-block__link-icon {
+  align-self: flex-start;
+  transform: translateY(0.5px);
+}
+
+/* What the link opens, for screen readers only. */
+.ms-contact-block__hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Divider: 1 px, Color/Surface/Base / 45 %, as wide as the column. */
+.ms-contact-block__divider {
+  align-self: stretch;
+  height: 1px;
+  border: 0;
+  background: var(--ms-color-surface-base-45);
+}
+
+/* Content support: vertical, gap 8, MIN / MIN; as wide as its text (295 in Mobile, see the title). */
+.ms-contact-block__support {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  gap: 8px;
+  margin-right: -2px;
+}
+
+.ms-contact-block__support-title {
+  max-width: 100%;
+  font: var(--ms-type-label-17-25-bold);
+  color: var(--ms-color-text-on-primary);
+  overflow-wrap: anywhere;
+}
+
+.ms-contact-block__support-text {
+  align-self: stretch;
+  font: var(--ms-type-body-15-22-regular);
+  color: var(--ms-color-components-neutral-e0edf2);
+  overflow-wrap: anywhere;
+}
+
+/* Link / With arrow / Contact: a row, gap 8, CENTER; Bold 15 / 22 and the arrow (15 × 22). */
+.ms-contact-block__more {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  font: var(--ms-type-label-15-22-bold);
+  color: var(--ms-color-text-on-primary);
+  text-decoration: none;
+}
+
+/* the box hugs the text, a whole px rounded up as Figma's (153): the arrow follows it */
+.ms-contact-block__more-label {
+  width: calc-size(max-content, round(up, size + 0.01px, 1px));
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+/* Not in Figma (FIGMA.md, Predpostavke): hover underlines the text; a 2 px focus ring from the
+   keyboard, white on Action/Primary. */
+.ms-contact-block__link:hover .ms-contact-block__link-label,
+.ms-contact-block__more:hover .ms-contact-block__more-label {
+  text-decoration: underline;
+}
+
+.ms-contact-block__link:focus-visible,
+.ms-contact-block__more:focus-visible {
+  outline: 2px solid var(--ms-color-text-on-primary);
+  outline-offset: 2px;
+}
+
+/* Desktop: a row, gap 40, padding 32, no stroke; Introduction 280, Contact details 320 (FIXED);
+   the rest of a wider block stays empty at the right, as in Figma (16 at 720). */
+@container ms-contact-block (min-width: 704px) {
+  .ms-contact-block__body {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 32px;
+    border-width: 0;
+  }
+
+  .ms-contact-block__intro {
+    flex: none;
+    width: 280px;
+  }
+
+  .ms-contact-block__details {
+    flex: 0 1 320px;
+  }
+
+  .ms-contact-block__title,
+  .ms-contact-block__text,
+  .ms-contact-block__support {
+    margin-right: 0;
+  }
+
+  .ms-contact-block__center {
+    align-self: flex-start;
+    width: calc-size(max-content, round(up, size + 0.01px, 1px));
+    max-width: 100%;
+    font: var(--ms-type-title-18-26-bold);
+  }
+}
