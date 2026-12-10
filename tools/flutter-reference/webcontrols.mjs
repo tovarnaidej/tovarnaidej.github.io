@@ -23,6 +23,7 @@
 // - TAP: tapping the widget on top writes back to its control (TAPS).
 import { createRequire } from 'module';
 const require = createRequire('D:/projekti_tovarna/mslovenija_web/package.json');
+const BASE = `http://localhost:${process.env.PORT || 6006}`;
 const { chromium } = require('playwright');
 const { PNG } = require('pngjs');
 
@@ -31,7 +32,7 @@ const want = process.argv.slice(2);
 // Flutter catalog by controls.mjs; this adds NO EFFECT and the controls the catalog does not have)
 const mobile = process.env.MOBILE === '1';
 const docsMode = process.env.DOCS === '1';
-const index = await (await fetch('http://localhost:6006/index.json')).json();
+const index = await (await fetch(`${BASE}/index.json`)).json();
 const entries = Object.values(index.entries);
 const inScope = (e) => e.title.startsWith('Gradniki - mobile/') === mobile
   && (!want.length || want.some((w) => e.id.includes(w)));
@@ -54,6 +55,8 @@ const BY_DESIGN = [
   ['gumb-spletna-različica--text', 'Stanje', 'Pritisnjen', 'Figma: besedilni gumb ob pritisku nima drugega videza'],
   ['obvestilo', 'Povezava akcije', null, 'cilj povezave, videz ostane enak'],
   ['obvestilo', 'Pogled', 'Samodejno', 'sledi širini okna, ki je tu namizna'],
+  // the web Storybook (.storybook-web, PORT=6007)
+  ['gradniki-vnosno-polje', 'Stanje', 'Lebdenje', 'Figma: State=Hover je enak State=Default'],
   // as in all three catalog apps
   ['gradniki-mobile-iskalno-polje', 'Avatarji rezultatov', null, 'kot v katalogih: vpliva, ko so rezultati prikazani'],
   ['gradniki-mobile-iskalno-polje', 'Zapri', null, 'kot v katalogih: gumb x in vzorčno besedilo, ko so rezultati prikazani'],
@@ -189,7 +192,7 @@ if (docsMode) {
   // the story in the canvas, mounted with these args: Storybook writes them to the manager's URL
   // (its own encoding), then that URL is loaded again
   const canvasHtml = async (id, changed) => {
-    await fresh.goto(`http://localhost:6006/?path=/story/${id}`, { waitUntil: 'networkidle' });
+    await fresh.goto(`${BASE}/?path=/story/${id}`, { waitUntil: 'networkidle' });
     await fresh.waitForSelector(PANEL, { timeout: 10000 }).catch(() => {});
     await fresh.waitForTimeout(600);
     let frame = await (await fresh.$('#storybook-preview-iframe')).contentFrame();
@@ -218,7 +221,7 @@ if (docsMode) {
     const p = await (await b.newContext({ viewport: { width: 1400, height: 2400 } })).newPage();
     let topId = null;
     const open = async () => {
-      await p.goto(`http://localhost:6006/?path=/docs/${d.id}`, { waitUntil: 'networkidle' });
+      await p.goto(`${BASE}/?path=/docs/${d.id}`, { waitUntil: 'networkidle' });
       const f = await (await p.waitForSelector('#storybook-preview-iframe', { timeout: 20000 })).contentFrame();
       await f.waitForSelector('#storybook-docs .sb-story', { timeout: 60000 });
       if (topId) await f.waitForFunction((id) => document.getElementById(`story--${id}--primary-inner`)?.childElementCount > 0, topId, { timeout: 20000 });
@@ -269,7 +272,7 @@ if (docsMode) {
         const other = layout.controlIds.find((id) => !id.includes(`-${top.id}-`));
         if (other) report.push(`  LAYOUT the table drives ${other.replace(/^control-.*?(gradniki)/, '$1')}, not ${top.id}`);
         // its rows = the story's Controls panel
-        await fresh.goto(`http://localhost:6006/?path=/story/${top.id}`, { waitUntil: 'networkidle' });
+        await fresh.goto(`${BASE}/?path=/story/${top.id}`, { waitUntil: 'networkidle' });
         await fresh.waitForSelector(PANEL, { timeout: 10000 }).catch(() => {});
         await fresh.waitForTimeout(600);
         const panel = await fresh.evaluate((sel) => [...document.querySelectorAll(sel)].map((tr) => tr.querySelector('td')?.innerText.split('\n')[0].trim()), PANEL);
@@ -399,7 +402,7 @@ for (const s of stories) {
   p = await (await b.newContext({ viewport: { width: 1400, height: 2400 } })).newPage();
   const urlArgs = () => new URL(p.url()).searchParams.get('args') || '';
   const open = async () => {
-    await p.goto(`http://localhost:6006/?path=/story/${s.id}`, { waitUntil: 'networkidle' });
+    await p.goto(`${BASE}/?path=/story/${s.id}`, { waitUntil: 'networkidle' });
     await p.waitForSelector('#storybook-panel-root', { timeout: 20000 });
     // the first load in a new context is slow: wait for the rows instead of a fixed time (a story
     // whose panel was not filled yet used to be skipped as one without controls)
@@ -465,7 +468,7 @@ for (const s of stories) {
         return Object.keys(now).filter((k) => typeof now[k] !== 'function' && JSON.stringify(now[k]) !== JSON.stringify(init[k]));
       }, s.id).then((changed) => changed.filter((k) => !args.split(';').some((kv) => kv.split(':')[0] === k)));
       if (missing.length) { report.push(`  "${c.name}" → ${shown}: the URL leaves out ${missing.join(', ')} (unsafe characters), not compared with a fresh load`); continue; }
-      await fresh.goto(`http://localhost:6006/?path=/story/${s.id}&args=${args}`, { waitUntil: 'networkidle' });
+      await fresh.goto(`${BASE}/?path=/story/${s.id}&args=${args}`, { waitUntil: 'networkidle' });
       await fresh.waitForSelector(PANEL, { timeout: 10000 }).catch(() => {});
       const freshFrame = await fresh.$('#storybook-preview-iframe');
       await (await freshFrame.contentFrame()).evaluate(() => document.fonts.ready);

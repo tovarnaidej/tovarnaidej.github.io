@@ -3,12 +3,13 @@
 // relative to root, 2x. Root is moved to an integer pixel + fracY first.
 import { createRequire } from 'module';
 const require = createRequire('D:/projekti_tovarna/mslovenija_web/package.json');
+const BASE = `http://localhost:${process.env.PORT || 6006}`;
 const { chromium } = require('playwright');
 const { PNG } = require('pngjs');
 const [id, args, rootSel, textSel, fracY, ...decls] = process.argv.slice(2);
 const b = await chromium.launch({ channel: 'msedge' });
 const p = await b.newPage({ viewport: { width: 1400, height: 1200 }, deviceScaleFactor: 2 });
-await p.goto(`http://localhost:6006/iframe.html?id=${id}&viewMode=story${args ? `&args=${args}` : ''}`, { waitUntil: 'networkidle' });
+await p.goto(`${BASE}/iframe.html?id=${id}&viewMode=story${args ? `&args=${args}` : ''}`, { waitUntil: 'networkidle' });
 await p.evaluate(() => document.fonts.ready);
 await p.waitForTimeout(300);
 await p.evaluate(([rootSel, fy]) => {

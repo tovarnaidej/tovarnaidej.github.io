@@ -1,0 +1,41 @@
+/*
+ * Republika for the web widgets (web/components; the web Storybook and production pages).
+ *
+ * Medium (500) has its vertical metrics pinned here. The file gives two different sets (hhea
+ * 750 / 250, OS/2 win 1000 / 0, in units of 1000): Windows browsers take the second one and draw
+ * the text 0.25 em lower than Figma and macOS do. A text <input> also clips its text to the
+ * font's ascent and descent, whatever the line-height: with the win metrics that cuts the
+ * descenders (g, j, p), with the hhea ones the carons (Š, Č, Ž reach 0.93 em).
+ * - ascent 108 %: the tallest glyph of the file (head yMax 1078), so nothing is clipped;
+ * - descent 58 %: ascent − 50 %, the same difference as hhea (750 − 250). A line box centres the
+ *   ascent + descent area, so with an explicit line-height the baseline is where Figma has it.
+ * Use Medium with an explicit line-height (the tokens in web/tokens.css have one): `normal` is
+ * now 1.66 em.
+ * Regular and Bold need no override: their hhea and win metrics are equal and cover the glyphs.
+ */
+@font-face {
+  font-family: 'Republika';
+  src: url('republika-regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Republika';
+  src: url('republika-medium.otf') format('opentype');
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  ascent-override: 108%;
+  descent-override: 58%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Republika';
+  src: url('republika-bold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}

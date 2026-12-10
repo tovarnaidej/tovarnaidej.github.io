@@ -1,9 +1,9 @@
-<link rel="icon" type="image/svg+xml" href="/branding/favicon.svg" />
-<link rel="stylesheet" href="/fonts/republika.css" />
+<link rel="icon" type="image/svg+xml" href="branding/favicon.svg" />
+<link rel="stylesheet" href="fonts/republika.css" />
 <style>
   #storybook-sidebar-region {
     background-color: #0b3a4a;
-    background-image: url('/branding/gradient.svg');
+    background-image: url('branding/gradient.svg');
     background-position: center;
     background-size: cover;
     color: #ffffff;
@@ -52,7 +52,7 @@
     color: #ffffff !important;
   }
 
-  #storybook-sidebar-region img[alt="mSlovenija gradniki"] {
+  #storybook-sidebar-region img[alt^="mSlovenija"] {
     width: 176px;
     max-height: 52px;
     object-fit: contain;
@@ -115,6 +115,8 @@
 
       Koda is mutual-exclusive:
       - Gradniki - mobile → platform panel (title "Koda")
+      - the web Storybook (window.MS_STORYBOOK === 'web', set by .storybook-web/main.js before
+        this script) → its own panel (title "Koda") on every story; it has no HTML panel
       - everything else → HTML panel (translated to "Koda")
     */
     const alwaysHiddenPanelLabels = [
@@ -171,7 +173,7 @@
 
     const ensurePreferredPanel = (tabList) => {
       if (!tabList) return;
-      const mobile = isMobileStory();
+      const mobile = window.MS_STORYBOOK === 'web' || isMobileStory();
       const tabs = [...tabList.querySelectorAll(':scope > [role="tab"]')];
       if (!tabs.length) {
         // Fallback if Storybook nests tabs without :scope >.

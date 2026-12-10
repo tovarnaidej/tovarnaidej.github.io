@@ -1,0 +1,13 @@
+/*
+ * Shared by both Storybooks (.storybook/preview.jsx, .storybook-web/preview.jsx). A story that
+ * fills the window in the canvas (a background behind the widget) has the class story-fill. On a
+ * docs page (Dokumentacija) the story sits in .sb-story and is as tall as its content; with
+ * min-height: 100vh the table sat a whole screen below the widget.
+ */
+.story-fill {
+  min-height: 100vh;
+}
+
+.sb-story .story-fill {
+  min-height: 0;
+}

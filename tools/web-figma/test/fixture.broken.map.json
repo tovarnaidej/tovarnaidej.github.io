@@ -1,0 +1,33 @@
+{
+  "ref": ".web-ref/vnosno-polje/ref.json",
+  "url": "fixture.broken.html",
+  "root": ".text-field",
+  "nodes": {
+    "Label row": ".text-field__label",
+    "Label row/Label": ".text-field__label-text",
+    "Label row/Required": ".text-field__required",
+    "Control": ".text-field__control",
+    "Control/Value": ".text-field__value",
+    "Message": ".text-field__message"
+  },
+  "ignore": [],
+  "cases": [
+    {
+      "name": "default",
+      "variant": "State=Default"
+    },
+    {
+      "name": "error",
+      "variant": "State=Error",
+      "url": "fixture.broken.html?state=error"
+    }
+  ],
+  "accept": [
+    {
+      "node": "Control/Value",
+      "prop": "ink bottom",
+      "max": 1,
+      "reason": "fixture: the text sits by its Figma box, where Chromium rounds the baseline to a whole px and hints the descender; the widget moves the placeholder by half a px instead"
+    }
+  ]
+}

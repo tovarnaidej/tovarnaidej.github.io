@@ -1,16 +1,11 @@
-// The web widgets (Gradniki, Primeri, Dokumentacija/Nastavitev projekta) are hidden for now: only
-// Gradniki - mobile is shown, locally and on the published site. SB_WEB=1 brings them back.
-const showWeb = process.env.SB_WEB === '1';
+// The mobile Storybook (Gradniki - mobile), published at the site root. The web widgets have their
+// own Storybook (.storybook-web, web/components, published under /web/); the old web widgets in
+// stories/ (WebButton, Search, Obvestilo, Header ...) are no longer loaded by either of them.
 
 /** @type { import('@storybook/react-vite').StorybookConfig } */
 const config = {
   "staticDirs": ["../public"],
-  "stories": showWeb
-    ? [
-        "../stories/**/*.mdx",
-        "../stories/**/*.stories.@(js|jsx|mjs|ts|tsx)"
-      ]
-    : ["../stories/Mobile*.stories.@(js|jsx)"],
+  "stories": ["../stories/Mobile*.stories.@(js|jsx)"],
   "addons": [
     "@whitespace/storybook-addon-html",
     "@storybook/addon-docs",

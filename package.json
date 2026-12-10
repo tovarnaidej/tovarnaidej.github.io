@@ -7,6 +7,9 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "storybook": "cross-env CACHE_DIR=./.sb-cache storybook dev -p 6006 --ci --disable-telemetry",
     "build-storybook": "storybook build --output-dir ./storybook-static",
+    "storybook:web": "cross-env CACHE_DIR=./.sb-cache-web storybook dev -c .storybook-web -p 6007 --ci --disable-telemetry",
+    "build-storybook:web": "storybook build -c .storybook-web --output-dir ./storybook-static/web",
+    "build-storybook:all": "npm run build-storybook && npm run build-storybook:web",
     "figma:connect:parse": "figma connect parse",
     "figma:connect:publish": "figma connect publish",
     "figma:connect:unpublish": "figma connect unpublish"

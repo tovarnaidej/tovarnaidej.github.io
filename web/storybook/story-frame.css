@@ -1,0 +1,19 @@
+/* StoryFrame (Storybook only, never in widget CSS). */
+
+/* Full width also in a flex parent (layout: 'centered'), where a block with inline-size
+   containment would shrink to nothing. */
+.sb-frame {
+  width: 100%;
+}
+
+/* The container the widget's width @media rules become in Storybook (@container sb-view). */
+.sb-frame__view {
+  container-type: inline-size;
+  container-name: sb-view;
+  max-width: none;
+}
+
+/* Only marks what the Koda tab shows; the widget lays out as a child of the view. */
+.sb-frame__code {
+  display: contents;
+}

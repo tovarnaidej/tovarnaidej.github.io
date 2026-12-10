@@ -1,0 +1,33 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>web-figma fixture: Text field, State=Default and State=Error from ref.json</title>
+<style>
+  @font-face { font-family: Republika; font-weight: 400; src: url(../../../public/fonts/republika-regular.ttf); }
+  @font-face { font-family: Republika; font-weight: 500; src: url(../../../public/fonts/republika-medium.otf); }
+  @font-face { font-family: Republika; font-weight: 700; src: url(../../../public/fonts/republika-bold.ttf); }
+  html, body { margin: 0; background: #fff; }
+  body { padding: 20px; font-family: Republika; }
+  .text-field { width: 480px; display: flex; flex-direction: column; gap: 6px; }
+  .text-field__label { display: flex; gap: 4px; align-items: flex-start; font: 700 14px/20px Republika; align-self: flex-start; }
+  .text-field__label-text { color: #000000; width: 70px; }
+  .text-field__required { color: #c5221f; width: 7px; }
+  .text-field__control { box-sizing: border-box; width: 480px; height: 48px; display: flex; align-items: center;
+    padding: 0 16px; background: #ffffff; border: 1px solid #d9dde5; border-radius: 8px; }
+  .text-field__value { display: block; flex: none; width: 450px; font: 400 16px/19px Republika; color: #57585a; }
+  .text-field__message { align-self: flex-start; width: 217px; font: 400 13px/18px Republika; color: #c5221f; }
+  .text-field--error .text-field__control { border-width: 2px; border-color: #c5221f; }
+  .text-field--error .text-field__value { width: 448px; }
+  .text-field__message[hidden] { display: none; }
+</style>
+<div class="text-field" id="root">
+  <div class="text-field__label"><span class="text-field__label-text">Naziv polja</span><span class="text-field__required">*</span></div>
+  <div class="text-field__control"><span class="text-field__value">Vnesite podatek</span></div>
+  <span class="text-field__message" hidden>Dodatno pojasnilo ali zahtevan format.</span>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get('state') === 'error') {
+    const r = document.getElementById('root');
+    r.classList.add('text-field--error');
+    r.querySelector('.text-field__message').hidden = false;
+  }
+</script>

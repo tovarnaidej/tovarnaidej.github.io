@@ -1,0 +1,32 @@
+/*
+ * Design tokens of the web widgets (web/components). Widget CSS uses them as var(--…); the Koda tab
+ * of the web Storybook lists the ones a widget uses (with the tokens they reference).
+ *
+ * Source: Figma "mSlovenija / WEB Design System" (file JHOKN1rfU3ABUXTEPYbAj0), its paint styles
+ * (Color/…) and text styles (Republika/…). A token carries the name of its Figma style; only
+ * styles a widget uses are here.
+ */
+:root {
+  /* Colours (Figma paint styles) */
+  --ms-color-text-primary: #000000; /* Color/Text/Primary */
+  --ms-color-action-primary: #3c7b94; /* Color/Action/Primary */
+  --ms-color-surface-base: #ffffff; /* Color/Surface/Base */
+  --ms-color-status-success: #2e7d32; /* Color/Status/Success */
+  --ms-color-brand-gray-700: #57585a; /* Color/Brand/Gray/700 */
+  --ms-color-components-neutral-d9dde5: #d9dde5; /* Color/Components/Neutral/D9DDE5 */
+  --ms-color-components-red-c5221f: #c5221f; /* Color/Components/Red/C5221F */
+
+  /*
+   * Typography (Figma text styles) as `font` shorthands: weight size/line-height family.
+   * Figma has only Republika; Arial and sans-serif are the fallback while the font loads.
+   * "Auto" line-height is written in px, as the height of Figma's text box for that style
+   * (size × (hhea ascent + descent) / unitsPerEm, rounded): the browser's `normal` rounds ascent
+   * and descent separately (Bold 14: 21, Figma 20), and Medium has pinned metrics
+   * (public/fonts/republika-web.css).
+   */
+  --ms-font-family: 'Republika', Arial, sans-serif;
+  --ms-type-label-14-auto-bold: 700 14px/20px var(--ms-font-family); /* Republika/Components/Label/14–Auto/Bold */
+  --ms-type-label-16-auto-medium: 500 16px/16px var(--ms-font-family); /* Republika/Components/Label/16–Auto/Medium */
+  --ms-type-body-16-auto-regular: 400 16px/19px var(--ms-font-family); /* Republika/Components/Body/16–Auto/Regular */
+  --ms-type-body-13-18-regular: 400 13px/18px var(--ms-font-family); /* Republika/Components/Body/13–18/Regular */
+}

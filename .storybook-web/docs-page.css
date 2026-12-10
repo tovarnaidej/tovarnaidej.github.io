@@ -1,0 +1,6 @@
+/*
+ * Web Storybook, docs pages only (Dokumentacija, DocsPage from .storybook/docs-page.jsx). A story
+ * there sits in .sb-story, not in an iframe. Rules for a widget wider than the docs column (or one
+ * that changes its height while a control of the table is dragged) go here, scoped to .sb-story,
+ * as in .storybook/docs-page.css. Storybook only, never in widget CSS.
+ */

@@ -120,7 +120,7 @@ field), `type:`, `drag:<sel>@fx,fy>fx2,fy2`, `scroll:`, `args:` (a control chang
 The Flutter side clicks text fields with a mouse (a finger also gets selection handles) and taps
 bar chips without `ensureVisible` (it scrolls a horizontal bar).
 
-The stories outside Gradniki - mobile (hidden for now: run Storybook with `SB_WEB=1` to load them)
+The stories outside Gradniki - mobile (the web Storybook: `npm run storybook:web`, then `PORT=6007`)
 have no catalog to compare with: `node webcontrols.mjs
 [id-part ...]` sets every control of every story to each of its other values in the panel
 (sliders to both ends; also the args without a value: "Nastavi logično vrednost / besedilo /
@@ -140,7 +140,7 @@ few batches (`gradniki-header`, `gradniki-search`, ...) in parallel; one change 
 `DOCS=1` checks the docs pages (Dokumentacija) instead: a click on a widget in the sidebar lands
 there, and Storybook's own page bound its Controls table to the file's first story, an overview
 that ignores its args, so every control there did nothing (the story checks above never looked).
-The page is now `DocsPage` in `.storybook/preview.jsx`. Per page:
+The page is now `DocsPage` in `.storybook/docs-page.jsx`. Per page:
 - LAYOUT:
   - one story on top, the first with controls;
   - the table right below it, bound to it (control ids `control-…-<storyId>-<arg>`), with the

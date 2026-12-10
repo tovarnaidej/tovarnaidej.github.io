@@ -4,16 +4,6 @@
  * the Controls table right below it, so the whole widget must show, close to the table.
  */
 
-/* A story that fills the window in the canvas (a background behind the widget) is as tall as its
-   content here; with min-height: 100vh the table sat a whole screen below the widget. */
-.story-fill {
-  min-height: 100vh;
-}
-
-.sb-story .story-fill {
-  min-height: 0;
-}
-
 /* Header (a story that is just the header, not "Pregled stanj"): drawn at its design width (1440,
    as in Figma and "Pregled stanj"; the mobile layout at 375) and scaled to the 1000 px docs column
    (1000 / 1440 ≈ 0.69). In the narrower column the desktop layout ran over its own logo, and a
